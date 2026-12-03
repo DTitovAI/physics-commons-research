@@ -1,0 +1,35 @@
+[
+  {
+    "alpha": 1.7,
+    "fourier_period": 4.096376266222301,
+    "last_four_crossing_intervals": [
+      4.096376266222279,
+      4.0963762662223075,
+      4.0963762662223075,
+      4.096376266222478
+    ],
+    "largest_absolute_difference": 1.7674750552032492e-13
+  },
+  {
+    "alpha": 1.85,
+    "fourier_period": 4.23212717782343,
+    "last_four_crossing_intervals": [
+      4.23212717782215,
+      4.232127177822065,
+      4.232127177822406,
+      4.2321271778223775
+    ],
+    "largest_absolute_difference": 1.3651302310790925e-12
+  },
+  {
+    "alpha": 2.0,
+    "fourier_period": 4.402743651344617,
+    "last_four_crossing_intervals": [
+      4.40274365134556,
+      4.402743651346043,
+      4.402743651345531,
+      4.402743651345759
+    ],
+    "largest_absolute_difference": 1.425526363618701e-12
+  }
+]

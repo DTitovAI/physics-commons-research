@@ -1,14 +1,16 @@
 # Physics Commons research materials
 
-Denis Titov (DTitovAI), independent researcher. Each folder contains a partial result for an existing Physics Commons problem, its derivation, a research log, verification code, and the outputs used in the submission. The codes are provided by the contributor. The three catalogue entries use expert review.
+Denis Titov (DTitovAI), independent researcher. Each folder contains a partial result for an existing Physics Commons problem, its derivation, a research log, verification code, and the outputs used in the submission. The codes are provided by the contributor. PC-327, PC-363, PC-380 and PC-485 use expert review. PC-706 has a Lean target for the full problem. Its finite-interval certificate and the official verifier output are included separately.
 
 | Problem | Research result |
 |---|---|
 | [PC-327](pc-327/README.md) | Exact relaxation of a common density, spectator dipole and exchange observable in matched Abelian and non-Abelian local random circuits. |
 | [PC-363](pc-363/README.md) | A strictly positive energy truncation error for every finite particle–hole cap in the static point-impurity model, with explicit certified floors at unitarity. |
 | [PC-380](pc-380/README.md) | A necessary local filling condition for a complete Maxwell gap and a stationary bounded-pore, four-coordinated variable-strut counterexample. |
+| [PC-485](pc-485/README.md) | Finite-lag recovery of independent two-state relaxation rates and an exact fourth-order compatibility test for resistance noise. |
+| [PC-706](pc-706/README.md) | Validated strict increase of the least period of Wright’s slowly oscillating cycle up to α = 2.002. |
 
-Each folder gives its own reproduction commands. The rational certificate for PC-363 uses Python's standard library. The independent numerical checks also use NumPy and SciPy.
+Each folder gives its own reproduction commands. The rational certificate for PC-363 uses Python's standard library. The numerical checks use NumPy and SciPy. The PC-706 certificate also uses Arb via python-flint.
 
 ## Credit and licenses
 

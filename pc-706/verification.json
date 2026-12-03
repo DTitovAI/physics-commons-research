@@ -1,0 +1,102 @@
+[
+  {
+    "amplitude_centers": [
+      90,
+      355
+    ],
+    "denominator": 1000,
+    "modes": 10,
+    "cells": 266,
+    "first_alpha_midpoint": 1.5768471107537183,
+    "last_alpha_midpoint": 1.6740867387517882,
+    "alpha_interval_in_millesimals": [
+      1577,
+      1674
+    ],
+    "first_alpha_upper": 1.5768471107537294,
+    "last_alpha_lower": 1.6740867105877044,
+    "minimum_alpha_derivative_lower": 0.10868836450390516,
+    "maximum_frequency_derivative_upper": -0.026383767545427008,
+    "maximum_contraction_bound": 0.3303037939125036
+  },
+  {
+    "amplitude_centers": [
+      700,
+      910
+    ],
+    "denominator": 2000,
+    "modes": 12,
+    "cells": 211,
+    "first_alpha_midpoint": 1.6709085471305134,
+    "last_alpha_midpoint": 1.752418154990149,
+    "alpha_interval_in_millesimals": [
+      1673,
+      1752
+    ],
+    "first_alpha_upper": 1.6709085473679528,
+    "last_alpha_lower": 1.752418144518089,
+    "minimum_alpha_derivative_lower": 0.46079812664538616,
+    "maximum_frequency_derivative_upper": -0.15042606135855738,
+    "maximum_contraction_bound": 0.3805695648118398
+  },
+  {
+    "amplitude_centers": [
+      2250,
+      2725
+    ],
+    "denominator": 5000,
+    "modes": 15,
+    "cells": 476,
+    "first_alpha_midpoint": 1.7477597520188664,
+    "last_alpha_midpoint": 1.8527549302831305,
+    "alpha_interval_in_millesimals": [
+      1751,
+      1852
+    ],
+    "first_alpha_upper": 1.7477597520623034,
+    "last_alpha_lower": 1.8527549288055938,
+    "minimum_alpha_derivative_lower": 0.6880161212757229,
+    "maximum_frequency_derivative_upper": -0.261814329960039,
+    "maximum_contraction_bound": 0.36665054865058133
+  },
+  {
+    "amplitude_centers": [
+      5400,
+      5950
+    ],
+    "denominator": 10000,
+    "modes": 18,
+    "cells": 551,
+    "first_alpha_midpoint": 1.846273614751143,
+    "last_alpha_midpoint": 1.924408828920803,
+    "alpha_interval_in_millesimals": [
+      1851,
+      1924
+    ],
+    "first_alpha_upper": 1.8462736150059622,
+    "last_alpha_lower": 1.924408828842521,
+    "minimum_alpha_derivative_lower": 0.7906517107039689,
+    "maximum_frequency_derivative_upper": -0.39889340748374064,
+    "maximum_contraction_bound": 0.41539077621033954
+  },
+  {
+    "amplitude_centers": [
+      11800,
+      12820
+    ],
+    "denominator": 20000,
+    "modes": 20,
+    "cells": 1021,
+    "first_alpha_midpoint": 1.9166536887497923,
+    "last_alpha_midpoint": 2.002509096784336,
+    "alpha_interval_in_millesimals": [
+      1923,
+      2002
+    ],
+    "first_alpha_upper": 1.916653688946411,
+    "last_alpha_lower": 2.0025090967398373,
+    "minimum_alpha_derivative_lower": 0.9475047830492257,
+    "maximum_frequency_derivative_upper": -0.5331902135396545,
+    "maximum_contraction_bound": 0.38813490546781143
+  }
+]
