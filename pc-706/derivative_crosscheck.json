@@ -1,0 +1,82 @@
+[
+  {
+    "alpha": 1.7,
+    "period": 4.096376266222137,
+    "variational_slope": 0.8116481955539712,
+    "variational_curvature": 1.1134607066323383,
+    "five_point_slope": 0.811648194565103,
+    "five_point_curvature": 1.113460716684056,
+    "fourier_slope_enclosure": [
+      0.8075084891,
+      0.8158181338
+    ],
+    "fourier_curvature_enclosure": [
+      1.072928421,
+      1.1551514195
+    ]
+  },
+  {
+    "alpha": 2.0,
+    "period": 4.402743651345531,
+    "variational_slope": 1.2791984863584105,
+    "variational_curvature": 2.0716490216166505,
+    "five_point_slope": 1.279198496206983,
+    "five_point_curvature": 2.071649049158649,
+    "fourier_slope_enclosure": [
+      1.2704306542,
+      1.2880573236
+    ],
+    "fourier_curvature_enclosure": [
+      1.9780978409,
+      2.1688026974
+    ]
+  },
+  {
+    "alpha": 2.5,
+    "period": 5.358510962709829,
+    "variational_slope": 2.6142570669833276,
+    "variational_curvature": 2.9783239817759863,
+    "five_point_slope": 2.614257065355563,
+    "five_point_curvature": 2.9783240511801106,
+    "fourier_slope_enclosure": [
+      2.5986406914,
+      2.6300200672
+    ],
+    "fourier_curvature_enclosure": [
+      2.8397507326,
+      3.1214278831
+    ]
+  },
+  {
+    "alpha": 3.0,
+    "period": 7.066753838157695,
+    "variational_slope": 4.295055939375601,
+    "variational_curvature": 3.8924371486722293,
+    "five_point_slope": 4.295055938938752,
+    "five_point_curvature": 3.8924374356671025,
+    "fourier_slope_enclosure": [
+      4.2736549749,
+      4.3166298793
+    ],
+    "fourier_curvature_enclosure": [
+      3.7173389636,
+      4.0722827173
+    ]
+  },
+  {
+    "alpha": 3.5,
+    "period": 9.76598563217442,
+    "variational_slope": 6.6509228020503315,
+    "variational_curvature": 5.685088514354447,
+    "five_point_slope": 6.65092280260593,
+    "five_point_curvature": 5.685091675385519,
+    "fourier_slope_enclosure": [
+      6.6360364928,
+      6.6658646093
+    ],
+    "fourier_curvature_enclosure": [
+      5.5619650628,
+      5.8097099741
+    ]
+  }
+]

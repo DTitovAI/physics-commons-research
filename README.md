@@ -8,7 +8,7 @@ Denis Titov (DTitovAI), independent researcher. Each folder contains a partial r
 | [PC-363](pc-363/README.md) | A strictly positive energy truncation error for every finite particle–hole cap in the static point-impurity model, with explicit certified floors at unitarity. |
 | [PC-380](pc-380/README.md) | A necessary local filling condition for a complete Maxwell gap and a stationary bounded-pore, four-coordinated variable-strut counterexample. |
 | [PC-485](pc-485/README.md) | Finite-lag recovery of independent two-state relaxation rates and an exact fourth-order compatibility test for resistance noise. |
-| [PC-706](pc-706/README.md) | Validated strict increase of the least period of Wright’s slowly oscillating cycle up to α = 2.002. |
+| [PC-706](pc-706/README.md) | The least period of Wright’s slowly oscillating cycle has positive first derivative and second derivative greater than 4/5 throughout π/2 < α ≤ 3.5. |
 
 Each folder gives its own reproduction commands. The rational certificate for PC-363 uses Python's standard library. The numerical checks use NumPy and SciPy. The PC-706 certificate also uses Arb via python-flint.
 

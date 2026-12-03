@@ -1,0 +1,378 @@
+{
+  "integer_scale": 10000000000,
+  "frequency_cells": 1638,
+  "bands": [
+    {
+      "band": 1,
+      "cells": 397,
+      "alpha_covered": [
+        15708308891,
+        15708718470
+      ],
+      "first_derivative": [
+        6859699121,
+        6860049029
+      ],
+      "second_derivative": [
+        8466671006,
+        8467425295
+      ],
+      "contraction_upper": 1735279837
+    },
+    {
+      "band": 2,
+      "cells": 279,
+      "alpha_covered": [
+        15708716165,
+        15709499061
+      ],
+      "first_derivative": [
+        6860041263,
+        6860712741
+      ],
+      "second_derivative": [
+        8467351356,
+        8468824262
+      ],
+      "contraction_upper": 1510950773
+    },
+    {
+      "band": 3,
+      "cells": 174,
+      "alpha_covered": [
+        15709492220,
+        15710987183
+      ],
+      "first_derivative": [
+        6860689632,
+        6861982001
+      ],
+      "second_derivative": [
+        8468604702,
+        8471534970
+      ],
+      "contraction_upper": 1648674589
+    },
+    {
+      "band": 4,
+      "cells": 126,
+      "alpha_covered": [
+        15710967755,
+        15713965018
+      ],
+      "first_derivative": [
+        6861916473,
+        6864528368
+      ],
+      "second_derivative": [
+        8470912771,
+        8477027696
+      ],
+      "contraction_upper": 1729649204
+    },
+    {
+      "band": 5,
+      "cells": 91,
+      "alpha_covered": [
+        15713909522,
+        15720112454
+      ],
+      "first_derivative": [
+        6864341422,
+        6869810503
+      ],
+      "second_derivative": [
+        8475251467,
+        8488625819
+      ],
+      "contraction_upper": 1900188712
+    },
+    {
+      "band": 6,
+      "cells": 63,
+      "alpha_covered": [
+        15719955363,
+        15732047561
+      ],
+      "first_derivative": [
+        6869281223,
+        6880141069
+      ],
+      "second_derivative": [
+        8483595149,
+        8511871398
+      ],
+      "contraction_upper": 2016241439
+    },
+    {
+      "band": 7,
+      "cells": 46,
+      "alpha_covered": [
+        15731609667,
+        15756306356
+      ],
+      "first_derivative": [
+        6878663608,
+        6901354539
+      ],
+      "second_derivative": [
+        8497824622,
+        8560992797
+      ],
+      "contraction_upper": 2229807525
+    },
+    {
+      "band": 8,
+      "cells": 33,
+      "alpha_covered": [
+        15755060762,
+        15804856524
+      ],
+      "first_derivative": [
+        6897138375,
+        6944609648
+      ],
+      "second_derivative": [
+        8520893501,
+        8666012809
+      ],
+      "contraction_upper": 2571812032
+    },
+    {
+      "band": 9,
+      "cells": 21,
+      "alpha_covered": [
+        15801482357,
+        15887053159
+      ],
+      "first_derivative": [
+        6933113317,
+        7020144556
+      ],
+      "second_derivative": [
+        8556610746,
+        8862741916
+      ],
+      "contraction_upper": 2831331182
+    },
+    {
+      "band": 10,
+      "cells": 34,
+      "alpha_covered": [
+        15878525709,
+        16214564088
+      ],
+      "first_derivative": [
+        6990765128,
+        7327622213
+      ],
+      "second_derivative": [
+        8582971095,
+        9608047187
+      ],
+      "contraction_upper": 3312425607
+    },
+    {
+      "band": 11,
+      "cells": 25,
+      "alpha_covered": [
+        16188927526,
+        16980088154
+      ],
+      "first_derivative": [
+        7235199846,
+        8149500117
+      ],
+      "second_derivative": [
+        8727014882,
+        11804082043
+      ],
+      "contraction_upper": 3053418360
+    },
+    {
+      "band": 12,
+      "cells": 23,
+      "alpha_covered": [
+        16910819320,
+        18672964404
+      ],
+      "first_derivative": [
+        7869177525,
+        10536169783
+      ],
+      "second_derivative": [
+        9103878124,
+        18518173312
+      ],
+      "contraction_upper": 2567652490
+    },
+    {
+      "band": 13,
+      "cells": 28,
+      "alpha_covered": [
+        18560265650,
+        21343047690
+      ],
+      "first_derivative": [
+        9915017391,
+        16275720840
+      ],
+      "second_derivative": [
+        12105754903,
+        31108607635
+      ],
+      "contraction_upper": 2423172468
+    },
+    {
+      "band": 14,
+      "cells": 37,
+      "alpha_covered": [
+        21229163509,
+        24568571223
+      ],
+      "first_derivative": [
+        15185629407,
+        25588978607
+      ],
+      "second_derivative": [
+        19251024242,
+        38041416499
+      ],
+      "contraction_upper": 3687797161
+    },
+    {
+      "band": 15,
+      "cells": 37,
+      "alpha_covered": [
+        24474010436,
+        27171282067
+      ],
+      "first_derivative": [
+        23993445595,
+        33834588717
+      ],
+      "second_derivative": [
+        23036382967,
+        42477057968
+      ],
+      "contraction_upper": 4833582617
+    },
+    {
+      "band": 16,
+      "cells": 32,
+      "alpha_covered": [
+        27089101785,
+        29147311760
+      ],
+      "first_derivative": [
+        31829329875,
+        40869456311
+      ],
+      "second_derivative": [
+        25167744100,
+        48147877678
+      ],
+      "contraction_upper": 5745326453
+    },
+    {
+      "band": 17,
+      "cells": 33,
+      "alpha_covered": [
+        29077134954,
+        30764095779
+      ],
+      "first_derivative": [
+        38654431139,
+        47109213923
+      ],
+      "second_derivative": [
+        29285509637,
+        51768812159
+      ],
+      "contraction_upper": 6546924661
+    },
+    {
+      "band": 18,
+      "cells": 35,
+      "alpha_covered": [
+        30708798818,
+        32117982790
+      ],
+      "first_derivative": [
+        44986346138,
+        52877292190
+      ],
+      "second_derivative": [
+        33885591573,
+        55149379880
+      ],
+      "contraction_upper": 6812597959
+    },
+    {
+      "band": 19,
+      "cells": 41,
+      "alpha_covered": [
+        32074880761,
+        33341312532
+      ],
+      "first_derivative": [
+        50938077790,
+        58579218986
+      ],
+      "second_derivative": [
+        38870886549,
+        58370724121
+      ],
+      "contraction_upper": 7174238125
+    },
+    {
+      "band": 20,
+      "cells": 36,
+      "alpha_covered": [
+        33307655416,
+        34196193547
+      ],
+      "first_derivative": [
+        56839018387,
+        62870199683
+      ],
+      "second_derivative": [
+        43805968216,
+        60666343667
+      ],
+      "contraction_upper": 7383993185
+    },
+    {
+      "band": 21,
+      "cells": 47,
+      "alpha_covered": [
+        34169542505,
+        35089227896
+      ],
+      "first_derivative": [
+        61353678625,
+        67712579074
+      ],
+      "second_derivative": [
+        47981489135,
+        63698175420
+      ],
+      "contraction_upper": 7393177747
+    }
+  ],
+  "hopf": {
+    "frequency_width": "1/100000",
+    "alpha_endpoint_lower": 15708334500,
+    "first_derivative": [
+      6858940934,
+      6860189569
+    ],
+    "second_derivative": [
+      8460478307,
+      8472344140
+    ],
+    "contraction_upper": 7824149882,
+    "inverse_norm_upper": 95623529412,
+    "function_error_upper": "[5.1051630562340779034248034936571848086897859259e-27 +/- 4.18e-74]"
+  }
+}

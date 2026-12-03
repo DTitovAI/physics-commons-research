@@ -1,10 +1,30 @@
-# Strict growth of the Wright period up to α = 2.002
+# Uniform convexity of the Wright period up to α = 3.5
 
 Denis Titov (DTitovAI), independent researcher. A computer-assisted partial result for Physics Commons PC-706.
 
+For the unit-delay equation $y'(t)=-\alpha y(t-1)(1+y(t))$, let $L(\alpha)$ denote the least period of the unique slowly oscillating orbit above $-1$. For **every** $\pi/2<\alpha\le 3.5$ we obtain
+$$L'(\alpha)>0,\qquad L''(\alpha)>4/5.$$
+The certificate controls both derivatives across the full interval, including the approach to the Hopf bifurcation. It gives an explicit quadratic lower bound for $L$ and the right-hand derivatives at $\pi/2$. The global monotonicity conjecture for all $\alpha>\pi/2$ remains open. [Proof](period-curvature.md) · [Physics Commons issue 148](https://github.com/OpenRSI-Foundation/physics-commons/issues/148) · [Jaquette, Conjecture 7.1](https://arxiv.org/abs/1801.09806)
+
+## Reproducing the current result
+
+Use Python 3.12 with assertions enabled. Run these commands in the directory containing this file.
+
+~~~sh
+python -m pip install python-flint==0.9.0 numpy==2.3.5 scipy==1.18.1
+python -B frequency.py --jobs 6
+python -B time_derivatives.py
+~~~
+
+The first command after installation verifies 1,638 regular frequency cells and a separate analytic chart at zero amplitude. It checks the infinite Fourier tail, two derivatives, the target bound and all parameter overlaps. The second integrates the delay equation and two sensitivity equations directly in time at five parameter values, and checks the derivatives against five-point differences. [Interval certificate output](curvature_certificate.json) · [Time-domain control](derivative_crosscheck.json)
+
+The registered V1 checker accepts a Lean proof of the full, unbounded conjecture. It returned the recorded verdict on this finite-interval submission. [Official output](check_output.txt) · [Official checker package](https://huggingface.co/datasets/OpenPhysics-Bench/physics-commons-tasks/tree/main/tasks/PC-000706)
+
+## Earlier amplitude continuation through 2.002
+
 For the unit-delay equation $y'(t)=-\alpha y(t-1)(1+y(t))$, let $L(\alpha)$ denote the least period of the slowly oscillating orbit above $-1$. **For every $\pi/2<\alpha_1<\alpha_2\le 2.002$, one has $L(\alpha_1)<L(\alpha_2)$.** On $[1.577,2.002]$ the proof actually gives $dL/d\alpha>0$. The global assertion for all $\alpha>\pi/2$ remains open. The published near-Hopf result extends to $\pi/2+0.006830\simeq1.5776263$. We use that result on the left and prove the derivative signs over five overlapping intervals by validated continuation in Fourier space. Jaquette's uniqueness theorem identifies the orbit across these intervals. [Van den Berg and Jaquette](https://arxiv.org/abs/1704.00029) · [Jaquette, Theorem 1.1 and Conjecture 7.1](https://arxiv.org/abs/1801.09806) · [Balázs and Röst, §4.1, Theorem 14](https://www.math.u-szeged.hu/~balazsi/articles/BalazsRost2020.pdf)
 
-## Reproduce the proof
+### Reproducing the amplitude certificate
 
 Use Python 3.12 with python-flint 0.9.0, NumPy 2.3.5 and SciPy 1.18.1. Run from this directory with Python assertions enabled.
 

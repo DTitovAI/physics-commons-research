@@ -9,7 +9,7 @@ from scipy.optimize import brentq
 from fourier import center
 
 
-def time_domain(alpha, duration=240):
+def time_domain(alpha, duration=240, tail=45):
     # z = log(1+y). The generic constant initial history is independent of the Fourier solver.
     history = lambda t: 0.35
     initial = 0.35
@@ -27,7 +27,7 @@ def time_domain(alpha, duration=240):
                         rtol=2e-12, atol=2e-13, max_step=0.15, events=up, dense_output=True)
         if not sol.success:
             raise RuntimeError(sol.message)
-        upcrossings.extend(float(t) for t in sol.t_events[0] if t > duration-45)
+        upcrossings.extend(float(t) for t in sol.t_events[0] if t > duration-tail)
         history = sol.sol
         initial = sol.y[0, -1]
     assert len(upcrossings) >= 5
