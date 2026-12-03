@@ -1,0 +1,19 @@
+{
+  "fock": {
+    "basis_size": 70,
+    "capped_basis_size": 17,
+    "joint_occupation_minimum": 0.27376194653838887,
+    "overlap_determinant_squared": 0.2737619465383892,
+    "capped_minimum_deep_holes": 0.3031828619162027,
+    "capped_ground_energy_excess": 3.3023269034907647
+  },
+  "radial": {
+    "maximum_packet_matrix_errors_by_radial_size": {
+      "80": 0.002475776550736164,
+      "320": 0.000620914151063745,
+      "1280": 0.00015534725048815812
+    },
+    "integral_of_squared_kernel": 0.4089605547606837,
+    "difference_from_reduced_trace_formula": 5.551115123125783e-17
+  }
+}

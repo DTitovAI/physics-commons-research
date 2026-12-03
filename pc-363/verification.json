@@ -1,0 +1,22 @@
+[
+  {
+    "pair_cap": 0,
+    "certified_strict_lower_bound_in_EF": "189/1000",
+    "integrated_certificate_rounded_down_to_15_places": "0.189534845507228"
+  },
+  {
+    "pair_cap": 1,
+    "certified_strict_lower_bound_in_EF": "1297/1000000",
+    "integrated_certificate_rounded_down_to_15_places": "0.001297624399889"
+  },
+  {
+    "pair_cap": 2,
+    "certified_strict_lower_bound_in_EF": "61/20000000",
+    "integrated_certificate_rounded_down_to_15_places": "0.000003052110266"
+  },
+  {
+    "pair_cap": 3,
+    "certified_strict_lower_bound_in_EF": "9/1250000000",
+    "integrated_certificate_rounded_down_to_15_places": "0.000000007205628"
+  }
+]

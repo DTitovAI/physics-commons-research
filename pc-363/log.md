@@ -1,0 +1,7 @@
+# Research log, 3 December 2026
+
+Read the founding statement, the static point-scatterer overlap result, general projection bounds for orthogonality, and the two-dimensional high-density variational comparison. Also checked recent mass-gap and dipolar models. Overlap loss allows soft excitations with little energy; it alone gives no positive energy error for a fixed truncation. We instead restricted attention to orbitals a controlled energy below the chemical potential.
+
+The density-matrix argument first gave a positive floor and a weak asymptotic estimate at any nonzero phase shift. For small caps we replaced a mean-promotion bound with a joint-occupation obstruction on one more mode than the cap allows. Tried normalized packets at several geometric scales. Combining distinct energy layers improved the certificate at each tested cap. The tables deliberately round down. The zero-pair case also has an elementary exact answer used for calibration.
+
+Ran **python3 -B certify.py** using only the standard library, then **python3 -B crosscheck.py** with NumPy and SciPy. Rational endpoints, logarithm enclosures and determinant bounds certify the displayed constants. Independent tests used a 70-dimensional fermion sector, explicit number-operator products, discrete radial matrices at three sizes and independent quadratures for the trace. The maximum packet error decreased from 0.00248 to 0.000156. The official catalogue assigns expert review. The stated thermodynamic limit concerns a fixed impurity in a ball at constant density.

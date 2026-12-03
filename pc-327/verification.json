@@ -1,0 +1,39 @@
+{
+  "direct_charge_algebra_checks": 30,
+  "max_normalized_error": 2.856538066488131e-16,
+  "weighted_graph_minor_error": 4.440892098500626e-16,
+  "infinite_chain": [
+    {
+      "t": 1.0,
+      "spin_density_either": 0.4657596075936404,
+      "spectator_dipole_commuting": 0.257849192243932,
+      "spectator_dipole_SU2": 0.1353352832366127,
+      "exchange_current_commuting": 0.049787068367863944,
+      "exchange_current_SU2": 0.08076661908962135
+    },
+    {
+      "t": 10.0,
+      "spin_density_either": 0.12783333716342862,
+      "spectator_dipole_commuting": 0.006570655778973103,
+      "spectator_dipole_SU2": 2.061153622438558e-09,
+      "exchange_current_commuting": 9.357622968840175e-14,
+      "exchange_current_SU2": 0.00040918104851789353
+    },
+    {
+      "t": 100.0,
+      "spin_density_either": 0.03994437929909668,
+      "spectator_dipole_commuting": 0.00020022627396642373,
+      "spectator_dipole_SU2": 1.3838965267367376e-87,
+      "exchange_current_commuting": 5.148200222412013e-131,
+      "exchange_current_SU2": 3.988934476283263e-06
+    },
+    {
+      "t": 1000.0,
+      "spin_density_either": 0.012617240455891255,
+      "spectator_dipole_commuting": 6.310198962626579e-06,
+      "spectator_dipole_SU2": 0.0,
+      "exchange_current_commuting": 0.0,
+      "exchange_current_SU2": 3.9798694165252475e-08
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# Research log, 3 December 2026
+
+Read the founding problem, Majidy's dynamical-symmetry result, the matched Page-curve construction, and charge diffusion in conserving random circuits. The matched four-level charge algebras and diffusive single charge were already known. A lone conserved density or an unconserved spectator would give an incomplete comparison, since the answer would simply depend on which quantities were compared. We used a common density and two zero-plateau observables, each measured in both ensembles.
+
+Derived the two edge conditional expectations and the sign representation on ordered spin exchange. Adding the spectator swap makes the exchange neutral under all Abelian charges. Decomposing this swap gives a one-quarter two-spin component. Summing the rank-one transposition generators gives the exterior heat kernel, yielding the current inequality on any weighted graph. The dipole comparison uses equal weighted degree; the table gives its unrestricted formula.
+
+Ran **python3 -B verify.py**. Projected in the full three-site algebra built from the charge matrices and tested 30 generator and commutator identities. The maximum normalized error was below 3e-16. Independently compared the minors with the exponential of the signed-pair generator on a nonuniform seven-site graph. The maximum difference was below 5e-16. The argument is for ensemble-averaged Poisson-driven unitaries at infinite temperature. The official catalogue assigns expert review. All source links, assumptions and data are in this folder.

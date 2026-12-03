@@ -1,0 +1,17 @@
+{
+  "radial": {
+    "ball_gradient_quotient_R_1": 9.869604401089356,
+    "example_gap_half_width": 0.1,
+    "necessary_weighted_filling": 0.001873401010680624,
+    "upper_residual_squared_at_u_0.0005": 0.0031700892147321106,
+    "IDS_lower_coefficient_times_window_probability": 1.7074776963169724e-07
+  },
+  "vector": {
+    "maximum_error_six_vector_residuals": 1.6653345369377348e-16,
+    "direction_averaged_residual_squared": 0.33562168146247306
+  },
+  "spectral": {
+    "layered_transverse_box_projected_weight": 0.9861373461706009,
+    "lower_bound": 0.8168276194628454
+  }
+}

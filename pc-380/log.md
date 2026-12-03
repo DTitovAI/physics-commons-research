@@ -1,0 +1,7 @@
+# Research log, 3 December 2026
+
+Read the founding statement, three-dimensional numerical work on photonic networks, the two-dimensional band-tail analysis and the random-parking construction. Starting with an exactly homogeneous inclusion only gives the familiar large-hole obstruction. To test bounded pores we instead estimated a residual weighted by the local high-index volume and the gradient cost of a cutoff. Keeping the full first-order Maxwell operator avoids differentiating a discontinuous permittivity.
+
+Computed the residual separately for six direction/polarization pairs. Taking their mean gave the scalar inequality. The best pair of orthogonal polarizations per cube gives the lower bound on the finite-interval mode density. A uniformly dense, four-coordinated skeleton prevents arbitrarily large empty balls, while independently thinning the struts yields the required rare dilute windows. Constants in the tail bound depend on frequency, contrast and geometric scales.
+
+Ran **python3 -B verify.py**. The direct three-dimensional Fourier-curl calculation agreed with the six residuals within 2e-16, the ball gradient quotient was 9.869604401089356 at unit radius, and direct transverse diagonalization gave interval weight 0.986137 against lower bound 0.816828. The checks supplement the analytic proof. The official catalogue assigns expert review. Fixed minimum strut width and ideal tetrahedral angles would be additional hypotheses.
