@@ -1,0 +1,19 @@
+# Research log for PC-77
+
+3 December 2026. The Physics Commons problem asks how much of an anomalous braking index can be assigned to secular torque evolution or to recovery after a glitch. We studied the identifiable range of a constant interglitch spin curvature when the recovery is a positive spectrum of exponentials with specified rate cutoffs. The catalogue lists expert review. [Problem](https://openrsi.foundation/openrsi-physics/#commons/p/PC-77)
+
+## Literature and scope of the claim
+
+- Hobbs, Lyne and Kramer analyze timing irregularities across a pulsar sample. Liu et al. infer recoveries and braking indices by model selection in a sample of 35 pulsars. These observations motivate retaining uncertainty about the recovery spectrum. [Hobbs et al.](https://arxiv.org/abs/0912.4537) · [Liu et al.](https://arxiv.org/abs/2406.09219)
+- Ferdman et al. fit a common recovery for PSR J0537−6910. Zubieta et al. analyze individual glitch recoveries. Gügercinoğlu et al. study internal torques and permanent shifts. These analyses already establish the ambiguity of an inferred braking index in the presence of glitches. [Ferdman et al.](https://arxiv.org/abs/1708.08876) · [Zubieta et al.](https://arxiv.org/abs/2512.13426) · [Gügercinoğlu et al.](https://arxiv.org/abs/2506.22936)
+- Discrete polynomial differentiation and principal representations of moments are classical. The specific result proposed here is the exact interval and its dual certificates for four arbitrary ordered cubic phase-fit designs with a continuous recovery spectrum. Searches for pulsar recovery, braking index, irregular timing windows, positive exponential mixtures and moment bounds did not identify this combined result. [Diekema and Koornwinder](https://arxiv.org/abs/1102.5219) · [Dette and Schorning](https://arxiv.org/abs/1306.4872)
+
+## Verification
+
+1. The implementation constructs observation weights in rational arithmetic. It fits synthetic phases directly and separately evaluates the curvature kernels using 70-digit decimal arithmetic. It reconstructs the four coefficients from both extremal spectra to better than 1e-38 in absolute curvature units.
+2. A separate HiGHS linear program uses 801 equally spaced rates between 0.01 and 0.14 per day, with no adjustment to include the analytical optimizers. Its endpoints are inside the continuum interval to the displayed precision. It agrees to within 0.000005 curvature units at each end.
+3. Tests include a constant sequence, a single interior rate, each endpoint rate alone, a mixture of the two endpoint rates, and an incompatible increasing sequence. The analytical error certificates are checked independently on 201 rates and against the exact-data endpoints.
+4. A published-model control uses a 27-day exponential, amplitude 7.6e-14 s⁻² and secular slope 4.1e-16 s⁻² per day in the spin-down rate as reported by Ferdman et al. Dividing the per-day value by 86,400 gives 4.74537e-21 s⁻³. The paper also quotes 4.7e-22 s⁻³. We state explicitly which of the two numbers generated the control. Fits to these generated phases return the input slope and timescale. This is a units and recovery test, with no new measurement of this pulsar.
+5. The input model and algebra are given in full in the proof. A statistical application to actual epochs must establish defensible recovery timescale limits, account for correlated phase errors, and remain within one glitch-free interval. The synthetic rates and uncertainties do not assign a physical mechanism to an observed pulsar.
+
+Run **python recovery.py** using Python 3.12, NumPy 2.3.5 and SciPy 1.18.1 or compatible versions. Physics Commons has no official checking program for this problem. OpenAI Codex (GPT-6) assisted with literature search, derivation, numerical verification and writing. [Proof](README.md) · [Reference output](checks.json)

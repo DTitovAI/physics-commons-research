@@ -1,0 +1,73 @@
+{
+  "synthetic_irregular": {
+    "input_secular": -0.2,
+    "window_fits": [
+      4.421424920567245,
+      2.255657681574891,
+      1.1434421254150635,
+      0.5744908149721447
+    ],
+    "sharp_interval": [
+      -0.9560750766598201,
+      0.09261156679097228
+    ],
+    "extremizing_rate_amplitude_pairs": [
+      [
+        [
+          0.01,
+          2.229817688612046
+        ],
+        [
+          0.07196811309144499,
+          4.301164202205897
+        ]
+      ],
+      [
+        [
+          0.14,
+          1.124000551899565
+        ],
+        [
+          0.04694396516096433,
+          4.43194782371562
+        ]
+      ]
+    ],
+    "independent_801_rate_linear_program": [
+      -0.9560702213371833,
+      0.09260937826875303
+    ],
+    "lower_and_upper_noise_certificates": [
+      {
+        "linear_weights": [
+          -2.5444884644731447,
+          13.317185066984498,
+          -24.83603863463778,
+          15.063342032126428
+        ],
+        "uniform_error_amplification": 55.761054198221856
+      },
+      {
+        "linear_weights": [
+          -0.22454454906235022,
+          1.826946274402214,
+          -4.7270700645058135,
+          4.12466833916595
+        ],
+        "uniform_error_amplification": 10.903229227136327
+      }
+    ]
+  },
+  "published_model_control": {
+    "source": "Ferdman et al. 2018, common recovery model",
+    "units": "10^-22 s^-3, rates in inverse days",
+    "generated_window_fits": [
+      328.4646708431664,
+      224.4907859774845,
+      150.89585274876447,
+      103.807416366065
+    ],
+    "recovered_secular": 47.4537037037037,
+    "recovered_timescale_days": 27.0
+  }
+}

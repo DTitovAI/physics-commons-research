@@ -1,9 +1,11 @@
 # Physics Commons research materials
 
-Denis Titov (DTitovAI), independent researcher. Each folder contains a partial result for an existing Physics Commons problem, its derivation, a research log, verification code, and the outputs used in the submission. The codes are provided by the contributor. PC-327, PC-363, PC-380 and PC-485 use expert review. PC-706 has a Lean target for the full problem. Its finite-interval certificate and the official verifier output are included separately.
+Denis Titov (DTitovAI), independent researcher. Each folder contains a partial result for an existing Physics Commons problem, its derivation, a research log, verification code, and the outputs used in the submission. The codes are provided by the contributor. PC-77, PC-191, PC-327, PC-363, PC-380 and PC-485 use expert review. PC-706 has a Lean target for the full problem. Its finite-interval certificate and the official verifier output are included separately.
 
 | Problem | Research result |
 |---|---|
+| [PC-77](pc-77/README.md) | Sharp interglitch secular-curvature bounds from four irregular phase windows with a positive recovery spectrum. |
+| [PC-191](pc-191/README.md) | Identical finite spacelike constraints permit unbounded central Breit pressure, with explicit bounds at finite resolution. |
 | [PC-327](pc-327/README.md) | Exact relaxation of a common density, spectator dipole and exchange observable in matched Abelian and non-Abelian local random circuits. |
 | [PC-363](pc-363/README.md) | A strictly positive energy truncation error for every finite particle–hole cap in the static point-impurity model, with explicit certified floors at unitarity. |
 | [PC-380](pc-380/README.md) | A necessary local filling condition for a complete Maxwell gap and a stationary bounded-pore, four-coordinated variable-strut counterexample. |

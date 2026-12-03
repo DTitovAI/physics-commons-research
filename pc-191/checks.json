@@ -1,0 +1,42 @@
+{
+  "rational": {
+    "fixed_observations": "F(0), F'(0), F(1/16), F(1/2), M0, M1",
+    "exact_rational_constraints": 6,
+    "reference_pressure_times_384piM": 8.8669230193062,
+    "members": [
+      {
+        "large_scale": 10000,
+        "uniform_difference_upper": 0.5901049780860823,
+        "smallest_weight": 0.7827160552015702,
+        "central_pressure_times_384piM": 108.85204489435266,
+        "central_pressure_ratio": 12.276191487999395
+      },
+      {
+        "large_scale": 100000000,
+        "uniform_difference_upper": 0.0059010501819211775,
+        "smallest_weight": 0.997827160410472,
+        "central_pressure_times_384piM": 10008.866774238058,
+        "central_pressure_ratio": 1128.7869255710775
+      },
+      {
+        "large_scale": 1000000000000,
+        "uniform_difference_upper": 5.9010501819211814e-05,
+        "smallest_weight": 0.9999782716041047,
+        "central_pressure_times_384piM": 1000008.8669215315,
+        "central_pressure_ratio": 112779.69423487542
+      }
+    ]
+  },
+  "continuous_band": {
+    "max_constraint_residual_with_second_quadrature": 1.1202230246251565e-16,
+    "scaled_pressure_integral": 0.275658927884147,
+    "beta_integral_prediction": 0.2756589278841471
+  },
+  "finite_resolution": {
+    "finite_radius_constants": [
+      -2.9334501187937034,
+      0.3752997736102376
+    ],
+    "smoothed_error_example": 0.0013069084083045782
+  }
+}
