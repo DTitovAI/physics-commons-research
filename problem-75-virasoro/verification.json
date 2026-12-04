@@ -1,0 +1,63 @@
+{
+  "default_project_cli": {
+    "valid": true,
+    "level": "A",
+    "milestone": "L4",
+    "score": 100,
+    "message": "all 2 bounds and every integer branch certified (using built-in records)",
+    "records_version": "ba48470fb2ff"
+  },
+  "same_replay_with_stricter_gap": {
+    "replay_score": 100,
+    "charge": "1003/1000",
+    "gap": "1/25",
+    "message": "all 2 bounds and every integer branch certified"
+  },
+  "independent_point_audit": {
+    "certified": true,
+    "delta_strictly_below": "1/25",
+    "central_charge_closed_interval": [
+      "1003/1000",
+      "1003/1000"
+    ],
+    "window_end": "15",
+    "integer_lower": 4,
+    "integer_upper": 3,
+    "vacuum_enclosures": [
+      [
+        "3.000624301",
+        "3.000624302"
+      ],
+      [
+        "-3.995957472",
+        "-3.995957471"
+      ]
+    ]
+  },
+  "independent_uniform_audit": {
+    "certified": true,
+    "delta_strictly_below": "2/25",
+    "central_charge_closed_interval": [
+      "10029/10000",
+      "10031/10000"
+    ],
+    "window_end": "8",
+    "integer_lower": 4,
+    "integer_upper": 3,
+    "vacuum_enclosures": [
+      [
+        "3.000365159",
+        "3.006050872"
+      ],
+      [
+        "-3.966272367",
+        "-3.950963827"
+      ]
+    ]
+  },
+  "sha256": {
+    "laguerre.json": "0d590b743b15a8587dc0c4e3794f2b13ad93726b888d61a69af10f06c50a1aab",
+    "laguerre_band.json": "816645e8877ec0a87ced4801040dc11bac0a7ce669adb06fedb0b3612d38a41f",
+    "submission/certificate.json": "b402030a2383108fb5cee6d5e8644a367af5fed3acbff365b09bf2e9b3a00e6e"
+  }
+}

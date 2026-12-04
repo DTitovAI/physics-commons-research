@@ -1,6 +1,6 @@
 # Physics Commons research materials
 
-Denis Titov (DTitovAI), independent researcher. Each folder contains a partial result for an existing Physics Commons problem, its derivation, a research log, verification code, and the outputs used in the submission. The codes are provided by the contributor. PC-75, PC-77, PC-191, PC-327, PC-363, PC-369, PC-380, PC-428 and PC-485 use expert review. PC-118, PC-127, PC-220, PC-466 and PC-549 also use expert review. PC-279 includes a four-setting upper-bound proof and an official lower-bound witness. PC-706 has a Lean target for the full problem. Its finite-interval certificate and the official verifier output are included separately. Problem 26 includes an official packing witness and a separate proof of local optimality.
+Denis Titov (DTitovAI), independent researcher. Each folder contains a research result for an existing Physics Commons problem, its derivation, a research log, verification code, and the outputs used in the submission. The codes are provided by the contributor. PC-75, PC-77, PC-191, PC-327, PC-363, PC-369, PC-380, PC-428 and PC-485 use expert review. PC-118, PC-127, PC-220, PC-466 and PC-549 also use expert review. PC-279 includes a four-setting upper-bound proof and an official lower-bound witness. PC-706 has a Lean target for the full problem. Its finite-interval certificate and the official verifier output are included separately. Problem 26 includes an official packing witness and a separate proof of local optimality.
 
 | Problem | Research result |
 |---|---|
@@ -26,6 +26,7 @@ Denis Titov (DTitovAI), independent researcher. Each folder contains a partial r
 | [PC-1610](pc-1610/README.md) | Strictly smaller two-electron Lieb–Oxford supremum for spherically nonincreasing densities and an improved certified lower bound for the unrestricted problem. |
 | [PC-5024](pc-5024/README.md) | Seven-cell photonic relaxation gap of at least 204,273 ppm on a material interval and at least 37,001 ppm across the full permitted material range. |
 | [PC-5094](pc-5094/README.md) | Smooth ambient rigidity throughout the regular four-dimensional vacuum rotating Nariai branch. |
+| [Problem 75, Virasoro gap](problem-75-virasoro/README.md) | Unrestricted scalar gap below 0.04 at central charge 1.003 and below 0.08 throughout [1.0029, 1.0031]. |
 
 Each folder gives its own reproduction commands. The rational certificate for PC-363 uses Python's standard library. The numerical checks use NumPy and SciPy. The PC-706 certificate also uses Arb via python-flint.
 
