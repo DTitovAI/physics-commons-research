@@ -1,0 +1,186 @@
+{
+  "spine_q_in_order_of_increasing_coupling": [
+    "1",
+    "3/4",
+    "1/2",
+    "1/4",
+    "1/16"
+  ],
+  "cases": [
+    {
+      "graph": "book with five unequal page couplings",
+      "spins": 7,
+      "exterior_gap": 1.0,
+      "full_gaps": [
+        0.1881509186,
+        0.1618283368,
+        0.1297889034,
+        0.0861955245,
+        0.0320770865
+      ],
+      "exact_conductance_checks": 4480,
+      "strict_fibers_at_u_or_v": 1280
+    },
+    {
+      "graph": "four spins with unequal cross bonds",
+      "spins": 4,
+      "exterior_gap": 0.5714285714,
+      "full_gaps": [
+        0.2485536182,
+        0.2181715207,
+        0.1797477798,
+        0.1251870136,
+        0.0500618996
+      ],
+      "exact_conductance_checks": 320,
+      "strict_fibers_at_u_or_v": 160
+    },
+    {
+      "graph": "paired pages and an isolated page in the exterior",
+      "spins": 5,
+      "exterior_gap": 0.5,
+      "full_gaps": [
+        0.2800514422,
+        0.2534600742,
+        0.2168153601,
+        0.1572561772,
+        0.06281251
+      ],
+      "exact_conductance_checks": 800,
+      "strict_fibers_at_u_or_v": 320,
+      "full_spectrum_gap_brackets": [
+        {
+          "q": "1",
+          "lower": "5601/20000",
+          "upper": "14003/50000",
+          "inertias": [
+            1,
+            2
+          ]
+        },
+        {
+          "q": "3/4",
+          "lower": "12673/50000",
+          "upper": "25347/100000",
+          "inertias": [
+            1,
+            2
+          ]
+        },
+        {
+          "q": "1/2",
+          "lower": "21681/100000",
+          "upper": "10841/50000",
+          "inertias": [
+            1,
+            2
+          ]
+        },
+        {
+          "q": "1/4",
+          "lower": "629/4000",
+          "upper": "7863/50000",
+          "inertias": [
+            1,
+            2
+          ]
+        },
+        {
+          "q": "1/16",
+          "lower": "6281/100000",
+          "upper": "3141/50000",
+          "inertias": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "graph": "path exterior",
+      "spins": 7,
+      "exterior_gap": 0.4574192547,
+      "full_gaps": [
+        0.1136685641,
+        0.0991032089,
+        0.081225083,
+        0.0562584852,
+        0.0227524766
+      ],
+      "exact_conductance_checks": 4480,
+      "strict_fibers_at_u_or_v": 1280
+    },
+    {
+      "graph": "cycle exterior",
+      "spins": 7,
+      "exterior_gap": 0.3282176267,
+      "full_gaps": [
+        0.1497707556,
+        0.1356103973,
+        0.1170222316,
+        0.0879130503,
+        0.0396070353
+      ],
+      "exact_conductance_checks": 4480,
+      "strict_fibers_at_u_or_v": 1280
+    },
+    {
+      "graph": "triangle attached to an arbitrary bath at one vertex",
+      "spins": 6,
+      "exterior_gap": 0.1664426607,
+      "full_gaps": [
+        0.1127024826,
+        0.1048150931,
+        0.0937125847,
+        0.0749068616,
+        0.0378633473
+      ],
+      "exact_conductance_checks": 1920,
+      "strict_fibers_at_u_or_v": 640
+    },
+    {
+      "graph": "two contacts on a bridge of an exterior with cycles",
+      "spins": 8,
+      "exterior_gap": 0.3138207563,
+      "full_gaps": [
+        0.2362323222,
+        0.2223884046,
+        0.200714615,
+        0.1575874194,
+        0.068050458
+      ],
+      "exact_conductance_checks": 10240,
+      "strict_fibers_at_u_or_v": 2560
+    },
+    {
+      "graph": "unrestricted dense exterior and three contacts",
+      "spins": 6,
+      "exterior_gap": 0.2697716155,
+      "full_gaps": [
+        0.0820291247,
+        0.0720362844,
+        0.0599426826,
+        0.0433405642,
+        0.0200758146
+      ],
+      "exact_conductance_checks": 1920,
+      "strict_fibers_at_u_or_v": 640
+    },
+    {
+      "graph": "disconnected slow pair",
+      "spins": 4,
+      "exterior_gap": 0.0952380952,
+      "full_gaps": [
+        0.0952380952,
+        0.0952380952,
+        0.0952380952,
+        0.0952380952,
+        0.0952380952
+      ],
+      "exact_conductance_checks": 320,
+      "strict_fibers_at_u_or_v": 160
+    }
+  ],
+  "unequal_arm_anti_orientation_ratio": "1/2",
+  "total_exact_conductance_checks": 28960
+}

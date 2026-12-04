@@ -20,6 +20,7 @@ Denis Titov (DTitovAI), independent researcher. Each folder contains a partial r
 | [PC-466](pc-466/README.md) | Independent-release constraints across burst sizes, with certified brackets from the 81 K photocathode data. |
 | [PC-485](pc-485/README.md) | Finite-lag recovery of independent two-state relaxation rates and an exact fourth-order compatibility test for resistance noise. |
 | [PC-549](pc-549/README.md) | Sharp fraction of domains requiring three or more phase offsets from two calibrated twist-bend nematic harmonics. |
+| [PC-651](pc-651/README.md) | Heat-bath gap comparison for two symmetrically coupled spins, with all-strength bond monotonicity on heterogeneous books of triangles and other exterior graphs. |
 | [PC-706](pc-706/README.md) | The least period of Wright’s slowly oscillating cycle has positive first derivative and second derivative greater than 4/5 throughout π/2 < α ≤ 3.5. |
 
 Each folder gives its own reproduction commands. The rational certificate for PC-363 uses Python's standard library. The numerical checks use NumPy and SciPy. The PC-706 certificate also uses Arb via python-flint.
