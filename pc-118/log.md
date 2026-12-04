@@ -1,0 +1,7 @@
+# Research and verification, 4 December 2026
+
+I compared energy-condition distance inequalities, the earlier BAO diagnostics and the 2026 adjacent-distance compression. I retained the present-day anchor and asked for two extremal functionals of every smooth expansion history consistent with a finite set of distances. The constructive upper bounds and finite ordered lower bounds meet. I kept the signed-density version after the observed interval ending at redshift 1.484 gave a negative constant level.
+
+For the statistical application I used the complete 13-dimensional DESI Gaussian likelihood from the cited commit. Both input files are checked by hash. I retained the isotropic and high-redshift measurements in the confidence test, used one nonnegative weight vector determined by the covariance and a round fiducial rate, compared two independent quadratures, reproduced the boundary error rate in 50,000 Gaussian draws and checked sensitivity to the early calibration. Repeating the calculation on all seven one-redshift-deleted subvectors gives a 95% ceiling robust even to one arbitrarily corrupted block. The anchor calculation states explicitly how applying the published local compression to rapidly evolving histories limits the interpretation.
+
+Code and derivation were prepared with OpenAI Codex (GPT-6). All calibration choices and inputs are in the manuscript and the script. The catalogue specifies expert review.

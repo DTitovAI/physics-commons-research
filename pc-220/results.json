@@ -1,0 +1,30 @@
+{
+  "exact_rational_grid": {
+    "infeasible": 1356,
+    "0": 1,
+    "1": 1520,
+    "2": 2036
+  },
+  "trial_phases": 32013,
+  "random_unitary_blocks": 3000,
+  "illustration": {
+    "normalized_probabilities": [
+      1e-06,
+      1e-06,
+      1e-12
+    ],
+    "one_hidden_g": [
+      0.5,
+      0.9999990000010001,
+      0.9999990000010001
+    ],
+    "unrestricted_minimum_worst_deficit": 0.001411717885914876,
+    "attaining_defect_eigenvalues": [
+      0.0028244343601120875,
+      0.001410719297632762,
+      -2.220027392086449e-16
+    ],
+    "minimax_cos_loop_phase": -1.0,
+    "if_all_g_at_least_0_99_second_defect_eigenvalue_at_least": 3.2340000000000005e-05
+  }
+}

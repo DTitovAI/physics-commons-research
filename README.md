@@ -1,13 +1,16 @@
 # Physics Commons research materials
 
-Denis Titov (DTitovAI), independent researcher. Each folder contains a partial result for an existing Physics Commons problem, its derivation, a research log, verification code, and the outputs used in the submission. The codes are provided by the contributor. PC-75, PC-77, PC-191, PC-327, PC-363, PC-369, PC-380, PC-428 and PC-485 use expert review. PC-466 and PC-549 also use expert review. PC-279 includes a four-setting upper-bound proof and an official lower-bound witness. PC-706 has a Lean target for the full problem. Its finite-interval certificate and the official verifier output are included separately. Problem 26 includes an official packing witness and a separate proof of local optimality.
+Denis Titov (DTitovAI), independent researcher. Each folder contains a partial result for an existing Physics Commons problem, its derivation, a research log, verification code, and the outputs used in the submission. The codes are provided by the contributor. PC-75, PC-77, PC-191, PC-327, PC-363, PC-369, PC-380, PC-428 and PC-485 use expert review. PC-118, PC-127, PC-220, PC-466 and PC-549 also use expert review. PC-279 includes a four-setting upper-bound proof and an official lower-bound witness. PC-706 has a Lean target for the full problem. Its finite-interval certificate and the official verifier output are included separately. Problem 26 includes an official packing witness and a separate proof of local optimality.
 
 | Problem | Research result |
 |---|---|
 | [Problem 26](problem-26/README.md) | Strict local optimality of the density 4000/4671 tetrahedron crystal for each finite supercell, with free rotations and variable periods. |
 | [PC-75](pc-75/README.md) | Sharp inertia fractions and reconstruction from one or two single-donor pulsar glitches in a linear reservoir model. |
 | [PC-77](pc-77/README.md) | Sharp interglitch secular-curvature bounds from four irregular phase windows with a positive recovery spectrum. |
+| [PC-118](pc-118/README.md) | Sharp downward variation from finite BAO distances, with calibration and single-redshift robustness tests on DESI DR2. |
+| [PC-127](pc-127/README.md) | Sharp worst-shape matched-circle detection probability for a flat three-torus under directional and radial incompleteness. |
 | [PC-191](pc-191/README.md) | Identical finite spacelike constraints permit unbounded central Breit pressure, with explicit bounds at finite resolution. |
+| [PC-220](pc-220/README.md) | Minimum hidden mixing dimension and minimum worst-flavor deficit from three normalized zero-distance appearances. |
 | [PC-279](pc-279/README.md) | Sharp four-setting Grothendieck bound with unrestricted Bob settings, its equality cases and exact thresholds for centered quartets. |
 | [PC-327](pc-327/README.md) | Exact relaxation of a common density, spectator dipole and exchange observable in matched Abelian and non-Abelian local random circuits. |
 | [PC-363](pc-363/README.md) | A strictly positive energy truncation error for every finite particle–hole cap in the static point-impurity model, with explicit certified floors at unitarity. |

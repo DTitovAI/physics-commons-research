@@ -1,0 +1,227 @@
+{
+  "calibration": {
+    "Hstar": 100.0,
+    "rd_Mpc": 147.09,
+    "omega_m": 0.143,
+    "omega_r": 4.18e-05
+  },
+  "all_anisotropic_central_nodes": [
+    [
+      "anchor",
+      0.0,
+      0.3904423600000001
+    ],
+    [
+      "bin",
+      0.51,
+      0.3033368629353406
+    ],
+    [
+      "radial",
+      0.51,
+      0.37651660424252686
+    ],
+    [
+      "bin",
+      0.706,
+      0.532496129157477
+    ],
+    [
+      "radial",
+      0.706,
+      0.3871028826474088
+    ],
+    [
+      "bin",
+      0.934,
+      0.3492525020626593
+    ],
+    [
+      "radial",
+      0.934,
+      0.2997384744996576
+    ],
+    [
+      "bin",
+      1.321,
+      0.3449407027860697
+    ],
+    [
+      "radial",
+      1.321,
+      0.27793517753737706
+    ],
+    [
+      "bin",
+      1.484,
+      -0.6764583306404144
+    ],
+    [
+      "radial",
+      1.484,
+      0.33538905922023776
+    ],
+    [
+      "bin",
+      2.33,
+      0.686350468025806
+    ],
+    [
+      "radial",
+      2.33,
+      0.2901184078663581
+    ]
+  ],
+  "positive_prefix_last_z": 1.321,
+  "central_drawdown_and_downward_variation": [
+    0.25456095162009995,
+    0.3868686769711715
+  ],
+  "central_smooth_reconstructions": [
+    {
+      "boundary_fraction": 0.04,
+      "drawdown_and_downward_variation": [
+        0.2615182967312948,
+        0.39942522612098363
+      ],
+      "maximum_bin_distance_error_in_rulers": 2.2628084130843034e-15
+    },
+    {
+      "boundary_fraction": 0.004,
+      "drawdown_and_downward_variation": [
+        0.2552300281762243,
+        0.38807829905079344
+      ],
+      "maximum_bin_distance_error_in_rulers": 4.525616826168607e-15
+    },
+    {
+      "boundary_fraction": 0.0004,
+      "drawdown_and_downward_variation": [
+        0.2546276037428733,
+        0.38698919739431203
+      ],
+      "maximum_bin_distance_error_in_rulers": 2.2628084130843034e-15
+    }
+  ],
+  "signed_full_central_extrema": [
+    1.2089544597978914,
+    1.7374942453084108
+  ],
+  "signed_full_smooth_reconstructions": [
+    {
+      "boundary_fraction": 0.004,
+      "drawdown_and_downward_variation": [
+        1.2124139741711828,
+        1.743226927717544
+      ],
+      "maximum_bin_distance_error_in_rulers": 1.8102467304674427e-14
+    },
+    {
+      "boundary_fraction": 0.0004,
+      "drawdown_and_downward_variation": [
+        1.209299406308726,
+        1.7380657033616274
+      ],
+      "maximum_bin_distance_error_in_rulers": 1.357685047850582e-14
+    }
+  ],
+  "number_gaussian_observables": 13,
+  "weights_unit_variance": [
+    5.466085458303867,
+    2.741172771053311,
+    0.83031731935842,
+    2.5872133898996656,
+    0.9531307619094304,
+    3.385221168287274,
+    1.6878748792090523,
+    0.9818485446169507,
+    0.8747777768349524,
+    0.20186275656691446,
+    0.19170070790538157,
+    1.285117950064571,
+    0.40973120379418554
+  ],
+  "pointwise_95_fixed_calibrations": {
+    "ceiling_km_s_Mpc": 69.37638101413253,
+    "constant_score_at_73_04": 12.171895558570995,
+    "fixed_anchor_drawdown_lower": 0.052175935738191126
+  },
+  "anchor_only_change_to_67_4_lower": 0,
+  "95_uniform_over_rd145_to149_wm140_to146": {
+    "ceiling_km_s_Mpc": 71.49582993195001,
+    "constant_score_at_73_04": 6.111518170296592,
+    "fixed_anchor_drawdown_lower": 0.022318790234168138
+  },
+  "nondecreasing_x_rd_upper_Mpc": {
+    "H0_73_04_fixed_95": 142.51694576954415,
+    "H0_73_04_1_04_Gaussian_joint_95": 145.16374236026962
+  },
+  "omitted_redshift_95_ceiling_and_Bonferroni_ceiling": [
+    [
+      0.295,
+      69.48970439186915,
+      69.79045327015977
+    ],
+    [
+      0.51,
+      69.58811759714872,
+      69.89265588507008
+    ],
+    [
+      0.706,
+      69.14543144388306,
+      69.4495677728534
+    ],
+    [
+      0.934,
+      69.4574869177048,
+      69.78081433052648
+    ],
+    [
+      1.321,
+      69.41021550499134,
+      69.6963895692296
+    ],
+    [
+      1.484,
+      69.42167167356526,
+      69.69725502431491
+    ],
+    [
+      2.33,
+      69.42823182325264,
+      69.70689198962897
+    ]
+  ],
+  "one_arbitrary_fixed_corrupt_block_95_ceiling": 69.58811759714872,
+  "one_data_selected_corrupt_block_95_ceiling": 69.89265588507008,
+  "joint_95_Bonferroni_fixed_rd_wm": {
+    "H0_lower": 71.00163745607836,
+    "equivalent_H_ceiling": 69.48301678764521,
+    "drawdown_lower": 0.021334289953220287
+  },
+  "fixed_anchor_95_minimum_maximum_negative_slope": 0.13185602143271508,
+  "gaussian_boundary_rejection_rate_in_50000_mocks": 0.05046,
+  "fixed_anchor_95_minimum_drawdown_by_maximum_slope": [
+    [
+      0.25,
+      0.06758679121324959
+    ],
+    [
+      0.5,
+      0.058282905520133245
+    ],
+    [
+      1.0,
+      0.054959293527175046
+    ],
+    [
+      2.0,
+      0.05351001214544447
+    ],
+    [
+      5.0,
+      0.05269677619726824
+    ]
+  ]
+}
