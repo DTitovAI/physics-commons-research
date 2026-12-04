@@ -1,0 +1,17 @@
+{
+  "sign": -1,
+  "active_classes": [
+    1,
+    4,
+    5,
+    11,
+    15,
+    17,
+    23,
+    46,
+    48,
+    64
+  ],
+  "chambers": 24,
+  "whole_insertion_paths": 0
+}
