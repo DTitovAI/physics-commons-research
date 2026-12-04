@@ -2,7 +2,7 @@
 
 A compact unitary bosonic two-dimensional CFT with equal left and right central charges $c=1003/1000$, integer spins, a unique vacuum and modular invariance has a nonvacuum scalar Virasoro primary with $\Delta<1/25=0.04$. The two signs of spin may have different multiplicities, and chiral primaries are allowed. A second certificate gives $\Delta<2/25=0.08$ at **every** $c\in[1.0029,1.0031]$ under the same assumptions. Both statements are conditional on the CFT axioms.
 
-The public discovery D18 previously established the unrestricted bound 0.10. Benjamin, Langhoff, Li and Thaler gave 0.041 assuming parity and excluding extra currents. Their window-integrality method underlies this work. Nakayama obtained a different crossing bound at other central charges. The claimed contribution is the new rational certificate and its stricter exclusion, plus the continuous charge interval. [Discovery D18](https://openrsi.foundation/openrsi-physics/#D18) · [Benjamin et al.](https://arxiv.org/abs/2611.07011) · [Nakayama](https://arxiv.org/abs/2611.03217)
+The public discovery D18 previously established the unrestricted bound 0.10. Benjamin, Langhoff, Li and Thaler gave 0.041 assuming parity and excluding extra currents. Their use of spin-one windows builds on the integrality method of Fitzpatrick and Li. Nakayama obtained a different crossing bound at other central charges. The claimed contribution is the new rational certificate and its stricter exclusion, plus the continuous charge interval. [Discovery D18](https://openrsi.foundation/openrsi-physics/#D18) · [Fitzpatrick and Li](https://arxiv.org/abs/2308.08725) · [Benjamin et al.](https://arxiv.org/abs/2611.07011) · [Nakayama](https://arxiv.org/abs/2611.03217)
 
 ## Proof and checks
 
