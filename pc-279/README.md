@@ -52,6 +52,8 @@ For e_l+e_m sharing coordinate i, (1) reduces after division by 2 to t+xᵢ≥α
 
 The total mass is 2t+Σxᵢ=a+√(b²+c²). Conversely CHSH on u₁,u₂, with Bob parallel to their sum and difference, gives ratio (‖u₁+u₂‖+‖u₁−u₂‖)/2=a+√(b²+c²). If a sum or difference vanishes the unused direction is arbitrary. This proves sharpness. The homogeneous proof also handles aligned anisotropic Bell-diagonal correlations by using the transformed coordinate lengths and reordering them.
 
+For a noncentered quartet, the unrestricted Bob optimum can exceed the best fixed-pair CHSH test. Four exact icosahedral axes give 1.385525722 against 1.376381921 for any pair. [Five-setting construction and exact optimum](icosahedral.md)
+
 ## Reproduction and related work
 
 Run `python3 -I verify.py` for the exact ray enumeration, the separate rational witness calculation and numerical spot checks of the weights on 286 sorted triples. Run `python3 -I four_settings.py` to replay the complete rational upper proof for unrestricted four-row geometries, using vertex_certificates.json and Python’s standard library. In the official PC-279 package run `python3 -I check.py /absolute/path/to/submission`. The 4×3 rational witness attains 1393/985 for its specific four directions. The official checker certifies this example at L1. Its numerical lower bound on the unrestricted Grothendieck constant lies below the published record. The all-directions upper certificate is the analytical proof above and requires mathematical review.
