@@ -1,0 +1,1 @@
+{"valid": true, "level": "B", "milestone": "L3", "score": 4051149, "objective": 4051149, "improves_record": true, "message": "Verified the homogeneous shear stress and temporal oscillation score", "stress_error_micro_pa": {"calibration": [1080318, 1082073], "held_out": [4049543, 4051149]}, "frequency_error_micro_hz": {"calibration": [90555, 90961], "held_out": [7973, 8750]}}
