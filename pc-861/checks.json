@@ -1,0 +1,36 @@
+{
+  "cycles": {
+    "input_local_dimensions": [
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18
+    ],
+    "exact_outcome_states": 28,
+    "six_level_full_bipartite_kraus_checks": 4,
+    "outcome_probability": "1/4",
+    "source_and_target_negativity": "1/4",
+    "six_level_ranks": [
+      6,
+      3
+    ]
+  },
+  "finite_tests": {
+    "star_admissible_permutations": 6,
+    "star_purity_drop": "29/10368",
+    "star_exact_mixture_reconstructed": true,
+    "path_diameter": 3,
+    "path_admissible_permutations": 2
+  },
+  "tensor_obstruction": {
+    "qutrit_permutations_passing_phase_test": 3,
+    "population_separation_gap": "1/36",
+    "imaginary_F1": "-1/53747712",
+    "exact_determinant_checks": 12,
+    "catalyst_comparisons": 9,
+    "two_copy_multiplicativity": true
+  }
+}
