@@ -1,0 +1,24 @@
+{
+  "loss_maps": {
+    "last_nonflat_sidebands": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "transmission_pairs": 4,
+    "physical_partial_transpose_entries_checked": 144,
+    "exact_negative_determinants": 16
+  },
+  "sideband_example": {
+    "g2_exact": "(e + 3/2)/(e + 1)",
+    "g2_decimal": "1.134470711",
+    "ideal_rescaled_determinant": "-1/4",
+    "tail_error": "1/200",
+    "certified_perturbed_determinant_at_most": "-12281/160000"
+  },
+  "nonflat_tail_rational_enclosures": 256,
+  "positive_control": {
+    "exact_Hausdorff_differences": 64
+  }
+}

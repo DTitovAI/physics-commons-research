@@ -1,0 +1,10 @@
+# Research and verification log
+
+4 December 2026, UTC. Denis Titov (DTitovAI), independent researcher. OpenAI Codex (GPT-6) assisted with the work.
+
+* Located PC-6222 in the project index and Founding Collection. It asks for an experimental demonstration of nonseparability and lists expert review. The public search for the exact issue identifier found zero previous issues before this submission. [Index](https://github.com/OpenRSI-Foundation/physics-commons/blob/f99a1ce5eac5d472754afd610963bf0944662fc8/problems/index.json#L33473)
+* Read the two-mode free-electron proposal and the energy-heralded photon statistics experiment. Energy selection and antibunching have already been studied experimentally. This work treats a calibrated, imperfect electron acceptance and gives a two-mode optical readout with an explicit response tolerance. [Theory](https://arxiv.org/abs/2111.14181) · [Experiment](https://arxiv.org/abs/2409.11300)
+* Compared the optical partial-transpose blocks with the photon-number moment criteria. The established Stieltjes criterion explains how to test an infinite sequence. A difference of two adjacent Fock-basis vectors cancels a constant electron background in a finite block. [Moment analysis](https://arxiv.org/abs/quant-ph/9709030) · [Beam-splitter NPT theorem](https://arxiv.org/abs/quant-ph/0603255)
+* Reconstructed 144 matrix entries by propagating the finite response correction with two local loss maps. All 16 rescaled negative determinants agree exactly. The nonflat-tail calculation verifies 256 response and attenuation choices by rational enclosures. For the two-sideband example, the intensity correlation exceeds one and the reduced determinant is still negative. [Results](checks.json)
+
+The theorem covers two same-frequency modes, empty input cavities, coherent emission alternatives, an energy-diagonal herald, and pure optical loss. An actual entanglement certification requires measured mode coherences with uncertainties. The catalogue assigns this problem to expert review. The supplied code is a reproducibility check. [Redacted verification tool calls and outputs](trajectory.jsonl)
