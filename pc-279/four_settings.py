@@ -110,4 +110,4 @@ if __name__ == '__main__':
     print(f'{supports} support orbits; {bases} exact active-set systems; {len(values)} nonzero vertex orbits')
     print('orbits by support size:', dict(sorted(Counter(map(len,vertices)).items())))
     print(f'{sum(z==2 for z in values.values())} upper certificates attain squared bound 2; others strictly below')
-    print('Four Alice settings, any number of Bob settings, any real Hilbert space: sharp ratio sqrt(2).')
+    print('Four Alice settings, arbitrary Bob settings: ratio <= sqrt(2), sharp in dimensions >= 2; dimension 1 gives 1.')
