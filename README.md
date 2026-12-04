@@ -22,6 +22,8 @@ Denis Titov (DTitovAI), independent researcher. Each folder contains a partial r
 | [PC-549](pc-549/README.md) | Sharp fraction of domains requiring three or more phase offsets from two calibrated twist-bend nematic harmonics. |
 | [PC-651](pc-651/README.md) | Heat-bath gap comparison for two symmetrically coupled spins, with all-strength bond monotonicity on heterogeneous books of triangles and other exterior graphs. |
 | [PC-706](pc-706/README.md) | The least period of Wright’s slowly oscillating cycle has positive first derivative and second derivative greater than 4/5 throughout π/2 < α ≤ 3.5. |
+| [PC-1610](pc-1610/README.md) | Strictly smaller two-electron Lieb–Oxford supremum for spherically nonincreasing densities and an improved certified lower bound for the unrestricted problem. |
+| [PC-5024](pc-5024/README.md) | Seven-cell photonic relaxation gap of at least 204,273 ppm on a material interval and at least 37,001 ppm across the full permitted material range. |
 
 Each folder gives its own reproduction commands. The rational certificate for PC-363 uses Python's standard library. The numerical checks use NumPy and SciPy. The PC-706 certificate also uses Arb via python-flint.
 
