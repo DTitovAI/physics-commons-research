@@ -80,6 +80,23 @@ def solve(matrix, rhs):
     return [row[-1] for row in A]
 
 
+def hankel_rank(moments, size):
+    """Row-reduce the unshifted Hankel matrix using the supplied exact moments."""
+    assert len(moments) == 2 * size - 1
+    rows = [list(moments[i:i + size]) for i in range(size)]
+    rank = 0
+    for col in range(size):
+        pivot = next((j for j in range(rank, size) if rows[j][col]), None)
+        if pivot is None:
+            continue
+        rows[rank], rows[pivot] = rows[pivot], rows[rank]
+        for j in range(rank + 1, size):
+            scale = rows[j][col] / rows[rank][col]
+            rows[j] = [a - scale * b for a, b in zip(rows[j], rows[rank])]
+        rank += 1
+    return rank
+
+
 def recover(cum, r):
     # gap g and step h both equal one. T=1+n, including coincident times at n=0.
     m=[(cum(0,0,1,1+n)-cum(0,0,0,1+n))/2 for n in range(2*r)]
@@ -103,6 +120,10 @@ def main():
     cum=moment_oracle(sources,gaussian_variance=17)
     nodes,S,B,C,m=recover(cum,3)
     assert nodes==[x[0] for x in sources] and S==[4,16,9] and B==[2,0,6] and C==[2,0,12]
+    upper = 5
+    samples = [(cum(0,0,1,n+1) - cum(0,0,0,n+1)) / 2 for n in range(2 * upper - 1)]
+    rank = hankel_rank(samples, upper)
+    assert samples[:len(m)] == m and rank == len(nodes)
     for times in [(0,0,0,0),(0,2,3,7),(1,2,2,5),(3,3,8,8)]:
         a,b,c,d=times
         prediction=sum(z**(d-a)*(c0-2*s*z**(c-b)) for z,s,c0 in zip(nodes,S,C))
@@ -129,6 +150,7 @@ def main():
     return {"unit_lag_rates_as_decay_factors":[str(z) for z in nodes],
             "squared_variance_masses":list(map(str,S)),"third_order_masses":list(map(str,B)),
             "bias_squared_masses":list(map(str,C)),"number_of_contrast_lags":len(m),
+            "model_order_check":{"hankel_size":upper,"contrast_values":len(samples),"rank":rank},
             "matched_Gaussian_covariances":7,"sharp_minimum_at_repeated_rate":str(count_lower),
             "identical_covariance_example":{"variance":"1","decay_factor":"1/3",
             "fourth_bias_mass_binary":str(cb[0]),"fourth_bias_mass_three_state":str(cr[0])}}

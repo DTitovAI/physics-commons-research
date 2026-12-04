@@ -20,6 +20,11 @@
     "12"
   ],
   "number_of_contrast_lags": 6,
+  "model_order_check": {
+    "hankel_size": 5,
+    "contrast_values": 9,
+    "rank": 3
+  },
   "matched_Gaussian_covariances": 7,
   "sharp_minimum_at_repeated_rate": "3",
   "identical_covariance_example": {
