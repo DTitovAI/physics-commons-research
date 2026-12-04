@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L3", "score": 12.500253873081878, "objective": 12.500253873081878, "objective_exact": "2124444413872506098725713/169952101408700000000000", "improves_record": true, "message": "Zonal instability certified throughout the box for every drive above the bound."}

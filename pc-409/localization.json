@@ -1,0 +1,8 @@
+{
+  "energy": "337639/100000",
+  "inertia_intervals": 92,
+  "weight_intervals": 11,
+  "deepest_bisection": 27,
+  "upper_weight_ceiling": "[0.4999996198102936401945164002248532297797932430081815542400057825005354909897 +/- 4.43e-77]",
+  "maximum_possible_common_width_ticks": 376388
+}

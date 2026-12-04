@@ -1,0 +1,37 @@
+{
+  "rows": 12,
+  "uniform_lines": [
+    {
+      "energy": "845021/250000",
+      "negative_index": 12,
+      "intervals": 1366,
+      "deepest_bisection": 24
+    },
+    {
+      "energy": "3412597/1000000",
+      "negative_index": 12,
+      "intervals": 1256,
+      "deepest_bisection": 24
+    }
+  ],
+  "witnesses": [
+    {
+      "p": "653381/1000000",
+      "energy": "3380083/1000000",
+      "negative_index": 11
+    },
+    {
+      "p": "81787/125000",
+      "energy": "1706299/500000",
+      "negative_index": 13
+    }
+  ],
+  "maximum_twelfth_band": [
+    "3.380083",
+    "3.380084"
+  ],
+  "minimum_thirteenth_band": [
+    "3.412597",
+    "3.412598"
+  ]
+}

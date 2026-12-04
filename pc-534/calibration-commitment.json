@@ -1,0 +1,14 @@
+{
+  "frozen_before_assessment": true,
+  "load_Pa": "4.774644",
+  "weights": [
+    350,
+    0
+  ],
+  "sha256": {
+    "simulate.c": "67543b56bfff8bc7a1127778c61f2ac2f5a710988766dfd42d5d32f20b93aa62",
+    "calibrate.py": "e5041bcba9e0627f68d7a9a8e3d0def5516a4b267383b0d2687bda05d60c5eac",
+    "frozen-calibration.json": "f87597860b6a8ca46913d840172004754b60c2f9ef6c5a1a27e94c6054f6dcfc",
+    "submission/model.json": "fda12bc5c940f83952dac1fa40b0dc7e8726ce9d0d0bdc3c24292c8ec290f78a"
+  }
+}
