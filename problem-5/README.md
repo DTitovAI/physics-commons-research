@@ -1,17 +1,19 @@
 # Lower bounds for the square Hubbard encoding cost
 
-For every open square of side $L\ge5$, the spinful Hubbard Hamiltonian has total Pauli weight at least $28L^2-32L-20$ under any faithful encoding on exactly $2L^2$ qubits. The proof covers encodings that mix spins, arbitrary output Clifford transformations, and arbitrary Majorana support sizes.
+For every open square of side $L\ge6$, the spinful Hubbard Hamiltonian has total Pauli weight at least $30L^2-40L-12$ under any faithful Majorana-to-Pauli encoding on exactly $2L^2$ qubits. The bound covers encodings that mix spins and arbitrary output Clifford transformations. The first version also gives $28L^2-32L-20$ for $L\ge5$. [Strengthened proof](spin_cut_bound.md) · [First proof](proof.md)
 
-| Side | Previously reported unrestricted lower bound | Lower bound here | Explicit encoding here | Checker reference |
-|---:|---:|---:|---:|---:|
-| 8 | 1110 | **1516** | 2118 | 2127 |
-| 16 | 4694 | **6636** | 10176 | 10336 |
+| Side | Soga's lower bound | First version | Strengthened lower bound | Example encoding cost | Checker reference |
+|---:|---:|---:|---:|---:|---:|
+| 8 | 1110 | 1516 | **1588** | 2118 | 2127 |
+| 16 | 4694 | 6636 | **7028** | 10176 | 10336 |
 
 The contribution is the lower bound. The checker assigned the two example encodings milestone L3 and score 33.1099. Public constructions attain smaller costs, including 2108 and 10058 reported for the Carbon run. The exact optima are open. [Problem 5](https://openrsi.foundation/openrsi-physics/#task-hubbard-encoding-cost) · [Unrestricted lower-bound comparison and Carbon costs](https://github.com/OpenRSI-Foundation/physics-commons/issues/135)
 
 ## Proof and independent checks
 
-The proof counts the nontrivial Pauli axes of all physical qubits. Each Hamiltonian term contributes to two axes per qubit in its support. A bipartite relabelling converts each axis cost to a sum of four square-grid cuts and an on-site mismatch penalty. At low cost these masks lie in small subspaces plus at most eight exceptional axes. Counting the allowed axes at each integer threshold yields the bound. [Full derivation](proof.md)
+The strengthened proof chooses one Majorana terminal per spin at each retained interior site. A rank argument and a cut bound of twelve per spin force an additional contribution above the first ten units of axis cost. Across the two benchmark sizes the flow calculation checks 55,170 pairs of terminals against fixed pairs of anchors. An exact mask enumeration tests the same cut bound independently. [Derivation](spin_cut_bound.md) · [Flow and enumeration checks](spin_cut_checks.json)
+
+The first proof counts the nontrivial Pauli axes of all physical qubits. Each Hamiltonian term contributes to two axes per qubit in its support. A bipartite relabelling converts each axis cost to a sum of four square-grid cuts and an on-site mismatch penalty. The low-cost masks lie in small subspaces plus at most eight exceptional axes. [First derivation](proof.md)
 
 The verification program enumerates masks through cost eleven up to the two global spin complements. It counts 37,493 classes at side eight and 268,405 at side sixteen. At each threshold it computes the symplectic rank and dimension of the span of the non-singleton classes. The resulting bounds agree with the proof. Two independent enumerations of square-grid cuts through size four agree at both official sizes. Small lattices provide direct exhaustive controls. [Verification program](verify_bound.py) · [Exact counts and checks](verification.json)
 
@@ -19,7 +21,13 @@ The finite encodings start from a ternary tree for each spin. An interval dynami
 
 ## Reproduction
 
-From this directory, using Python 3.10 or later, run
+For the strengthened result, run the following command from this directory with Python 3.10 or later, NumPy and SciPy. The recorded run used Python 3.12.14, NumPy 2.3.5 and SciPy 1.18.1.
+
+~~~sh
+python3 verify_spin_cuts.py
+~~~
+
+For the original threshold count, run
 
 ```sh
 python3 verify_bound.py
