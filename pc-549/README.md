@@ -1,0 +1,35 @@
+# What two resonant harmonics can determine about shifted helices in a twist-bend nematic
+
+Denis Titov · 4 December 2026 · Partial result for Physics Commons PC-549
+
+Let x and y be the absolutely normalized intensities of the pitch and half-pitch peaks. Assume a common tilt and positive strand weights with identical tensor form factors within each coherent domain, and the same normalized weights when the two intensities are averaged across incoherent domains. Then the least possible scattering weight of domains containing **at least three different azimuthal phase offsets** is
+
+    f_min(x,y) = max(0, 1 − 2x − y/2 − √[y(y+8x)]/2).
+
+The bound is attained for every admissible observation. At perfect second-harmonic extinction this gives f_min=1−2x with 0≤x≤1/2. At x=1/2 extinction forces a balanced quarter-pitch pair in every contributing domain. At x=1/4 at least half the weight requires three or more phases. With upper limits x≤0.32 and y≤0.01, the bound is f≥0.27484. These numbers illustrate the test. No absolute calibration for a specific material is inferred here. The fraction refers to the specified scattering weights; conversion to a volume fraction requires a common scattering normalization per unit volume.
+
+## Corrected intensities and attainable region
+
+For a helical uniaxial orientation n=(sinθ cos(qz+φ), sinθ sin(qz+φ), cosθ), the rank-two tensor nnᵀ gives q in its xz+i yz component and 2q in xx−yy+2i xy. Their amplitudes contain, respectively, sinθ cosθ and sin²θ. Divide the two integrated intensities by their respective perfectly registered, equal-total-weight reference signals (including these factors, polarization projection, illuminated population, and geometry). The effective complex phase moments within domain d are mₖ=E[exp(ikφ)] for k=1,2. The two measured numbers in this model are x=Σw_d|m₁,d|² and y=Σw_d|m₂,d|², with w_d≥0 and Σw_d=1. Domains can rotate their reference phases independently. Raw intensities in arbitrary units or a ratio of two uncalibrated peaks do not supply x and y.
+
+For Z on the unit circle and m=E Z, the classical trigonometric moment disk |E Z²−m²|≤1−|m|² follows from |E(Z−m)²|≤E|Z−m|². Its sufficiency has a geometric proof. Draw a line through m making angle ψ/2 and choose probabilities on its circle intersections to give mean m. Then E(Z−m)²=(1−|m|²)exp(iψ), which traces the entire boundary. Mixtures give the disk interior. The case |m|=1 is deterministic. This is the two-moment case of the classical Toeplitz moment criterion. [Yang and Xie on truncated trigonometric moments](https://arxiv.org/abs/1605.02431)
+
+Thus the complete allowed region is 0≤x≤1 and max(0,2x−1)²≤y≤1. Necessity with many domains follows by Jensen's inequality for the convex lower envelope; a single domain with m₁=√x and a point of modulus √y in the disk proves sufficiency.
+
+## Two phases and mixtures with more phases
+
+In a single domain, let the two strand phases differ by δ and have weights p and 1−p. Then 1−x=4p(1−p)sin²(δ/2) and 1−y=4p(1−p)sin²δ. For x<1 these determine sin²(δ/2)=1−(1−y)/[4(1−x)] and p(1−p)=(1−x)²/(3−4x+y) on the two-phase region. Positivity and p(1−p)≤1/4 give y≥(1−2x)². Conversely, throughout this region with y≤1 the two formulas produce a real δ and a permitted p; x=1 is the one-phase endpoint. This gives a single-domain inverse up to relabeling, an overall rotation and reflection. Since the parabola is convex, the same inequality holds for any mixture of one- or two-phase domains, even if separations and weights vary.
+
+Let λ be the total scattering weight from such domains. If λ>2x then their mean first intensity is at most x/λ<1/2. The parabola decreases on that interval. Jensen therefore gives y≥λ(1−2x/λ)². If λ≤2x the corresponding lower bound is zero. Solving yields λ≤min(1,2x+y/2+√[y(y+8x)]/2), proving the claimed f_min=1−λ_max. For a point inside the two-phase region take one doublet. For a point below its parabola in the admissible region take the extremal λ, put weight 1−λ into a domain with three equal phases at 0, 2π/3 and 4π/3 (both moments vanish), and weight λ into a balanced doublet with first intensity x/λ and y_doublet=(1−2x/λ)². This attains both observables and the lower bound, with λ=0 handled by the triplet alone.
+
+At y=0 every domain has m₂=0. Align its reference to m₁. Then E cos²φ=1/2 and E cosφ=|m₁|≤1/√2. At x=1/2 equality forces cosφ=1/√2 almost surely in every domain, with equal populations at ±π/4 because E sinφ=0. At any smaller x there also exists a smooth single-domain distribution with the same observations. Convolve a balanced quarter pair with the circle Poisson kernel of parameter √(2x)<1, whose Fourier coefficients are powers of that parameter. This preserves extinction and scales |m₁| to √x.
+
+A finite-error localization bound follows from Σw E[(cosφ−1/√2)²]≤1−2x+3√y/2 in these individually aligned coordinates. Indeed E cos²φ≤(1+|m₂|)/2, and 2|m₁|²−√2|m₁|≤|m₂| by the moment disk and the two cases |m₁|≤1/√2 and |m₁|≥1/√2. Apply Cauchy–Schwarz to Σw|m₂|. For any 0<η≤π/4, the weight outside the η-neighborhoods of ±π/4 is at most this bound divided by (cos(π/4−η)−1/√2)². Control for a finite experimental upper limit on y is thus possible with the absolute x calibration.
+
+## Physical limits and relation to earlier experiments
+
+Allowing variable tilt changes what can be identified. For example, take the equal-tilt quarter pair with directors (s/√2,±s/√2,c), where s=sinθ, c=cosθ and 0<θ<π/2. A different local ensemble with probability s²/2 on (0,1,0) and the remaining probability on the normalized vector (s/√2,0,c) has exactly the same second-moment tensor. Rotating both ensembles along the helix preserves this equality at every z, even with full polarization analysis of this tensor. In addition, independent sign reversals of molecular axes preserve nnᵀ and can erase their first-rank polar order. Biaxial or unequal resonant tensors, geometry-dependent domain weights, and coherent interference between nominal domains require a different model. Molecular connectivity and the mechanism that selects handedness remain open.
+
+Salamończyk and colleagues reported a pitch peak and proposed shifted interlocked helices to account for the absent half-pitch peak. The 2018 carbon/sulfur-edge work also supports that hypothesis. The quarter-pitch candidate and the classical moment disk are prior results. The present inverse calculation supplies an absolute-intensity test, the sharp mixed-domain fraction, its attaining structures and the variable-tilt ambiguity. Published qualitative extinction alone cannot select an endpoint of this inference. [2017 primary study](https://arxiv.org/abs/1703.08007) · [2018 dual-edge experiment](https://doi.org/10.1039/C8SM01215F)
+
+Run `python3 -I verify.py` to construct extremizers at 10,201 intensity pairs and check the bound on 5,000 separate mixtures by computing their complex Fourier moments directly. The analytic arguments cover the continuous domain. OpenAI Codex (GPT-6) assisted the research. Text CC BY 4.0, code Apache-2.0.

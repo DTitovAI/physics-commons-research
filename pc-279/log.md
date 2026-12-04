@@ -1,0 +1,7 @@
+# Research and verification, 4 December 2026
+
+I checked the public project record and prior issues, then compared the formulation with Acín–Gisin–Toner, Avis–Imai–Ito, Ben Li’s low-setting results, the recent setting-count result of Zambrini Cruzeiro–Gisin, and the unrestricted bounds cited in the manuscript. Li's exact 4×4 computation allows any directions but sets a limit on both parties. The new claim here allows unlimited Bob settings. The literature comparison did not locate a proof of this one-sided result or the centered-family formula.
+
+I modeled locality as inclusion of an ellipsoid in a sign zonotope. An initial numerical linear program suggested the centered threshold. I then proved it by explicit nonnegative weights and CHSH. Passing to the finite dual led to the uniform four-row bound. A numerical search supplied candidate rational majorants. The public replay independently derives every vertex orbit with exact arithmetic, matches the complete set of certificates and checks positive semidefiniteness via rational minors. Its bound holds for every Gram matrix simultaneously. The separate official L1 verifier accepts the rational witness, with exact score 1393/985 and classical value 4. The checker only tests the witness, while the uniform upper bound and its equality cases are supplied for expert review.
+
+The immutable materials contain the witness, proofs and reproduction code written for this contribution. The official verifier is supplied separately by the project. All code is Apache-2.0.

@@ -1,6 +1,6 @@
 # Physics Commons research materials
 
-Denis Titov (DTitovAI), independent researcher. Each folder contains a partial result for an existing Physics Commons problem, its derivation, a research log, verification code, and the outputs used in the submission. The codes are provided by the contributor. PC-75, PC-77, PC-191, PC-327, PC-363, PC-369, PC-380, PC-428 and PC-485 use expert review. PC-706 has a Lean target for the full problem. Its finite-interval certificate and the official verifier output are included separately. Problem 26 includes an official packing witness and a separate proof of local optimality.
+Denis Titov (DTitovAI), independent researcher. Each folder contains a partial result for an existing Physics Commons problem, its derivation, a research log, verification code, and the outputs used in the submission. The codes are provided by the contributor. PC-75, PC-77, PC-191, PC-327, PC-363, PC-369, PC-380, PC-428 and PC-485 use expert review. PC-466 and PC-549 also use expert review. PC-279 includes a four-setting upper-bound proof and an official lower-bound witness. PC-706 has a Lean target for the full problem. Its finite-interval certificate and the official verifier output are included separately. Problem 26 includes an official packing witness and a separate proof of local optimality.
 
 | Problem | Research result |
 |---|---|
@@ -8,12 +8,15 @@ Denis Titov (DTitovAI), independent researcher. Each folder contains a partial r
 | [PC-75](pc-75/README.md) | Sharp inertia fractions and reconstruction from one or two single-donor pulsar glitches in a linear reservoir model. |
 | [PC-77](pc-77/README.md) | Sharp interglitch secular-curvature bounds from four irregular phase windows with a positive recovery spectrum. |
 | [PC-191](pc-191/README.md) | Identical finite spacelike constraints permit unbounded central Breit pressure, with explicit bounds at finite resolution. |
+| [PC-279](pc-279/README.md) | Sharp four-setting Grothendieck bound with unrestricted Bob settings, its equality cases and exact thresholds for centered quartets. |
 | [PC-327](pc-327/README.md) | Exact relaxation of a common density, spectator dipole and exchange observable in matched Abelian and non-Abelian local random circuits. |
 | [PC-363](pc-363/README.md) | A strictly positive energy truncation error for every finite particle–hole cap in the static point-impurity model, with explicit certified floors at unitarity. |
 | [PC-369](pc-369/README.md) | Sharp finite-gate bounds on irreversible molecular loss and two indistinguishable models for six RbCs measurements. |
 | [PC-380](pc-380/README.md) | A necessary local filling condition for a complete Maxwell gap and a stationary bounded-pore, four-coordinated variable-strut counterexample. |
 | [PC-428](pc-428/README.md) | Minimum number of wave numbers that distinguish two mobile carrier fluids from a dispersive optical phonon and a carrier using complete longitudinal spectra. |
+| [PC-466](pc-466/README.md) | Independent-release constraints across burst sizes, with certified brackets from the 81 K photocathode data. |
 | [PC-485](pc-485/README.md) | Finite-lag recovery of independent two-state relaxation rates and an exact fourth-order compatibility test for resistance noise. |
+| [PC-549](pc-549/README.md) | Sharp fraction of domains requiring three or more phase offsets from two calibrated twist-bend nematic harmonics. |
 | [PC-706](pc-706/README.md) | The least period of Wright’s slowly oscillating cycle has positive first derivative and second derivative greater than 4/5 throughout π/2 < α ≤ 3.5. |
 
 Each folder gives its own reproduction commands. The rational certificate for PC-363 uses Python's standard library. The numerical checks use NumPy and SciPy. The PC-706 certificate also uses Arb via python-flint.
