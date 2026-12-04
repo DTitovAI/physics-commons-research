@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L3", "score": 0.9989990951624433, "objective": 0.9989990951624433, "objective_exact": "3616604770979192867281557442193584308653291219/3620228274972672566566519959291429481860699419", "improves_record": true, "message": "Certified an upper bound for the full family using the specified sweepout."}

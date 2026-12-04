@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L3", "score": 0.0070988905293535715, "objective": 0.0070988905293535715, "improves_record": true, "enclosure": [0.0500306961335875, 0.05712958666294107], "wavevector_tail_upper": 3.014354599271675e-06, "high_frequency_tail_upper": 0.0, "message": "Certified normalized pressure enclosure including both tails."}
