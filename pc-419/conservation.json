@@ -1,0 +1,7 @@
+{
+  "cutoff": 44,
+  "retained_mean": 0.9013499932138644,
+  "retained_second_moment": 2.1743618878111173,
+  "relative_variance_from_unnormalized_moments": 1.6763623239930863,
+  "sector-tail comparisons": 1344
+}

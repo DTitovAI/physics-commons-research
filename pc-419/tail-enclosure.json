@@ -1,0 +1,18 @@
+{
+  "minimum over compatible tails": [
+    "1.6597129159",
+    "1.6597132122"
+  ],
+  "maximum over compatible tails": [
+    "1.6845474877",
+    "1.6845477842"
+  ],
+  "forced interval for true relative variance": [
+    "1.6597129159",
+    "1.6845477842"
+  ],
+  "in units of inactivity": [
+    "1.8050381477",
+    "1.8320475721"
+  ]
+}
