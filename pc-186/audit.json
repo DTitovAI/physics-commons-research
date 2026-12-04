@@ -1,0 +1,24 @@
+{
+  "masks_checked": 27534,
+  "negative_slope_masks": 8,
+  "full_bag_polynomial": [
+    37636,
+    388,
+    1
+  ],
+  "groups": 16,
+  "group_thresholds": {
+    "3103": 8,
+    "14791/3": 8
+  },
+  "obstruction_by_plaquette": [
+    "3103",
+    "7871/3",
+    "7871/3",
+    "3103",
+    "3103",
+    "7871/3",
+    "7871/3",
+    "3103"
+  ]
+}
