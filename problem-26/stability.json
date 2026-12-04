@@ -1,0 +1,172 @@
+{
+  "supercell_tests_mod_101": [
+    {
+      "quotient": [
+        3
+      ],
+      "generator_images": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "number_of_cells": 3,
+      "fixed_cell_rank": 69,
+      "gauge_fixed_variable_cell_rank": 74
+    },
+    {
+      "quotient": [
+        5
+      ],
+      "generator_images": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "number_of_cells": 5,
+      "fixed_cell_rank": 117,
+      "gauge_fixed_variable_cell_rank": 122
+    },
+    {
+      "quotient": [
+        2,
+        3
+      ],
+      "generator_images": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "number_of_cells": 6,
+      "fixed_cell_rank": 141,
+      "gauge_fixed_variable_cell_rank": 146
+    }
+  ],
+  "contact_pairs": 30,
+  "points_per_pair": [
+    1,
+    3,
+    1,
+    1,
+    1,
+    4,
+    6,
+    6,
+    4,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4,
+    4,
+    6,
+    4,
+    1,
+    1,
+    1,
+    1,
+    3
+  ],
+  "wrench_rows": 76,
+  "positive_weights": 76,
+  "minimum_weight": "1",
+  "hydrostatic_factor": "99648",
+  "planar_contacts": 10,
+  "fixed_body_gauge_columns": 27,
+  "rank_mod_101": 26,
+  "center_mode": [
+    [
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "1",
+      "1/2",
+      "3/2"
+    ],
+    [
+      "1",
+      "1/2",
+      "3/2"
+    ]
+  ],
+  "angular_mode": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ]
+  ],
+  "period_change": [
+    [
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "-1",
+      "1/2",
+      "-1/2"
+    ],
+    [
+      "0",
+      "2/3",
+      "4/3"
+    ]
+  ],
+  "normalized_volume_polynomial": [
+    "1",
+    "0",
+    "1/168156",
+    "0"
+  ]
+}

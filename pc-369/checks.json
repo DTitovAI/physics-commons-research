@@ -1,0 +1,58 @@
+{
+  "atomic_laws": 221,
+  "exact_attainments": 663,
+  "window_splits": 27,
+  "example_dark_times": [
+    "1",
+    "2",
+    "4"
+  ],
+  "example_hinges": [
+    "1/8",
+    "1/2",
+    "3/2"
+  ],
+  "example_permanent_fractions": [
+    "1/2",
+    "0"
+  ],
+  "witness_laws": [
+    [
+      [
+        "1/2",
+        "1/4"
+      ],
+      [
+        "1",
+        "1/8"
+      ],
+      [
+        "2",
+        "1/8"
+      ]
+    ],
+    [
+      [
+        "1/2",
+        "1/4"
+      ],
+      [
+        "1",
+        "1/8"
+      ],
+      [
+        "2",
+        "1/8"
+      ],
+      [
+        "4",
+        "1/2"
+      ]
+    ]
+  ],
+  "example_conditional_mean_upper": "2",
+  "example_permanent_interval_with_mean_bound": [
+    "1/4",
+    "1/2"
+  ]
+}

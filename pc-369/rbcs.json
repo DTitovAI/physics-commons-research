@@ -1,0 +1,57 @@
+{
+  "dataset": "Gregory et al., Fig3b.csv; DOI 10.15128/r2j9602061h",
+  "dark_times_ms": [
+    0.15,
+    0.1875,
+    0.25,
+    0.3333333333333333,
+    0.5,
+    0.75
+  ],
+  "central_secants": [
+    0.05071967452395794,
+    0.25835846597324214,
+    0.26193707405821853,
+    0.2603074548142126,
+    0.4630415071671342,
+    0.36772075772607377
+  ],
+  "minimum_error_multiplier_bracket": [
+    0.26514653861522675,
+    0.26514655351638794
+  ],
+  "one_SEM_minimum_scaled_delayed_mass_bracket": [
+    0.29398585855960846,
+    0.29398587346076965
+  ],
+  "one_SEM_upper_unresolved_permanent_fraction_at_most": 0.7060141414403915,
+  "one_SEM_explicit_scaled_distribution": [
+    [
+      "5671875/82187546",
+      "164375092/859125069"
+    ],
+    [
+      "3/20",
+      "6875000/78102279"
+    ],
+    [
+      "3/16",
+      "421797390769757/28827453707255808"
+    ]
+  ],
+  "one_SEM_witness_predicted_fractional_number_excess": [
+    0.083984,
+    0.115928,
+    0.1534504051587607,
+    0.18329098889675363,
+    0.21471657201949418,
+    0.23661100158669676
+  ],
+  "paired_witness_exposure": "4/5",
+  "paired_witness_permanent_fractions": [
+    0,
+    0.6325176581740379
+  ],
+  "paired_witness_extra_return_ms": "7/4",
+  "conditioning": "saturated light, uniform encounter phase, common two-body exposure and common unresolved return distribution; marginal SEM boxes are not confidence regions"
+}
