@@ -1,0 +1,83 @@
+{
+  "exact_three_node_grids": 220,
+  "models": [
+    "two_mobile",
+    "carrier_plus_dispersive_phonon"
+  ],
+  "example_quartics_ascending": [
+    [
+      [
+        "44",
+        "21/2",
+        "85/4",
+        "1",
+        "1"
+      ],
+      [
+        "96",
+        "13",
+        "105/4",
+        "1",
+        "1"
+      ],
+      [
+        "156",
+        "31/2",
+        "125/4",
+        "1",
+        "1"
+      ]
+    ],
+    [
+      [
+        "44",
+        "21/2",
+        "85/4",
+        "1",
+        "1"
+      ],
+      [
+        "96",
+        "13",
+        "105/4",
+        "1",
+        "1"
+      ],
+      [
+        "160",
+        "31/2",
+        "125/4",
+        "1",
+        "1"
+      ]
+    ]
+  ],
+  "weights": [
+    "3",
+    "-3",
+    "1"
+  ],
+  "intercepts": [
+    "0",
+    "4"
+  ],
+  "confined_slab_odd_modes": {
+    "squared_wave_number_nodes": [
+      "1",
+      "9",
+      "25"
+    ],
+    "weights": [
+      "75/64",
+      "-25/128",
+      "3/128"
+    ],
+    "worst_case_error_factor": "89/64",
+    "recovered_intercepts_from_damped_ODE": [
+      0.0,
+      4.0
+    ]
+  },
+  "example_uniform_absolute_product_error": "1/4",
+  "intercept_error": "7/4"
+}

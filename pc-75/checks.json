@@ -1,0 +1,55 @@
+{
+  "exact_checks": {
+    "stars": 154,
+    "donor_traces": 616,
+    "independent_signed_measurement_sets": 224,
+    "distinct_donor_pairs": 1232,
+    "dimensions": [
+      1,
+      7
+    ]
+  },
+  "Crab_2017_published_fit_Hz_per_s": {
+    "delayed_component_initial_slope": 7.278821687218633e-12,
+    "net_initial_slope_with_tabulated_spindown_step": 4.7098216872186326e-12
+  },
+  "example": {
+    "weights": [
+      "-1/4",
+      "4/5",
+      "9/20"
+    ],
+    "time_integral": "2/25",
+    "open_crust_fraction_interval": [
+      "4/25",
+      "2/5"
+    ],
+    "models": {
+      "3": {
+        "reservoir_to_crust": [
+          "18/7",
+          "7/15",
+          "9/70"
+        ],
+        "crust_fraction": "6/25",
+        "donor_fraction": "14/125"
+      },
+      "4": {
+        "reservoir_to_crust": [
+          "12/7",
+          "1/4",
+          "9/56"
+        ],
+        "crust_fraction": "8/25",
+        "donor_fraction": "2/25"
+      }
+    },
+    "max_donor_fraction": 0.11219229980074939,
+    "maximizing_rate": 3.0609255628357817,
+    "second_donor_weights": [
+      "1/4",
+      "2/5",
+      "7/20"
+    ]
+  }
+}
