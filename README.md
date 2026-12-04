@@ -11,6 +11,7 @@ Denis Titov (DTitovAI), independent researcher. Each folder contains a partial r
 | [PC-127](pc-127/README.md) | Sharp worst-shape matched-circle detection probability for a flat three-torus under directional and radial incompleteness. |
 | [PC-191](pc-191/README.md) | Identical finite spacelike constraints permit unbounded central Breit pressure, with explicit bounds at finite resolution. |
 | [PC-220](pc-220/README.md) | Minimum hidden mixing dimension and minimum worst-flavor deficit from three normalized zero-distance appearances. |
+| [PC-250](pc-250/README.md) | Analytic one-way BB84 key-threshold lower bound of 13.115101…% and an official finite-block certificate at 13.005%. |
 | [PC-279](pc-279/README.md) | Sharp four-setting Grothendieck bound with unrestricted Bob settings, its equality cases and exact thresholds for centered quartets. |
 | [PC-327](pc-327/README.md) | Exact relaxation of a common density, spectator dipole and exchange observable in matched Abelian and non-Abelian local random circuits. |
 | [PC-363](pc-363/README.md) | A strictly positive energy truncation error for every finite particle–hole cap in the static point-impurity model, with explicit certified floors at unitarity. |
@@ -24,6 +25,7 @@ Denis Titov (DTitovAI), independent researcher. Each folder contains a partial r
 | [PC-706](pc-706/README.md) | The least period of Wright’s slowly oscillating cycle has positive first derivative and second derivative greater than 4/5 throughout π/2 < α ≤ 3.5. |
 | [PC-1610](pc-1610/README.md) | Strictly smaller two-electron Lieb–Oxford supremum for spherically nonincreasing densities and an improved certified lower bound for the unrestricted problem. |
 | [PC-5024](pc-5024/README.md) | Seven-cell photonic relaxation gap of at least 204,273 ppm on a material interval and at least 37,001 ppm across the full permitted material range. |
+| [PC-5094](pc-5094/README.md) | Smooth ambient rigidity throughout the regular four-dimensional vacuum rotating Nariai branch. |
 
 Each folder gives its own reproduction commands. The rational certificate for PC-363 uses Python's standard library. The numerical checks use NumPy and SciPy. The PC-706 certificate also uses Arb via python-flint.
 

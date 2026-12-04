@@ -1,0 +1,6 @@
+{
+  "family": "noisy_repetition",
+  "m": 2000,
+  "q_error": "0.13005",
+  "noise_eta": "0.3955"
+}
