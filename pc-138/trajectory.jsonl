@@ -1,0 +1,5 @@
+{"stage":"sources","action":"Read the primary fast-mode magnetic reheating paper and inverse-wavenumber scale conventions; compared the fixed prescription with other primordial field heating calculations."}
+{"stage":"unconditioned","action":"Maximized the damping difference analytically over the registered band and formed a tight rational field bracket."}
+{"stage":"official_check","action":"Ran the unmodified PC-138 checker on the new bracket; valid A/L3."}
+{"stage":"conditioned","action":"Prescribed the energy-weighted inverse wavenumber; proved the full range of attainable heating and identified extremizing line spectra."}
+{"stage":"independent_tests","action":"Checked all transition points with outward-rounded real balls and compared both envelope endpoints with finite support linear programs at five means."}

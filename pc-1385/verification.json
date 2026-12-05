@@ -1,0 +1,70 @@
+{
+  "mean": "(16*a - 5)/2",
+  "variance": "(416*a - 101)/4",
+  "stationary_drift": "1/8",
+  "stationary_flux_weight": "2/7",
+  "drift_derivative": "3/56",
+  "delta_U": "5/16",
+  "delta_U_prime": "3/112",
+  "exact_fisher_budget": "2*a/7 - 15/196",
+  "entropy_budget": "a*log(3)/2 - 5*log(3)/32 + 5/392",
+  "normalized_response": "12*(4*a - 1)/(7*(16*a - 5))",
+  "variance_minus_fisher_bound": "(14080*a**2 - 7288*a + 939)/((16*a - 5)**2*(56*a - 15))",
+  "examples": {
+    "1": {
+      "exact_mean": "11/2",
+      "exact_variance": "315/4",
+      "entropy_lower_bound": 0.559899809922,
+      "fisher_lower_bound": 1.044950614795,
+      "actual_cv_squared": 2.603305785124,
+      "bath_entropy_times_cv_squared": 2.860023726698,
+      "reference_entropy_times_cv_squared": 2.685824280656,
+      "two_sided_cutoff_24_ok_1e_minus_5": true,
+      "two_sided_cutoff_48_ok_1e_minus_8": true
+    },
+    "2": {
+      "exact_mean": "27/2",
+      "exact_variance": "731/4",
+      "entropy_lower_bound": 0.210204241766,
+      "fisher_lower_bound": 0.399134529719,
+      "actual_cv_squared": 1.002743484225,
+      "bath_entropy_times_cv_squared": 2.203252628303,
+      "reference_entropy_times_cv_squared": 2.136154341013,
+      "two_sided_cutoff_24_ok_1e_minus_5": true,
+      "two_sided_cutoff_48_ok_1e_minus_8": true
+    },
+    "3": {
+      "exact_mean": "43/2",
+      "exact_variance": "1147/4",
+      "entropy_lower_bound": 0.129156328828,
+      "fisher_lower_bound": 0.246365284892,
+      "actual_cv_squared": 0.620335316387,
+      "bath_entropy_times_cv_squared": 2.044524005034,
+      "reference_entropy_times_cv_squared": 2.003014448572,
+      "two_sided_cutoff_24_ok_1e_minus_5": true,
+      "two_sided_cutoff_48_ok_1e_minus_8": true
+    },
+    "4": {
+      "exact_mean": "59/2",
+      "exact_variance": "1563/4",
+      "entropy_lower_bound": 0.09319062395,
+      "fisher_lower_bound": 0.178137228894,
+      "actual_cv_squared": 0.449008905487,
+      "bath_entropy_times_cv_squared": 1.973146805157,
+      "reference_entropy_times_cv_squared": 1.943101505427,
+      "two_sided_cutoff_24_ok_1e_minus_5": true,
+      "two_sided_cutoff_48_ok_1e_minus_8": true
+    },
+    "10": {
+      "exact_mean": "155/2",
+      "exact_variance": "4059/4",
+      "entropy_lower_bound": 0.034879184615,
+      "fisher_lower_bound": 0.066910118474,
+      "actual_cv_squared": 0.168949011446,
+      "bath_entropy_times_cv_squared": 1.856094601334,
+      "reference_entropy_times_cv_squared": 1.844789427592,
+      "two_sided_cutoff_24_ok_1e_minus_5": true,
+      "two_sided_cutoff_48_ok_1e_minus_8": true
+    }
+  }
+}
