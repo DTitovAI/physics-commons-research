@@ -1,0 +1,183 @@
+{
+  "verified_syndrome_frame_pairs": 531441,
+  "classes": 21,
+  "distinct_syndrome_polynomials": 7,
+  "per_class": [
+    {
+      "count": 63360,
+      "ideal_branch_probability": "0",
+      "limit": "1",
+      "slope": "1/72"
+    },
+    {
+      "count": 7920,
+      "ideal_branch_probability": "0",
+      "limit": "1",
+      "slope": "-1/9"
+    },
+    {
+      "count": 63360,
+      "ideal_branch_probability": "1/55296",
+      "limit": "3/4",
+      "slope": "2"
+    },
+    {
+      "count": 95040,
+      "ideal_branch_probability": "1/55296",
+      "limit": "3/2",
+      "slope": "-7/2"
+    },
+    {
+      "count": 95040,
+      "ideal_branch_probability": "1/55296",
+      "limit": "3/4",
+      "slope": "2"
+    },
+    {
+      "count": 31680,
+      "ideal_branch_probability": "1/55296",
+      "limit": "3/4",
+      "slope": "1/2"
+    },
+    {
+      "count": 31680,
+      "ideal_branch_probability": "1/55296",
+      "limit": "3/2",
+      "slope": "-7/2"
+    },
+    {
+      "count": 47520,
+      "ideal_branch_probability": "1/55296",
+      "limit": "3/4",
+      "slope": "5/2"
+    },
+    {
+      "count": 15840,
+      "ideal_branch_probability": "1/55296",
+      "limit": "3/2",
+      "slope": "-7/2"
+    },
+    {
+      "count": 47520,
+      "ideal_branch_probability": "1/55296",
+      "limit": "3/4",
+      "slope": "1"
+    },
+    {
+      "count": 10560,
+      "ideal_branch_probability": "1/27648",
+      "limit": "9/8",
+      "slope": "-3/8"
+    },
+    {
+      "count": 10560,
+      "ideal_branch_probability": "1/27648",
+      "limit": "9/8",
+      "slope": "-3/8"
+    },
+    {
+      "count": 2640,
+      "ideal_branch_probability": "1/27648",
+      "limit": "0",
+      "slope": "3"
+    },
+    {
+      "count": 5280,
+      "ideal_branch_probability": "1/27648",
+      "limit": "9/8",
+      "slope": "0"
+    },
+    {
+      "count": 1760,
+      "ideal_branch_probability": "1/27648",
+      "limit": "9/8",
+      "slope": "-9/4"
+    },
+    {
+      "count": 880,
+      "ideal_branch_probability": "1/27648",
+      "limit": "0",
+      "slope": "9/2"
+    },
+    {
+      "count": 528,
+      "ideal_branch_probability": "1/6912",
+      "limit": "9/8",
+      "slope": "0"
+    },
+    {
+      "count": 176,
+      "ideal_branch_probability": "1/6912",
+      "limit": "9/8",
+      "slope": "0"
+    },
+    {
+      "count": 88,
+      "ideal_branch_probability": "1/6912",
+      "limit": "0",
+      "slope": "0"
+    },
+    {
+      "count": 8,
+      "ideal_branch_probability": "1/1728",
+      "limit": "9/8",
+      "slope": "0"
+    },
+    {
+      "count": 1,
+      "ideal_branch_probability": "1/1728",
+      "limit": "0",
+      "slope": "0"
+    }
+  ],
+  "threshold_brackets": {
+    "standard": [
+      "22664077/58540159",
+      "25602973/66131178"
+    ],
+    "single_recovered": [
+      "7509323/36771761",
+      "7969048/39022949"
+    ],
+    "combined": [
+      "10854538/52041647",
+      "14178259/67977094"
+    ]
+  },
+  "resource_examples": {
+    "1/100": {
+      "standard": {
+        "error": 3.1178492091342667e-06,
+        "expected_input_copies": 20459.28309002537,
+        "meets_one_per_thousand": true
+      },
+      "combined": {
+        "error": 0.0003643585540411492,
+        "expected_input_copies": 880.8359724270639,
+        "meets_one_per_thousand": true
+      }
+    },
+    "1/10": {
+      "standard+standard": {
+        "error": 1.686687430302934e-07,
+        "expected_input_copies": 791407286.9202715,
+        "meets_one_per_thousand": true
+      },
+      "standard+combined": {
+        "error": 5.204689956338479e-05,
+        "expected_input_copies": 34282959.672610074,
+        "meets_one_per_thousand": true
+      },
+      "combined+standard": {
+        "error": 0.0002457873478059252,
+        "expected_input_copies": 40297787.1582688,
+        "meets_one_per_thousand": true
+      },
+      "combined+combined": {
+        "error": 0.006737809656333299,
+        "expected_input_copies": 1675083.5720505142,
+        "meets_one_per_thousand": false
+      }
+    }
+  }
+}

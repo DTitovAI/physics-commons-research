@@ -1,0 +1,1255 @@
+{
+ "release": "be95b67d47489dbe972a2cbd52e68f862fc92a4e",
+ "checker_files_sha256": {
+  "check.py": "92f72c74cab8b916b8124ca8214b9b4cb9b42f9b6cfe9889427445b8c35ac88c",
+  "check_data/zero_moments.cpp": "1b7a64de1636e87d90835bf3b1c1a0f2e44dbdf5da7a35781f7a269ca58501e2"
+ },
+ "branches": [
+  {
+   "origin": "0000000000000000000000",
+   "verdict": {
+    "valid": true,
+    "level": 2,
+    "milestone": "L2",
+    "score": 30,
+    "records_version": "8c8fda13f8ac",
+    "message": "matches the incumbent (using built-in records)",
+    "threshold_lower": "0.387154346471795",
+    "threshold_upper": "0.387154346471796",
+    "acceptance_at_zero": "1/1728"
+   }
+  },
+  {
+   "origin": "0000000000010000000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000000020000000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "1000000000000000000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "1000000000010000000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "1000000000020000000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "2000000000000000000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "2000000000010000000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "2000000000020000000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000000001000000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000000002000000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0100000000000000000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0100000000001000000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0100000000002000000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0200000000000000000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0200000000001000000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0200000000002000000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000000000100000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000000000200000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0010000000000000000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0010000000000100000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0010000000000200000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0020000000000000000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0020000000000100000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0020000000000200000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000000000010000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000000000020000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0001000000000000000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0001000000000010000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0001000000000020000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0002000000000000000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0002000000000010000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0002000000000020000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000000000001000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000000000002000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000100000000000000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000100000000001000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000100000000002000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000200000000000000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000200000000001000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000200000000002000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000000000000100000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000000000000200000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000010000000000000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000010000000000100000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000010000000000200000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000020000000000000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000020000000000100000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000020000000000200000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000000000000010000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000000000000020000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000001000000000000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000001000000000010000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000001000000000020000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000002000000000000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000002000000000010000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000002000000000020000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000000000000001000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000000000000002000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000100000000000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000100000000001000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000100000000002000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000200000000000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000200000000001000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000200000000002000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000000000000000100",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000000000000000200",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000010000000000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000010000000000100",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000010000000000200",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000020000000000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000020000000000100",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000020000000000200",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000000000000000010",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000000000000000020",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000001000000000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000001000000000010",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000001000000000020",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000002000000000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000002000000000010",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000002000000000020",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000000000000000001",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000000000000000002",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000000100000000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000000100000000001",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000000100000000002",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000000200000000000",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000000200000000001",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  },
+  {
+   "origin": "0000000000200000000002",
+   "verdict": {
+    "valid": true,
+    "level": 1,
+    "milestone": "L1",
+    "score": 11,
+    "records_version": "8c8fda13f8ac",
+    "message": "positive distillation threshold (using built-in records)",
+    "threshold_lower": "0.204214397020583",
+    "threshold_upper": "0.204214397020584",
+    "acceptance_at_zero": "1/6912"
+   }
+  }
+ ]
+}

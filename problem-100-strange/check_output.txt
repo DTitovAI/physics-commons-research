@@ -1,0 +1,1 @@
+{"valid": true, "level": 1, "milestone": "L1", "score": 11, "records_version": "8c8fda13f8ac", "message": "positive distillation threshold (using built-in records)", "threshold_lower": "0.204214397020583", "threshold_upper": "0.204214397020584", "acceptance_at_zero": "1/6912"}
