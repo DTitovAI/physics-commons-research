@@ -1,0 +1,76 @@
+{
+  "point_charge": "1.003",
+  "primary": [
+    {
+      "file": "coefficients/point.json",
+      "charges": [
+        "1.003",
+        "1.003"
+      ],
+      "gap": "1/30"
+    },
+    {
+      "file": "coefficients/band-fixed.json",
+      "charges": [
+        "1.0025",
+        "1.0035"
+      ],
+      "gap": "1/25"
+    },
+    {
+      "file": "coefficients/band-moving.json",
+      "charges": [
+        "1.0034",
+        "1.0043"
+      ],
+      "gap": "1/25"
+    }
+  ],
+  "unique_scalar_tests": [
+    "coefficients/isolated.json",
+    "coefficients/second.json"
+  ],
+  "scalar_counts": [
+    "coefficients/third.json",
+    "coefficients/fourth.json",
+    "coefficients/fifth.json",
+    "coefficients/eight-below-1p5.json",
+    "coefficients/nine-below-2.json",
+    "coefficients/ten-below-3.json",
+    "coefficients/eleven-below-4.json",
+    "coefficients/band-count-3.json",
+    "coefficients/band-count-4.json",
+    "coefficients/band-count-5.json",
+    "coefficients/band-count-7.json",
+    "coefficients/band-count-8.json",
+    "coefficients/band-count-9.json",
+    "coefficients/separated-1.json",
+    "coefficients/separated-2.json",
+    "coefficients/band-separated-1.json",
+    "coefficients/band-separated-2.json"
+  ],
+  "disjoint_scalar_windows": [
+    {
+      "charges": [
+        "1003/1000",
+        "1003/1000"
+      ],
+      "first_gap": "1/30",
+      "count_files": [
+        "coefficients/separated-1.json",
+        "coefficients/separated-2.json"
+      ]
+    },
+    {
+      "charges": [
+        "401/400",
+        "10043/10000"
+      ],
+      "first_gap": "1/25",
+      "count_files": [
+        "coefficients/band-separated-1.json",
+        "coefficients/band-separated-2.json"
+      ]
+    }
+  ]
+}

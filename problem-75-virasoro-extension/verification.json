@@ -1,0 +1,561 @@
+{
+  "independent": {
+    "independent_verification": "passed",
+    "point_charge": "1003/1000",
+    "strict_upper_bounds_in_order": [
+      "1/30",
+      "10007/20000",
+      "53/100",
+      "57/100",
+      "17/25",
+      "3/2",
+      "3/2",
+      "3/2",
+      "2",
+      "3",
+      "4"
+    ],
+    "primary_certificates": [
+      {
+        "certified": true,
+        "delta_strictly_below": "1/30",
+        "central_charge_closed_interval": [
+          "1003/1000",
+          "1003/1000"
+        ],
+        "window_end_at_upper_charge": "17",
+        "moving_window": false,
+        "integer_lower": 4,
+        "integer_upper": 3,
+        "vacuum_enclosures": [
+          [
+            "3.00083665",
+            "3.000836651"
+          ],
+          [
+            "-3.999918779",
+            "-3.999918778"
+          ]
+        ]
+      },
+      {
+        "certified": true,
+        "delta_strictly_below": "1/25",
+        "central_charge_closed_interval": [
+          "401/400",
+          "2007/2000"
+        ],
+        "window_end_at_upper_charge": "15",
+        "moving_window": false,
+        "integer_lower": 4,
+        "integer_upper": 3,
+        "vacuum_enclosures": [
+          [
+            "3.028199097",
+            "3.083706107"
+          ],
+          [
+            "-3.999693352",
+            "-3.880990063"
+          ]
+        ]
+      },
+      {
+        "certified": true,
+        "delta_strictly_below": "1/25",
+        "central_charge_closed_interval": [
+          "5017/5000",
+          "10043/10000"
+        ],
+        "window_end_at_upper_charge": "15",
+        "moving_window": true,
+        "integer_lower": 4,
+        "integer_upper": 3,
+        "vacuum_enclosures": [
+          [
+            "3.077636216",
+            "3.128141249"
+          ],
+          [
+            "-3.999093337",
+            "-3.891350532"
+          ]
+        ]
+      }
+    ],
+    "unique_scalar_tests": [
+      {
+        "certified": true,
+        "central_charge": "1003/1000",
+        "second_threshold": "1/5",
+        "first_threshold": "1/25",
+        "excluded_unique_scalar_intervals": [
+          [
+            "0",
+            "1/2500"
+          ],
+          [
+            "601/1000000",
+            "1/25"
+          ]
+        ],
+        "covers_all_possible_first_dimensions": false,
+        "proof_subintervals": 9,
+        "functionals_used": [
+          "double8L",
+          "single07U",
+          "single0U",
+          "single3L"
+        ]
+      },
+      {
+        "certified": true,
+        "central_charge": "1003/1000",
+        "second_threshold": "10007/20000",
+        "first_threshold": "1/25",
+        "excluded_unique_scalar_intervals": [
+          [
+            "0",
+            "1/25"
+          ]
+        ],
+        "covers_all_possible_first_dimensions": true,
+        "proof_subintervals": 13,
+        "functionals_used": [
+          "double15U",
+          "double8L",
+          "fine65w9.5_0p50035"
+        ]
+      }
+    ],
+    "count_certificates": [
+      {
+        "certified": true,
+        "charge_interval": [
+          "1003/1000",
+          "1003/1000"
+        ],
+        "scalar_dimension_at_least": "0",
+        "scalar_dimension_strictly_below": "53/100",
+        "number_at_least_counting_multiplicity": 3,
+        "vacuum_enclosure": [
+          "0.532246212",
+          "0.532246213"
+        ],
+        "assumed_scalar_upper_bounds": [
+          "1/30"
+        ],
+        "light_dimension_boxes": 3
+      },
+      {
+        "certified": true,
+        "charge_interval": [
+          "1003/1000",
+          "1003/1000"
+        ],
+        "scalar_dimension_at_least": "0",
+        "scalar_dimension_strictly_below": "57/100",
+        "number_at_least_counting_multiplicity": 4,
+        "vacuum_enclosure": [
+          "1.047088793",
+          "1.047088794"
+        ],
+        "assumed_scalar_upper_bounds": [
+          "1/30"
+        ],
+        "light_dimension_boxes": 3
+      },
+      {
+        "certified": true,
+        "charge_interval": [
+          "1003/1000",
+          "1003/1000"
+        ],
+        "scalar_dimension_at_least": "0",
+        "scalar_dimension_strictly_below": "17/25",
+        "number_at_least_counting_multiplicity": 5,
+        "vacuum_enclosure": [
+          "1.55937034",
+          "1.559370341"
+        ],
+        "assumed_scalar_upper_bounds": [
+          "1/30"
+        ],
+        "light_dimension_boxes": 4
+      },
+      {
+        "certified": true,
+        "charge_interval": [
+          "1003/1000",
+          "1003/1000"
+        ],
+        "scalar_dimension_at_least": "0",
+        "scalar_dimension_strictly_below": "3/2",
+        "number_at_least_counting_multiplicity": 8,
+        "vacuum_enclosure": [
+          "3.747052057",
+          "3.747052058"
+        ],
+        "assumed_scalar_upper_bounds": [
+          "1/30"
+        ],
+        "light_dimension_boxes": 2
+      },
+      {
+        "certified": true,
+        "charge_interval": [
+          "1003/1000",
+          "1003/1000"
+        ],
+        "scalar_dimension_at_least": "0",
+        "scalar_dimension_strictly_below": "2",
+        "number_at_least_counting_multiplicity": 9,
+        "vacuum_enclosure": [
+          "3.875029651",
+          "3.875029652"
+        ],
+        "assumed_scalar_upper_bounds": [
+          "1/30"
+        ],
+        "light_dimension_boxes": 4
+      },
+      {
+        "certified": true,
+        "charge_interval": [
+          "1003/1000",
+          "1003/1000"
+        ],
+        "scalar_dimension_at_least": "0",
+        "scalar_dimension_strictly_below": "3",
+        "number_at_least_counting_multiplicity": 10,
+        "vacuum_enclosure": [
+          "5.292541155",
+          "5.292541156"
+        ],
+        "assumed_scalar_upper_bounds": [
+          "1/30"
+        ],
+        "light_dimension_boxes": 2
+      },
+      {
+        "certified": true,
+        "charge_interval": [
+          "1003/1000",
+          "1003/1000"
+        ],
+        "scalar_dimension_at_least": "0",
+        "scalar_dimension_strictly_below": "4",
+        "number_at_least_counting_multiplicity": 11,
+        "vacuum_enclosure": [
+          "5.187776068",
+          "5.187776069"
+        ],
+        "assumed_scalar_upper_bounds": [
+          "1/30",
+          "1001/2000"
+        ],
+        "light_dimension_boxes": 78
+      },
+      {
+        "certified": true,
+        "charge_interval": [
+          "401/400",
+          "10043/10000"
+        ],
+        "scalar_dimension_at_least": "0",
+        "scalar_dimension_strictly_below": "27/50",
+        "number_at_least_counting_multiplicity": 3,
+        "vacuum_enclosure": [
+          "0.671115988",
+          "0.678310841"
+        ],
+        "assumed_scalar_upper_bounds": [
+          "1/25"
+        ],
+        "light_dimension_boxes": 1
+      },
+      {
+        "certified": true,
+        "charge_interval": [
+          "401/400",
+          "10043/10000"
+        ],
+        "scalar_dimension_at_least": "0",
+        "scalar_dimension_strictly_below": "29/50",
+        "number_at_least_counting_multiplicity": 4,
+        "vacuum_enclosure": [
+          "1.052672557",
+          "1.074079202"
+        ],
+        "assumed_scalar_upper_bounds": [
+          "1/25"
+        ],
+        "light_dimension_boxes": 3
+      },
+      {
+        "certified": true,
+        "charge_interval": [
+          "401/400",
+          "10043/10000"
+        ],
+        "scalar_dimension_at_least": "0",
+        "scalar_dimension_strictly_below": "4/5",
+        "number_at_least_counting_multiplicity": 5,
+        "vacuum_enclosure": [
+          "1.769456953",
+          "1.778018072"
+        ],
+        "assumed_scalar_upper_bounds": [
+          "1/25"
+        ],
+        "light_dimension_boxes": 2
+      },
+      {
+        "certified": true,
+        "charge_interval": [
+          "401/400",
+          "10043/10000"
+        ],
+        "scalar_dimension_at_least": "0",
+        "scalar_dimension_strictly_below": "3/2",
+        "number_at_least_counting_multiplicity": 7,
+        "vacuum_enclosure": [
+          "3.759596757",
+          "3.762623701"
+        ],
+        "assumed_scalar_upper_bounds": [
+          "1/25"
+        ],
+        "light_dimension_boxes": 2
+      },
+      {
+        "certified": true,
+        "charge_interval": [
+          "401/400",
+          "10043/10000"
+        ],
+        "scalar_dimension_at_least": "0",
+        "scalar_dimension_strictly_below": "2",
+        "number_at_least_counting_multiplicity": 8,
+        "vacuum_enclosure": [
+          "3.894127986",
+          "3.904729499"
+        ],
+        "assumed_scalar_upper_bounds": [
+          "1/25"
+        ],
+        "light_dimension_boxes": 2
+      },
+      {
+        "certified": true,
+        "charge_interval": [
+          "401/400",
+          "10043/10000"
+        ],
+        "scalar_dimension_at_least": "0",
+        "scalar_dimension_strictly_below": "3",
+        "number_at_least_counting_multiplicity": 9,
+        "vacuum_enclosure": [
+          "5.345341031",
+          "5.350120449"
+        ],
+        "assumed_scalar_upper_bounds": [
+          "1/25"
+        ],
+        "light_dimension_boxes": 1
+      },
+      {
+        "certified": true,
+        "charge_interval": [
+          "401/400",
+          "10043/10000"
+        ],
+        "scalar_dimension_at_least": "1/25",
+        "scalar_dimension_strictly_below": "53/100",
+        "number_at_least_counting_multiplicity": 2,
+        "vacuum_enclosure": [
+          "0.530812634",
+          "0.540857406"
+        ],
+        "assumed_scalar_upper_bounds": [
+          "1/25"
+        ],
+        "light_dimension_boxes": 3
+      },
+      {
+        "certified": true,
+        "charge_interval": [
+          "1003/1000",
+          "1003/1000"
+        ],
+        "scalar_dimension_at_least": "27/50",
+        "scalar_dimension_strictly_below": "201/100",
+        "number_at_least_counting_multiplicity": 1,
+        "vacuum_enclosure": [
+          "0.035253907",
+          "0.035253908"
+        ],
+        "assumed_scalar_upper_bounds": [
+          "1/30"
+        ],
+        "light_dimension_boxes": 2
+      },
+      {
+        "certified": true,
+        "charge_interval": [
+          "401/400",
+          "10043/10000"
+        ],
+        "scalar_dimension_at_least": "1/25",
+        "scalar_dimension_strictly_below": "53/100",
+        "number_at_least_counting_multiplicity": 2,
+        "vacuum_enclosure": [
+          "0.530812634",
+          "0.540857406"
+        ],
+        "assumed_scalar_upper_bounds": [
+          "1/25"
+        ],
+        "light_dimension_boxes": 3
+      },
+      {
+        "certified": true,
+        "charge_interval": [
+          "401/400",
+          "10043/10000"
+        ],
+        "scalar_dimension_at_least": "5397/10000",
+        "scalar_dimension_strictly_below": "21/10",
+        "number_at_least_counting_multiplicity": 2,
+        "vacuum_enclosure": [
+          "0.591080656",
+          "0.607759914"
+        ],
+        "assumed_scalar_upper_bounds": [
+          "1/25"
+        ],
+        "light_dimension_boxes": 2
+      }
+    ],
+    "disjoint_scalar_windows": [
+      {
+        "charges": [
+          "1003/1000",
+          "1003/1000"
+        ],
+        "windows": [
+          [
+            "0",
+            "1/30"
+          ],
+          [
+            "1/25",
+            "53/100"
+          ],
+          [
+            "27/50",
+            "201/100"
+          ]
+        ],
+        "counts_at_least": [
+          1,
+          2,
+          1
+        ],
+        "distinct_dimensions_at_least": 3
+      },
+      {
+        "charges": [
+          "401/400",
+          "10043/10000"
+        ],
+        "windows": [
+          [
+            "0",
+            "1/25"
+          ],
+          [
+            "1/25",
+            "53/100"
+          ],
+          [
+            "5397/10000",
+            "21/10"
+          ]
+        ],
+        "counts_at_least": [
+          1,
+          2,
+          2
+        ],
+        "distinct_dimensions_at_least": 3
+      }
+    ]
+  },
+  "official_default": {
+    "valid": true,
+    "level": "A",
+    "milestone": "L4",
+    "score": 100,
+    "message": "all 2 bounds and every integer branch certified (using built-in records)",
+    "records_version": "ba48470fb2ff"
+  },
+  "official_explicit_gap": {
+    "replay_score": 100,
+    "charge": "1003/1000",
+    "gap": "1/30",
+    "message": "all 2 bounds and every integer branch certified"
+  },
+  "negative_controls": [
+    {
+      "control": "too-small-primary-gap",
+      "rejected": true,
+      "reason": "sign failed on [1/80, 3327/163840]"
+    },
+    {
+      "control": "raise-count-with-the-identical-functional",
+      "rejected": true,
+      "reason": "no strict count bound on [(Fraction(4581298449, 137438953472), Fraction(1, 30))]"
+    },
+    {
+      "control": "annular-count-with-zero-functional",
+      "rejected": true,
+      "reason": "no strict count bound on [(Fraction(13743895347, 343597383680), Fraction(1, 25))]"
+    }
+  ],
+  "python": "3.12.14",
+  "python_flint": "0.9.0",
+  "precision_bits": 896,
+  "sha256": {
+    "audit.py": "2ee130564ba2e7aa6ac617fdf42c9ebfafda3f26be0ee39ac69dace9e8a18751",
+    "claims.json": "7d932ffe6fc43e4a99febb5cb6d020618e2e158c1395b8212d605dc66d615461",
+    "coefficients/band-count-3.json": "eb0eb1ca49d48210e90f4c9f0bb1ed55879053f5139497bb1e1d040d759934f8",
+    "coefficients/band-count-4.json": "8716d13da9c7ed98f48f262f132494b339db28b8e1ad0446f5c94ca5fa9428d1",
+    "coefficients/band-count-5.json": "e17aa224540aa2c994359086a9b7f87e9e268248b269e5590573ff907156b732",
+    "coefficients/band-count-7.json": "4431e6a98b6985ba1ece693dfb2b9fad0e34306e18116aee91f1a7bdf09000ab",
+    "coefficients/band-count-8.json": "2ded017ad3c93f714cd47fc0a3dc4e63967b6dd33be73bcffc9d5ccb9b575793",
+    "coefficients/band-count-9.json": "ee97de81a7fe880faa90d6010256e7e0fa91475be3e0326c87ed68cfc7b5feaa",
+    "coefficients/band-fixed.json": "809f42b1b45be75d0d15f07363810c26440ed7ce3ba3d23aef5090c083c924bb",
+    "coefficients/band-moving.json": "6d244975b342b9b6bde836de62afb2a7f8daf265a05c553af4b676aa0f74dd3b",
+    "coefficients/band-separated-1.json": "f92ccdbd7b19096ad7ab25fbc678a327c5134ce12c1cf40634ae7e8a040772e4",
+    "coefficients/band-separated-2.json": "369b75cd40f0e45e68010f663f76fc829f657169307cf4bc6dfed5035ed5962d",
+    "coefficients/eight-below-1p5.json": "59d8074cd3937780c45bf6cca7e1595bc8a2d9a5d50fecfbfb88e569680efcd2",
+    "coefficients/eleven-below-4.json": "d3c912b5b273ce32c2bca5c22a061eb82bf7b9ccde01dc057058df51d1fce956",
+    "coefficients/fifth.json": "b1e13ab92e93b87d349b7d4b88ee552adc4743fcdfd961de1794b25ade5a51e3",
+    "coefficients/fourth.json": "9123a247fd9d4004295a7b47f3bb3844eb825bddc51fc7f32e232e62f41c9ef8",
+    "coefficients/isolated.json": "84310e7a0c3bf145cd0c47aa436c3b31ff050a2ad6f75ac98f3c08994640cfc2",
+    "coefficients/nine-below-2.json": "9a0de5eaf0f8b1f9b36d345663ba0758a1078e8ccbf58cb3660b43a4924337f8",
+    "coefficients/point.json": "e16a7310b7ed00713ea094fcd5d43a4bb0153e6804be69a63f673f55453e5eb2",
+    "coefficients/second.json": "f039532ec8d78a8a78b651f496f3f80add80b16a5d8671648b5a66fb6ced9e4a",
+    "coefficients/separated-1.json": "f92ccdbd7b19096ad7ab25fbc678a327c5134ce12c1cf40634ae7e8a040772e4",
+    "coefficients/separated-2.json": "60f7683616832abee80618d5fb7994471bedfe047baf614a411b66e6a5ed305b",
+    "coefficients/ten-below-3.json": "30df6607f8dcbb324c0139881e1f259f0f2f5d86454a25a77111bf42f992862a",
+    "coefficients/third.json": "17d7f1b868ee3267c9e4d3e4d2b1aafd39d0b5b1699f25a99a8b3c1812fd51cc",
+    "count_scalars.py": "d48ca6a6cc61f8c22932d32decedacd618a5618c3aed238f8f4f976b570750a3",
+    "multiplicity.py": "e10e3a15286a6f5233d5d4d6f935cb5ff3445b21f92c2a24c8066e0f4bed6852",
+    "rebuild.py": "326290d8a1ca66626b32943fc537d0b660a2f86676562436e7b857edc6ee6635",
+    "replay.py": "7a60fd996813fc809e16fd0a8b8ed4c9acdc8c4169d8b5debacf962aa0a0e1c7",
+    "submission/certificate.json": "40204f4f48f8c81ba5d5dea3da455d96f2ba349c114aa45758d35bb2eef9eacd",
+    "verify_all.py": "3fa5f0623a5ed345dd1c711068079804f1e5d7d4daee80bec0cce0f9c09ab9da"
+  }
+}
