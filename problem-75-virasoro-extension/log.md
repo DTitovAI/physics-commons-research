@@ -9,3 +9,5 @@ The starting point was our earlier 0.04 certificate and the spin-window integral
 5. Compared the finite spectral windows with general successive-primary bounds, fixed-spin asymptotics and near-one estimates in the literature. Links and the scope of the comparison are in the proof. Optimization and rigorous sign verification use different numerical methods.
 
 As controls the open verification rejects the point certificate at a gap of 0.025, an increase in the requested scalar count with the same functional, and a zero functional for a separated window. [Proof](proof.md) · [Verification and controls](verification.json)
+
+The order-77 point search continued from the certificate at 1/30. The upper signed-count vector came from a search at gap 0.0328. A separately tuned lower vector moved the closing threshold to 0.0332. Both were rounded to the documented rational grid and checked on the continuous domain. The project verifier was also run at its original 0.10 target and at the explicit rational threshold 83/2500. [Final point verification](point-refinement-verdict.json)

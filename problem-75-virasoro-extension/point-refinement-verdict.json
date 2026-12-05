@@ -1,0 +1,42 @@
+{
+  "charge": "1003/1000",
+  "strict_first_primary_upper": "83/2500",
+  "independent_arb": {
+    "certified": true,
+    "delta_strictly_below": "83/2500",
+    "central_charge_closed_interval": [
+      "1003/1000",
+      "1003/1000"
+    ],
+    "window_end_at_upper_charge": "17",
+    "moving_window": false,
+    "integer_lower": 4,
+    "integer_upper": 3,
+    "vacuum_enclosures": [
+      [
+        "3.000121336",
+        "3.000121337"
+      ],
+      [
+        "-3.999898664",
+        "-3.999898663"
+      ]
+    ]
+  },
+  "official_default": {
+    "valid": true,
+    "level": "A",
+    "milestone": "L4",
+    "score": 100,
+    "message": "all 2 bounds and every integer branch certified (using built-in records)",
+    "records_version": "ba48470fb2ff"
+  },
+  "official_explicit_gap": {
+    "replay_score": 100,
+    "charge": "1003/1000",
+    "gap": "83/2500",
+    "message": "all 2 bounds and every integer branch certified"
+  },
+  "coefficients_sha256": "04927339cfc72147c23a49c182f2d3bd7690a1cecd824dc732eba3ce9868a7ce",
+  "rebuilt_certificate_sha256": "04dd040f7c10df700eaa73e11853d8981484c408d44f075e5eb903e9cf59c309"
+}

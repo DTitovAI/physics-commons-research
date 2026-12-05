@@ -12,6 +12,8 @@ This supplement sharpens the accepted first-primary bound of 0.04 in frontier Pr
 
 The project CLI gives **A/L4, 100/100** for its built-in target $\Delta_1<0.10$. The original replay routine also returns 100 when the stronger first-primary threshold 1/30 is supplied explicitly. A separate open interval-arithmetic verifier proves the scalar counts, disjoint intervals and central-charge ranges. The earlier acceptance in issue 229 records the preceding certificate. [Project output](check_output.txt) · [Computed bounds and hashes](verification.json)
 
+At $c=1.003$, a subsequent order-77 certificate sharpens the first bound to **0.0332**. The independent 896-bit calculation forces incompatible integer bounds of 4 and 3. The original project replay gives 100/100 at the exact rational gap $83/2500$. [Coefficients](coefficients/point-refinement.json) · [Verdicts and fingerprints](point-refinement-verdict.json)
+
 ## Reproduction
 
 Python 3 and python-flint 0.9.0 suffice for every open mathematical verification. Execute from this directory.
@@ -34,3 +36,12 @@ python -I replay.py /path/to/task/check.py submission 1003/1000 1/30
 The coefficient search reused our earlier public vectors, followed by constrained linear programs, quadratic projections and continuous sign verification. [Original certificate and generator](https://github.com/DTitovAI/physics-commons-research/tree/89e1326874bfe57023deecadf1f06a3b177ebbaf/problem-75-virasoro) · [Research log](log.md) · [Redacted execution record](trajectory.jsonl) · [Project’s verifier release](https://huggingface.co/datasets/OpenPhysics-Bench/frontier-virasoro-gap-c1003/tree/3376374d3aabebedc46dd37d0cbde196a072fcd5)
 
 Original code is available under Apache-2.0. Original text and certificate data are available under CC BY 4.0.
+
+To reproduce the final point refinement, first create a temporary output directory, then run the following commands from here.
+
+~~~sh
+mkdir -p /tmp/virasoro-0332
+python audit.py coefficients/point-refinement.json 1.003 1.003 .0332
+python rebuild.py coefficients/point-refinement.json /tmp/virasoro-0332/certificate.json
+python -I replay.py /path/to/task/check.py /tmp/virasoro-0332 1.003 .0332
+~~~
