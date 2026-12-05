@@ -1,0 +1,530 @@
+{
+  "algebraic_values": [
+    {
+      "affine_orbit_cardinality": 20,
+      "case": "C5",
+      "minimal_polynomial_descending": [
+        192768325376,
+        -2695909920880,
+        25687406817111,
+        -1083378877560404,
+        17741839906735162,
+        -111375593335811460,
+        242780834078209575
+      ],
+      "real_roots_below_witness": 1,
+      "s_interval": [
+        "349369984442207/1000000000000000",
+        "10917812013819/31250000000000"
+      ],
+      "sharp_root_interval": [
+        "6548322786364281/1000000000000000",
+        "3274161393182141/500000000000000"
+      ],
+      "t_factor_descending": [
+        7935,
+        0,
+        -2658409,
+        0,
+        54400776,
+        0,
+        -353071509,
+        0,
+        813220279,
+        0,
+        -1625892982,
+        0,
+        4128834624,
+        0,
+        -5550297038,
+        0,
+        6086561755,
+        0,
+        -8984090625,
+        0,
+        6114232500,
+        0,
+        -1334526125,
+        0,
+        991875
+      ],
+      "t_interval": [
+        "8958895987233/12500000000000",
+        "716711678978641/1000000000000000"
+      ],
+      "value_polynomial_irreducible": true
+    },
+    {
+      "affine_orbit_cardinality": 20,
+      "case": "D5+",
+      "minimal_polynomial_descending": [
+        20920000,
+        -212763400,
+        4039675377,
+        -166949851112,
+        2256633647576,
+        -12141472933920,
+        23094414723600
+      ],
+      "real_roots_below_witness": 1,
+      "s_interval": [
+        "368492288127213/1000000000000000",
+        "184246144063607/500000000000000"
+      ],
+      "sharp_root_interval": [
+        "1393132364470141/250000000000000",
+        "1114505891576113/200000000000000"
+      ],
+      "t_factor_descending": [
+        363,
+        0,
+        -36553,
+        0,
+        660432,
+        0,
+        -3943317,
+        0,
+        8100739,
+        0,
+        -15174886,
+        0,
+        45172536,
+        0,
+        -54122702,
+        0,
+        59608807,
+        0,
+        -99060465,
+        0,
+        67763700,
+        0,
+        -14502125,
+        0,
+        45375
+      ],
+      "t_interval": [
+        "706130185772749/1000000000000000",
+        "2824520743091/4000000000000"
+      ],
+      "value_polynomial_irreducible": true
+    },
+    {
+      "affine_orbit_cardinality": 20,
+      "case": "F20_2",
+      "minimal_polynomial_descending": [
+        75790000,
+        -519166150,
+        40036555851,
+        -1505657714112,
+        18530443896192,
+        -93997492346880,
+        169995776716800
+      ],
+      "real_roots_below_witness": 1,
+      "s_interval": [
+        "195236947132511/500000000000000",
+        "390473894265023/1000000000000000"
+      ],
+      "sharp_root_interval": [
+        "302229105686297/62500000000000",
+        "4835665690980753/1000000000000000"
+      ],
+      "t_factor_descending": [
+        3024,
+        0,
+        -138924,
+        0,
+        2058561,
+        0,
+        -11284696,
+        0,
+        19483972,
+        0,
+        -22900748,
+        0,
+        146010458,
+        0,
+        -106800316,
+        0,
+        136245356,
+        0,
+        -290747720,
+        0,
+        194140725,
+        0,
+        -39919500,
+        0,
+        378000
+      ],
+      "t_interval": [
+        "43166597305337/62500000000000",
+        "690665556885393/1000000000000000"
+      ],
+      "value_polynomial_irreducible": true
+    }
+  ],
+  "global_bounds": [
+    {
+      "case": "C5",
+      "charts": {
+        "0000": {
+          "above": 1,
+          "depth": 0
+        },
+        "0001": {
+          "above": 200,
+          "depth": 12
+        },
+        "0010": {
+          "above": 126,
+          "depth": 11
+        },
+        "0011": {
+          "above": 3958,
+          "depth": 39,
+          "well": 92
+        },
+        "0100": {
+          "above": 78,
+          "depth": 10
+        },
+        "0101": {
+          "above": 3786,
+          "depth": 39,
+          "well": 102
+        },
+        "0110": {
+          "above": 1844,
+          "depth": 36,
+          "well": 38
+        },
+        "0111": {
+          "above": 714,
+          "depth": 16
+        },
+        "1000": {
+          "above": 54,
+          "depth": 9
+        },
+        "1001": {
+          "above": 1976,
+          "depth": 36,
+          "well": 42
+        },
+        "1010": {
+          "above": 3054,
+          "depth": 40,
+          "well": 92
+        },
+        "1011": {
+          "above": 660,
+          "depth": 16
+        },
+        "1100": {
+          "above": 2874,
+          "depth": 40,
+          "well": 108
+        },
+        "1101": {
+          "above": 676,
+          "depth": 16
+        },
+        "1110": {
+          "above": 632,
+          "depth": 16
+        },
+        "1111": {
+          "above": 146,
+          "depth": 12
+        }
+      },
+      "convex_control_matrices": 81,
+      "hessian_lower_bound": "1/2",
+      "maximum_depth": 40,
+      "near_optimal_window": "1/50000",
+      "orbit_centers": 20,
+      "terminals": {
+        "above": 20779,
+        "well": 474
+      },
+      "upper_for_exclusion": "6548343/1000000",
+      "witness": "118063064392057333706467072462011/18029511959939061098266002042001"
+    },
+    {
+      "case": "D5+",
+      "charts": {
+        "0000": {
+          "above": 1,
+          "depth": 0
+        },
+        "0001": {
+          "above": 202,
+          "depth": 12
+        },
+        "0010": {
+          "above": 126,
+          "depth": 11
+        },
+        "0011": {
+          "above": 4098,
+          "depth": 39,
+          "well": 98
+        },
+        "0100": {
+          "above": 84,
+          "depth": 10
+        },
+        "0101": {
+          "above": 4032,
+          "depth": 39,
+          "well": 104
+        },
+        "0110": {
+          "above": 2032,
+          "depth": 39,
+          "well": 50
+        },
+        "0111": {
+          "above": 792,
+          "depth": 18
+        },
+        "1000": {
+          "above": 60,
+          "depth": 9
+        },
+        "1001": {
+          "above": 2250,
+          "depth": 39,
+          "well": 52
+        },
+        "1010": {
+          "above": 3132,
+          "depth": 39,
+          "well": 82
+        },
+        "1011": {
+          "above": 724,
+          "depth": 19
+        },
+        "1100": {
+          "above": 3042,
+          "depth": 39,
+          "well": 100
+        },
+        "1101": {
+          "above": 738,
+          "depth": 17
+        },
+        "1110": {
+          "above": 704,
+          "depth": 17
+        },
+        "1111": {
+          "above": 142,
+          "depth": 12
+        }
+      },
+      "convex_control_matrices": 81,
+      "hessian_lower_bound": "1/2",
+      "maximum_depth": 39,
+      "near_optimal_window": "1/50000",
+      "orbit_centers": 20,
+      "terminals": {
+        "above": 22159,
+        "well": 486
+      },
+      "upper_for_exclusion": "111451/20000",
+      "witness": "2583023789365417189207777068010/463528062504852013898121706801"
+    },
+    {
+      "case": "F20_2",
+      "charts": {
+        "0000": {
+          "above": 1,
+          "depth": 0
+        },
+        "0001": {
+          "above": 180,
+          "depth": 12
+        },
+        "0010": {
+          "above": 112,
+          "depth": 11
+        },
+        "0011": {
+          "above": 4448,
+          "depth": 40,
+          "well": 112
+        },
+        "0100": {
+          "above": 76,
+          "depth": 10
+        },
+        "0101": {
+          "above": 4632,
+          "depth": 40,
+          "well": 128
+        },
+        "0110": {
+          "above": 2316,
+          "depth": 40,
+          "well": 54
+        },
+        "0111": {
+          "above": 984,
+          "depth": 20
+        },
+        "1000": {
+          "above": 50,
+          "depth": 9
+        },
+        "1001": {
+          "above": 2638,
+          "depth": 40,
+          "well": 72
+        },
+        "1010": {
+          "above": 3404,
+          "depth": 40,
+          "well": 86
+        },
+        "1011": {
+          "above": 912,
+          "depth": 20
+        },
+        "1100": {
+          "above": 3404,
+          "depth": 40,
+          "well": 98
+        },
+        "1101": {
+          "above": 952,
+          "depth": 19
+        },
+        "1110": {
+          "above": 878,
+          "depth": 20
+        },
+        "1111": {
+          "above": 162,
+          "depth": 12
+        }
+      },
+      "convex_control_matrices": 81,
+      "hessian_lower_bound": "1/2",
+      "maximum_depth": 40,
+      "near_optimal_window": "1/50000",
+      "orbit_centers": 20,
+      "terminals": {
+        "above": 25149,
+        "well": 550
+      },
+      "upper_for_exclusion": "2417843/500000",
+      "witness": "2242078759253662014236812147210/463654622093362639535153214721"
+    }
+  ],
+  "interpolation_checks": [
+    {
+      "case": "A4",
+      "interpolation_points": 27
+    },
+    {
+      "character_conjugations": 7200,
+      "elementary_identities_grid": 81,
+      "regular_trial_q_squared": 20
+    },
+    {
+      "case": "C5",
+      "derivatives_per_evaluation": 14,
+      "projective_grid_evaluations": 1296
+    },
+    {
+      "case": "D5+",
+      "derivatives_per_evaluation": 14,
+      "projective_grid_evaluations": 1296
+    },
+    {
+      "case": "F20_2",
+      "derivatives_per_evaluation": 14,
+      "projective_grid_evaluations": 1296
+    }
+  ],
+  "parameter_family": {
+    "canonical_hessian_lower": "1/4",
+    "charts_per_part": 16,
+    "interval": "(0,1]",
+    "maximum_depth": 32,
+    "parts": 8,
+    "slices": [
+      {
+        "both_endpoints": 15329,
+        "depth": 32,
+        "direct_symmetry": 1752,
+        "from": "0",
+        "moment": 2174,
+        "to": "1/8"
+      },
+      {
+        "both_endpoints": 16013,
+        "depth": 32,
+        "direct_symmetry": 1352,
+        "from": "1/8",
+        "moment": 1300,
+        "to": "1/4"
+      },
+      {
+        "both_endpoints": 15905,
+        "depth": 32,
+        "direct_symmetry": 1184,
+        "from": "1/4",
+        "moment": 1034,
+        "to": "3/8"
+      },
+      {
+        "both_endpoints": 16285,
+        "depth": 32,
+        "direct_symmetry": 1156,
+        "from": "3/8",
+        "moment": 908,
+        "to": "1/2"
+      },
+      {
+        "both_endpoints": 16935,
+        "depth": 32,
+        "direct_symmetry": 1264,
+        "from": "1/2",
+        "moment": 824,
+        "to": "5/8"
+      },
+      {
+        "both_endpoints": 18053,
+        "depth": 32,
+        "direct_symmetry": 1100,
+        "from": "5/8",
+        "moment": 724,
+        "to": "3/4"
+      },
+      {
+        "both_endpoints": 18621,
+        "depth": 32,
+        "direct_symmetry": 1108,
+        "from": "3/4",
+        "moment": 654,
+        "to": "7/8"
+      },
+      {
+        "both_endpoints": 19349,
+        "depth": 32,
+        "direct_symmetry": 1024,
+        "from": "7/8",
+        "moment": 626,
+        "to": "1"
+      }
+    ],
+    "totals": {
+      "both_endpoints": 136490,
+      "direct_symmetry": 9940,
+      "moment": 8244
+    }
+  }
+}
