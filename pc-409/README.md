@@ -1,6 +1,6 @@
 # Oppositely directed kagome strip edges and the obstruction to a full-gap window
 
-For the fixed 12-row pumped kagome strip, the official checker certifies a common edge-mode window of width 0.376280 in hopping-frequency units, from 3.000040 through 3.376320. A separate proof bounds every possible admissible window by 0.376388. It also locates the finite-strip minigap between the twelfth and thirteenth bands to one micro-unit per endpoint. A second window on the other side of the minigap has certified width 0.203850. [Proof](proof.md) · [Official verdict](check_output.txt)
+For the fixed 12-row pumped kagome strip, the submitter’s replay of the OpenPhysics-Bench checker certifies a common edge-mode window of width 0.376280 in hopping-frequency units, from 3.000040 through 3.376320. A separate proof bounds every possible admissible window by 0.376388. It also locates the finite-strip minigap between the twelfth and thirteenth bands to one micro-unit per endpoint. A second window on the other side of the minigap has certified width 0.203850. [Proof](proof.md) · [Submitter’s benchmark output](check_output.txt)
 
 ## Reproduction
 

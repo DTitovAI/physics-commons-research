@@ -16,7 +16,7 @@ Indeed $C=D(p_S-p)$ and $AB-C=(x+D)(p_H-p)$. Below both thresholds $C>0$, $AB-C>
 
 The instability is oscillatory first when $(x-D)y^2>D^2(x+D)$. At $p=p_H<p_S$ the polynomial is $(s+A)(s^2+B)$, with onset frequency $\sqrt{(x-D)y^2/(x+D)-D^2}$. At $p=p_S<p_H$ the neutral root is a simple zero. At equality of the two thresholds it is a double zero, with third root $-A$.
 
-Set $D=1$. Both thresholds are nondecreasing with $y$. At the upper face $y=3$, the first threshold is $10x$ up to $x=5/4$. Above this it is $2(1+x)+18/(1+x)$, convex in $x$. This branch takes $25/2$ at both $x=5/4$ and $x=3$ and is smaller between them. Thus the exact uniform critical drive on $[1,3]^2$ is **$25/2$**, with a double-zero worst point and a distinct oscillatory worst point. Strict growth is guaranteed for $p>25/2$. Chen and Chen's stationary comparison gives 30 on this box.
+Set $D=1$. Both thresholds are nondecreasing with $y$. At the upper face $y=3$, the first threshold is $10x$ up to $x=5/4$. Above this it is $2(1+x)+18/(1+x)$, convex in $x$. This branch takes $25/2$ at both $x=5/4$ and $x=3$ and is smaller between them. Thus the exact uniform critical drive on $[1,3]^2$ is **$25/2$**, with a double-zero worst point and a distinct oscillatory worst point. Strict growth is guaranteed for $p>25/2$. The maximum of Chen and Chen’s published stationary-neutral criterion on this box is $3(1+3^2)=30$. Their formula addresses a stationary crossing. The coherent linear onset above also allows a conjugate imaginary pair to cross. [Reproduction files and SHA-256 digests](reproduction.md)
 
 ## Best finite certificate permitted by the format
 
@@ -25,7 +25,7 @@ The certificate must cover $y=3$; using that face's bound also covers the entire
 Every possible top-face cell value has reduced denominator at most $4(10^{12})^2$. Hence distinct possible top-face maxima differ by at least its inverse square. Exact bisection and the greedy test produce 32 cells with maximum
 $$2124444413872506098725713/169952101408700000000000
    =12.500253873081878\ldots .$$
-At one inverse-square separation below this exact target the farthest possible last cut is $2.999999999999$, proving optimality for the format. A multidetuning certificate with a smaller maximum would have a strictly smaller top-face maximum, which this test excludes. [Exact optimizer](onset.py) · [Official verdict](check_output.txt)
+At one inverse-square separation below this exact target the farthest possible last cut is $2.999999999999$, proving optimality for the format. A multidetuning certificate with a smaller maximum would have a strictly smaller top-face maximum, which this test excludes. [Exact optimizer](onset.py) · [Submitter’s benchmark output](check_output.txt)
 
 ## A frequency spread gives two disjoint unstable intervals in linewidth
 
