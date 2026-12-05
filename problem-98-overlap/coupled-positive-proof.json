@@ -1,0 +1,87 @@
+{
+  "coupling": "63/100",
+  "per_dimer_lift": "-11/90000",
+  "per_square_penalty": "0",
+  "constant_lift": "0",
+  "orbit_differences": 12494,
+  "direct_entries_checked": 216,
+  "total_dimension": 48619,
+  "common_denominator": 14400000000,
+  "periodic_support": {
+    "minimum_even_sides": [
+      4,
+      4,
+      4
+    ],
+    "maximum_coordinate_differences": [
+      4,
+      4,
+      1
+    ]
+  },
+  "square_orbit_weights": {},
+  "full_positivity": true,
+  "blocks": [
+    {
+      "n": 1716,
+      "method": "integer_gram",
+      "margin": 17328934546563,
+      "scale_power": 39
+    },
+    {
+      "n": 1715,
+      "method": "integer_gram",
+      "margin": 70098911069216,
+      "scale_power": 39
+    },
+    {
+      "n": 4719,
+      "method": "integer_gram",
+      "margin": 504762439499,
+      "scale_power": 47,
+      "factor": "single_exact_dot",
+      "factor_bits": 27
+    },
+    {
+      "n": 4719,
+      "method": "integer_gram",
+      "margin": 503209815024,
+      "scale_power": 47,
+      "factor": "single_exact_dot",
+      "factor_bits": 27
+    },
+    {
+      "n": 4719,
+      "method": "integer_gram",
+      "margin": 230208252055,
+      "scale_power": 47,
+      "factor": "single_exact_dot",
+      "factor_bits": 27
+    },
+    {
+      "n": 4719,
+      "method": "integer_gram",
+      "margin": 230145743949,
+      "scale_power": 47,
+      "factor": "single_exact_dot",
+      "factor_bits": 27
+    },
+    {
+      "n": 13156,
+      "method": "integer_gram",
+      "margin": 14761334987,
+      "scale_power": 47,
+      "factor": "single_exact_dot",
+      "factor_bits": 27
+    },
+    {
+      "n": 13156,
+      "method": "integer_gram",
+      "margin": 150093446829,
+      "scale_power": 47,
+      "factor": "single_exact_dot",
+      "factor_bits": 27
+    }
+  ],
+  "interlayer": "1/50"
+}

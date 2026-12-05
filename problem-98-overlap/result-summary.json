@@ -1,0 +1,31 @@
+{
+  "h": "9/100",
+  "target": "63/100",
+  "covered_interlayer_interval": [
+    "0",
+    "9/100"
+  ],
+  "unrestricted_endpoint": "105934647/173082440",
+  "unrestricted_rounded_down": "612047/1000000",
+  "unrestricted_decimal": 0.612047,
+  "uniform_gap_at_rounded": "1471133/3061695000000",
+  "competing_square_ratio_must_exceed": "1/72",
+  "competing_square_ratio_must_be_below": "9/10",
+  "target_ground_energy_per_spin_lower": "-323/840",
+  "target_ground_energy_per_spin_upper": "-3/8",
+  "target_maximum_gain_per_spin": "1/105",
+  "isolated_layer_target_gap_coefficient": "41/5000",
+  "isolated_layer_stable_through": "350/551",
+  "target_triplet_energy_lower_bounds": {
+    "0": "41/5000",
+    "1/50": "11/10000",
+    "13/500": "1/100000",
+    "9/100": "-1410783/50000000"
+  },
+  "target_proven_interlayer_endpoint": "18362679/705641500",
+  "target_proven_interlayer_rounded_down": "13011/500000",
+  "competing_vertical_pair_ratio_must_exceed": "41/900",
+  "archived_positivity_reports_complete": true,
+  "replay_mode": "rebuild integer matrices and inspect the full positivity reports",
+  "all_integer_blocks_recomputed": false
+}

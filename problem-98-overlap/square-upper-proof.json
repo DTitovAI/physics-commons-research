@@ -1,0 +1,83 @@
+{
+  "coupling": "63/100",
+  "per_dimer_lift": "9/200",
+  "per_square_penalty": "-2/5",
+  "constant_lift": "0",
+  "orbit_differences": 437,
+  "direct_entries_checked": 216,
+  "total_dimension": 12869,
+  "common_denominator": 51200000000,
+  "periodic_support": {
+    "minimum_even_sides": [
+      4,
+      4,
+      4
+    ],
+    "maximum_coordinate_differences": [
+      4,
+      4,
+      1
+    ]
+  },
+  "square_orbit_weights": {
+    "(0, 1, 0)": "1",
+    "(0, 1, 1)": "1",
+    "(1, 0, 0)": "1",
+    "(1, 0, 1)": "1"
+  },
+  "full_positivity": true,
+  "blocks": [
+    {
+      "n": 461,
+      "method": "integer_gram",
+      "margin": 70269884610190,
+      "scale_power": 39
+    },
+    {
+      "n": 462,
+      "method": "integer_gram",
+      "margin": 70268632712280,
+      "scale_power": 39
+    },
+    {
+      "n": 1254,
+      "method": "integer_gram",
+      "margin": 70169690443579,
+      "scale_power": 40
+    },
+    {
+      "n": 1254,
+      "method": "integer_gram",
+      "margin": 70175093871875,
+      "scale_power": 40
+    },
+    {
+      "n": 1254,
+      "method": "integer_gram",
+      "margin": 70098902331548,
+      "scale_power": 39
+    },
+    {
+      "n": 1254,
+      "method": "integer_gram",
+      "margin": 70095767500231,
+      "scale_power": 39
+    },
+    {
+      "n": 3465,
+      "method": "integer_gram",
+      "margin": 514794755488,
+      "scale_power": 48,
+      "factor": "single_exact_dot",
+      "factor_bits": 27
+    },
+    {
+      "n": 3465,
+      "method": "integer_gram",
+      "margin": 514927905064,
+      "scale_power": 48,
+      "factor": "single_exact_dot",
+      "factor_bits": 27
+    }
+  ]
+}

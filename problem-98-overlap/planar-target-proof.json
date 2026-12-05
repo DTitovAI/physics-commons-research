@@ -1,0 +1,55 @@
+{
+  "coupling": "63/100",
+  "per_dimer_lift": "-41/40000",
+  "per_square_penalty": "0",
+  "constant_lift": "0",
+  "orbit_differences": 7104,
+  "direct_entries_checked": 108,
+  "total_dimension": 12869,
+  "common_denominator": 1600000000,
+  "periodic_support": {
+    "minimum_even_sides": [
+      4,
+      4,
+      4
+    ],
+    "maximum_coordinate_differences": [
+      4,
+      4,
+      0
+    ]
+  },
+  "square_orbit_weights": {},
+  "full_positivity": true,
+  "blocks": [
+    {
+      "n": 1715,
+      "method": "integer_gram",
+      "margin": 17343242979785,
+      "scale_power": 35
+    },
+    {
+      "n": 1716,
+      "method": "integer_gram",
+      "margin": 17340862495193,
+      "scale_power": 35
+    },
+    {
+      "n": 4719,
+      "method": "integer_gram",
+      "margin": 94146319726,
+      "scale_power": 43,
+      "factor": "single_exact_dot",
+      "factor_bits": 27
+    },
+    {
+      "n": 4719,
+      "method": "integer_gram",
+      "margin": 25645338289,
+      "scale_power": 43,
+      "factor": "single_exact_dot",
+      "factor_bits": 27
+    }
+  ],
+  "interlayer": "0"
+}

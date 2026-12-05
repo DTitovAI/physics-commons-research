@@ -1,0 +1,131 @@
+{
+  "coupling": "63/100",
+  "per_dimer_lift": "-1/576",
+  "per_square_penalty": "1",
+  "constant_lift": "0",
+  "orbit_differences": 1036,
+  "direct_entries_checked": 432,
+  "total_dimension": 12869,
+  "common_denominator": 460800000000,
+  "periodic_support": {
+    "minimum_even_sides": [
+      4,
+      4,
+      4
+    ],
+    "maximum_coordinate_differences": [
+      4,
+      4,
+      2
+    ]
+  },
+  "square_orbit_weights": {
+    "(0, 1, 0)": "1",
+    "(0, 1, 1)": "1",
+    "(1, 0, 0)": "1",
+    "(1, 0, 1)": "1"
+  },
+  "full_positivity": true,
+  "blocks": [
+    {
+      "n": 125,
+      "method": "integer_gram",
+      "margin": 17566230034439,
+      "scale_power": 43
+    },
+    {
+      "n": 126,
+      "method": "integer_gram",
+      "margin": 17565605166018,
+      "scale_power": 43
+    },
+    {
+      "n": 336,
+      "method": "integer_gram",
+      "margin": 17522946649685,
+      "scale_power": 43
+    },
+    {
+      "n": 336,
+      "method": "integer_gram",
+      "margin": 17521965195610,
+      "scale_power": 43
+    },
+    {
+      "n": 336,
+      "method": "integer_gram",
+      "margin": 70298695147280,
+      "scale_power": 43
+    },
+    {
+      "n": 336,
+      "method": "integer_gram",
+      "margin": 4331208989044,
+      "scale_power": 43
+    },
+    {
+      "n": 918,
+      "method": "integer_gram",
+      "margin": 17404059997129,
+      "scale_power": 43
+    },
+    {
+      "n": 918,
+      "method": "integer_gram",
+      "margin": 70182748049117,
+      "scale_power": 43
+    },
+    {
+      "n": 336,
+      "method": "integer_gram",
+      "margin": 70300687245855,
+      "scale_power": 43
+    },
+    {
+      "n": 336,
+      "method": "integer_gram",
+      "margin": 17524119255934,
+      "scale_power": 43
+    },
+    {
+      "n": 918,
+      "method": "integer_gram",
+      "margin": 70173970157625,
+      "scale_power": 43
+    },
+    {
+      "n": 918,
+      "method": "integer_gram",
+      "margin": 17394807396659,
+      "scale_power": 43
+    },
+    {
+      "n": 918,
+      "method": "integer_gram",
+      "margin": 17407550540599,
+      "scale_power": 43
+    },
+    {
+      "n": 918,
+      "method": "integer_gram",
+      "margin": 70180251957950,
+      "scale_power": 43
+    },
+    {
+      "n": 2547,
+      "method": "integer_gram",
+      "margin": 45484286366,
+      "scale_power": 52,
+      "factor": "single_exact_dot",
+      "factor_bits": 27
+    },
+    {
+      "n": 2547,
+      "method": "integer_gram",
+      "margin": 45436106261,
+      "scale_power": 52,
+      "factor": "single_exact_dot",
+      "factor_bits": 27
+    }
+  ]
+}
