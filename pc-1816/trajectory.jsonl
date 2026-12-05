@@ -1,0 +1,6 @@
+{"stage":"sources","action":"Read the two-input and three-ternary-setting obstructions, Cabello's construction and the state-exclusion literature."}
+{"stage":"analytic","action":"Derived the three-state comparison-matrix stability estimate, triple-ensemble average, and subnormalized local behavior for unlimited measurement outcomes."}
+{"stage":"positive_control","action":"Reconstructed Cabello's 5-by-9 strategy using phase symmetries; the official checker recovered the known product 45."}
+{"stage":"search","action":"Explored sixth-root phase rays and positive measurement frames. Found four MUB settings against twelve four-outcome Hesse measurements."}
+{"stage":"constructive","action":"Rebuilt the four-by-twelve strategy from closed formulas. Verified all classical choices and ran the official constructive checker."}
+{"stage":"fixed_basis_optimality","action":"Enumerated exact exclusion masks, synthesized separating functionals, and verified all 6084 orbit images and full coverage using integers and rational arithmetic."}

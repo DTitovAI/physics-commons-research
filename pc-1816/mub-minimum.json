@@ -1,0 +1,9 @@
+{
+  "alice_word_count": 81,
+  "nonconcurrent_word_count": 72,
+  "patterns_with_at_least_seven_nonconcurrent_words": 50173,
+  "dual_seeds": 21,
+  "distinct_verified_separators_by_cone": 6084,
+  "maximum_nonconcurrent_words_one_arbitrary_Bob_POVM_excludes": 6,
+  "minimum_Bob_settings_for_these_Alice_bases_and_maximally_entangled_pair": 12
+}

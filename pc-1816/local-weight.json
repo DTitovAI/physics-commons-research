@@ -1,0 +1,16 @@
+{
+  "exact_exclusion_checks": 972,
+  "alice_outcomes": [
+    6,
+    6,
+    9
+  ],
+  "bob_outcomes": [
+    3,
+    6,
+    9
+  ],
+  "certified_mass_lower_bound": "1/2592",
+  "constructed_mass_exceeds_bound": true,
+  "all_entries_dominated_exactly": true
+}

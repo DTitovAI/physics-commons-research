@@ -1,0 +1,26 @@
+{
+  "question_pairs": 48,
+  "classical_uniform_wins": 47,
+  "concurrent_words": 9,
+  "other_words": 72,
+  "settings_excluding_each_concurrent_word": [
+    8
+  ],
+  "settings_excluding_each_other_word": [
+    1
+  ],
+  "other_words_excluded_per_setting": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+  ]
+}
