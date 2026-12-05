@@ -6,7 +6,9 @@ Alice masks whole raw blocks with random codewords. Each block has a privately r
 
 At symmetric error $q=0.13397459$ an explicit construction uses an inner length $2^{320}$ and an outer length $2^{53}$. These large numbers certify that the achievable asymptotic rate is strictly positive. The result does not establish a useful throughput or security for an experiment of ordinary size. A separate direct matrix proof at 13.35% uses 6,400 raw bits per inner block and 1,048,576 such blocks per logical bit. [Finite Gaussian transfer](finite-gaussian-proof.md) · [Finite matrix proof](finite-certificate.md)
 
-The threshold is sharp for the limiting *single-mode Gaussian affinity criterion*, allowing unequal means and variances. The proof also gives a polynomial upper bound on both block lengths in the inverse distance to the new threshold. [Gaussian-family sharpness](proof.md#sharpness-for-the-single-mode-gaussian-affinity-test) · [Resource scaling](proof.md#how-the-required-block-sizes-grow-near-the-new-boundary)
+The threshold is exact for the limiting Gaussian affinity criterion in any finite number of modes, even for unequal, noncommuting latent covariances. A weighted determinant inequality gives the converse. A separate finite-density calculation certifies 13.365% with 16,384 raw bits per inner block and 2,097,152 inner blocks per logical bit. [Multimode proof](multimode-gaussian.md) · [Finite witness and tail estimate](likelihood-tail.md)
+
+The proof also gives a polynomial upper bound on both block lengths in the inverse distance to the new threshold. [Gaussian-family sharpness](proof.md#sharpness-for-the-single-mode-gaussian-affinity-test) · [Resource scaling](proof.md#how-the-required-block-sizes-grow-near-the-new-boundary)
 
 For comparison, a finite-block converse gives the exact 13.115101…% affinity threshold for every uniform-base noisy parity of any length and amplitude. A Walsh expansion gives the same quadratic boundary for arbitrary bounded perturbations about uniform words. [Proof](parity-obstruction.md) · [Independent matrix and interval checks](parity-verification.json)
 
@@ -20,6 +22,9 @@ python verify.py --gaussian
 python verify.py --dense-test
 python verify.py --oscillator-test
 python verify.py --gaussian-pairs
+python verify_multimode.py
+python verify_two_modes.py
+python verify_tail_bounds.py
 python verify.py --case 256 .132 1 2 .5 24 32
 python verify.py --case 1024 .1325 1.5 4 .5 32 42
 python verify.py --fast-eigen --case 4096 .1334 2 8 .75 32 78

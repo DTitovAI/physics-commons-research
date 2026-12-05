@@ -1,0 +1,20 @@
+{
+  "first_block": 16384,
+  "error_probability": "2673/20000",
+  "latent_mean": "5/2",
+  "latent_variance": "16",
+  "grid_spacing": "1",
+  "grid_radius_in_steps": 41,
+  "dicke_cutoff": 125,
+  "arb_bits": 224,
+  "retained_sector_interval": [
+    1603,
+    2775
+  ],
+  "one_minus_bob_affinity": "[0.160505158337522423 +/- 3.42e-19]",
+  "one_minus_eve_affinity_upper": "[0.160571384554783113 +/- 2.41e-19]",
+  "affinity_advantage_lower": "[-6.62262172606894179e-5 +/- 1.85e-23]",
+  "discarded_probability_upper": "[7.55495459768e-10 +/- 4.22e-22]",
+  "max_unweighted_residual": "[4.86129411453e-59 +/- 1.96e-71]",
+  "strict_advantage_certified": false
+}

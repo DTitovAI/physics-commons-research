@@ -1,0 +1,11 @@
+{
+  "first_block": 16384,
+  "q": "2673/20000",
+  "eve_deficit_upper": "[0.160495545331942838 +/- 4.15e-20]",
+  "affinity_advantage_lower": "[9.61300557958461652e-6 +/- 1.76e-24]",
+  "outer": {
+    "even_outer_length": 2097152,
+    "log_entropy_ratio_lower": "[1.09538386821364 +/- 4.22e-15]"
+  },
+  "direct_matrix_checks": 60
+}

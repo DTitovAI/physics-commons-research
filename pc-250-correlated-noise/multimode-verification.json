@@ -1,0 +1,11 @@
+{
+  "complex_weighted_determinant_checks": 216,
+  "upper_spectral_cut_checks": 2448,
+  "exact_rational_unequal_weight_checks": 144,
+  "gaussian_hypothesis_pairs": 280,
+  "pairs_with_noncommuting_latent_covariances": 240,
+  "expansive_scalar_control": "confirmed",
+  "below_threshold_gaussian_control": "confirmed",
+  "largest_matrix_dimension": 32,
+  "random_seed": 16105077
+}

@@ -13,3 +13,7 @@ The earlier accepted submission covered one-layer trusted noisy repetition. This
 ## Finite noisy-parity comparison, 5 December 2026
 
 Derived the second-order Walsh decomposition for every real mean-zero perturbation of a uniform word. Proved its product bound by conditional hyperbolic averaging, and used the two-by-two parity blocks of Bennett, Mor and Smolin for a sharp all-amplitude comparison. Direct matrix calculations compared 24 quadratic perturbations and 64 finite parity pairs. Interval arithmetic separately checked 36 parameter/weight cases up to weight 128. [Proof](parity-obstruction.md) · [Numerical comparisons](parity-verification.json)
+
+## Multimode comparison and finite compression, 5 December 2026
+
+Proved the weighted determinant contraction by comparing partial sums of matrix leverage scores on upper spectral sets. Applied the result to the positive-square-root Wigner overlap for correlated Gaussian hypotheses. Exact rational matrices, random complex matrices, and direct two-mode density matrices check the formulas independently. A 16,384-qubit finite calculation originally gave an inconclusive result because of its square-root leakage penalty. Bounded likelihood under parity reflection improves the penalty to first order in the discarded probability. The same computed sectors then certify a positive finite margin at 13.365%. Both the first verdict and its interval recalculation are preserved. [Determinant proof](multimode-gaussian.md) · [Finite proof](likelihood-tail.md) · [Recalculated verdict](tail-verification.json)
