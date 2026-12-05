@@ -28,6 +28,7 @@ Denis Titov (DTitovAI), independent researcher. Each folder contains a research 
 | [PC-5094](pc-5094/README.md) | Smooth ambient rigidity throughout the regular four-dimensional vacuum rotating Nariai branch. |
 | [Problem 75, Virasoro gap](problem-75-virasoro/README.md) | Unrestricted scalar gap below 0.04 at central charge 1.003 and below 0.08 throughout [1.0029, 1.0031]. |
 | [Problem 20, planar permanental dominance](problem-20-exact/README.md) | Exact sextic values and all equality configurations for three sharp margins of order five, with a uniform classification for an interpolating family. |
+| [Problem 98, stacked orthogonal dimers](problem-98-sparse-dimers/README.md) | Target-coupling stability for all connected triplet components of size at most seven and a bound of 0.611885758159 on positive proofs confined to planes or columns. |
 
 Each folder gives its own reproduction commands. The rational certificate for PC-363 uses Python's standard library. The numerical checks use NumPy and SciPy. The PC-706 certificate also uses Arb via python-flint.
 
