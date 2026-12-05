@@ -1,0 +1,15 @@
+{
+  "symbolic_identities": 7,
+  "wheel_sizes": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "field_and_parameter_cases": 192,
+  "pair_checks_inside": 11680,
+  "strict_positive_controls_outside": 18,
+  "all_checks_passed": true
+}
