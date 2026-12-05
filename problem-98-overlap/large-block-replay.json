@@ -1,0 +1,147 @@
+{
+  "scope": "two order-37037 spin-flip blocks of each 20-spin certificate",
+  "positivity_recomputed": true,
+  "all_four_positive_definite": true,
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "scipy": "1.18.1",
+  "platform": "macOS-15.6-arm64-arm-64bit",
+  "machine": "arm64",
+  "tile": 256,
+  "builds": [
+    {
+      "certificate": "unrestricted",
+      "sectors_rebuilt": 8,
+      "blocks": [
+        {
+          "certificate": "unrestricted",
+          "mask": 7,
+          "sector_sha256": "faeccb00d9ffb7a6a5ee083690436a3721bd0a4b5864d5e8600363b6addd2a3a",
+          "spin_flip_parity": 1,
+          "block_sha256": "84e892023528188e3ac5cfc0b32ced3c4d0a96ebd27237cedbe0fb26187fe782",
+          "denominator": 51200000000,
+          "order": 37037
+        },
+        {
+          "certificate": "unrestricted",
+          "mask": 7,
+          "sector_sha256": "faeccb00d9ffb7a6a5ee083690436a3721bd0a4b5864d5e8600363b6addd2a3a",
+          "spin_flip_parity": -1,
+          "block_sha256": "630c2e6a935f4be73eed28142742446bfa8220eb215e004b80e98f4f3258ede9",
+          "denominator": 51200000000,
+          "order": 37037
+        }
+      ],
+      "peak_rss_bytes": 1633845248,
+      "elapsed_seconds": 22.86
+    },
+    {
+      "certificate": "target-energy",
+      "sectors_rebuilt": 8,
+      "blocks": [
+        {
+          "certificate": "target-energy",
+          "mask": 7,
+          "sector_sha256": "dba7421dd6e95218d5a71f3ac1b0cac32c7eb05e1f23094933e1d9ff7b8ffa9d",
+          "spin_flip_parity": 1,
+          "block_sha256": "96d8cd442d82f6ae11f39d73b91a2b3fcbc6b306f68f44feb0d90c39b183872b",
+          "denominator": 1075200000000,
+          "order": 37037
+        },
+        {
+          "certificate": "target-energy",
+          "mask": 7,
+          "sector_sha256": "dba7421dd6e95218d5a71f3ac1b0cac32c7eb05e1f23094933e1d9ff7b8ffa9d",
+          "spin_flip_parity": -1,
+          "block_sha256": "761bb5b11341bea6a55bce5d6cf508762185fbf82175fd7680cd965b4d0f2267",
+          "denominator": 1075200000000,
+          "order": 37037
+        }
+      ],
+      "peak_rss_bytes": 1661730816,
+      "elapsed_seconds": 22.83
+    }
+  ],
+  "proofs": [
+    {
+      "certificate": "unrestricted",
+      "mask": 7,
+      "sector_sha256": "faeccb00d9ffb7a6a5ee083690436a3721bd0a4b5864d5e8600363b6addd2a3a",
+      "spin_flip_parity": 1,
+      "block_sha256": "84e892023528188e3ac5cfc0b32ced3c4d0a96ebd27237cedbe0fb26187fe782",
+      "denominator": 51200000000,
+      "order": 37037,
+      "positive_definite": true,
+      "positivity_recomputed": true,
+      "grid": 17,
+      "factor_bits": 29,
+      "shift_bits": 17,
+      "min_integer_margin": 890409173333,
+      "factor_disk_bytes": 2762412964,
+      "tile": 256,
+      "peak_rss_bytes": 1517682688,
+      "elapsed_seconds": 125.5
+    },
+    {
+      "certificate": "unrestricted",
+      "mask": 7,
+      "sector_sha256": "faeccb00d9ffb7a6a5ee083690436a3721bd0a4b5864d5e8600363b6addd2a3a",
+      "spin_flip_parity": -1,
+      "block_sha256": "630c2e6a935f4be73eed28142742446bfa8220eb215e004b80e98f4f3258ede9",
+      "denominator": 51200000000,
+      "order": 37037,
+      "positive_definite": true,
+      "positivity_recomputed": true,
+      "grid": 17,
+      "factor_bits": 29,
+      "shift_bits": 17,
+      "min_integer_margin": 896615398542,
+      "factor_disk_bytes": 2762412964,
+      "tile": 256,
+      "peak_rss_bytes": 1539555328,
+      "elapsed_seconds": 125.69
+    },
+    {
+      "certificate": "target-energy",
+      "mask": 7,
+      "sector_sha256": "dba7421dd6e95218d5a71f3ac1b0cac32c7eb05e1f23094933e1d9ff7b8ffa9d",
+      "spin_flip_parity": 1,
+      "block_sha256": "96d8cd442d82f6ae11f39d73b91a2b3fcbc6b306f68f44feb0d90c39b183872b",
+      "denominator": 1075200000000,
+      "order": 37037,
+      "positive_definite": true,
+      "positivity_recomputed": true,
+      "grid": 13,
+      "factor_bits": 29,
+      "shift_bits": 16,
+      "min_integer_margin": 2878403438865,
+      "factor_disk_bytes": 2762412964,
+      "tile": 256,
+      "peak_rss_bytes": 1539751936,
+      "elapsed_seconds": 130.03
+    },
+    {
+      "certificate": "target-energy",
+      "mask": 7,
+      "sector_sha256": "dba7421dd6e95218d5a71f3ac1b0cac32c7eb05e1f23094933e1d9ff7b8ffa9d",
+      "spin_flip_parity": -1,
+      "block_sha256": "761bb5b11341bea6a55bce5d6cf508762185fbf82175fd7680cd965b4d0f2267",
+      "denominator": 1075200000000,
+      "order": 37037,
+      "positive_definite": true,
+      "positivity_recomputed": true,
+      "grid": 13,
+      "factor_bits": 29,
+      "shift_bits": 16,
+      "min_integer_margin": 2872832847842,
+      "factor_disk_bytes": 2762412964,
+      "tile": 256,
+      "peak_rss_bytes": 1520189440,
+      "elapsed_seconds": 129.73
+    }
+  ],
+  "driver_peak_rss_bytes": 57540608,
+  "max_worker_peak_rss_bytes": 1661730816,
+  "serial_processes_rss_upper_bound_bytes": 1719271424,
+  "elapsed_seconds": 557.56
+}

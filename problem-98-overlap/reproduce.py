@@ -57,7 +57,9 @@ def check_case(name, full, hybrid=False):
         assert sum(block["n"] for block in record["blocks"]) == record["total_dimension"]
     if full:
         assert sorted(b["n"] for b in archived["blocks"]) == sorted(b["n"] for b in observed["blocks"])
-    print(name, "verified", observed["total_dimension"], "nonvacuum central-sector states", flush=True)
+    parity_status = "recomputed" if full else "archived reports inspected"
+    print(f"{name}: integer matrices rebuilt ({observed['total_dimension']} states); "
+          f"positivity: {parity_status}", flush=True)
     return sector_hashes, (
         g,
         len(parent["points"]) * Fraction(spec["per_dimer_lift"]),
@@ -151,6 +153,17 @@ def main():
         target_proven_interlayer_rounded_down=str(interlayer_rounded),
         competing_vertical_pair_ratio_must_exceed=str(alpha/(2*h0)),
         archived_positivity_reports_complete=True,
+        checks_performed=[
+            "parent file digests, physical vacuum and lattice identities",
+            "finite-volume correction sums and independent physical matrix-entry samples",
+            "integer magnetization-sector matrices rebuilt",
+            ("sector fingerprints recorded" if args.record_fingerprints
+             else "all sector fingerprints compared to the published reference"),
+            "archived positivity-report dimensions and positive margins inspected",
+            *(["positive definiteness recomputed for every block"] if args.full else []),
+            "rational interval, gap, energy and occupation bounds evaluated",
+        ],
+        positivity_recomputed=args.full,
         replay_mode=("recompute every positivity block" if args.full else "rebuild integer matrices and inspect the full positivity reports"),
         all_integer_blocks_recomputed=args.full,
     )

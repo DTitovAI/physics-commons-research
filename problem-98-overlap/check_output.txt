@@ -1,10 +1,10 @@
-unrestricted verified 184754 nonvacuum central-sector states
-target-energy verified 184754 nonvacuum central-sector states
-square-lower verified 12869 nonvacuum central-sector states
-square-upper verified 12869 nonvacuum central-sector states
-planar-target verified 12869 nonvacuum central-sector states
-coupled-positive verified 48619 nonvacuum central-sector states
-weak-layer-target verified 48619 nonvacuum central-sector states
+unrestricted: integer matrices rebuilt (184754 states); positivity: archived reports inspected
+target-energy: integer matrices rebuilt (184754 states); positivity: archived reports inspected
+square-lower: integer matrices rebuilt (12869 states); positivity: archived reports inspected
+square-upper: integer matrices rebuilt (12869 states); positivity: archived reports inspected
+planar-target: integer matrices rebuilt (12869 states); positivity: archived reports inspected
+coupled-positive: integer matrices rebuilt (48619 states); positivity: archived reports inspected
+weak-layer-target: integer matrices rebuilt (48619 states); positivity: archived reports inspected
 {
   "h": "9/100",
   "target": "63/100",
@@ -33,6 +33,15 @@ weak-layer-target verified 48619 nonvacuum central-sector states
   "target_proven_interlayer_rounded_down": "13011/500000",
   "competing_vertical_pair_ratio_must_exceed": "41/900",
   "archived_positivity_reports_complete": true,
+  "checks_performed": [
+    "parent file digests, physical vacuum and lattice identities",
+    "finite-volume correction sums and independent physical matrix-entry samples",
+    "integer magnetization-sector matrices rebuilt",
+    "all sector fingerprints compared to the published reference",
+    "archived positivity-report dimensions and positive margins inspected",
+    "rational interval, gap, energy and occupation bounds evaluated"
+  ],
+  "positivity_recomputed": false,
   "replay_mode": "rebuild integer matrices and inspect the full positivity reports",
   "all_integer_blocks_recomputed": false
 }

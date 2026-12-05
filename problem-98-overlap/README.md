@@ -70,6 +70,31 @@ The coefficient check reconstructs the rounded numerical proposals. The ordinary
 
 Direct sums of every individual translated correction were also evaluated on nonuniform physical-spin configurations on the $4\times4\times4$ and $6\times4\times6$ tori. The resulting corrections cancel separately on each torus. The optional `--hybrid-gram` flag on the full reproduction uses split dense and sparse integer products on blocks of order at least 12,000. [Finite-lattice check](finite_boxes.py) · [Split Gram calculation](hybrid_gram.py)
 
+### Memory-bounded replay of the four order-37,037 blocks
+
+Run the following command from this directory with the dependencies above.
+
+```sh
+python -B replay_large.py --report large-replay.json
+```
+
+The command rebuilds the two 20-spin integer certificates from their coefficients, checks all eight magnetization-sector fingerprints of each against the original manifest, and constructs the signed spin-flip blocks of passive occupation mask 7. The parent sector has 74,074 central-magnetization states. Its spin-flip eigenspaces with eigenvalues +1 and −1 each have 37,037 states. The command recomputes the positivity of all four blocks in separate processes. The remaining blocks are outside this command's scope. The command for every block in all seven certificates is `python -B reproduce.py --full`.
+
+The ordinary `python -B reproduce.py` lists its checks, including the matrix fingerprints, physical vacuum, lattice identities and rational conclusions. Its default report records `positivity_recomputed: false`. Each archived positive margin is inspected. The four-block command constructs fresh factors from the integer matrices, without reading a saved Gram margin or factor. [Default output](check_output.txt) · [Four-block report and full fingerprints](large-block-replay.json)
+
+For each symmetric integer parity matrix $A$, the verifier permutes rows and columns together and constructs a lower-triangular integer matrix $Q$ panel by panel. Cholesky and triangular solves on small panels propose the entries of $Q$. For every entry of $R=2^k A-QQ^T$, the verifier computes the exact integer residual, where the exponent $k$ is the `grid` in the report. For each column panel it accounts for all earlier columns and the current panel. Later columns have zero entries in these rows. Each off-diagonal tile contributes to both sets of row sums. A positive integer margin $m=\min_i(R_{ii}-\sum_{j\ne i}|R_{ij}|)$ proves $2^k A\succeq m I$ in the integer matrix coordinates.
+
+For the Gram products, each dense row part has squared norm strictly below $2^{52}$. Cauchy–Schwarz bounds the sum of absolute products of two dense row parts by the same number, so the binary64 products and sums are exact integers. The remaining sparse terms use signed 64-bit integers. The verifier bounds the full squared row norms from above with integer arithmetic and checks the range of the residual sums. The strict margin, checked against zero, determines acceptance. [Panel verifier](bounded_gram.py) · [Block reconstruction, identifiers and process measurements](replay_large.py)
+
+The reference run used the default tile of 256 rows. Full sectors and individual parity blocks are identified by canonical SHA-256 hashes. For parity blocks the hash covers the mask, signed parity, denominator, dimensions and the canonical integer CSR arrays. The sector hash additionally identifies the parent basis and its ordered states using the original fingerprint convention. The published JSON gives the complete identifiers, four integer margins, and measured peak resident memory in bytes for each process.
+
+An optional small control compares the tiled method against unbounded Python integer arithmetic, reconstructs the disk factor independently, and checks that a matrix with a negative diagonal fails. Run `python -B test_bounded_gram.py`.
+
+On macOS-15.6-arm64-arm-64bit (arm64), the largest PSD worker reached 1,468.4 MiB peak RSS. The largest worker across construction and verification reached 1,584.8 MiB. The driver's peak plus the largest worker peak was 1,719,271,424 bytes (about 1.60 GiB), an upper bound for the serial run. The four-block run took 558 seconds. A factor occupied 2,762,412,964 temporary bytes. Allow 4 GB of temporary disk space. The verifier holds two row-panel prefixes in RAM and stores the triangular factor on disk. `--scratch DIRECTORY` selects the temporary volume.
+
+- **unrestricted**, sector `faeccb00d9ffb7a6a5ee083690436a3721bd0a4b5864d5e8600363b6addd2a3a`. Parity +1 has block `84e892023528188e3ac5cfc0b32ced3c4d0a96ebd27237cedbe0fb26187fe782` and margin 890,409,173,333. Parity −1 has block `630c2e6a935f4be73eed28142742446bfa8220eb215e004b80e98f4f3258ede9` and margin 896,615,398,542. Both margins use $k=17$ in the equation above.
+- **target-energy**, sector `dba7421dd6e95218d5a71f3ac1b0cac32c7eb05e1f23094933e1d9ff7b8ffa9d`. Parity +1 has block `96d8cd442d82f6ae11f39d73b91a2b3fcbc6b306f68f44feb0d90c39b183872b` and margin 2,878,403,438,865. Parity −1 has block `761bb5b11341bea6a55bce5d6cf508762185fbf82175fd7680cd965b4d0f2267` and margin 2,872,832,847,842. Both margins use $k=13$ in the equation above.
+
 The optional search program uses Clarabel in addition to the verification dependencies. It generates floating-point candidates from a parent fragment and can resume from a saved proposal. The bounded orbit coefficients used for verification are all included. [Candidate search](search_candidates.py) · [Raw proposals](search-inputs.json.gz)
 
 This supplement is submitted for independent mathematical review. The earlier official benchmark run certified a separate L3 control at $g=0.567661$. Expanding the previous $g=0.6026$ certificate into the checker format exceeded its 8 MiB file limit. The new orbit representation is validated by the public verifier above. No L4 is claimed. [Earlier official control](../problem-98-mixed/check_output.txt) · [Earlier checker size verdict](../problem-98-continuation/official-endpoint.json) · [Redacted execution record](trajectory.jsonl)
