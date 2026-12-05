@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L3", "score": 0.13011, "objective": 0.13011, "improves_record": true, "message": "certified positive asymptotic one-way BB84 key rate r in [1.29325674956e-17, 2.10985119789e-17] > 0 at symmetric bit error rate q=0.1301100000 (noisy_repetition(m=2000, noise_eta=79/200); record=0.1293790000)"}

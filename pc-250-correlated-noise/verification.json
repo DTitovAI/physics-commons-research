@@ -1,0 +1,268 @@
+{
+  "project_checker": {
+    "sha256": "0ad166f2ea35417fc5f939fd66b89bd907e9330046021500b459c3dc3b0a0885",
+    "dataset_revision": "c8eaa2a1b604f4106a012d66f660644cbb6a8568",
+    "tested_input": {
+      "family": "noisy_repetition",
+      "m": 2000,
+      "q_error": "0.13011",
+      "noise_eta": "0.395"
+    },
+    "result": {
+      "valid": true,
+      "level": "A",
+      "milestone": "L3",
+      "score": 0.13011,
+      "objective": 0.13011,
+      "improves_record": true,
+      "message": "certified positive asymptotic one-way BB84 key rate r in [1.29325674956e-17, 2.10985119789e-17] > 0 at symmetric bit error rate q=0.1301100000 (noisy_repetition(m=2000, noise_eta=79/200); record=0.1293790000)"
+    }
+  },
+  "correlated_protocol": {
+    "gaussian_calculations": {
+      "threshold": "[0.1339745962155613532362768292 +/- 4.71e-29]",
+      "limiting_channel_examples": {
+        "0.132": {
+          "variance": 2,
+          "affinity_margin": "[0.00047107684856647 +/- 4.86e-18]"
+        },
+        "0.133": {
+          "variance": 7,
+          "affinity_margin": "[5.9970442880191e-5 +/- 4.25e-19]"
+        },
+        "0.1339": {
+          "variance": 100,
+          "affinity_margin": "[3.3543193781215e-8 +/- 1.68e-22]"
+        },
+        "0.13397": {
+          "variance": 2000,
+          "affinity_margin": "[6.4974766816589e-12 +/- 1.46e-26]"
+        },
+        "0.13397459": {
+          "variance": 10000000,
+          "affinity_margin": "[5.9208119978417e-22 +/- 2.61e-36]"
+        }
+      }
+    },
+    "finite_direct_schur": [
+      {
+        "first_block": 256,
+        "error_probability": "33/250",
+        "latent_mean": "1",
+        "latent_variance": "2",
+        "grid_spacing": "1/2",
+        "grid_radius_in_steps": 24,
+        "dicke_cutoff": 32,
+        "arb_bits": 224,
+        "retained_sector_interval": [
+          0,
+          115
+        ],
+        "one_minus_bob_affinity": "[0.122154037965725644 +/- 3.00e-19]",
+        "one_minus_eve_affinity_upper": "[0.121768663643192756 +/- 1.92e-19]",
+        "affinity_advantage_lower": "[0.000385374322532888491 +/- 3.47e-22]",
+        "discarded_probability_upper": "[9.53474363932e-13 +/- 3.26e-25]",
+        "max_unweighted_residual": "[3.92690647789e-65 +/- 4.03e-77]",
+        "strict_advantage_certified": true,
+        "finite_outer_witness": {
+          "even_outer_length": 65536,
+          "log_entropy_ratio_lower": "[11.4967621795532 +/- 8.55e-15]"
+        }
+      },
+      {
+        "first_block": 1024,
+        "error_probability": "53/400",
+        "latent_mean": "3/2",
+        "latent_variance": "4",
+        "grid_spacing": "1/2",
+        "grid_radius_in_steps": 32,
+        "dicke_cutoff": 42,
+        "arb_bits": 224,
+        "retained_sector_interval": [
+          0,
+          289
+        ],
+        "one_minus_bob_affinity": "[0.175026879711649055 +/- 1.32e-19]",
+        "one_minus_eve_affinity_upper": "[0.174733463966032116 +/- 3.69e-19]",
+        "affinity_advantage_lower": "[0.000293415745616938763 +/- 4.53e-23]",
+        "discarded_probability_upper": "[3.37728375464e-10 +/- 4.24e-22]",
+        "max_unweighted_residual": "[3.37303747297e-59 +/- 1.67e-71]",
+        "strict_advantage_certified": true,
+        "finite_outer_witness": {
+          "even_outer_length": 65536,
+          "log_entropy_ratio_lower": "[5.43663628745966 +/- 9.54e-16]"
+        }
+      },
+      {
+        "first_block": 4096,
+        "error_probability": "133/1000",
+        "latent_mean": "2",
+        "latent_variance": "7",
+        "grid_spacing": "3/4",
+        "grid_radius_in_steps": 27,
+        "dicke_cutoff": 60,
+        "arb_bits": 224,
+        "retained_sector_interval": [
+          250,
+          838
+        ],
+        "one_minus_bob_affinity": "[0.202183371658113136 +/- 4.08e-19]",
+        "one_minus_eve_affinity_upper": "[0.202151603150879646 +/- 4.93e-19]",
+        "affinity_advantage_lower": "[3.17685072334900850e-5 +/- 7.75e-24]",
+        "discarded_probability_upper": "[2.35435815193e-9 +/- 3.78e-21]",
+        "max_unweighted_residual": "[1.35494244837e-10 +/- 4.47e-22]",
+        "strict_advantage_certified": true,
+        "finite_outer_witness": {
+          "even_outer_length": 1048576,
+          "log_entropy_ratio_lower": "[19.4772450647468 +/- 3.82e-15]"
+        }
+      },
+      {
+        "first_block": 4096,
+        "error_probability": "667/5000",
+        "latent_mean": "2",
+        "latent_variance": "8",
+        "grid_spacing": "3/4",
+        "grid_radius_in_steps": 32,
+        "dicke_cutoff": 78,
+        "arb_bits": 224,
+        "retained_sector_interval": [
+          248,
+          844
+        ],
+        "one_minus_bob_affinity": "[0.183621037697841528 +/- 4.12e-19]",
+        "one_minus_eve_affinity_upper": "[0.183614614081042044 +/- 1.72e-20]",
+        "affinity_advantage_lower": "[6.42361679948442847e-6 +/- 4.07e-24]",
+        "discarded_probability_upper": "[6.06888356745e-11 +/- 4.04e-23]",
+        "max_unweighted_residual": "[5.80393873831e-8 +/- 3.72e-21]",
+        "strict_advantage_certified": true,
+        "finite_outer_witness": {
+          "even_outer_length": 4194304,
+          "log_entropy_ratio_lower": "[8.81469646176982 +/- 3.67e-15]"
+        }
+      },
+      {
+        "first_block": 6400,
+        "error_probability": "267/2000",
+        "latent_mean": "5/2",
+        "latent_variance": "10",
+        "grid_spacing": "1",
+        "grid_radius_in_steps": 32,
+        "dicke_cutoff": 120,
+        "arb_bits": 224,
+        "retained_sector_interval": [
+          484,
+          1224
+        ],
+        "one_minus_bob_affinity": "[0.231641731392045022 +/- 3.43e-19]",
+        "one_minus_eve_affinity_upper": "[0.231618587463567361 +/- 6.92e-20]",
+        "affinity_advantage_lower": "[2.31439284776612731e-5 +/- 7.67e-25]",
+        "discarded_probability_upper": "[1.55939672039e-13 +/- 4.85e-25]",
+        "max_unweighted_residual": "[8.83596111829e-7 +/- 2.92e-19]",
+        "strict_advantage_certified": true,
+        "finite_outer_witness": {
+          "even_outer_length": 1048576,
+          "log_entropy_ratio_lower": "[9.06759775623144 +/- 4.48e-15]"
+        }
+      }
+    ],
+    "finite_transfer": [
+      {
+        "q": "0.133",
+        "mu": "4",
+        "v": "7",
+        "latent_cutoff": 32,
+        "latent_grid_step": "1/m",
+        "dyadic_probability_bits": 152,
+        "bob_observation_cutoff": 16,
+        "number_of_interior_bins": "1048576",
+        "log2_inner_length": 96,
+        "log2_outer_length": 16,
+        "log2_raw_bits_per_logical_bit": 112,
+        "gaussian_affinity_margin": "[0.000411597211349281657 +/- 1.80e-22]",
+        "finite_eve_affinity_lower": "[0.405617792879255834 +/- 2.64e-19]",
+        "finite_bob_affinity_upper": "[0.405470091166925902 +/- 4.76e-19]",
+        "finite_affinity_margin_lower": "[0.000147701712329931260 +/- 4.88e-22]",
+        "log_entropy_ratio_lower": "[3.488760322810094 +/- 2.19e-16]"
+      },
+      {
+        "q": "0.1339",
+        "mu": "15",
+        "v": "108",
+        "latent_cutoff": 128,
+        "latent_grid_step": "1/m",
+        "dyadic_probability_bits": 226,
+        "bob_observation_cutoff": 64,
+        "number_of_interior_bins": "134217728",
+        "log2_inner_length": 144,
+        "log2_outer_length": 23,
+        "log2_raw_bits_per_logical_bit": 167,
+        "gaussian_affinity_margin": "[2.54261215787494587e-6 +/- 3.73e-24]",
+        "finite_eve_affinity_lower": "[0.359164602420774071 +/- 2.64e-19]",
+        "finite_bob_affinity_upper": "[0.359162820461260658 +/- 6.53e-20]",
+        "finite_affinity_margin_lower": "[1.78195951341319831e-6 +/- 4.25e-24]",
+        "log_entropy_ratio_lower": "[13.73770831379643 +/- 1.46e-15]"
+      },
+      {
+        "q": "0.13397",
+        "mu": "60",
+        "v": "1777",
+        "latent_cutoff": 512,
+        "latent_grid_step": "1/m",
+        "dyadic_probability_bits": 300,
+        "bob_observation_cutoff": 256,
+        "number_of_interior_bins": "34359738368",
+        "log2_inner_length": 192,
+        "log2_outer_length": 31,
+        "log2_raw_bits_per_logical_bit": 223,
+        "gaussian_affinity_margin": "[9.69213428577145126e-9 +/- 1.16e-27]",
+        "finite_eve_affinity_lower": "[0.363534677285180001 +/- 4.64e-19]",
+        "finite_bob_affinity_upper": "[0.363534670633582614 +/- 1.61e-19]",
+        "finite_affinity_margin_lower": "[6.65159738762393664e-9 +/- 4.20e-27]",
+        "log_entropy_ratio_lower": "[3.114536866728134 +/- 3.43e-16]"
+      },
+      {
+        "q": "0.13397459",
+        "mu": "4600",
+        "v": "10000000",
+        "latent_cutoff": 65536,
+        "latent_grid_step": "1/m",
+        "dyadic_probability_bits": 499,
+        "bob_observation_cutoff": 32768,
+        "number_of_interior_bins": "144115188075855872",
+        "log2_inner_length": 320,
+        "log2_outer_length": 53,
+        "log2_raw_bits_per_logical_bit": 373,
+        "gaussian_affinity_margin": "[4.34924106780942290e-15 +/- 3.75e-33]",
+        "finite_eve_affinity_lower": "[0.347149483860648974 +/- 4.03e-20]",
+        "finite_bob_affinity_upper": "[0.347149483860645994 +/- 3.78e-19]",
+        "finite_affinity_margin_lower": "[2.97958244180176648e-15 +/- 9.20e-34]",
+        "log_entropy_ratio_lower": "[18.17656721199421 +/- 3.58e-15]"
+      }
+    ],
+    "small_tensor_test": {
+      "independent_tensor_product_comparisons": 12,
+      "each_compares": [
+        "Bob",
+        "Eve"
+      ]
+    },
+    "fock_test": {
+      "independent_fock_sums": 24,
+      "maximum_absolute_difference": 2.220446049250313e-16
+    },
+    "unequal_covariance_test": {
+      "independent_unequal_covariance_pairs": 15,
+      "maximum_absolute_difference": 3.219646771412954e-15
+    }
+  },
+  "sha256": {
+    "proof.md": "c3ac490ba6d0492d9bda1f9a0e1b9e71bdd9ab662a610daa41dfa01d08a39e99",
+    "finite-gaussian-proof.md": "6edc79dc83aa565cbb764ca5c6a02a82bea0efbed03a6701becff669ae399d10",
+    "finite-certificate.md": "c43bafb46638e3fff6ed30bb0f3afa0818878aa7791e8f66c3e8dc5d4fb11cc1",
+    "constructive.py": "093ebeddc43d7c781f9ff2afe480f101acb9c6ce13aff4cf8ba7533982653b9f",
+    "verify.py": "a5aefcaac4f5e1bb490a70cebacfc5ec64f520670e35d8b91e9bfbe3fd9afaac",
+    "submission/protocol.json": "d0d95cf72e559048003b9a56226fa68c657ee352ebc3778f30b07c3aafd135c3",
+    "check_output.txt": "5d82b778eef5f53024c1b816d02b2bbe3ef492321c4099adf5378945ef8c778a"
+  }
+}
