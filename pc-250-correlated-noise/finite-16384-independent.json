@@ -1,0 +1,53 @@
+{
+  "checked_gram_approximation": "Binary64 eigensolver for candidate vectors, 224-bit Arb enclosures of each positive Gram approximation, row trace-norm residuals and full retained trace.",
+  "schur_rebuild": {
+    "first_block": 16384,
+    "error_probability": "2673/20000",
+    "latent_mean": "5/2",
+    "latent_variance": "16",
+    "grid_spacing": "1",
+    "grid_radius_in_steps": 41,
+    "dicke_cutoff": 125,
+    "precision_bits": 224,
+    "retained_sectors": [
+      1603,
+      2775
+    ],
+    "discarded_probability_upper": "[7.5549545976758e-10 +/- 1.36e-24]",
+    "compressed_deficit_upper": "[0.160495178342321506 +/- 3.68e-19]",
+    "likelihood_factor_upper": "[605.61834867213 +/- 2.06e-12]",
+    "one_minus_eve_affinity_upper": "[0.160495638150720659 +/- 3.34e-19]",
+    "one_minus_bob_affinity": "[0.160505158337522423 +/- 3.42e-19]",
+    "affinity_advantage_lower": "[9.52018680176467571e-6 +/- 9.89e-25]",
+    "finite_outer_witness": {
+      "even_outer_length": 2097152,
+      "log_entropy_ratio_lower": "[0.863514478754091 +/- 2.58e-16]"
+    },
+    "strict_advantage_certified": true
+  },
+  "earlier_operator_norm_comparison": {
+    "first_block": 16384,
+    "error_probability": "2673/20000",
+    "latent_mean": "5/2",
+    "latent_variance": "16",
+    "grid_spacing": "1",
+    "grid_radius_in_steps": 41,
+    "dicke_cutoff": 125,
+    "precision_bits": 224,
+    "retained_sectors": [
+      1603,
+      2775
+    ],
+    "discarded_probability_upper": "[7.5549545976758e-10 +/- 1.36e-24]",
+    "compressed_deficit_upper": "[0.160495707500765033 +/- 2.00e-19]",
+    "likelihood_factor_upper": "[605.61834867213 +/- 2.06e-12]",
+    "one_minus_eve_affinity_upper": "[0.160496167309164186 +/- 2.34e-19]",
+    "one_minus_bob_affinity": "[0.160505158337522423 +/- 3.42e-19]",
+    "affinity_advantage_lower": "[8.99102835823710829e-6 +/- 3.28e-25]",
+    "finite_outer_witness": {
+      "even_outer_length": 4194304,
+      "log_entropy_ratio_lower": "[20.9625013391077 +/- 4.03e-14]"
+    },
+    "strict_advantage_certified": true
+  }
+}

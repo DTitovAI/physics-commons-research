@@ -37,3 +37,24 @@ Below this boundary a single Gaussian mode already achieves $C_E>C_B$. This give
 ## Independent checks
 
 The determinant comparison was tested on 216 weighted Hermitian examples, 2,448 upper spectral cuts and 144 exact rational cases. The physical calculation covered 280 Gaussian pairs, including 240 with noncommuting covariance matrices. A separate computation built the joint quantum density matrices in a common two-mode Fock basis by Gauss–Hermite mixing of independently displaced thermal states. Direct positive matrix square roots gave the predicted affinities at three error rates and two truncations. These finite comparisons support the analytic argument. [Determinant and Gaussian checks](multimode-verification.json) · [Direct two-mode calculation](verify_two_modes.py) · [Two-mode results](two-mode-verification.json)
+
+## Displacement at every Chernoff order
+
+One part of the preceding comparison extends to all orders $0<s<1$. Keep the two Gaussian latent covariances fixed and write $Q_s=\operatorname{Tr}(\rho_1^s\rho_2^{1-s})$ for Eve and $C_s=\int p_1^s p_2^{1-s}$ for Bob. Let the subscript zero denote coincident means. Throughout the side $x+y-1\le xy/4$ of the error plane, with $x,y\in(0,1)$ as above,
+$$Q_s/Q_{s,0}\ \le\ C_s/C_{s,0}.$$
+Thus for any finite number of modes, correlations and unequal covariances, each displacement suppresses the quantum power overlap at least as strongly as the classical one. For equal covariances the centered factors are one. For unequal covariances the statement at general $s$ concerns the displacement factor; the full (unnormalized) comparison above was proved at $s=1/2$.
+
+Here is the proof. Set $b^2=1-y$, $B=1/x$, and let $z=\sqrt{y/(1+b^2 v)}\in(0,1)$ for a single-mode latent variance $v$. In a thermal eigenbasis the normalized power $\rho^s/\operatorname{Tr}\rho^s$ multiplies both oscillator variances by $d_s=z\coth(s\,\operatorname{arctanh}z)$, since it replaces the thermal ratio $(1-z)/(1+z)$ by its $s$-th power. Write $N_s(v)=s(v+1/b^2)d_s$. For all $v\ge0$,
+$$N_s(v)-v\le B_s:=\frac{1-y(1-s^2)/3}{1-y}.$$
+Indeed, writing $g(z)=s z\coth(s\,\operatorname{arctanh}z)$ and $A=(1-s^2)/3$, this is equivalent to $g(z)\le H(z)=1-Az^2$. The differential equation
+$$z(1-z^2)g'=(1-z^2)g+s^2z^2-g^2$$
+gives
+$$z(1-z^2)(H-g)'=(1-z^2-H-g)(H-g)+A(1+A)z^4.$$
+The functions are even analytic at zero with value one there. Matching coefficients gives $H-g=A(1+A)z^4/5+O(z^6)>0$ near zero. At any later first zero in $(0,1)$ the derivative would be strictly positive, ruling out that zero. The limit of the offset as $v\to\infty$ is $B_s$ by the same expansion.
+
+For $t=1-s$ and the two latent covariances $V_1,V_2$, the sum of powered Wigner position covariances, rescaled by $st$ and the squared signal displacement coefficient, is $M_E=tN_s(V_1)+s N_t(V_2)$. Bob's corresponding matrix is $M_B=tV_1+sV_2+BI$. The scalar estimate applied separately by spectral calculus gives
+$$M_E\preceq tV_1+sV_2+(t B_s+s B_t)I,\qquad
+t B_s+s B_t=\frac{1-y(1-st)/3}{1-y}\le\frac{1-y/4}{1-y}\le B.$$
+The displacement factors are $\exp[-st\,\delta^T M^{-1}\delta/2]$ in both cases, with their respective $M$. This proves the claim without any common eigenbasis. Below the boundary the equal-variance one-mode example reverses the comparison at $s=1/2$. [Gaussian power overlap](https://arxiv.org/abs/0708.2343)
+
+Checked the scalar barrier on 100 rational input triples with Arb intervals. Ten additional two-mode Fock calculations compare the predicted displacement factors against independently computed matrix powers of the centered and shifted density operators at five orders. [Verification program](verify_displacement.py) · [Results](displacement-verification.json)

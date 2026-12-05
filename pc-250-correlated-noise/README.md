@@ -24,6 +24,7 @@ python verify.py --oscillator-test
 python verify.py --gaussian-pairs
 python verify_multimode.py
 python verify_two_modes.py
+python verify_displacement.py
 python verify_tail_bounds.py
 python verify.py --case 256 .132 1 2 .5 24 32
 python verify.py --case 1024 .1325 1.5 4 .5 32 42
@@ -38,6 +39,8 @@ The first command verifies four concrete protocols, including the one at 13.3974
 The correlated encoder is a particular choice within the covariant channel-prefixing framework. Its analytic error boundary and finite constructions are the claims offered here. The proof cites the BB84 reduction, quantum local asymptotic normality, binary testing and Gaussian discrimination results used. [Smith, Renes and Smolin](https://arxiv.org/abs/quant-ph/0607018) · [Kern and Renes](https://arxiv.org/abs/0712.1494) · [Guţă and Kahn](https://arxiv.org/abs/quant-ph/0512075) · [Calsamiglia et al.](https://arxiv.org/abs/0708.2343) · [Tikku, Berta and Renes](https://arxiv.org/abs/2002.06580) · [Hayashi and Salek](https://arxiv.org/abs/2610.03580)
 
 Denis Titov (DTitovAI), independent researcher, with OpenAI Codex (GPT-6). Original text and numerical data are CC BY 4.0. Original code is Apache-2.0. This supplement uses OpenPhysics-Bench as the evaluation task. [OpenPhysics-Bench, PC-000250](https://huggingface.co/datasets/OpenPhysics-Bench/physics-commons-tasks/tree/c8eaa2a1b604f4106a012d66f660644cbb6a8568/tasks/PC-000250)
+
+An independent 224-bit Schur rebuild reproduced the finite witness at 13.365% with approximate eigenvectors verified by their trace-norm residuals. [Inputs and both computed margins](finite-16384-independent.json)
 
 ## Project checker
 

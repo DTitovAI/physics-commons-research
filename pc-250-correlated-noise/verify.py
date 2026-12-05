@@ -50,7 +50,7 @@ def gaussian_examples():
     return {"threshold": threshold.str(28), "limiting_channel_examples": examples}
 
 
-def gram_sqrt_bound(matrix, fast):
+def gram_sqrt_bound(matrix, fast, trace_residual=False):
     """Upper bound on the squared even-to-odd block norm of the positive square root."""
     size = matrix.nrows()
     if size == 1:
@@ -89,7 +89,17 @@ def gram_sqrt_bound(matrix, fast):
                 for i in range(size))
     observed = sum((gram[i, j]**2 for i in range(0, size, 2)
                     for j in range(1, size, 2)), arb(0)).abs_upper().sqrt()
-    return (observed + (size*error).sqrt())**2, error
+    if trace_residual:
+        # Decompose the residual into its matrix rows. Each has rank one
+        # and trace norm equal to its Euclidean norm. Powers–Størmer bounds
+        # the squared Hilbert–Schmidt error of the two positive square roots.
+        row_norms = [sum((residual[i, j]**2 for j in range(size)), arb(0)).abs_upper().sqrt()
+                     for i in range(size)]
+        # The two off-diagonal parity blocks of a self-adjoint error have equal norm.
+        root_error = (sum(row_norms, arb(0)) / 2).sqrt()
+    else:
+        root_error = (size*error).sqrt()
+    return (observed + root_error)**2, error
 
 
 def latent_lattice(mean, variance, step, radius, block_length):

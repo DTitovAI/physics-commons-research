@@ -31,3 +31,7 @@ python verify_likelihood_tail.py 16384 .13365 2.5 16 1 41 125 --workers 5
 ~~~
 
 The compressed sectors and the projected weight are rebuilt from the explicit density matrices in the [finite construction](finite-certificate.md). The Hellinger overlap here is the order-one-half Petz affinity. The one-way key statement follows from the [binary testing and entropy argument](proof.md#an-affinity-test-with-a-finite-outer-block).
+
+## Independent rebuild of the finite witness
+
+The second calculation reconstructs every retained Schur block from the parameters above. It uses a binary64 eigensolver solely to suggest a positive Gram approximation $G$. For its residual $D=G^2-A$, decomposing into individual rows gives $\|D\|_1\le\sum_i(\sum_j |D_{ij}|^2)^{1/2}$. The Powers–Størmer inequality gives $\|G-\sqrt A\|_{\rm HS}^2\le\|D\|_1$. The even-to-odd block accounts for at most one half of this squared norm because its adjoint is the odd-to-even block. Arb encloses all residuals and row norms. This calculation independently certifies the same outer length of 2,097,152. A predecessor using a coarser operator-norm bound also certified positivity, with 4,194,304 outer blocks. [Full numeric outputs](finite-16384-independent.json) · [Powers and Størmer](https://doi.org/10.1007/BF01645492)

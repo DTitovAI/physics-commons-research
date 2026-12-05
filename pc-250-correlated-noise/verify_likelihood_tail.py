@@ -31,7 +31,7 @@ def sector_range(job):
         weight = multiplicity * q**ell * (1-q)**(m-ell) * moments[0]
         block = schur_block(degree, dim, [v/moments[0] for v in moments], odds)
         trace += weight*block.trace()
-        bound, _residual = gram_sqrt_bound(block, True)
+        bound, _residual = gram_sqrt_bound(block, True, trace_residual=True)
         if not bound.is_finite():
             raise ArithmeticError(f"invalid square-root residual in sector {ell}")
         squared += weight*bound
