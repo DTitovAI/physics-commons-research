@@ -10,6 +10,8 @@ from strip import spectrum
 def solve_window(lo,hi,high=False):
     bottom=(.6555,.704) if high else (.557,.65265)
     top=(.616,.6526) if high else (.6554,.720)
+    # Certificate indices are zero-based among positive finite-strip bands.
+    # Index 11 is the twelfth band and index 12 is the thirteenth.
     band=12 if high else 11
     def endpoint(energy,bracket):
         return brentq(lambda p:spectrum(p)[0][band]-energy,*bracket)

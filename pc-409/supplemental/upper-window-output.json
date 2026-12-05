@@ -1,1 +1,40 @@
-{"valid": true, "level": "A", "milestone": "L3", "objective": 203850, "score": 203850, "improves_record": true, "message": "Certified continuous, oppositely directed edge branches across the window.", "edges": {"lower": {"start_energy_microt": [3419495, 3419496], "end_energy_microt": [3623355, 3623356], "edge_weight_lower_ppm": 500917, "abs_velocity_lower_microt_per_turn": 341137, "velocity_sign": 1, "momentum_cells": 90}, "upper": {"start_energy_microt": [3623356, 3623357], "end_energy_microt": [3419495, 3419496], "edge_weight_lower_ppm": 503244, "abs_velocity_lower_microt_per_turn": 305648, "velocity_sign": -1, "momentum_cells": 53}}}
+{
+  "valid": true,
+  "level": "A",
+  "milestone": "L3",
+  "objective": 203850,
+  "score": 203850,
+  "message": "Certified continuous, oppositely directed edge branches across the window.",
+  "edges": {
+    "lower": {
+      "start_energy_microt": [
+        3419495,
+        3419496
+      ],
+      "end_energy_microt": [
+        3623355,
+        3623356
+      ],
+      "edge_weight_lower_ppm": 500917,
+      "abs_velocity_lower_microt_per_turn": 341137,
+      "velocity_sign": 1,
+      "momentum_cells": 90
+    },
+    "upper": {
+      "start_energy_microt": [
+        3623356,
+        3623357
+      ],
+      "end_energy_microt": [
+        3419495,
+        3419496
+      ],
+      "edge_weight_lower_ppm": 503244,
+      "abs_velocity_lower_microt_per_turn": 305648,
+      "velocity_sign": -1,
+      "momentum_cells": 53
+    }
+  },
+  "provenance": "Submitter’s separate OpenPhysics-Bench replay on the specified lossless strip",
+  "zero_based_positive_band_index": 12
+}
