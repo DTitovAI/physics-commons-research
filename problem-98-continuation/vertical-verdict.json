@@ -1,0 +1,10 @@
+{
+  "vertical_exchange_floor": "-35/24 times triplet count",
+  "vertical_period_at_least": 6,
+  "nonempty_occupations": 31,
+  "central_states": 251,
+  "largest_block": 51,
+  "exact_positive_leading_minors": 251,
+  "negativity_necessary_large": "191/1512",
+  "negativity_necessary_all": "47/378"
+}

@@ -1,0 +1,9 @@
+{"time_utc": "2026-12-05T13:18Z", "event": "request", "description": "Test whether the earlier unrestricted result can be extended to g=0.63."}
+{"time_utc": "2026-12-05T13:22Z", "event": "sources", "description": "Reviewed our previous 0.59665 certificate, the public comparison in #95, and the official checker response on the earlier control."}
+{"time_utc": "2026-12-05T13:40Z", "event": "local-calculation", "description": "Optimized mixed cells with symmetrized overlapping exchanges and one-triplet transfers. Fixed simple fusions and a finite periodic variational trial did not settle the target."}
+{"time_utc": "2026-12-05T13:54Z", "event": "verification", "description": "A 19-spin mixed-cell integer certificate gave an intermediate unrestricted bound of 0.5991."}
+{"time_utc": "2026-12-05T14:08Z", "event": "analysis", "description": "Derived an occupation-parity constraint and a three-consecutive-total-occupation asymptotic lower bound using phase rotations and bounded local commutators."}
+{"time_utc": "2026-12-05T14:25Z", "event": "calculation", "description": "Completed a planar dimer circuit, optimized the mixed cell, and checked its global Pauli expansion and physical singlet columns."}
+{"time_utc": "2026-12-05T14:32Z", "event": "analysis", "description": "Applied the spin-one–spin-half partial transposition witness to each outgoing triangle. Independently checked all five-site vertical occupancy patterns with exact determinants."}
+{"time_utc": "2026-12-05T14:38Z", "event": "calculation", "description": "Fixed g=0.63 and optimized the absolute local energy of a second 19-spin cell; proposed a scalar shift of 1/30 per cell."}
+{"time_utc": "2026-12-05T15:10+00:00", "event": "verification", "description": "Verified the unrestricted coupling 3013/5000 and the independent target energy interval by rational Gram inequalities. The unchanged official checker declined the expanded unrestricted file at its size limit."}

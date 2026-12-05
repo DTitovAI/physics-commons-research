@@ -1,0 +1,142 @@
+{
+  "g": "63/100",
+  "h": "9/100",
+  "local_shift": "1/30",
+  "central_dimension": 92375,
+  "shifted_matrix_denominator": 153600000000,
+  "periodic_support": {
+    "minimum_even_sides": [
+      4,
+      4,
+      4
+    ],
+    "maximum_coordinate_differences": [
+      4,
+      4,
+      1
+    ]
+  },
+  "blocks": [
+    {
+      "n": 459,
+      "method": "integer_gram",
+      "margin": 70304402094349,
+      "scale_power": 41
+    },
+    {
+      "n": 1254,
+      "method": "integer_gram",
+      "margin": 70194248413948,
+      "scale_power": 41
+    },
+    {
+      "n": 1254,
+      "method": "integer_gram",
+      "margin": 70175505916844,
+      "scale_power": 41
+    },
+    {
+      "n": 3465,
+      "method": "integer_gram",
+      "margin": 240930489299,
+      "scale_power": 49,
+      "factor": "single_exact_dot",
+      "factor_bits": 27
+    },
+    {
+      "n": 1254,
+      "method": "integer_gram",
+      "margin": 70199039607609,
+      "scale_power": 41
+    },
+    {
+      "n": 3465,
+      "method": "integer_gram",
+      "margin": 243481893297,
+      "scale_power": 49,
+      "factor": "single_exact_dot",
+      "factor_bits": 27
+    },
+    {
+      "n": 3465,
+      "method": "integer_gram",
+      "margin": 242543608303,
+      "scale_power": 49,
+      "factor": "single_exact_dot",
+      "factor_bits": 27
+    },
+    {
+      "n": 9691,
+      "method": "integer_gram",
+      "margin": 177550069424,
+      "scale_power": 49,
+      "factor": "single_exact_dot",
+      "factor_bits": 27
+    },
+    {
+      "n": 1254,
+      "method": "integer_gram",
+      "margin": 70205529165609,
+      "scale_power": 41
+    },
+    {
+      "n": 3465,
+      "method": "integer_gram",
+      "margin": 244741221092,
+      "scale_power": 49,
+      "factor": "single_exact_dot",
+      "factor_bits": 27
+    },
+    {
+      "n": 3465,
+      "method": "integer_gram",
+      "margin": 521411925607,
+      "scale_power": 49,
+      "factor": "single_exact_dot",
+      "factor_bits": 27
+    },
+    {
+      "n": 9691,
+      "method": "integer_gram",
+      "margin": 179867321349,
+      "scale_power": 49,
+      "factor": "single_exact_dot",
+      "factor_bits": 27
+    },
+    {
+      "n": 3465,
+      "method": "integer_gram",
+      "margin": 245567745184,
+      "scale_power": 49,
+      "factor": "single_exact_dot",
+      "factor_bits": 27
+    },
+    {
+      "n": 9691,
+      "method": "integer_gram",
+      "margin": 189892122536,
+      "scale_power": 49,
+      "factor": "single_exact_dot",
+      "factor_bits": 27
+    },
+    {
+      "n": 9691,
+      "method": "integer_gram",
+      "margin": 182111076123,
+      "scale_power": 49,
+      "factor": "single_exact_dot",
+      "factor_bits": 27
+    },
+    {
+      "n": 27346,
+      "method": "integer_gram",
+      "margin": 18533613601,
+      "scale_power": 49,
+      "factor": "single_exact_dot",
+      "factor_bits": 27
+    }
+  ],
+  "dimer_energy_per_spin": "-3/8",
+  "ground_energy_per_spin_lower": "-47/120",
+  "potential_lowering_per_spin_at_most": "1/60"
+}

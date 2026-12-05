@@ -1,0 +1,16 @@
+[
+  {
+    "g": "3013/5000",
+    "spins": 20,
+    "physical_vacuum_columns_annihilated": 4,
+    "direct_integer_entries_checked": 270,
+    "distinct_Pauli_words": 6484
+  },
+  {
+    "g": "63/100",
+    "spins": 19,
+    "physical_vacuum_columns_annihilated": 8,
+    "direct_integer_entries_checked": 270,
+    "distinct_Pauli_words": 5005
+  }
+]

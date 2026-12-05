@@ -1,0 +1,10 @@
+{
+  "base": "3013/5000",
+  "mask": 0,
+  "dimension": 3430,
+  "root": "664730107715271466131/1102459735414564060000",
+  "decimal": 0.6029518234199359,
+  "expectation_base_unnormalized": "15447905255433/8000000",
+  "expectation_slope_unnormalized": "-165368960312184609/30130000",
+  "target_energy_sign": "negative"
+}

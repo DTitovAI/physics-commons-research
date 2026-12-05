@@ -1,0 +1,14 @@
+{
+  "coupling": "3013/5000",
+  "h": "9/100",
+  "energy_per_spin": "-3/8",
+  "unrestricted_interval_upper": "220396917882880/365738942445657",
+  "positive_gap_at_base": "4366354343/335544320000000",
+  "expanded_official_input_bytes": 13480601,
+  "target": "63/100",
+  "full_target_resolution": "open",
+  "target_lower_energy_per_spin": "-47/120",
+  "maximum_possible_competing_advantage_per_spin": "1/60",
+  "exact_uniform_window_bound": "33/5000",
+  "window_bound_requires_diverging_mean_triplet_count": true
+}

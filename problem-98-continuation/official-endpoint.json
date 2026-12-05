@@ -1,0 +1,8 @@
+{
+  "valid": false,
+  "level": "invalid",
+  "milestone": "invalid",
+  "score": 0,
+  "message": "certificate.json exceeds 8 MiB (built-in records)",
+  "records_version": "8893e6f8aa86"
+}
