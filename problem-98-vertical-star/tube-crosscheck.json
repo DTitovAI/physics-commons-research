@@ -1,0 +1,43 @@
+{
+  "certificate_sha256": "7ecd40a7fe2818d0da32fb099b59e0e8f2378e1b34ab61d1ab70b42591559390",
+  "basis": "full ten-dimer product basis before outside angular-momentum reduction",
+  "method": "numerical only; exact positivity is in tube-proof.json",
+  "sectors": [
+    {
+      "outer_triplet_mask": 0,
+      "spin_flip_parity": 1,
+      "dimension": 6434,
+      "estimated_triplet_floor": 0.0021826229620467126
+    },
+    {
+      "outer_triplet_mask": 0,
+      "spin_flip_parity": -1,
+      "dimension": 6435,
+      "estimated_triplet_floor": 0.07278120926557152
+    },
+    {
+      "outer_triplet_mask": 1,
+      "spin_flip_parity": 1,
+      "dimension": 17875,
+      "estimated_triplet_floor": 0.05388857730699215
+    },
+    {
+      "outer_triplet_mask": 1,
+      "spin_flip_parity": -1,
+      "dimension": 17875,
+      "estimated_triplet_floor": 0.008573439756750715
+    },
+    {
+      "outer_triplet_mask": 3,
+      "spin_flip_parity": 1,
+      "dimension": 50193,
+      "estimated_triplet_floor": 0.002096699376364565
+    },
+    {
+      "outer_triplet_mask": 3,
+      "spin_flip_parity": -1,
+      "dimension": 50193,
+      "estimated_triplet_floor": 0.011288387988378697
+    }
+  ]
+}
