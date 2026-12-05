@@ -1,0 +1,409 @@
+{
+  "g": "11933/20000",
+  "h": "9/100",
+  "denominator": 51200000000,
+  "central_dimension": 184750,
+  "translated_terms": 32,
+  "periodic_support": {
+    "minimum_even_sides": [
+      4,
+      4,
+      4
+    ],
+    "maximum_coordinate_differences": [
+      4,
+      4,
+      2
+    ]
+  },
+  "spin_flip_sector_sizes": [
+    92375,
+    92375
+  ],
+  "blocks": [
+    {
+      "n": 123,
+      "method": "integer_gram",
+      "margin": 17574923879240,
+      "scale_power": 40
+    },
+    {
+      "n": 336,
+      "method": "integer_gram",
+      "margin": 70323519827287,
+      "scale_power": 40
+    },
+    {
+      "n": 918,
+      "method": "integer_gram",
+      "margin": 17439140126276,
+      "scale_power": 40
+    },
+    {
+      "n": 336,
+      "method": "integer_gram",
+      "margin": 70320486521165,
+      "scale_power": 40
+    },
+    {
+      "n": 918,
+      "method": "integer_gram",
+      "margin": 70226074002370,
+      "scale_power": 40
+    },
+    {
+      "n": 2547,
+      "method": "integer_gram",
+      "margin": 17185056103858,
+      "scale_power": 40
+    },
+    {
+      "n": 918,
+      "method": "integer_gram",
+      "margin": 70224488604159,
+      "scale_power": 40
+    },
+    {
+      "n": 336,
+      "method": "integer_gram",
+      "margin": 4353912135664,
+      "scale_power": 40
+    },
+    {
+      "n": 918,
+      "method": "integer_gram",
+      "margin": 70226402889682,
+      "scale_power": 40
+    },
+    {
+      "n": 2547,
+      "method": "integer_gram",
+      "margin": 17183338246016,
+      "scale_power": 40
+    },
+    {
+      "n": 918,
+      "method": "integer_gram",
+      "margin": 70219986574558,
+      "scale_power": 40
+    },
+    {
+      "n": 7144,
+      "method": "tiled_integer_gram",
+      "margin": 7902595130249,
+      "scale_power": 41
+    },
+    {
+      "n": 2547,
+      "method": "integer_gram",
+      "margin": 69968933413730,
+      "scale_power": 40
+    },
+    {
+      "n": 2547,
+      "method": "integer_gram",
+      "margin": 69962687210058,
+      "scale_power": 40
+    },
+    {
+      "n": 918,
+      "method": "integer_gram",
+      "margin": 70229189968022,
+      "scale_power": 40
+    },
+    {
+      "n": 336,
+      "method": "integer_gram",
+      "margin": 17546174857796,
+      "scale_power": 40
+    },
+    {
+      "n": 918,
+      "method": "integer_gram",
+      "margin": 70229368949366,
+      "scale_power": 40
+    },
+    {
+      "n": 2547,
+      "method": "integer_gram",
+      "margin": 69968305771304,
+      "scale_power": 40
+    },
+    {
+      "n": 918,
+      "method": "integer_gram",
+      "margin": 70223639410615,
+      "scale_power": 40
+    },
+    {
+      "n": 7144,
+      "method": "tiled_integer_gram",
+      "margin": 7559180109875,
+      "scale_power": 40
+    },
+    {
+      "n": 2547,
+      "method": "integer_gram",
+      "margin": 69967586779611,
+      "scale_power": 40
+    },
+    {
+      "n": 2547,
+      "method": "integer_gram",
+      "margin": 17192902821702,
+      "scale_power": 40
+    },
+    {
+      "n": 918,
+      "method": "integer_gram",
+      "margin": 17451437918600,
+      "scale_power": 40
+    },
+    {
+      "n": 336,
+      "method": "integer_gram",
+      "margin": 4350673308224,
+      "scale_power": 40
+    },
+    {
+      "n": 7144,
+      "method": "tiled_integer_gram",
+      "margin": 34298169994274,
+      "scale_power": 41
+    },
+    {
+      "n": 20202,
+      "method": "tiled_integer_gram",
+      "margin": 32658412314535,
+      "scale_power": 41
+    },
+    {
+      "n": 7144,
+      "method": "tiled_integer_gram",
+      "margin": 33943476517479,
+      "scale_power": 40
+    },
+    {
+      "n": 7144,
+      "method": "tiled_integer_gram",
+      "margin": 7911008189963,
+      "scale_power": 41
+    },
+    {
+      "n": 2547,
+      "method": "integer_gram",
+      "margin": 17177063547205,
+      "scale_power": 40
+    },
+    {
+      "n": 2547,
+      "method": "integer_gram",
+      "margin": 17183340182233,
+      "scale_power": 40
+    },
+    {
+      "n": 2547,
+      "method": "integer_gram",
+      "margin": 69923948433835,
+      "scale_power": 40
+    },
+    {
+      "n": 918,
+      "method": "integer_gram",
+      "margin": 70215834273009,
+      "scale_power": 40
+    },
+    {
+      "n": 123,
+      "method": "integer_gram",
+      "margin": 17575650194576,
+      "scale_power": 40
+    },
+    {
+      "n": 336,
+      "method": "integer_gram",
+      "margin": 4349162929132,
+      "scale_power": 40
+    },
+    {
+      "n": 918,
+      "method": "integer_gram",
+      "margin": 17441842539552,
+      "scale_power": 40
+    },
+    {
+      "n": 336,
+      "method": "integer_gram",
+      "margin": 4350281457352,
+      "scale_power": 40
+    },
+    {
+      "n": 918,
+      "method": "integer_gram",
+      "margin": 17450816259949,
+      "scale_power": 40
+    },
+    {
+      "n": 2547,
+      "method": "integer_gram",
+      "margin": 17181999280695,
+      "scale_power": 40
+    },
+    {
+      "n": 918,
+      "method": "integer_gram",
+      "margin": 17447266741803,
+      "scale_power": 40
+    },
+    {
+      "n": 336,
+      "method": "integer_gram",
+      "margin": 70323587068254,
+      "scale_power": 40
+    },
+    {
+      "n": 918,
+      "method": "integer_gram",
+      "margin": 70220891588303,
+      "scale_power": 40
+    },
+    {
+      "n": 2547,
+      "method": "integer_gram",
+      "margin": 69948637191649,
+      "scale_power": 40
+    },
+    {
+      "n": 918,
+      "method": "integer_gram",
+      "margin": 70223092269933,
+      "scale_power": 40
+    },
+    {
+      "n": 7144,
+      "method": "tiled_integer_gram",
+      "margin": 34310289120742,
+      "scale_power": 41
+    },
+    {
+      "n": 2547,
+      "method": "integer_gram",
+      "margin": 17189375147842,
+      "scale_power": 40
+    },
+    {
+      "n": 2547,
+      "method": "integer_gram",
+      "margin": 17188152289665,
+      "scale_power": 40
+    },
+    {
+      "n": 918,
+      "method": "integer_gram",
+      "margin": 17451206698459,
+      "scale_power": 40
+    },
+    {
+      "n": 336,
+      "method": "integer_gram",
+      "margin": 70321846453155,
+      "scale_power": 40
+    },
+    {
+      "n": 918,
+      "method": "integer_gram",
+      "margin": 17452524993289,
+      "scale_power": 40
+    },
+    {
+      "n": 2547,
+      "method": "integer_gram",
+      "margin": 69962301612747,
+      "scale_power": 40
+    },
+    {
+      "n": 918,
+      "method": "integer_gram",
+      "margin": 17449895925309,
+      "scale_power": 40
+    },
+    {
+      "n": 7144,
+      "method": "tiled_integer_gram",
+      "margin": 7555101619573,
+      "scale_power": 40
+    },
+    {
+      "n": 2547,
+      "method": "integer_gram",
+      "margin": 17198993190132,
+      "scale_power": 40
+    },
+    {
+      "n": 2547,
+      "method": "integer_gram",
+      "margin": 17185956311535,
+      "scale_power": 40
+    },
+    {
+      "n": 918,
+      "method": "integer_gram",
+      "margin": 70229157286453,
+      "scale_power": 40
+    },
+    {
+      "n": 336,
+      "method": "integer_gram",
+      "margin": 4349665772169,
+      "scale_power": 40
+    },
+    {
+      "n": 7144,
+      "method": "tiled_integer_gram",
+      "margin": 7906053784692,
+      "scale_power": 41
+    },
+    {
+      "n": 20202,
+      "method": "tiled_integer_gram",
+      "margin": 6290345492710,
+      "scale_power": 41
+    },
+    {
+      "n": 7144,
+      "method": "tiled_integer_gram",
+      "margin": 7558909861066,
+      "scale_power": 40
+    },
+    {
+      "n": 7144,
+      "method": "tiled_integer_gram",
+      "margin": 7918109675079,
+      "scale_power": 41
+    },
+    {
+      "n": 2547,
+      "method": "integer_gram",
+      "margin": 69954228742173,
+      "scale_power": 40
+    },
+    {
+      "n": 2547,
+      "method": "integer_gram",
+      "margin": 69954983103060,
+      "scale_power": 40
+    },
+    {
+      "n": 2547,
+      "method": "integer_gram",
+      "margin": 17152152092763,
+      "scale_power": 40
+    },
+    {
+      "n": 918,
+      "method": "integer_gram",
+      "margin": 17441290607330,
+      "scale_power": 40
+    }
+  ]
+}
