@@ -1,0 +1,94 @@
+{
+  "bits": 192,
+  "curvature_upper": "24.429554334673",
+  "unit": "absolute trapping probability",
+  "covered_time_ps": [
+    0,
+    2
+  ],
+  "entrance_loss_at_least_per_ps": "87/100000",
+  "sign_subintervals": 169,
+  "bounds": {
+    "all_gain": {
+      "lower": "0.081006622793",
+      "upper": "0.081006622886",
+      "sample_time_ps_exact": "104309/131072",
+      "maximizer_in_ps_exact": [
+        "6513/8192",
+        "815/1024"
+      ],
+      "certified_subintervals": 396
+    },
+    "all_loss": {
+      "lower": "0.065101806702",
+      "upper": "0.065101806796",
+      "sample_time_ps_exact": "23889/32768",
+      "maximizer_in_ps_exact": [
+        "23883/32768",
+        "23895/32768"
+      ],
+      "certified_subintervals": 405
+    },
+    "entrance_gain": {
+      "lower": "0.000000000000",
+      "upper": "0.000000000045",
+      "sample_time_ps_exact": "0",
+      "maximizer_in_ps_exact": [
+        "0",
+        "1/262144"
+      ],
+      "certified_subintervals": 122
+    },
+    "entrance_loss": {
+      "lower": "0.008696826011",
+      "upper": "0.008696826057",
+      "sample_time_ps_exact": "2",
+      "maximizer_in_ps_exact": [
+        "524287/262144",
+        "2"
+      ],
+      "certified_subintervals": 229
+    },
+    "site1_gain": {
+      "lower": "0.000000000000",
+      "upper": "0.000000000045",
+      "sample_time_ps_exact": "0",
+      "maximizer_in_ps_exact": [
+        "0",
+        "1/262144"
+      ],
+      "certified_subintervals": 86
+    },
+    "site1_loss": {
+      "lower": "0.006327799929",
+      "upper": "0.006327799974",
+      "sample_time_ps_exact": "2",
+      "maximizer_in_ps_exact": [
+        "131071/65536",
+        "2"
+      ],
+      "certified_subintervals": 685
+    },
+    "site6_gain": {
+      "lower": "0.000000000000",
+      "upper": "0.000000000045",
+      "sample_time_ps_exact": "0",
+      "maximizer_in_ps_exact": [
+        "0",
+        "1/262144"
+      ],
+      "certified_subintervals": 98
+    },
+    "site6_loss": {
+      "lower": "0.005060111978",
+      "upper": "0.005060112074",
+      "sample_time_ps_exact": "6857/8192",
+      "maximizer_in_ps_exact": [
+        "13679/16384",
+        "27445/32768"
+      ],
+      "certified_subintervals": 1008
+    }
+  },
+  "distinct_times": 2154
+}

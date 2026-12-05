@@ -1,0 +1,32 @@
+{
+  "all_gain": {
+    "t": 0.7958145141601562,
+    "yield_original": 0.23704397229282181,
+    "yield_dephased": 0.15603734949945805,
+    "signed_change": 0.08100662279336376
+  },
+  "all_loss": {
+    "t": 0.729034423828125,
+    "yield_original": 0.10385231068001607,
+    "yield_dephased": 0.16895411738202604,
+    "signed_change": -0.06510180670200996
+  },
+  "entrance_loss": {
+    "t": 2.0,
+    "yield_original": 0.16108532900643496,
+    "yield_dephased": 0.1697821550183863,
+    "signed_change": -0.008696826011951347
+  },
+  "site1_loss": {
+    "t": 2.0,
+    "yield_original": 0.14807000847481733,
+    "yield_dephased": 0.1543978084040657,
+    "signed_change": -0.006327799929248368
+  },
+  "site6_loss": {
+    "t": 0.8370361328125,
+    "yield_original": 0.06012126828186967,
+    "yield_dephased": 0.06518138026002716,
+    "signed_change": -0.005060111978157492
+  }
+}
