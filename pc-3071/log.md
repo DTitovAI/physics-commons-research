@@ -1,0 +1,7 @@
+# Research log, 5 December 2026 UTC
+
+Starting from a noisy measurement of a binary bit, we optimized feedback-stage heat at a prescribed final marginal while allowing the record to stay partially correlated. We recovered the known conditional transport cost at fixed endpoints. The endpoint optimization is a strictly convex problem. Its stationarity conditions yield two common thresholds in log odds. The symmetric noisy measurement has a critical traffic budget at which a previously idle branch begins to move.
+
+We checked this against the primary finite-time transport papers, including Nagase and Sagawa's fixed-consumed-information optimization, the work on optimal final distributions in diffusion, and the distinction between activity and kinetic time constraints. We limit the new claim to noisy, specified initial posteriors, a fixed output marginal and heat minimization in the stated controllable-rate model. Neither the fixed-endpoint transport cost nor finite-time information engines in general are claimed as new.
+
+An initial coarse grid on a three-outcome example had excess cost 0.00043 because it missed an active threshold. A finer grid including that threshold, the exact stationarity equations, and direct numerical integration of heat from the rates agree. For measurement error 0.1 and target 0.3 the critical budget is 0.763685880671. For mean budgets 0.4 and 2 the optimized conditional endpoints are respectively (0.1, 0.5) and (0.183913639653, 0.416086360347).

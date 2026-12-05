@@ -1,0 +1,5 @@
+{"stage":"model","action":"Fixed the record after an imperfect binary measurement, the total average jump budget, the output bit marginal, and bath heat during feedback."}
+{"stage":"derivation","action":"Derived the common-affinity fixed-endpoint cost and optimized conditional endpoint entropies. Obtained the clipping rule by convex duality."}
+{"stage":"threshold","action":"Solved the symmetric two-record specialization and expanded the optimized residual mutual information of a steady-marginal information engine."}
+{"stage":"literature","action":"Compared the objective and endpoint conditions with the discrete feedback bounds of Nagase and Sagawa, the general discrete transport formula, and finite-time erasure and feedback studies."}
+{"stage":"verification","action":"Compared clipping with independent two- and three-record endpoint grids, integrated heat directly from the constructed forward/reverse rates and tested the predicted asymptotic coefficient."}
