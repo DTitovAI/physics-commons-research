@@ -1,0 +1,122 @@
+{
+  "interval_arithmetic": {
+    "quartic_root_bracket": [
+      "0.15108129501078695",
+      "0.15108129501078696"
+    ],
+    "single_repetition": [
+      {
+        "symmetric_error": "0.147",
+        "input_sign_mean": "24/125",
+        "trusted_flip_probability": "101/250",
+        "log2_repetition_length": 17,
+        "strict_margin": "[0.000108256628390567189 +/- 2.99e-22]",
+        "log_entropy_ratio_lower": "[0.006860175030142833 +/- 2.75e-19]"
+      },
+      {
+        "symmetric_error": "0.148",
+        "input_sign_mean": "109/1000",
+        "trusted_flip_probability": "891/2000",
+        "log2_repetition_length": 21,
+        "strict_margin": "[8.04037134373998250e-6 +/- 3.40e-24]",
+        "log_entropy_ratio_lower": "[0.1573662387247992 +/- 3.75e-17]"
+      },
+      {
+        "symmetric_error": "0.1483",
+        "input_sign_mean": "7/200",
+        "trusted_flip_probability": "193/400",
+        "log2_repetition_length": 28,
+        "strict_margin": "[7.85524996248417663e-8 +/- 3.66e-26]",
+        "log_entropy_ratio_lower": "[0.4768144138175321 +/- 2.54e-17]"
+      },
+      {
+        "symmetric_error": "0.14833",
+        "input_sign_mean": "1/100",
+        "trusted_flip_probability": "99/200",
+        "log2_repetition_length": 36,
+        "strict_margin": "[4.09270883258832214e-10 +/- 3.93e-28]",
+        "log_entropy_ratio_lower": "[2.951571346728819 +/- 3.00e-16]"
+      }
+    ],
+    "finite_protocols": [
+      {
+        "symmetric_error": "0.15",
+        "mean": "2",
+        "variance": "5",
+        "latent_cutoff": 32,
+        "observation_cutoff": 16,
+        "number_of_interior_bins": "1048576",
+        "log2_inner_length": 168,
+        "log2_outer_length": 18,
+        "latent_grid_step": "1/m",
+        "dyadic_probability_bits": 260,
+        "gaussian_affinity_margin": "[0.000305692258975149050 +/- 2.63e-22]",
+        "finite_eve_affinity_lower": "[0.752833093001551918 +/- 5.06e-20]",
+        "finite_bob_affinity_upper": "[0.752732329994242340 +/- 3.10e-19]",
+        "log_entropy_ratio_lower": "[14.53388984840797 +/- 3.59e-15]"
+      },
+      {
+        "symmetric_error": "0.151",
+        "mean": "14",
+        "variance": "200",
+        "latent_cutoff": 256,
+        "observation_cutoff": 128,
+        "number_of_interior_bins": "268435456",
+        "log2_inner_length": 256,
+        "log2_outer_length": 25,
+        "latent_grid_step": "1/m",
+        "dyadic_probability_bits": 395,
+        "gaussian_affinity_margin": "[2.06590151235017728e-6 +/- 1.50e-24]",
+        "finite_eve_affinity_lower": "[0.615684314512726554 +/- 3.52e-19]",
+        "finite_bob_affinity_upper": "[0.615683470304438771 +/- 3.97e-19]",
+        "log_entropy_ratio_lower": "[17.32020105558206 +/- 3.82e-15]"
+      },
+      {
+        "symmetric_error": "0.15108",
+        "mean": "100",
+        "variance": "10000",
+        "latent_cutoff": 2048,
+        "observation_cutoff": 1024,
+        "number_of_interior_bins": "1099511627776",
+        "log2_inner_length": 384,
+        "log2_outer_length": 38,
+        "latent_grid_step": "1/m",
+        "dyadic_probability_bits": 590,
+        "gaussian_affinity_margin": "[6.13163654094325877e-10 +/- 1.05e-28]",
+        "finite_eve_affinity_lower": "[0.606592924892834507 +/- 2.30e-19]",
+        "finite_bob_affinity_upper": "[0.606592924753336528 +/- 1.41e-19]",
+        "log_entropy_ratio_lower": "[20.95924710220332 +/- 2.39e-15]"
+      }
+    ]
+  },
+  "independent_numerical_comparisons": {
+    "six_state_formula_quadratures": 16,
+    "max_absolute_difference": 0.0,
+    "two_quantum_flag_fock_tests": [
+      {
+        "gaussian_formula": 0.9451166138326194,
+        "fock_14": 0.9451166138689263,
+        "fock_19": 0.9451166138326258,
+        "absolute_error_at_19": 6.439293542825908e-15
+      },
+      {
+        "gaussian_formula": 0.9219994772945374,
+        "fock_14": 0.9219994772986816,
+        "fock_19": 0.92199947729454,
+        "absolute_error_at_19": 2.6645352591003757e-15
+      },
+      {
+        "gaussian_formula": 0.9777267536922374,
+        "fock_14": 0.9777267537055514,
+        "fock_19": 0.9777267536922388,
+        "absolute_error_at_19": 1.4432899320127035e-15
+      }
+    ]
+  },
+  "sha256": {
+    "proof.md": "5a1ec397e386aaead6feeb687be121e261719ff8eee036a25e38519b367e14c9",
+    "finite.md": "8adf115746a2065cbe9914a5610c65139c89d91f3901eb84d105f193bd281efe",
+    "verify.py": "cd7b91be8e31d9dfe5074b891c78e74da543f2b997840fa21d2b0fddb90d5c58",
+    "crosscheck.py": "20a627a78348dff62a61dade7432749b8332c025b7a3e0cff24c57a2202038ea"
+  }
+}

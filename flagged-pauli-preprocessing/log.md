@@ -1,0 +1,9 @@
+# Research log, 5 December 2026 UTC
+
+- Starting point was our published BB84 shared-bias certificate, where the worst-case analysis allowed arbitrary correlations between the bit and phase errors. Kept the actual bit-error flag for a known Pauli distribution and compared with the structured six-state protocols of Kern and Renes.
+- Conditioned the Gaussian experiment on the classical flag observation. Derived the multimode affinity by canonical rescaling and a positive integral representation of the normalized density square root. Independently reduced the isotropic channel to one classical flag and one quantum mode. Eliminated the square root with its sign retained to obtain the quartic threshold.
+- Constructed a normal-to-biased-sign reverse channel. An initial likelihood estimate gave exponentially large constants in the latent cutoff. Coarse binning and conditional fair-sign sampling yielded a bound polynomial in the cutoff at the required block sizes. Recomputed the explicit lengths after that change.
+- Ran the two commands in the README. All seven finite examples have positive entropy-comparison margins. The limiting formula agreed with 16 scalar quadratures and three direct two-mode matrix calculations. Added the simpler repetition-only derivation as an independent check at 14.833%.
+- Compared the private classical capacity claim with unassisted quantum-capacity work and with the existing Physics Commons catalog. Kept the source protocol, the operational capacity and both depolarizing parameters explicit. The contemporaneous BB84 project checker supports a different benchmark input.
+
+[Baseline protocol](https://arxiv.org/abs/0712.1494) · [Prior BB84 evidence](https://github.com/OpenRSI-Foundation/physics-commons/issues/231) · [Gaussian and capacity sources](proof.md)
