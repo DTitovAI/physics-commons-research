@@ -1,0 +1,10 @@
+{
+  "ordered_triples": 250047,
+  "branches_checked": 2000376,
+  "triples_by_independent_flip_rank": [
+    343,
+    21224,
+    142464,
+    86016
+  ]
+}

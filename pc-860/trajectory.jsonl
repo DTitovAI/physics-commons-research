@@ -4,3 +4,4 @@
 {"date_utc": "2026-12-05", "phase": "Control construction", "observed_action_or_result": "Searched symmetric matrices with a fixed seed, then regenerated the selected graph tensor and verified all 15 finite-field cuts."}
 {"date_utc": "2026-12-05", "phase": "Official format correction", "observed_action_or_result": "An initial single unwrapped coefficient plane was rejected. Added the required outer list without changing the amplitudes."}
 {"date_utc": "2026-12-05", "phase": "Official checker", "observed_action_or_result": "Matched the checker and records to Git blob identifiers and reran on the six-site tensor. Observed valid=true, level A, L2, score 6. It checks the control construction only."}
+{"stage": "circuit_obstruction", "action": "Tested root-of-unity input supports, proved the global block-product obstruction, established a single-parity nonvanishing lemma and the five-rotation lower bound, and checked the algebra independently using exact integers."}

@@ -1,0 +1,6 @@
+{
+  "maximum_active_qubits": 4,
+  "single_qubit_grid_size": 8,
+  "rotation_angles": 12,
+  "verified_cases": 56160
+}
