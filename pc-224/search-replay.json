@@ -1,0 +1,70 @@
+{
+  "platform": "macOS-15.6-arm64-arm-64bit",
+  "python": "3.12.14",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "sympy": "1.14.0",
+    "python-flint": "0.9.0",
+    "cvxpy": "1.9.4",
+    "clarabel": "0.11.1",
+    "mpmath": "1.3.0"
+  },
+  "runs": {
+    "center": {
+      "D0": ".00175",
+      "D2": ".00017",
+      "margin": "0.002",
+      "tail": "0.0002",
+      "sha256": {
+        "seed": "d29ca6bcbf522c160c5b8f633351c4c1454beb8b4dc8f8f77d0c182f17f98ba2",
+        "rational": "c9533aae92530891c3a9ac84cce8364e43b08fd8aab2f1dcc9e8e2700fb5ad5d",
+        "amplitude": "98507e83861748ae82edc399ccff3829fbea4340c167b3f35a5c998febd52da8"
+      }
+    },
+    "0": {
+      "D0": ".00145",
+      "D2": ".00011",
+      "margin": "0.002",
+      "tail": "0.0002",
+      "sha256": {
+        "seed": "a5902fa7b077c62bf1a7decb2cc7652cd707e2055bbdf887397ce108c0715c22",
+        "rational": "1da7bc7bc26c90e0662e68ae63211d547c469845ed4b587dfc2f7a9f2812c00c",
+        "amplitude": "148dce75e2d1c35cf805f274736b0628028ee9bd7832408987295ed8d493e7c8"
+      }
+    },
+    "1": {
+      "D0": ".00145",
+      "D2": ".00023",
+      "margin": "0.002",
+      "tail": "0.0002",
+      "sha256": {
+        "seed": "b30d63b6ea91a776fb6b430fcced66b44bdd67a502a7bb80760f3ba59ee4b87f",
+        "rational": "8622e74d6d2f9031478d616cb50258192c1ad0815c692d959256a92b279ab3e8",
+        "amplitude": "fbb4c8e82110d34f02cc5bf4fb4ad80102f41d595b1a75ee43bd1bd44a1a3619"
+      }
+    },
+    "2": {
+      "D0": ".00205",
+      "D2": ".00011",
+      "margin": "0.002",
+      "tail": "0.0002",
+      "sha256": {
+        "seed": "4b38ca4401ebb9492746ef882729fe24d04ab011f9b111db613c5dd8430f06ff",
+        "rational": "23c20c6ef64d057a676a5aa8ed87fcc12f5b20a625813bf33999fb988235d701",
+        "amplitude": "4fbdf8339ab3210c6c8b7747d411a610e60667aff8ebb567eee896535ba35fe2"
+      }
+    },
+    "3": {
+      "D0": ".00205",
+      "D2": ".00023",
+      "margin": "0.002",
+      "tail": "0.0002",
+      "sha256": {
+        "seed": "d8e042c18eba14cd4030de2437698cbc3921f9977c2daac6b71612b4ba308f21",
+        "rational": "f1477ac74889ffaeb4e6b6d56ae94d4818e1de3d20c16a27ae1670da2d573db7",
+        "amplitude": "883e16c4cf31d3023068d9c90e5878d02364f46d2dcb1fa06cc9b6adb986abae"
+      }
+    }
+  }
+}
