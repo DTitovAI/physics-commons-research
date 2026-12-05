@@ -1,0 +1,15 @@
+{
+  "chart_count": 1530,
+  "cube_radius_factor": "1 + 4/10^10",
+  "max_chart_coordinate_displacement_upper": "[0.000816545630115395090387592545941359282485880501632389345795 +/- 3.91e-61]",
+  "max_edge_upper": "[1.92038325345473993771464661393893860728830319954545841548 +/- 3.58e-57]",
+  "min_vertex_dot_lower": "[1.64600744449242535773843996934790504712372397488245913041 +/- 2.79e-57]",
+  "all_edges_strictly_below_two": true,
+  "all_angles_strictly_acute": true,
+  "deposited_contact_gradient_lower_after_widening": "[0.000172796892002224867970067156974778299627359956502914428711 +/- 6.25e-62]",
+  "deposited_contact_curve_curvature_lower_after_widening": "[0.0134984981369459574457314587903056235518306493759155273438 +/- 5.00e-59]",
+  "local_excess_coefficients_conditional_on_chart_bounds": [
+    "17/100000",
+    "13/2000"
+  ]
+}

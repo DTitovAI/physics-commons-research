@@ -1,0 +1,16 @@
+{
+  "node_shape": [
+    30,
+    21
+  ],
+  "cells": 580,
+  "strict_min_cell_width": "1/25",
+  "edge_transfer_abs_bound": "0.2436",
+  "nonnegative_obtuse_transfer_bound": "0.2335",
+  "boundary_cost_bound": "0.4771",
+  "coordinate_error_less_than": "52/2^51",
+  "bilinear_corner_error_less_than": "42/2^51",
+  "outward_margin_after_remaining_additions_greater_than": "9e-13",
+  "exact_rectangle_comparisons": 1160,
+  "largest_observed_error_as_exact_rational": "75929190446051683119826681/2263598609045724295139548234786491334656000"
+}

@@ -1,0 +1,21 @@
+{
+  "stage": "38s2",
+  "start": "bcfa6e476b1638fd9bf687e81a32d93f92fa7e3f5df0afa650ce7fafaec9fdbd",
+  "processed_before": 0,
+  "processed_total": 1459204,
+  "sweep": {
+    "processed": 1459204,
+    "infeasible": 503473,
+    "first": 130193,
+    "second": 27006,
+    "dual": 70595,
+    "split": 727937,
+    "stuck": 0,
+    "chart": 0,
+    "done": true,
+    "open": 0,
+    "secs": 1642.9178025722504
+  },
+  "chart_boxes": 0,
+  "stuck": 0
+}

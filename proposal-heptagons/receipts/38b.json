@@ -1,0 +1,24 @@
+{
+  "stage": "38b",
+  "start": "0e58e965cdb9138a9577fb5cf49fbc2941bcdd603fc630c875546bde0cf14380",
+  "processed_before": 0,
+  "processed_total": 8049000,
+  "sweep": {
+    "processed": 8049000,
+    "infeasible": 2746381,
+    "first": 714576,
+    "second": 157803,
+    "dual": 404079,
+    "split": 4026161,
+    "stuck": 0,
+    "chart": 0,
+    "done": false,
+    "open": 19980,
+    "secs": 7895.241095066071
+  },
+  "chart_boxes": 0,
+  "stuck": 0,
+  "archive_equal": true,
+  "output_digest": "77e7b6f4a7572f1f23a1299ce7408556a7d6cde855b9f464a1e18f9320451da5",
+  "archive_digest": "77e7b6f4a7572f1f23a1299ce7408556a7d6cde855b9f464a1e18f9320451da5"
+}

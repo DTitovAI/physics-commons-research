@@ -1,0 +1,39 @@
+{
+  "stage": "38a, separately timed initial segment",
+  "start": "original root",
+  "processed_before": 0,
+  "sweep": {
+    "processed": 586973,
+    "infeasible": 139136,
+    "first": 33958,
+    "second": 33598,
+    "dual": 78307,
+    "split": 301974,
+    "stuck": 0,
+    "chart": 0,
+    "done": false,
+    "open": 16976,
+    "secs": 421.28259897232056,
+    "target": 1.5326754446782214,
+    "region": {
+      "lo": [
+        1.8019377358048,
+        0,
+        1.2,
+        0.76,
+        -1e-12,
+        -1e-12
+      ],
+      "hi": [
+        4.0,
+        2.0,
+        3.5,
+        0.78,
+        0.8975979010266552,
+        0.8975979010266552
+      ]
+    },
+    "rate": 1393.2998928317136
+  },
+  "output_digest": "31f593520ff3da32604b500af22b6480df24125a6847fafcb9dffc9666ca5d5d"
+}

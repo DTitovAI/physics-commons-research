@@ -1,0 +1,11 @@
+{
+  "stage": "39h",
+  "covered_exclusions": 468493,
+  "coordinate_guard": 0,
+  "sweep_target_minus_critical_area": "[1.528177049492503342911346923512482684658e-16 +/- 4.33e-56]",
+  "distinct_charts": 153,
+  "subdivided_boxes": 5,
+  "uncompressed_tape_sha256": "fb15a5899c1109d1c2ca480f60c4eb7cc1f4658c61bd4e84d0f93c7b89c14f99",
+  "chart_ids_u16le_sha256": "354dd17166f5f74381352fafa621b779d6a8de0d362e7acf3929db186905d242",
+  "witness_sha256": "e81bf6b1e87b095d8261d381415d390e28378100cdafb44665f9a1923917028e"
+}

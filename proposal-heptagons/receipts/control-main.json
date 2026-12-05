@@ -1,0 +1,38 @@
+{
+  "mode": "main",
+  "root": "6",
+  "start": "original root",
+  "reference_sha256": "50a634464a34613bbd73343edcd86e42ac8f8ef64aae7a08e40d672185f2d84e",
+  "region": {
+    "lo": [
+      1.8019377358048,
+      0,
+      1.2,
+      0.12,
+      -1e-12,
+      -1e-12
+    ],
+    "hi": [
+      4.0,
+      2.0,
+      3.5,
+      0.14,
+      0.8975979010266552,
+      0.8975979010266552
+    ]
+  },
+  "target": 1.5326754446782214,
+  "all_primitive_counts_match": true,
+  "sweep": {
+    "processed": 466847,
+    "infeasible": 96236,
+    "first": 37500,
+    "second": 23823,
+    "dual": 75865,
+    "chart": 0,
+    "split": 233423,
+    "stuck": 0,
+    "open": 0,
+    "done": true
+  }
+}

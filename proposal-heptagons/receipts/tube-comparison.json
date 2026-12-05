@@ -1,0 +1,8 @@
+{
+  "tested_centers": 10,
+  "directions_per_center": 10,
+  "area_transfer_derivative_crosschecks": 200,
+  "contact_derivative_crosschecks": 1000,
+  "all_intervals_overlap": true,
+  "absolute_difference_upper": "1e-48"
+}
