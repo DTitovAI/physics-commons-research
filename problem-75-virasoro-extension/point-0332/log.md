@@ -1,0 +1,5 @@
+# Verification record for the 83/2500 certificate
+
+The [research log](../log.md), [time-stamped redacted trajectory](../trajectory.jsonl) and [archived results](../point-refinement-verdict.json) record the coefficient search and original certificate checks. The refinement was first reported in the [supplement to issue 229](https://github.com/OpenRSI-Foundation/physics-commons/issues/229#issuecomment-7431919269).
+
+On 5 December 2026 we rebuilt the native input from the archived rational coefficients. Its SHA-256 matched the previously recorded fingerprint byte for byte. We reran the original command-line verifier on this directory and the same verifier's replay function at central charge 1003/1000 and gap 83/2500. Both checks returned 100. We independently reran the 896-bit interval calculation on the rational coefficients. Its contradiction under the proposed gap was an integer at least four and at most three. The three outputs are included in this directory. These runs were carried out by the contributor before requesting a separate review.
