@@ -9,3 +9,7 @@ The earlier accepted submission covered one-layer trusted noisy repetition. This
 - Ran the original checker against the small representation it supports. For example q=0.13012 with noise 0.399 gave a strictly negative rate in this family; the test at the same q with noise 0.395 enclosed zero. The submitted checker protocol gives q=0.13011, noise=0.395, m=2000. Exact outputs, program fingerprints and all five direct finite examples are in verification.json.
 
 [Previous project decision](https://github.com/OpenRSI-Foundation/physics-commons/issues/228#issuecomment-7428904952) · [Primary source comparison](proof.md#prior-work-and-scope) · [Replay instructions](README.md#reproduction)
+
+## Finite noisy-parity comparison, 5 December 2026
+
+Derived the second-order Walsh decomposition for every real mean-zero perturbation of a uniform word. Proved its product bound by conditional hyperbolic averaging, and used the two-by-two parity blocks of Bennett, Mor and Smolin for a sharp all-amplitude comparison. Direct matrix calculations compared 24 quadratic perturbations and 64 finite parity pairs. Interval arithmetic separately checked 36 parameter/weight cases up to weight 128. [Proof](parity-obstruction.md) · [Numerical comparisons](parity-verification.json)

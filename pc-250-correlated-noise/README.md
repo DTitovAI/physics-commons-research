@@ -8,6 +8,8 @@ At symmetric error $q=0.13397459$ an explicit construction uses an inner length 
 
 The threshold is sharp for the limiting *single-mode Gaussian affinity criterion*, allowing unequal means and variances. The proof also gives a polynomial upper bound on both block lengths in the inverse distance to the new threshold. [Gaussian-family sharpness](proof.md#sharpness-for-the-single-mode-gaussian-affinity-test) · [Resource scaling](proof.md#how-the-required-block-sizes-grow-near-the-new-boundary)
 
+For comparison, a finite-block converse gives the exact 13.115101…% affinity threshold for every uniform-base noisy parity of any length and amplitude. A Walsh expansion gives the same quadratic boundary for arbitrary bounded perturbations about uniform words. [Proof](parity-obstruction.md) · [Independent matrix and interval checks](parity-verification.json)
+
 ## Reproduction
 
 The analytic error budgets require Python 3 and python-flint 0.9.0. The independent tensor and oscillator comparisons additionally use NumPy and SciPy. Run from this directory.

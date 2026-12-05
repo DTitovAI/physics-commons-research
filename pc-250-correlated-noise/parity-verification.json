@@ -1,0 +1,16 @@
+{
+  "dense_matrix_checks": {
+    "arbitrary_tangent_pairs": 24,
+    "finite_parity_matrix_pairs": 64,
+    "largest_quadratic_error": 2.7755575615628914e-17,
+    "largest_parity_error": 2.0650148258027912e-14
+  },
+  "interval_checks": {
+    "cubic_threshold_bracket": [
+      "0.13115101070766",
+      "0.13115101070767"
+    ],
+    "interval_sign_checks": 36,
+    "maximum_checked_parity_weight": 128
+  }
+}
