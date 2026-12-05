@@ -1,0 +1,8 @@
+{"stage":"references","action":"Read the general matching-reconfiguration sources and the open four-flip problem in Hartarsky, Lichev and Toninelli."}
+{"stage":"exceptions","action":"Enumerated matchings in open small rectangles and independently determined the exact component sizes at 3 by 4 and 4 by 4."}
+{"stage":"structural","action":"Proved two-sided component bounds using even orientations and an exact formula for cactus line graphs. Checked finite and sharp cases."}
+{"stage":"search","action":"Searched for invariant-free canonical prefixes at fixed heights, with all parity-compatible boundary masks, and separately tested corner, straight-edge and periodic frozen configurations."}
+{"stage":"certification","action":"Verified the nine pinned strip windows and finite bases with exhaustive matching enumeration and breadth-first search. Applied the boundary lemma by induction on unrestricted length."}
+{"stage":"mobility","action":"Proved forced disjoint boundary moves and an isometric cube. Capped an explicit staggered periodic bulk using a one-layer parity collar to match the perimeter-order upper bound."}
+{"stage":"crosscheck","action":"Compared with an independent SAT boundary search, a reflected exceptional-box enumerator, and the recent torus and deleted-boundary literature."}
+{"stage":"scope","action":"Ran the registered verifier on the partial submission. It requires a Lean file for the full universal conjecture. Reported its raw result and submitted the partial proofs for review."}

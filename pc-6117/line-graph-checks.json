@@ -1,0 +1,37 @@
+{
+  "labeled_connected_graphs": 395,
+  "cacti": 158,
+  "line_graph_matchings": 2280,
+  "threshold_checks": 993,
+  "sunlet_cycle_length_and_exact_threshold": [
+    [
+      3,
+      6
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      5,
+      10
+    ],
+    [
+      6,
+      12
+    ],
+    [
+      7,
+      14
+    ],
+    [
+      8,
+      16
+    ],
+    [
+      9,
+      18
+    ]
+  ],
+  "additional_multicycle_cacti": 3
+}

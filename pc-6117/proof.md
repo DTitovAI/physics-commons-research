@@ -1,0 +1,53 @@
+# Elementary dimer flips on open triangular-lattice boxes
+
+Use the induced graph on $[m]\times[n]$ with unit steps parallel to $(1,0),(0,1),(1,1)$ and their reverses. Reflecting one coordinate gives the convention with diagonal $(1,-1)$. Assume $m,n\ge2$ and $mn$ even. A state is a perfect matching. A move interchanges the two opposite occupied edges of an elementary rhombus with its two other edges. All simple four-cycles of this lattice are such rhombi. Write $F_{m,n}$ for the resulting undirected graph. Boundaries are open on all four sides.
+
+## Connectivity for strips of arbitrary length
+
+**Theorem 1.** When $\min(m,n)\le10$, $F_{m,n}$ is connected except on $3\times4$ and $4\times4$, up to interchanging the sides. The component sizes on these boxes are respectively $(1,14)$ and $(3,3,50)$. In particular, if $mn\ge A$ guarantees four-flip connectivity at all sizes, $A\ge17$. At each fixed width covered here the connected graphs have diameter of order $n$ as their length $n$ grows.
+
+**Finite lemma.** Number columns from the left. Fix a window of height $h$ and length $b$. Delete any subset of the vertices in its last column. Whenever the remainder has a perfect matching, every such matching can be moved to one whose first $q$ columns have the following fixed matching. If $h$ is even, pair consecutive vertices vertically in column 1 and take $q=1$. If $h$ is odd, match the first two columns to each other horizontally, row by row, and take $q=2$. The usable triples $(h,b,q)$ and maximum number of required moves are:
+
+~~~text
+h       2   3   4   5   6   7   8   9  10
+b       3   6   7   6   4   5   6   5   5
+q       1   2   1   2   1   2   1   2   1
+moves   1   7  15  17  14  21  16  27  22
+~~~
+
+Here is the finite proof procedure. Generate each perfect matching exactly once by pairing the first unmatched vertex with every available neighbor in turn. Generate all simple four-cycles by following three consecutive edges and testing for a closing edge, excluding repeated vertices. Store a switch by its two unordered opposite-edge pairs, removing duplicate descriptions. For each deletion mask with the correct parity, start a multi-source breadth-first search at every matching with the prescribed prefix. If an opposite pair is present, toggle the four edges. Such a move stays a matching of exactly the same remaining vertices. Reversibility implies the reached set is exactly the set of states that can be normalized. Its cardinality equals the independently enumerated total for each mask. Across the nine windows there are 460,900,414 boundary-conditioned matchings. Exact machine integers represent edges and matching equality. Hash collisions are resolved by equality. The [verifier](strip_frontier.cpp) and [result for every window and base size](strip-certificates.json) implement these finite branches.
+
+**Induction on length.** Restrict a full matching to its first $b$ columns. Only vertices in column $b$ can be paired to the exterior. Delete these vertices inside the window and keep their exterior edges fixed. Apply the finite lemma, remove the fixed left prefix, and repeat on the shorter rectangle. Every local switch extends to a legal switch of the original matching. Any two states can therefore be compared with the same canonical prefix and the same connected terminal box. Check all even-area base boxes with $2\le n<b$ by a search from a single matching. At $h=3$ also check $n=6$ directly, so the induction from $n\ge8$ stops there. At $h=4$ the first reduction from $n=7$ stops at $n=6$, above both exceptions. The remaining heights reduce to connected bases. The [independent enumeration](small_exceptions.py) obtains the two exceptional decompositions by comparing matchings at symmetric difference four, using a reflected coordinate convention and no rhombus generator.
+
+The number of reductions is linear in $n$ and their costs and the base diameter are bounded at fixed $h$. For the reverse bound, fill the largest even-by-even subrectangle by horizontal pairs in one state and vertical pairs in another. Tile a remaining last row or column identically in both. A move removes two and adds two dimers, so the distance between these states is at least one fourth of the subrectangle's area.
+
+## Boundary mobility at arbitrary width
+
+**Theorem 2.** Put $s=\min(m,n)$, $L=\max(m,n)$. For $s\ge3$ every matching contains at least $\lfloor L/8\rfloor$ vertex-disjoint flippable rhombi. It lies on an isometric cube of this dimension. Every connected component therefore has at least $2^{\lfloor L/8\rfloor}$ states. For $s\ge3$ and $L$ growing, the minimum degree of $F_{m,n}$ is $\Theta(m+n)$ with absolute constants. Across *all* even-area rectangles with sides at least two, only $3\times4$, up to interchange, admits an isolated matching.
+
+**A boundary patch.** Take a depth-three, length-eight patch along a straight open side. In coordinates $0\le x<3$, $0\le y<8$, the vertices with $x<2$ and $0<y<7$ must be matched in the patch. The exterior sees only the other vertices. There is no partial matching covering all these mandatory vertices that avoids all opposite-edge pairs of rhombi contained in the patch. This small lemma has an exhaustive proof with 76 recursive calls. Start with all patch edges eligible. Choose an uncovered mandatory vertex with the fewest eligible incident edges, and try each such edge. Delete its endpoints from the uncovered set. Forbid all edges meeting it and all edges opposite to it across a rhombus. The search fails at a vertex with no choices. A success would require covering the last mandatory vertex. Optional-to-optional dimers can always be omitted, so the test exhausts every possible way to avoid a flip. The [standard-library verifier](boundary_moves.py) implements the search and also proves the corresponding depth-six, length-seven lemma in 129 calls.
+
+Tile a side of length $L$ by disjoint length-eight windows, disregarding the remainder. Each window contains a move, and performing any subset of these moves in any order gives different states. Two such states differing in $j$ selected windows differ on $4j$ edges, so every path between them takes at least $j$ flips. This proves the isometric-cube claim. For $s\ge6$ both long sides and the unused parts of both short sides can be used simultaneously, giving at least $2\lfloor L/8\rfloor+2\lfloor(s-6)/8\rfloor$ disjoint moves. The lower bound on minimum degree follows. To classify isolated states, the patch covers $s\ge3$, $L\ge8$. The other sizes and width two follow from Theorem 1. Every even box has at least two distinct matchings, by reserving and flipping a $2\times2$ corner in a horizontal or vertical pairing. The components at $4\times4$ all contain more than one state.
+
+**A matching with few moves.** On the infinite lattice assign directions numbered from zero in this order:
+$(1,0),(0,1),(1,1),(-1,0),(0,-1),(-1,-1)$.
+Use the following array of partners, indexed by the row $y\bmod4$ and column $x\bmod2$:
+~~~text
+5 1
+2 4
+1 5
+4 2
+~~~
+The partner map is an involution. For each of its eight residue classes and each pair of the three positive directions, neither opposite-edge pair on the associated parallelogram is fully occupied. Hence this periodic matching has no flippable rhombus. Staggered states in the triangular quantum dimer model are familiar. [Moessner and Sondhi](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.86.1881)
+
+When both side lengths $w,h$ are at least four, keep only its dimers inside the inner rectangle $1\le x\le w-2$, $1\le y\le h-2$. Unmatched inner sites are confined to its perimeter. Their number is even because the inner area has the parity of the full area. The following collar pairs these holes to the outer perimeter and completes the matching.
+
+Traverse the outer ring along the bottom toward the right, up the right side, left along the top and down the left. To each inner hole assign the following consecutive pair of adjacent ring sites. On the bottom take $(x-1,0),(x,0)$ and on the top $(x+1,h-1),(x,h-1)$, including inner corners. On the right take $(w-1,y),(w-1,y+1)$ and on the left $(0,y),(0,y-1)$ for the remaining sites. Each hole is adjacent to both candidates. The assigned ring edges are distinct, occur in traversal order and have no interior overlap. Consecutive ones may share an endpoint. Enumerate them in ring order, starting at index zero. For the $i$th hole choose the candidate with perimeter index of parity $i\bmod 2$. The choices are ordered and distinct because adjacent choices have opposite parity; the same holds across the closing edge since the number of holes is even. Every cyclic gap thus has an even number of unused ring sites. Match them consecutively. With no holes, pair the ring directly.
+
+Every flippable rhombus now touches the outer ring. A lattice vertex belongs to at most 12 elementary rhombi, giving at most $24(w+h-2)$ moves for this matching. At width three, even counting all rhombi gives an upper bound linear in $L$. This completes the matching upper bound. The [independent numerical checks of the collar](boundary-certificates.json) include all 680 even subsets on four small perimeters and direct counts on several larger boxes.
+
+## Relation to earlier work and to the open question
+
+Hartarsky, Lichev and Toninelli proved connectivity on all these rectangles using flips of lengths four and six. They identified the isolated $3\times4$ configuration and asked whether four edges suffice for all sufficiently large areas. Their Remark 17 discusses minimum degrees when longer moves are allowed. Theorems 1 and 2 specialize to elementary four-edge moves. Xu's recent preprint reports four-flip connectivity of the non-frozen part of each topological sector on large tori of bounded aspect ratio. Its Table 3 already enumerates four-flip failures over deleted-boundary sectors for several small parallelograms, including $4\times4$. The strip induction here treats arbitrary lengths with all four sides open. Our outer boundary is open; in particular our minimum-degree result relies on that boundary. Neither mobility nor exponentially large individual components establishes connectivity when both sides exceed ten. [Hartarsky, Lichev and Toninelli](https://arxiv.org/abs/2304.10930) · [Xu](https://arxiv.org/abs/2612.02204)
+
+For the other structural direction of PC-6117 we give an [even-orientation argument for line graphs, including an exact formula on cacti](line-graphs.md). The supplied Lean benchmark tests the universal eventual-connectivity statement. The partial theorems above are submitted for review with their own independently replayable proofs.

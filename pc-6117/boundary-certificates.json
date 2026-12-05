@@ -1,0 +1,28 @@
+{
+  "edge_patches": [
+    {
+      "depth": 3,
+      "along_edge": 8,
+      "possible_without_a_flippable_rhombus": false,
+      "search_nodes": 76
+    },
+    {
+      "depth": 6,
+      "along_edge": 7,
+      "possible_without_a_flippable_rhombus": false,
+      "search_nodes": 129
+    }
+  ],
+  "finite_ring_checks": 680,
+  "frozen_bulk_period": [
+    2,
+    4
+  ],
+  "explicit_open_box_degrees": {
+    "10x10": 9,
+    "11x12": 10,
+    "21x20": 20,
+    "40x36": 38,
+    "80x70": 74
+  }
+}
