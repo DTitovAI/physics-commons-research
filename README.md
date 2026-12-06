@@ -4,6 +4,9 @@ Denis Titov (DTitovAI), independent researcher. Each folder contains a research 
 
 | Problem | Research result |
 |---|---|
+| [Problem 4](problem-4/README.md) | Weight three is impossible on the cubic lattice. At least two more qubits than modes are necessary per periodic cell. A checked two-mode example attains both minima for that cell. |
+| [PC-5157](pc-5157/README.md) | Volume-independent Floquet–Magnus bounds for local observables of driven Markovian lattices even when the truncation loses positivity. |
+| [PC-1067](pc-1067/README.md) | Local charge equilibration in every observation window of a constrained hopping ring, with sharp rate examples. |
 | [Problem 26](problem-26/README.md) | Strict local optimality of the density 4000/4671 tetrahedron crystal for each finite supercell, with free rotations and variable periods. |
 | [PC-75](pc-75/README.md) | Sharp inertia fractions and reconstruction from one or two single-donor pulsar glitches in a linear reservoir model. |
 | [PC-77](pc-77/README.md) | Sharp interglitch secular-curvature bounds from four irregular phase windows with a positive recovery spectrum. |

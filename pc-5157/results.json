@@ -1,0 +1,45 @@
+{
+  "classical_exact": {
+    "log_degree": 7,
+    "zero_defect_degrees": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "forbidden_rate_second_coefficient": "-1/8"
+  },
+  "spin_diagnostic": [
+    {
+      "period": 0.2,
+      "periods": 5,
+      "stroboscopic": 0.0001095140409917797,
+      "intermediate": 0.00011174295400916656,
+      "correction": 0.00022824079119480902
+    },
+    {
+      "period": 0.1,
+      "periods": 10,
+      "stroboscopic": 1.390608745664314e-05,
+      "intermediate": 1.4066106772366863e-05,
+      "correction": 2.7924480089714093e-05
+    },
+    {
+      "period": 0.05,
+      "periods": 20,
+      "stroboscopic": 1.752089951291675e-06,
+      "intermediate": 1.7627770202414981e-06,
+      "correction": 3.452054668194788e-06
+    },
+    {
+      "period": 0.025,
+      "periods": 40,
+      "stroboscopic": 2.198840969966434e-07,
+      "intermediate": 2.2057406367091343e-07,
+      "correction": 4.2908506416230716e-07
+    }
+  ]
+}
