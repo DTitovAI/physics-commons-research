@@ -1,0 +1,135 @@
+LOCAL RESEARCH VERIFICATION — 2026-12-06
+Physics Commons Problem 98, partial result. No official checker verdict.
+All commands used Python with assertions enabled. The two face reports predate this refinement.
+
+Fresh integer positivity, exact.py
+moment orbits 1702 directions 3192 cross 0
+point 153951/250000 9/100 penalty 9/125000 operators 1103 conditional 5890
+verified 0 1 1715
+verified 0 -1 1715
+Finished factor columns 512/4719
+verified 1 1 4719
+Finished factor columns 512/4719
+verified 1 -1 4719
+Finished factor columns 512/4719
+verified 2 1 4719
+Finished factor columns 512/4719
+verified 2 -1 4719
+Finished factor columns 512/13156
+Finished factor columns 10752/13156
+verified 3 1 13156
+Finished factor columns 512/13156
+Finished factor columns 10752/13156
+verified 3 -1 13156
+Finished factor columns 512/4719
+verified 4 1 4719
+Finished factor columns 512/4719
+verified 4 -1 4719
+Finished factor columns 512/13156
+Finished factor columns 10752/13156
+verified 5 1 13156
+Finished factor columns 512/13156
+Finished factor columns 10752/13156
+verified 5 -1 13156
+Finished factor columns 512/13156
+Finished factor columns 10752/13156
+verified 6 1 13156
+Finished factor columns 512/13156
+Finished factor columns 10752/13156
+verified 6 -1 13156
+Finished factor columns 512/37037
+Finished factor columns 10752/37037
+Finished factor columns 20992/37037
+Finished factor columns 31232/37037
+verified 7 1 37037
+Finished factor columns 512/37037
+Finished factor columns 10752/37037
+Finished factor columns 20992/37037
+Finished factor columns 31232/37037
+verified 7 -1 37037
+verified all blocks 16 184754
+Elapsed 396.61 s, peak RSS 3315187712 bytes.
+Report SHA-256 1e3c35f48fbaabb7dc105ab436257d0f8e09fc5dd697a1b232f6cbaeef98b26b
+
+Rebuilt matrices, charge and bound from fresh proof, audit.py --report
+Checking supplied Gram margins against regenerated matrices.
+This step does not refactor matrices. Run exact.py first for a fresh proof.
+moment orbits 1702 directions 3192 cross 0
+point 153951/250000 9/100 penalty 9/125000 operators 1103 conditional 5890
+reconstructed sector matrices 16
+5049622257/8200654600 307879/500000 8954533/14270100000000
+All 16 matrix fingerprints matched the archive. Five mutations rejected.
+
+Inherited edge and coherence blocks, reconstruction only
+moment orbits 1702 directions 3192 cross 0
+point 63/100 9/100 penalty -27/50000 operators 501 conditional 5890
+Regenerated inputs. Vertex, edge, magnetization and vacuum tests: 9877
+hashed 0 1 1715
+hashed 0 -1 1715
+hashed 1 1 4719
+hashed 1 -1 4719
+hashed 2 1 4719
+hashed 2 -1 4719
+hashed 3 1 13156
+hashed 3 -1 13156
+hashed 4 1 4719
+hashed 4 -1 4719
+hashed 5 1 13156
+hashed 5 -1 13156
+hashed 6 1 13156
+hashed 6 -1 13156
+hashed 7 1 37037
+hashed 7 -1 37037
+All 16 matrix fingerprints matched.
+Fresh integer positivity checks: False
+moment orbits 1702 directions 3192 cross 0
+point 63/100 9/100 penalty -9/25000 operators 501 conditional 5890
+Regenerated inputs. Vertex, edge, magnetization and vacuum tests: 9877
+hashed 0 1 1715
+hashed 0 -1 1715
+hashed 1 1 4719
+hashed 1 -1 4719
+hashed 2 1 4719
+hashed 2 -1 4719
+hashed 3 1 13156
+hashed 3 -1 13156
+hashed 4 1 4719
+hashed 4 -1 4719
+hashed 5 1 13156
+hashed 5 -1 13156
+hashed 6 1 13156
+hashed 6 -1 13156
+hashed 7 1 37037
+hashed 7 -1 37037
+All 16 matrix fingerprints matched.
+Fresh integer positivity checks: False
+Archive summary and geometry checks reproduced (results.json in problem-98-faces).
+Rechecked 64 boxes and 87808 labeled pairs. All six negative controls rejected.
+
+Fresh reconstruction of both affine forms, obstruction.py
+combined problem-98-overlap unrestricted.json 6484
+combined problem-98-overlap target-energy.json 6484
+combined problem-98-vertical-star bulk.json 6484
+combined bulk bulk.json 9877
+combined energy bulk.json 9877
+combined nine bulk.json 9877
+combined bulk bulk.json 11413
+combined walls bulk.json 11413
+combined edge bulk.json 11413
+combined coherence bulk.json 11413
+combined bulk bulk.json 11413
+orientation 01234678A 92377 14217652 256000000000000
+orientation 01234678A 92377 14217652 256000000000000
+01234678A intercept -0.0009471389796372841 slope 0.191648155570033 zero 0.0049420719798744725
+orientation 12345689A 92377 15009313 256000000000000
+orientation 12345689A 92377 15009313 256000000000000
+12345689A intercept -0.03564228579315422 slope -0.777535565127053 zero -0.04584007136359106
+mixture expectation independent of the transfer -0.007807820553260438
+
+Auxiliary archived checks, check_reports.py
+patch.json positive blocks 10
+six-checks.json positive blocks 8
+Incompatible necessary transfer coefficients verified from the archived rational forms
+
+Explicit encoding size estimate, size.py
+{'nonzero_words_per_image': 751507, 'images': 32, 'conservative_min_bytes': 144289344, 'limit': 8388608}

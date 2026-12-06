@@ -1,0 +1,17 @@
+combined problem-98-overlap unrestricted.json 6484
+combined problem-98-overlap target-energy.json 6484
+combined problem-98-joined bulk.json 6484
+combined bulk bulk.json 9877
+combined energy bulk.json 9877
+combined nine bulk.json 9877
+combined bulk bulk.json 11413
+combined walls bulk.json 11413
+combined edge bulk.json 11413
+combined coherence bulk.json 11413
+combined bulk bulk.json 11413
+orientation 12345689A 92377 15009313 256000000000000
+orientation 12345689A 92377 15009313 256000000000000
+trial 12345689A 92377 -0.03565310815252892 -0.03564228579315422
+orientation 01234567A 92377 12260882 256000000000000
+orientation 01234567A 92377 14448570 256000000000000
+trial 01234567A 92377 -0.022297728067409664 -0.022287224193046625

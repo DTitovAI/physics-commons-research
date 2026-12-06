@@ -1,0 +1,27 @@
+assembled 123456789-3 50193
+123456789-3 0 of 1 dimension 50193
+Finished factor columns 512/50193
+Finished factor columns 10752/50193
+Finished factor columns 20992/50193
+Finished factor columns 31232/50193
+Finished factor columns 41472/50193
+assembled 123456789-2 17875
+123456789-2 0 of 1 dimension 17875
+Finished factor columns 512/17875
+Finished factor columns 10752/17875
+assembled 12345678 24309
+12345678 0 of 2 dimension 6434
+Finished factor columns 512/6434
+12345678 1 of 2 dimension 17875
+Finished factor columns 512/17875
+Finished factor columns 10752/17875
+assembled 1234689A 24309
+1234689A 0 of 2 dimension 6434
+Finished factor columns 512/6434
+1234689A 1 of 2 dimension 17875
+Finished factor columns 512/17875
+Finished factor columns 10752/17875
+assembled H 125
+H 0 of 2 dimension 34
+H 1 of 2 dimension 91
+positive on all test spaces
