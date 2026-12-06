@@ -1,0 +1,62 @@
+{
+  "support": {
+    "one_orbit_representatives": {
+      "1": 1,
+      "2": 124,
+      "3": 5405,
+      "4": 136990
+    },
+    "primitive_norm_signatures": {
+      "((2,), 1)": 1,
+      "((4,), 1)": 1,
+      "((1, 2), 2)": 1,
+      "((2, 2), 1)": 2,
+      "((1, 1, 2), 3)": 1
+    }
+  },
+  "cube": {
+    "all_four_qubit_cliques_by_light_duals": {
+      "2": 216
+    },
+    "face_triples": 262144,
+    "rank_counts": {
+      "20": 1,
+      "22": 21,
+      "24": 231,
+      "26": 1603,
+      "28": 7644,
+      "30": 25284,
+      "32": 57232,
+      "34": 82320,
+      "36": 65856,
+      "38": 21952
+    }
+  },
+  "finite_lifts": {
+    "graphs": 36864,
+    "components": 41432,
+    "equality_n2": 1536,
+    "equality_n4": 96,
+    "with_high_degree": 16128
+  },
+  "shapes": {
+    "total": 20,
+    "thin": 10,
+    "remaining": [
+      "2x2x2",
+      "2x2x3",
+      "2x2x4",
+      "2x3x3",
+      "2x3x4",
+      "2x4x4",
+      "3x3x3",
+      "3x3x4",
+      "3x4x4",
+      "4x4x4"
+    ]
+  },
+  "parity": {
+    "directed_matchings": 25,
+    "dressing_tests": 2400
+  }
+}
