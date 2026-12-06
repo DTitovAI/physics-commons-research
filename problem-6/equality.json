@@ -1,0 +1,96 @@
+[
+  {
+    "inputs": 5,
+    "graph": 10879,
+    "corners_per_root_after_Z_fix": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "balanced_rank_one_cut": null,
+    "layer_adjacency_bitmasks": [
+      [
+        56,
+        52,
+        42,
+        37,
+        35,
+        31
+      ]
+    ],
+    "relabel_to_wheel": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    ],
+    "full_rank_triples": 20
+  },
+  {
+    "inputs": 9,
+    "graph": 9642516409849,
+    "corners_per_root_after_Z_fix": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "balanced_rank_one_cut": [
+      0,
+      3,
+      4,
+      7,
+      9
+    ],
+    "layer_adjacency_bitmasks": [
+      [
+        26,
+        21,
+        50,
+        49,
+        47,
+        28
+      ],
+      [
+        26,
+        21,
+        50,
+        49,
+        47,
+        28
+      ]
+    ],
+    "relabel_to_wheel": [
+      [
+        0,
+        3,
+        2,
+        4,
+        5,
+        1
+      ],
+      [
+        0,
+        3,
+        2,
+        4,
+        5,
+        1
+      ]
+    ],
+    "full_rank_triples": 40
+  }
+]

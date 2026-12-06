@@ -1,0 +1,9 @@
+vertices 2 unrooted LC reps 1 iso 1
+vertices 3 unrooted LC reps 1 iso 2
+vertices 4 unrooted LC reps 2 iso 6
+vertices 5 unrooted LC reps 4 iso 21
+vertices 6 unrooted LC reps 11 iso 112
+vertices 7 unrooted LC reps 26 iso 853
+vertices 8 unrooted LC reps 101 iso 11117
+vertices 9 unrooted LC reps 440 iso 261080
+vertices 10 unrooted LC reps 3132 iso 11716571

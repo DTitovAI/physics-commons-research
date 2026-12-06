@@ -1,0 +1,177 @@
+{
+  "physical_sectors": [
+    {
+      "L": 5,
+      "N": 1,
+      "states": 5,
+      "spin_eigen_error": 5.160150053005153e-16,
+      "measurement_error": 2.7755575615628914e-17
+    },
+    {
+      "L": 5,
+      "N": 2,
+      "states": 10,
+      "spin_eigen_error": 5.613217783960923e-16,
+      "measurement_error": 1.6653345369377348e-16
+    },
+    {
+      "L": 5,
+      "N": 3,
+      "states": 10,
+      "spin_eigen_error": 4.660979106065486e-16,
+      "measurement_error": 1.6653345369377348e-16
+    },
+    {
+      "L": 5,
+      "N": 4,
+      "states": 5,
+      "spin_eigen_error": 5.172435385014803e-16,
+      "measurement_error": 8.326672684688674e-17
+    },
+    {
+      "L": 7,
+      "N": 1,
+      "states": 7,
+      "spin_eigen_error": 5.620075719058478e-16,
+      "measurement_error": 5.551115123125783e-17
+    },
+    {
+      "L": 7,
+      "N": 2,
+      "states": 21,
+      "spin_eigen_error": 2.448161348223004e-15,
+      "measurement_error": 6.106226635438361e-16
+    },
+    {
+      "L": 7,
+      "N": 3,
+      "states": 35,
+      "spin_eigen_error": 6.473657049138937e-16,
+      "measurement_error": 2.7755575615628914e-16
+    },
+    {
+      "L": 7,
+      "N": 4,
+      "states": 35,
+      "spin_eigen_error": 2.023160624074666e-15,
+      "measurement_error": 7.771561172376096e-16
+    },
+    {
+      "L": 7,
+      "N": 5,
+      "states": 21,
+      "spin_eigen_error": 6.473657049138937e-16,
+      "measurement_error": 3.885780586188048e-16
+    },
+    {
+      "L": 7,
+      "N": 6,
+      "states": 7,
+      "spin_eigen_error": 1.837955691102267e-15,
+      "measurement_error": 4.440892098500626e-16
+    }
+  ],
+  "max_minor_error": 2.7755591714033825e-17,
+  "rounding": [
+    {
+      "L": 127,
+      "block": 4,
+      "branches": [
+        {
+          "sign": -1,
+          "number": 60,
+          "density": 0.4724409,
+          "cut_energy": -0.6218091,
+          "max_entry_error": 0.00442325
+        },
+        {
+          "sign": 1,
+          "number": 68,
+          "density": 0.5354331,
+          "cut_energy": -0.3537034,
+          "max_entry_error": 0.00544671
+        }
+      ]
+    },
+    {
+      "L": 509,
+      "block": 4,
+      "branches": [
+        {
+          "sign": -1,
+          "number": 238,
+          "density": 0.4675835,
+          "cut_energy": 0.7666311,
+          "max_entry_error": 0.00132768
+        },
+        {
+          "sign": 1,
+          "number": 270,
+          "density": 0.5304519,
+          "cut_energy": 0.440675,
+          "max_entry_error": 0.00110576
+        }
+      ]
+    },
+    {
+      "L": 2039,
+      "block": 4,
+      "branches": [
+        {
+          "sign": -1,
+          "number": 956,
+          "density": 0.4688573,
+          "cut_energy": -0.1787932,
+          "max_entry_error": 0.00013679
+        },
+        {
+          "sign": 1,
+          "number": 1084,
+          "density": 0.5316332,
+          "cut_energy": -0.8978405,
+          "max_entry_error": 0.00040806
+        }
+      ]
+    },
+    {
+      "L": 8191,
+      "block": 4,
+      "branches": [
+        {
+          "sign": -1,
+          "number": 3840,
+          "density": 0.4688072,
+          "cut_energy": -0.5053276,
+          "max_entry_error": 6.301e-05
+        },
+        {
+          "sign": 1,
+          "number": 4352,
+          "density": 0.5313149,
+          "cut_energy": -0.5694753,
+          "max_entry_error": 6.838e-05
+        }
+      ]
+    },
+    {
+      "L": 32749,
+      "block": 4,
+      "branches": [
+        {
+          "sign": -1,
+          "number": 15352,
+          "density": 0.4687777,
+          "cut_energy": -0.9874746,
+          "max_entry_error": 2.864e-05
+        },
+        {
+          "sign": 1,
+          "number": 17398,
+          "density": 0.5312529,
+          "cut_energy": -0.1032015,
+          "max_entry_error": 3.94e-06
+        }
+      ]
+    }
+  ]
+}

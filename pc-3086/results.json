@@ -1,0 +1,66 @@
+{
+  "physical_checks": [
+    {
+      "sites": 4,
+      "dimension": 81,
+      "cases": 9,
+      "max_absolute_error": 4.718447854656915e-16,
+      "min_observed_spin_to_density": 0.986956588
+    },
+    {
+      "sites": 5,
+      "dimension": 243,
+      "cases": 9,
+      "max_absolute_error": 1.6653345369377348e-16,
+      "min_observed_spin_to_density": 1.012759479
+    },
+    {
+      "sites": 6,
+      "dimension": 729,
+      "cases": 9,
+      "max_absolute_error": 1.2836953722228372e-16,
+      "min_observed_spin_to_density": 1.007294718
+    }
+  ],
+  "thermal_lengths": [
+    {
+      "T": 0.04,
+      "xi": 2.208536248,
+      "T_xi": 0.08834145
+    },
+    {
+      "T": 0.01,
+      "xi": 4.442307725,
+      "T_xi": 0.044423077
+    },
+    {
+      "T": 0.0025,
+      "xi": 8.897374714,
+      "T_xi": 0.022243437
+    },
+    {
+      "T": 0.000625,
+      "xi": 17.801146488,
+      "T_xi": 0.011125717
+    }
+  ],
+  "scaled_Bessel": [
+    [
+      10,
+      0.4470152658
+    ],
+    [
+      100,
+      0.4472944747
+    ],
+    [
+      1000,
+      0.4473067295
+    ],
+    [
+      10000,
+      0.4473072911
+    ]
+  ],
+  "limit": 0.4473073184
+}

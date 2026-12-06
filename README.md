@@ -4,6 +4,9 @@ Denis Titov (DTitovAI), independent researcher. Each folder contains a research 
 
 | Problem | Research result |
 |---|---|
+| [Problem 6](problem-6/README.md) | Up to nine independent inputs cannot improve the five-qubit face-state threshold. The nine-input boundary tensor splits into two wheels. |
+| [PC-2225](pc-2225/README.md) | A pure state can thermalize on every window of a prescribed size while a macroscopic density has two peaks. An initial charge criterion determines concentration on a spin ring. |
+| [PC-3086](pc-3086/README.md) | At each positive temperature a local spin commutator forces exponential cone speed at least two in an impenetrable gas with quadratic dispersion. |
 | [Problem 4](problem-4/README.md) | Weight three is impossible on the cubic lattice. At least two more qubits than modes are necessary per periodic cell. A checked two-mode example attains both minima for that cell. |
 | [PC-5157](pc-5157/README.md) | Volume-independent Floquet–Magnus bounds for local observables of driven Markovian lattices even when the truncation loses positivity. |
 | [PC-1067](pc-1067/README.md) | Local charge equilibration in every observation window of a constrained hopping ring, with sharp rate examples. |

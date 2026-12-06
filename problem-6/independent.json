@@ -1,0 +1,32 @@
+{
+  "connected_unrooted": [
+    1,
+    2,
+    6,
+    21,
+    112,
+    853,
+    11117,
+    261080,
+    11716571
+  ],
+  "connected_rooted": [
+    1,
+    3,
+    11,
+    58,
+    407,
+    4306,
+    72489,
+    2111013
+  ],
+  "through_8_rooted": 120732308,
+  "through_9_allroots": 2120982414,
+  "equal_size": [
+    1,
+    5,
+    9
+  ],
+  "dense_maximizers": 17,
+  "max_dense_error": 2.1904104836308336e-15
+}
