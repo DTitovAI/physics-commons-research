@@ -1,0 +1,12 @@
+{
+  "pieces": 4096,
+  "angles_sha256": "4fdc2da45c6656b7f01814e5c8d1e810b71f36bf713709e5610ecc3f2fc7f493",
+  "center": "1902847350309/250000000000",
+  "radius": "1/1000000000",
+  "inverse_norm": "289097/50000",
+  "branch_upper_display": -0.9999990594803836,
+  "correction_upper_display": 4.66490568465669e-13,
+  "contraction_upper_display": 3.548715580837175e-05,
+  "duration_strictly_below": "7.61139",
+  "exact_existence": true
+}

@@ -1,0 +1,3 @@
+terminal rejected as expected
+cell 1 drift rejected as expected
+All-zero phase sequence rejected as expected
