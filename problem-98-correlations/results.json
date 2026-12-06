@@ -1,0 +1,57 @@
+{
+  "positivity_recomputed_by_this_command": false,
+  "archived_blocks": 84,
+  "bounds": {
+    "g_endpoint": "26626603/43259900",
+    "g_proved": "615503/1000000",
+    "gap_coefficient": "47703/307822000000",
+    "planar_endpoint": "31859/50008",
+    "planar_proved": "318539/500000",
+    "planar_gap_at_target_g": "8849/796475",
+    "side": {
+      "normalized_g": "125906/200009",
+      "normalized_h": "7800/200009",
+      "h_endpoint": "212376/5829191",
+      "h_proved": "36433/1000000",
+      "gap_at_rounded_h": "1084297/19115400000000",
+      "mixed_weight": "1769879641/1894487075",
+      "other_endpoint": "plane"
+    },
+    "paired": {
+      "normalized_g": "105031/166700",
+      "normalized_h": "415/10002",
+      "h_endpoint": "1312983223/31492751040",
+      "h_proved": "41691/1000000",
+      "gap_at_rounded_h": "523733356702/3267994726684140625",
+      "mixed_weight": "522716189/524879184",
+      "other_endpoint": "bulk"
+    },
+    "energy": {
+      "lift_per_dimer": "3/200",
+      "lower_per_spin": "-153/400",
+      "upper_per_spin": "-3/8",
+      "maximum_gain_per_spin": "3/400",
+      "proportional_reduction": "17/80"
+    },
+    "damped": {
+      "damping": "231/250",
+      "triplet_gap": "9/2000",
+      "independent_set_threshold": "7/10",
+      "asymptotic_run_length": 7
+    },
+    "nine": {
+      "damping": "119/125",
+      "triplet_gap": "9/5000",
+      "independent_set_threshold": "2/3",
+      "asymptotic_run_length": 9
+    },
+    "interpolation": {
+      "target_penalty_per_triplet": "33349313/1478050687",
+      "damping": "1911/2000",
+      "triplet_gap": "1/48000",
+      "phase_flip_probability": "89/4000",
+      "independent_set_threshold": "81/125",
+      "asymptotic_single_imbalance_share_strict_upper": "59/200"
+    }
+  }
+}

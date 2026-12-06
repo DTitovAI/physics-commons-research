@@ -1,0 +1,7 @@
+OpenPhysics-Bench Problem 98, official checker SHA-256 0b6c599ef2c73e0b7c3bafc3784f1567cceb27cf2847e93510babc1efa6d6183
+
+Complete explicit general-box input (2977188950 bytes), stdout
+{"valid": false, "level": "invalid", "milestone": "invalid", "score": 0, "message": "certificate.json exceeds 8 MiB (built-in records)", "records_version": "8893e6f8aa86"}
+
+Earlier compact control at g=0.567661, stdout
+{"valid": true, "level": "L3", "milestone": "L3", "score": 0, "message": "certified ground state at g=567661/1000000, h=9/100 with energy -3/8 per spin on every even periodic box with sides >= [4, 4, 4] (built-in records)", "g_exact": "567661/1000000", "h_exact": "9/100", "energy_per_spin_exact": "-3/8", "minimum_sides": [4, 4, 4], "words": 392, "square_pairs": 0, "orbit_visits": 768, "orbit_work": 40448, "matrix_work": 104896, "native_cubes": 0, "exact_cubes": 2066304, "dominance_fallbacks": 0, "records_version": "8893e6f8aa86"}
