@@ -1,0 +1,57 @@
+{
+  "certificates": {
+    "walls": {
+      "sha256": "c5092ac41b703d300b15026fa01313251fc5a9fe4588cf4adf98d885c2c3f966",
+      "report_sha256": "607478aed9b0dfc20356805cb59ccffaf327da1ed93421da6fffd0c4fa616c37",
+      "blocks": 16,
+      "dimension": 184754,
+      "peak_rss_bytes": 2472509440,
+      "seconds": 1149.06,
+      "orbit_differences": 5890
+    },
+    "bulk": {
+      "sha256": "f5c77b69dcda185a38ac882c60706ef92b88dbe80834b6606a369524e5809434",
+      "report_sha256": "2e2ff63b09f4c6a1e211eb385f840b6da24326d7970fadfcdb4a22447a07324c",
+      "blocks": 16,
+      "dimension": 184754,
+      "peak_rss_bytes": 2431778816,
+      "seconds": 858.38,
+      "orbit_differences": 5890
+    }
+  },
+  "before_using_residual_margins": {
+    "stability_endpoint": "26633177/43256300",
+    "rounded_g": "307853/500000",
+    "gap_at_rounded_g": "67761/153949000000",
+    "h": "9/100",
+    "at_target": {
+      "g": "63/100",
+      "D": "9/5000",
+      "W": "-4/25",
+      "necessary_strict_ratio_W_over_D": "9/800"
+    }
+  },
+  "with_residual_margins": {
+    "shares_per_ten_million": {
+      "walls": [
+        105,
+        30,
+        105
+      ],
+      "bulk": [
+        1,
+        4,
+        21
+      ]
+    },
+    "coefficient_D": "57/31250",
+    "strict_wall_ratio": "57/5000",
+    "reduced_loss": "617/5000000",
+    "anchor_g": "9/200",
+    "anchor_coefficient": "41/50",
+    "vertical_only_endpoint": "26633177/43256170",
+    "exact_g": "504958273/820123400",
+    "rounded_g": "61571/100000",
+    "gap": "47193/285398000000"
+  }
+}

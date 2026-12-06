@@ -1,0 +1,51 @@
+{
+  "energy_weights": [
+    "1/72",
+    "57/31250",
+    "4/25"
+  ],
+  "necessity": "57/5000",
+  "layers": {
+    "boundary_cost": "27/200",
+    "maximum_radius": 24,
+    "growth_ratio": "165448/151875",
+    "gap_rounded_down": "1/10000",
+    "gap_approximation": 0.00021518794986208448
+  },
+  "centres": {
+    "boundary_cost": "27/20",
+    "maximum_radius": 233,
+    "growth_ratio": "1532323/1518750",
+    "gap_rounded_down": "1/10000",
+    "gap_approximation": 0.00010539334000716634
+  },
+  "coherence": {
+    "largest_delta_bound": 4,
+    "loss_coefficient_upper": "2869/4500",
+    "rounded_loss": "16/25",
+    "mean_count_cutoff": 6600
+  },
+  "windows": {
+    "widths": [
+      2400,
+      2400,
+      1200
+    ],
+    "mean_in_window": 19500,
+    "strict_ratio": "1/10000",
+    "slab_width": 150,
+    "mean_per_layer": 130
+  },
+  "finite_switch": {
+    "delta": "911/500000",
+    "constant": "929/1000",
+    "joint_penalty": "51/50",
+    "positions": 137,
+    "comparisons": 2192,
+    "peak_constant_at": 23,
+    "peak_penalty_at": 45,
+    "mean_count": 510,
+    "window_mean": 1050,
+    "slab_mean_per_layer": 7
+  }
+}
