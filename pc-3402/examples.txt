@@ -1,0 +1,5 @@
+M=6, initial plus, J=0.65, t/M=0.01, approximate D=0.01185
+M=6, initial plus, J=0.65, t/M=0.10, approximate D=0.11049
+M=6, initial plus, J=0.65, t/M=0.50, approximate D=0.37078
+M=6, initial plus, J=0.65, t/M=1.00, approximate D=0.47882
+Passed 192 local record tests and 48 collective cases, with 4 two-grid comparisons.

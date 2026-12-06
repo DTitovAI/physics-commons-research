@@ -1,0 +1,10 @@
+# Research record for PC-3402
+
+6 December 2026 · Denis Titov · OpenAI Codex (GPT-6)
+
+1. Read the problem and the monitored-ensemble section of Liang et al. Checked the finite-horizon theorem of Guo, earlier control and quantum filtering work, collective spin monitoring, and the recent fluctuation question. Searches included uniform-in-time feedback, propagation of chaos, common noise, Dicke projection and conditional spin squeezing. The initial 274 public threads did not contain this problem number.
+2. Restricted the model to number-conserving interaction and diagonal feedback. A direct finite-time coupling bound grows with the horizon. Used a common part of the two Gaussian observation laws to keep a symmetric subset untouched, then used the posterior collapse estimate at late times to avoid infinite-horizon Gronwall growth.
+3. For the separate collective experiment, removed a record-dependent product rotation before averaging. Tested the remaining Gaussian dephasing identity. To address necessity even for very long times used number-preserving pair coherence together with the estimation error of the total number and the conditional uncertainty relation.
+4. Reviewed centering for arbitrary permutation-invariant data. The centered off-site variance estimate uses three times the initial two-site error, allowing the one-site mean to differ from its limit. Distinguished convergence at fixed time from approximation by the observed rotation at growing times.
+5. Ran `python3 check_examples.py` with NumPy. The coarse quadrature for the trace distance was sensitive to resolution at t/M = 1. Replaced it with a composite rule and two-grid comparisons. The four displayed values agree within the specified tolerance on refinement. All 192 local tests and 48 collective cases passed. These tests do not establish an asymptotic claim.
+6. The site specifies expert review with no checker. The activity file summarizes retained work and command results in redacted form and is not a raw session export.

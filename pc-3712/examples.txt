@@ -1,0 +1,10 @@
+N= 1  orbitals= 1  pairs= 0  reconstruction=exact  lim(w/s)=1/2
+N= 2  orbitals= 2  pairs= 1  reconstruction=exact  lim(w/s)=3/2
+N= 3  orbitals= 3  pairs= 3  reconstruction=exact  lim(w/s)=3
+N= 4  orbitals= 4  pairs= 6  reconstruction=exact  lim(w/s)=5
+N= 5  orbitals= 5  pairs=10  reconstruction=exact  lim(w/s)=15/2
+N= 6  orbitals= 6  pairs=15  reconstruction=exact  lim(w/s)=21/2
+N= 7  orbitals= 7  pairs=21  reconstruction=exact  lim(w/s)=14
+N= 8  orbitals= 8  pairs=28  reconstruction=exact  lim(w/s)=18
+N= 9  orbitals= 9  pairs=36  reconstruction=exact  lim(w/s)=45/2
+N=10  orbitals=10  pairs=45  reconstruction=exact  lim(w/s)=55/2
