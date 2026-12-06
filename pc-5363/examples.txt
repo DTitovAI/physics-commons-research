@@ -1,0 +1,5 @@
+site: 512 triples per gauge, 4096 cocycle checks per gauge, 512 gauge changes verified
+nonsplit Z4: 64 triples per gauge, 256 cocycle checks per gauge, 64 gauge changes verified
+Kramers: 64 triples per gauge, 256 cocycle checks per gauge, 64 gauge changes verified
+rational cut and stabilization identities: 4096 cases
+Pauli central commutator = -1; all finite checks passed.

@@ -1,0 +1,5 @@
+reference B + (-1/4)I: inertia (+,-) = (5, 3)
+reference B + (0)I: inertia (+,-) = (5, 3)
+reference B + (1/4)I: inertia (+,-) = (5, 3)
+half-signature +1 preserved, 17 samples and an exact full-path bound
+64 high modes checked, normalized Hamiltonian change = 2^k/6

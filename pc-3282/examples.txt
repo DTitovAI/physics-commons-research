@@ -1,0 +1,12 @@
+modes: 98 positive integer pairs, 392 low test columns
+||Y|| <= 1.000986474
+||V|| <= 3.002959422
+off-diagonal <= 0.044428830
+C <= 1.000986474
+||T|| <= 2.414213563
+patch loss <= 0.050978911
+residual <= 0.209319082
+continuum gap for B >= 0.154279801
+strict radius for ||delta M||_infty >= 0.154127758
+normalized gap along the path at radius 0.15 >= 0.001311692
+All interval directions verified by integer arithmetic.
