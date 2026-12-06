@@ -1,0 +1,1 @@
+{"geometry_checks": 115166, "iterate": 32, "level": "A", "message": "validated all four transitions (using built-in records)", "milestone": "L4", "records_version": "f5ebedac85f2", "score": 100, "taylor_steps": 57486, "taylor_work": 229944, "time_bounds_ticks": [2276139724753072928, 2317219733361053309], "valid": true, "windings": [[32, 32, -32], [32, 32, 32]]}

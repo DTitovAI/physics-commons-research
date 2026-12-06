@@ -1,0 +1,4 @@
+PASS links=612 leaves=22994 boxes=45376 max_depth=9 paired_slabs=1358056
+min_exit_slack_ticks=18809276092416 min_entry_slack_ticks=133649299552256 denominator=36028797018963968
+min_aux_horizontal=34835114745463808 min_final_horizontal=171755968040068096 max_vertical=35848512895763456 min_gap=119957337856
+SHA256 bc2f5c16eaef1627586edac85c2ebf641d1f8bad15343077a344c7792ea185ba

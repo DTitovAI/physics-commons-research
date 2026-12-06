@@ -1,0 +1,4 @@
+orientation | upstream: link 0: exit face does not cross strictly beyond the target (using built-in records) | independent: FAIL link=0 reason=exit boxes=23
+compensated window | upstream: link 0: could not bracket event strictly (using built-in records) | independent: FAIL link=0 reason=time bracket boxes=23
+compensated shift | upstream: link 0: could not bracket event strictly (using built-in records) | independent: FAIL link=0 reason=time bracket boxes=23
+net winding | upstream: link 0: could not bracket event strictly (using built-in records) | independent: graph displacement
