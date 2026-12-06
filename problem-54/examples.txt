@@ -1,0 +1,6 @@
+Trace-one candidates, spectra times two: [((-1, -1, 2, 2), 16), ((-1, 0, 0, 3), 48)]
+Determinant, endpoint and monotonicity identities passed
+Both cube parities: all 16 cross-polytope facet normals passed
+Planar inequalities passed for n=3,...,8 and the n>=9 tail
+Unit-ball control: 3 cosets, determinant 1728 , not a lattice
+Reconstructed packing matches submission/packing.json

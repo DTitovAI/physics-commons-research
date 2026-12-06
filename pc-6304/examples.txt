@@ -1,0 +1,5 @@
+lambda=0.00   conserved T*chi=0.132999209   mode and KMS checks passed
+lambda=0.02   conserved T*chi=0.131621068   mode and KMS checks passed
+lambda=0.15   conserved T*chi=0.122858044   mode and KMS checks passed
+Free two-sided Wick formula checked at all 6 sites at 4 times.
+No thermodynamic or diffusive limit inferred from these controls.

@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L0", "score": 0.928326, "message": "t=7: chi <= 14 (coefficients found by the checker); best exponent log2(14)/7 = 0.543907846", "raw_score": 0.03054, "bits": 0.192645, "ranks": {"7": 14}, "best_exponent": 0.543907846, "score_strict": 0.916191, "milestone_strict": "L0", "record_version": "rule1126"}

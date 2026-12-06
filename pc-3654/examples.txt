@@ -1,0 +1,17 @@
+p=5: all six leg-pair bijections and phase inversion on 625 inputs passed
+30 zero-diagonal quadratic forms checked by enumeration
+L=4: five-point trace = 1/5
+L=12: five-point trace = 1/5
+L=32: five-point trace = 1/5
+20 ordered ring words checked against all 625 states at L=2
+L=4, word 0: all 390625 inputs agree, counts [140625, 62500, 62500, 62500, 62500]
+L=4, word 1: all 390625 inputs agree, counts [0, 0, 0, 0, 0]
+L=4, word 2: all 390625 inputs agree, counts [0, 390625, 0, 0, 0]
+L=4, word 3: all 390625 inputs agree, counts [0, 0, 0, 0, 0]
+L=4, word 4: all 390625 inputs agree, counts [81250, 65625, 81250, 81250, 81250]
+L=4, word 5: all 390625 inputs agree, counts [81250, 81250, 65625, 81250, 81250]
+L=4, word 6: all 390625 inputs agree, counts [90625, 75000, 75000, 75000, 75000]
+L=4, word 7: all 390625 inputs agree, counts [75000, 75000, 75000, 75000, 90625]
+L=4, word 8: all 390625 inputs agree, counts [78125, 93750, 62500, 62500, 93750]
+L=4, word 9: all 390625 inputs agree, counts [78125, 78125, 78125, 78125, 78125]
+All checks passed.

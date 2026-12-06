@@ -1,0 +1,1 @@
+{"score": 0, "milestone": "L2", "determinant": "1728", "density_ratio_squared": "1", "distance_tests": 10424, "planned_tests": 10425, "message": "valid packing; no frontier result; built-in records fallback", "valid": true, "level": "A", "records_version": "3a5cb06162c5", "elapsed_seconds": 0.008}
