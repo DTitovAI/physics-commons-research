@@ -1,0 +1,137 @@
+{
+  "fixed10": {
+    "classes": 40457,
+    "cross_checked_rows": 5,
+    "equal": 0,
+    "fallback": 188864,
+    "files": 1,
+    "n": 10,
+    "outside": 0,
+    "ratio": [
+      [
+        32,
+        78368
+      ],
+      [
+        207488,
+        0
+      ]
+    ],
+    "segments": 0,
+    "tested": 116661157888,
+    "winner": 0
+  },
+  "fixed11_prefix": {
+    "classes": 10000,
+    "cross_checked_rows": 19,
+    "equal": 0,
+    "fallback": 1692528,
+    "files": 1,
+    "n": 11,
+    "outside": 0,
+    "ratio": [
+      [
+        756032,
+        32
+      ],
+      [
+        0,
+        285856
+      ]
+    ],
+    "segments": 0,
+    "tested": 125829120000,
+    "winner": 0
+  },
+  "fixed9": {
+    "classes": 3132,
+    "cross_checked_rows": 3,
+    "equal": 10,
+    "fallback": 17778,
+    "files": 1,
+    "n": 9,
+    "outside": 0,
+    "ratio": [
+      [
+        0,
+        4096
+      ],
+      [
+        0,
+        4096
+      ]
+    ],
+    "segments": 0,
+    "tested": 2052587520,
+    "winner": 3012
+  },
+  "joint10": {
+    "classes": 40457,
+    "cross_checked_rows": 5,
+    "equal": 0,
+    "fallback": 220160,
+    "files": 1,
+    "n": 10,
+    "outside": 0,
+    "ratio": [
+      [
+        32,
+        78368
+      ],
+      [
+        207488,
+        0
+      ]
+    ],
+    "segments": 5,
+    "slow": 49272556,
+    "tested": 233322315776,
+    "winner": 0
+  },
+  "joint11": {
+    "classes": 1274068,
+    "cross_checked_rows": 19,
+    "equal": 0,
+    "fallback": 760032,
+    "files": 13,
+    "n": 11,
+    "outside": 0,
+    "ratio": [
+      [
+        756032,
+        32
+      ],
+      [
+        0,
+        285856
+      ]
+    ],
+    "segments": 128,
+    "slow": 446601040,
+    "tested": 16031485526016,
+    "winner": 0
+  },
+  "joint9": {
+    "classes": 3132,
+    "cross_checked_rows": 3,
+    "equal": 10,
+    "fallback": 5898,
+    "files": 1,
+    "n": 9,
+    "outside": 0,
+    "ratio": [
+      [
+        0,
+        4096
+      ],
+      [
+        0,
+        4096
+      ]
+    ],
+    "segments": 1,
+    "slow": 1731612,
+    "tested": 2052587520,
+    "winner": 3012
+  }
+}

@@ -1,0 +1,4 @@
+candidate 0 I??????~w 0 0 0 0 0 0 21520 56848 0 16 0 16 0
+candidate 4 I?????@~g 7 128 1 0 0 16 15632 15632 16 0 5888 0 5888
+candidate 3012 I`GO\|}~w 0 96 159 10 0 0 4096 4096 0 4096 0 4096 0
+n=9 rows=[0,3132) classes=3132 tested=2052587520 fallback=17778 equal=10 outside=0 top_row=3012 phi_num=0,4096 phi_den=0,4096

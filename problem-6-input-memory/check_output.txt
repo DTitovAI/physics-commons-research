@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L1", "score": -0.6547, "message": "n=5: r_out > r and P_succ > 0 certified exactly on r in [6547/10000, 1); output orientation (-1, 1, 1); r0 = 6547/10000 = 0.65470000; sqrt(3/7) - r0 = -4.633e-05"}

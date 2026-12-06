@@ -1,0 +1,12 @@
+frames 1120 vertices 665240 orbits 1080 10080 80640 573440
+base 4 extra states 5 transitions 630 representatives 168 covers 165 saturated covers 11 transfers to extra states [13, 0, 12, 3, 0]
+three-to-two covers 756 pair columns 940
+Aut(0)=162 Aut(1)=24 Aut(2)=24 Aut(3)=24 Aut(4)=6 Aut(5)=2 
+state pairs 21 frames 680684 mergers 1372258944 ties 0 gains 0 outside 0
+state [56, 1] bound (0, 147) witness value (6664, 4844) divided by (50, 0) strict numerator gap (6664, -2506)
+state [56, -1] bound (48, 12) witness value (2352, 560) divided by (48, 0) strict numerator gap (48, -16)
+state [56, 1, 7, 1] bound (0, 623) witness value (112308, 41300) divided by (2, 50) strict numerator gap (-105742, 40054)
+state [56, 1, 25, 1] bound (735, -14) witness value (64680, 11984) divided by (0, 52) strict numerator gap (69776, -26236)
+state [56, 1, 7, 1, 25, 1] bound (20321, 1218) witness value (6162828, 1004108) divided by (364, 4) strict numerator gap (-1268120, 479472)
+Pauli products 4096, input and reduction checks 756 each, independent Bell frames 21 pairs 42336 main exact tests 1372258944
+rejected four altered certificates/maps
