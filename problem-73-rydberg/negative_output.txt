@@ -1,0 +1,2 @@
+Bound increased by one numerator unit rejected cell 1 terminal: exact polynomial identity failed (built-in records)
+One Gram block removed rejected cell 1 drift: exact polynomial identity failed (built-in records)

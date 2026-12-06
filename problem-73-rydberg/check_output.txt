@@ -1,0 +1,1 @@
+{"valid": true, "level": "L4", "milestone": "Universal three-atom exposure floor", "score": 100, "message": "Certified universal exposure lower bound 31060611855295/8796093022208 (built-in records)", "records_version": "4660285c3e52"}
