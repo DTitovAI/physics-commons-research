@@ -30,7 +30,7 @@ def fingerprint(mask, states, matrix, denominator):
     return digest.hexdigest()
 
 
-def check_case(name, full, hybrid=False):
+def physical_inputs(name):
     spec = load_json(ROOT / (name + ".json"))
     parent_file = ROOT / spec["parent"]
     assert hashlib.sha256(parent_file.read_bytes()).hexdigest() == spec["parent_sha256"]
@@ -43,6 +43,20 @@ def check_case(name, full, hybrid=False):
             check_simple_energy(physical, g, Fraction(spec.get("interlayer", "9/100")), sides, seed)
     independent = check_physical_vacuum(physical)
     assert independent["physical_vacuum_columns_annihilated"] == 2 ** len(parent["extra"])
+    return spec, parent, independent["physical_vacuum_columns_annihilated"]
+
+
+def certificate_weights(spec, parent):
+    return (
+        Fraction(spec["coupling"]),
+        len(parent["points"]) * Fraction(spec["per_dimer_lift"]),
+        Fraction(spec["per_square_penalty"]),
+        Fraction(spec["constant_lift"]),
+    )
+
+
+def check_case(name, full, hybrid=False):
+    spec, parent, _ = physical_inputs(name)
     sector_hashes = []
     def remember(mask, states, matrix, denominator):
         sector_hashes.append(fingerprint(mask, states, matrix, denominator))
@@ -60,32 +74,10 @@ def check_case(name, full, hybrid=False):
     parity_status = "recomputed" if full else "archived reports inspected"
     print(f"{name}: integer matrices rebuilt ({observed['total_dimension']} states); "
           f"positivity: {parity_status}", flush=True)
-    return sector_hashes, (
-        g,
-        len(parent["points"]) * Fraction(spec["per_dimer_lift"]),
-        Fraction(spec["per_square_penalty"]),
-        Fraction(spec["constant_lift"]),
-    )
+    return sector_hashes, certificate_weights(spec, parent)
 
 
-def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--full", action="store_true", help="repeat every integer Gram check")
-    parser.add_argument("--hybrid-gram", action="store_true",
-                        help="split off large Gram coefficients in the largest blocks")
-    parser.add_argument("--report", type=Path)
-    parser.add_argument("--record-fingerprints", type=Path)
-    args = parser.parse_args()
-    assert __debug__, "Run with Python assertions enabled"
-    enable()
-    cases = CASES + (("weak-layer-target",) if (ROOT / "weak-layer-target.json").is_file() else ())
-    checked = {name: check_case(name, args.full, args.hybrid_gram) for name in cases}
-    hashes = {name: row[0] for name, row in checked.items()}
-    if args.record_fingerprints:
-        args.record_fingerprints.write_text(json.dumps(hashes, indent=2) + "\n")
-    else:
-        assert hashes == load_json(ROOT / "matrix-fingerprints.json")
-    values = {name: row[1] for name, row in checked.items()}
+def rational_bounds(values):
     g, shift, square, constant = values["unrestricted"]
     assert g > 0 and shift >= 0 and square == constant == 0
     vertical_gap = 1 - Fraction(3, 2) * Fraction(9, 100)
@@ -137,7 +129,7 @@ def main():
                 limits.append(h + (other-h)*a/(a-b))
     interlayer = min(h0, max(limits))
     interlayer_rounded = Fraction((interlayer*decimals).__floor__(), decimals)
-    result = dict(
+    return dict(
         h="9/100", target=str(target), covered_interlayer_interval=["0", "9/100"],
         unrestricted_endpoint=str(endpoint), unrestricted_rounded_down=str(rounded),
         unrestricted_decimal=float(rounded), uniform_gap_at_rounded=str(gap_at_rounded),
@@ -152,6 +144,30 @@ def main():
         target_proven_interlayer_endpoint=str(interlayer),
         target_proven_interlayer_rounded_down=str(interlayer_rounded),
         competing_vertical_pair_ratio_must_exceed=str(alpha/(2*h0)),
+    )
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--full", action="store_true", help="repeat every integer Gram check")
+    parser.add_argument("--hybrid-gram", action="store_true",
+                        help="split off large Gram coefficients in the largest blocks")
+    parser.add_argument("--report", type=Path)
+    parser.add_argument("--record-fingerprints", type=Path)
+    args = parser.parse_args()
+    if not __debug__:
+        parser.error("Run with Python assertions enabled")
+    enable()
+    cases = CASES + (("weak-layer-target",) if (ROOT / "weak-layer-target.json").is_file() else ())
+    checked = {name: check_case(name, args.full, args.hybrid_gram) for name in cases}
+    hashes = {name: row[0] for name, row in checked.items()}
+    if args.record_fingerprints:
+        args.record_fingerprints.write_text(json.dumps(hashes, indent=2) + "\n")
+    else:
+        assert hashes == load_json(ROOT / "matrix-fingerprints.json")
+    values = {name: row[1] for name, row in checked.items()}
+    result = dict(
+        **rational_bounds(values),
         archived_positivity_reports_complete=True,
         checks_performed=[
             "parent file digests, physical vacuum and lattice identities",

@@ -57,7 +57,29 @@ At the physical target the same frozen redistribution has a strictly negative lo
 
 ## Reproduction and status
 
-Keep this directory beside the repository folders `problem-98-mixed` and `problem-98-continuation`. The reference environment used Python 3.12.14, NumPy 2.3.5, SciPy 1.18.1, SymPy 1.14.0 and python-flint 0.9.0. The optional numerical optimizer used Clarabel 0.11.1. With assertions enabled, run the following commands from this directory.
+Keep this directory beside the repository folders `problem-98-mixed` and `problem-98-continuation`. The reference environment used Python 3.12.14, NumPy 2.3.5, SciPy 1.18.1, SymPy 1.14.0 and python-flint 0.9.0. The optional numerical optimizer used Clarabel 0.11.1. The complete bounded-memory replay below covers every numerical inequality in this submission.
+
+### Complete replay of all 76 blocks
+
+From this directory, with the dependencies listed above and at least 4 GB of temporary disk space, run
+
+```sh
+OPENBLAS_NUM_THREADS=3 VECLIB_MAXIMUM_THREADS=3 OMP_NUM_THREADS=3 python -B replay_all_blocks.py --report complete-replay.local.json
+```
+
+Each certificate is rebuilt from its rational coefficients. The program verifies its parent digest, physical vacuum, finite-volume identities and the SHA-256 digest of every full zero-magnetization sector against the original input manifest. It splits each sector by the signed global spin flip and checks that the dimensions account for every state outside the vacuum. It reloads each signed matrix in a separate process, recomputes its digest and constructs a fresh disk-backed Gram factor. All 76 checks use the exact residual test described below. The inputs for the sign decision are the integer matrix and the newly constructed factor. The program concludes by evaluating the rational bounds from the certified weights. [Complete replay program](replay_all_blocks.py) · [Original sector fingerprints](matrix-fingerprints.json)
+
+- **Stability through 0.612047.** The 20-spin unrestricted certificate covers all 184,754 nonvacuum basis states of the central magnetization sector. Its eight passive-occupation masks give 16 signed blocks, including positive and negative spin-flip parity at order 37,037 for mask 7. Interpolation at $h=0.09$ gives the uniform gap $1471133J/3061695000000$ at the rounded endpoint.
+- **Energy at the physical target.** The second 20-spin certificate covers the same 184,754-dimensional space with its own matrices. All 16 blocks give positive exact margins. At $(g,h)=(0.63,0.09)$ this yields $-323/840\le E_0/(NJ)\le-3/8$.
+- **Other claims in this submission.** The two square certificates contribute 16 and 8 blocks. The planar certificate contributes 4. The coupled and weak-layer certificates contribute 8 each. These 44 blocks cover the auxiliary inequalities used in the occupation and interlayer results, including stability at $g=0.63$ through $h=0.026022$.
+
+In the JSON, each entry in `certificates[].proofs[]` includes the passive mask, signed parity, sector and parity-matrix SHA-256 digests, block order, original common denominator, grid exponent, positive integer residual margin, and peak RSS in bytes. In the reordered integer block coordinates, $R=2^k A-QQ^T$ and the recorded margin is $\min_i(R_{ii}-\sum_{j\ne i}|R_{ij}|)$. Here $k$ is `grid`. This is a bound in integer matrix coordinates. The physical uniform gap above comes from the rational interpolation. [Full measured report](complete-replay.json) · [Exact tiled Gram test](bounded_gram.py)
+
+The reference run took 764.6 seconds. The largest positivity worker used 1,477.5 MiB peak RSS. The largest reconstruction worker used 1,634.5 MiB. Workers ran serially. Adding the driver peak to the larger worker peak bounds resident memory by 1,831,600,128 bytes (1.71 GiB) for this run. Each factor is deleted before the next block starts. Use `--scratch DIRECTORY` to choose the temporary volume. Peak RSS and the quantized factors can vary with the platform. [Reviewer request](https://github.com/OpenRSI-Foundation/physics-commons/issues/244#issuecomment-7447617160)
+
+### Search and structural checks
+
+The following commands additionally reproduce the search inputs, the quick structural check, the original in-memory implementation and the test of direct extrapolation.
 
 ```sh
 python -B check_search_inputs.py
