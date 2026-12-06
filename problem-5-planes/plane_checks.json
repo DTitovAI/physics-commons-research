@@ -1,0 +1,357 @@
+[
+  {
+    "L": 6,
+    "mask_classes": 2509,
+    "singleton_fees": {
+      "2": 32,
+      "3": 16,
+      "4": 96
+    },
+    "thresholds": {
+      "8": {
+        "dim_U": 112,
+        "rank_U": 80,
+        "rank_W": 64,
+        "defect_groups": 8,
+        "pair_tests": 224,
+        "lift_tests": 3584,
+        "anticommuting_pairs": 32,
+        "third_axis_cost": 10,
+        "forbidden_complete_planes": 0
+      },
+      "9": {
+        "dim_U": 136,
+        "rank_U": 128,
+        "rank_W": 80,
+        "defect_groups": 24,
+        "pair_tests": 64,
+        "lift_tests": 1024,
+        "anticommuting_pairs": 16,
+        "third_axis_cost": 10,
+        "forbidden_complete_planes": 0
+      }
+    },
+    "negative_controls": {
+      "8": {
+        "raised_cap": [
+          8,
+          8,
+          10
+        ],
+        "no_exclusions": [
+          5,
+          5,
+          8
+        ]
+      },
+      "9": {
+        "raised_cap": [
+          9,
+          9,
+          10
+        ],
+        "no_exclusions": [
+          6,
+          5,
+          9
+        ]
+      }
+    },
+    "core_caps": [
+      10,
+      10,
+      50,
+      90,
+      144,
+      176
+    ],
+    "truncated": 1648,
+    "excess": 40,
+    "prior": 828,
+    "new": 844
+  },
+  {
+    "L": 7,
+    "mask_classes": 3059,
+    "singleton_fees": {
+      "2": 32,
+      "3": 16,
+      "4": 148
+    },
+    "thresholds": {
+      "8": {
+        "dim_U": 146,
+        "rank_U": 96,
+        "rank_W": 72,
+        "defect_groups": 12,
+        "pair_tests": 336,
+        "lift_tests": 5376,
+        "anticommuting_pairs": 48,
+        "third_axis_cost": 10,
+        "forbidden_complete_planes": 0
+      },
+      "9": {
+        "dim_U": 178,
+        "rank_U": 160,
+        "rank_W": 96,
+        "defect_groups": 32,
+        "pair_tests": 72,
+        "lift_tests": 1152,
+        "anticommuting_pairs": 16,
+        "third_axis_cost": 10,
+        "forbidden_complete_planes": 0
+      }
+    },
+    "negative_controls": {
+      "8": {
+        "raised_cap": [
+          8,
+          8,
+          10
+        ],
+        "no_exclusions": [
+          5,
+          5,
+          8
+        ]
+      },
+      "9": {
+        "raised_cap": [
+          9,
+          9,
+          10
+        ],
+        "no_exclusions": [
+          6,
+          5,
+          9
+        ]
+      }
+    },
+    "core_caps": [
+      10,
+      10,
+      58,
+      98,
+      182,
+      226
+    ],
+    "truncated": 2324,
+    "excess": 76,
+    "prior": 1178,
+    "new": 1200
+  },
+  {
+    "L": 8,
+    "mask_classes": 3621,
+    "singleton_fees": {
+      "2": 32,
+      "3": 16,
+      "4": 208
+    },
+    "thresholds": {
+      "8": {
+        "dim_U": 184,
+        "rank_U": 112,
+        "rank_W": 80,
+        "defect_groups": 16,
+        "pair_tests": 448,
+        "lift_tests": 7168,
+        "anticommuting_pairs": 64,
+        "third_axis_cost": 10,
+        "forbidden_complete_planes": 0
+      },
+      "9": {
+        "dim_U": 224,
+        "rank_U": 192,
+        "rank_W": 112,
+        "defect_groups": 40,
+        "pair_tests": 80,
+        "lift_tests": 1280,
+        "anticommuting_pairs": 16,
+        "third_axis_cost": 10,
+        "forbidden_complete_planes": 0
+      }
+    },
+    "negative_controls": {
+      "8": {
+        "raised_cap": [
+          8,
+          8,
+          10
+        ],
+        "no_exclusions": [
+          5,
+          5,
+          8
+        ]
+      },
+      "9": {
+        "raised_cap": [
+          9,
+          9,
+          10
+        ],
+        "no_exclusions": [
+          6,
+          5,
+          9
+        ]
+      }
+    },
+    "core_caps": [
+      10,
+      10,
+      66,
+      106,
+      224,
+      280
+    ],
+    "truncated": 3112,
+    "excess": 120,
+    "prior": 1588,
+    "new": 1616
+  },
+  {
+    "L": 9,
+    "mask_classes": 4195,
+    "singleton_fees": {
+      "2": 32,
+      "3": 16,
+      "4": 276
+    },
+    "thresholds": {
+      "8": {
+        "dim_U": 226,
+        "rank_U": 128,
+        "rank_W": 88,
+        "defect_groups": 20,
+        "pair_tests": 560,
+        "lift_tests": 8960,
+        "anticommuting_pairs": 80,
+        "third_axis_cost": 10,
+        "forbidden_complete_planes": 0
+      },
+      "9": {
+        "dim_U": 274,
+        "rank_U": 224,
+        "rank_W": 128,
+        "defect_groups": 48,
+        "pair_tests": 88,
+        "lift_tests": 1408,
+        "anticommuting_pairs": 16,
+        "third_axis_cost": 10,
+        "forbidden_complete_planes": 0
+      }
+    },
+    "negative_controls": {
+      "8": {
+        "raised_cap": [
+          8,
+          8,
+          10
+        ],
+        "no_exclusions": [
+          5,
+          5,
+          8
+        ]
+      },
+      "9": {
+        "raised_cap": [
+          9,
+          9,
+          10
+        ],
+        "no_exclusions": [
+          6,
+          5,
+          9
+        ]
+      }
+    },
+    "core_caps": [
+      10,
+      10,
+      74,
+      114,
+      270,
+      338
+    ],
+    "truncated": 4012,
+    "excess": 172,
+    "prior": 2058,
+    "new": 2092
+  },
+  {
+    "L": 16,
+    "mask_classes": 8549,
+    "singleton_fees": {
+      "2": 32,
+      "3": 16,
+      "4": 976
+    },
+    "thresholds": {
+      "8": {
+        "dim_U": 632,
+        "rank_U": 240,
+        "rank_W": 144,
+        "defect_groups": 48,
+        "pair_tests": 1344,
+        "lift_tests": 21504,
+        "anticommuting_pairs": 192,
+        "third_axis_cost": 10,
+        "forbidden_complete_planes": 0
+      },
+      "9": {
+        "dim_U": 736,
+        "rank_U": 448,
+        "rank_W": 240,
+        "defect_groups": 104,
+        "pair_tests": 144,
+        "lift_tests": 2304,
+        "anticommuting_pairs": 16,
+        "third_axis_cost": 10,
+        "forbidden_complete_planes": 0
+      }
+    },
+    "negative_controls": {
+      "8": {
+        "raised_cap": [
+          8,
+          8,
+          10
+        ],
+        "no_exclusions": [
+          5,
+          5,
+          8
+        ]
+      },
+      "9": {
+        "raised_cap": [
+          9,
+          9,
+          10
+        ],
+        "no_exclusions": [
+          6,
+          5,
+          9
+        ]
+      }
+    },
+    "core_caps": [
+      10,
+      10,
+      130,
+      170,
+      704,
+      856
+    ],
+    "truncated": 13448,
+    "excess": 760,
+    "prior": 7028,
+    "new": 7104
+  }
+]

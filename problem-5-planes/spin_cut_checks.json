@@ -1,0 +1,100 @@
+{
+  "rank_control": {
+    "4": {
+      "families": 30,
+      "minimum_splitting_axes": 2
+    },
+    "5": {
+      "families": 6,
+      "minimum_splitting_axes": 4
+    }
+  },
+  "grids": [
+    {
+      "side": 6,
+      "terminals_per_spin": 12,
+      "old_lower": 796,
+      "new_lower": 828,
+      "flows": {
+        "tested_pairs": 135,
+        "minimum_capacity": 12,
+        "restored_corner_capacity": 10
+      },
+      "one_spin_classes_through_eleven": 4263,
+      "singleton_threshold_counts": {
+        "2": 32,
+        "3": 96,
+        "4": 16
+      }
+    },
+    {
+      "side": 7,
+      "terminals_per_spin": 21,
+      "old_lower": 1128,
+      "new_lower": 1178,
+      "flows": {
+        "tested_pairs": 513,
+        "minimum_capacity": 12,
+        "restored_corner_capacity": 10
+      },
+      "one_spin_classes_through_eleven": 6346,
+      "singleton_threshold_counts": {
+        "2": 32,
+        "3": 128,
+        "4": 36
+      }
+    },
+    {
+      "side": 8,
+      "terminals_per_spin": 32,
+      "old_lower": 1516,
+      "new_lower": 1588,
+      "flows": {
+        "tested_pairs": 1305,
+        "minimum_capacity": 12,
+        "restored_corner_capacity": 10
+      },
+      "one_spin_classes_through_eleven": 9099,
+      "singleton_threshold_counts": {
+        "2": 32,
+        "3": 160,
+        "4": 64
+      },
+      "explicit_encoding": {
+        "cost": 2118,
+        "splitting_axes": [
+          43,
+          45
+        ],
+        "truncated_axis_sum": 3418,
+        "excess_axis_sum": 818
+      }
+    },
+    {
+      "side": 16,
+      "terminals_per_spin": 192,
+      "old_lower": 6636,
+      "new_lower": 7028,
+      "flows": {
+        "tested_pairs": 53865,
+        "minimum_capacity": 12,
+        "restored_corner_capacity": 10
+      },
+      "one_spin_classes_through_eleven": 66763,
+      "singleton_threshold_counts": {
+        "2": 32,
+        "3": 416,
+        "4": 576
+      },
+      "explicit_encoding": {
+        "cost": 10176,
+        "splitting_axes": [
+          264,
+          264
+        ],
+        "truncated_axis_sum": 14262,
+        "excess_axis_sum": 6090
+      }
+    }
+  ]
+}

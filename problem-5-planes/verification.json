@@ -1,0 +1,308 @@
+{
+  "controls": {
+    "all_two_spin_masks_L2": 65536,
+    "low_cosets_L2": 1910,
+    "canonical_one_spin_masks_L3": 131072,
+    "low_one_spin_L3": 1118
+  },
+  "sizes": [
+    {
+      "L": 8,
+      "threshold": 11,
+      "cosets": 37493,
+      "analytic_lower": 1516,
+      "enumerated_lower": 1516,
+      "counts": [
+        {
+          "weight": 0,
+          "new_cosets": 1,
+          "dimension": 2,
+          "symplectic_rank": 0,
+          "singleton_spins": 0,
+          "max_axes": 2
+        },
+        {
+          "weight": 1,
+          "new_cosets": 0,
+          "dimension": 2,
+          "symplectic_rank": 0,
+          "singleton_spins": 0,
+          "max_axes": 2
+        },
+        {
+          "weight": 2,
+          "new_cosets": 0,
+          "dimension": 2,
+          "symplectic_rank": 0,
+          "singleton_spins": 0,
+          "max_axes": 2
+        },
+        {
+          "weight": 3,
+          "new_cosets": 0,
+          "dimension": 2,
+          "symplectic_rank": 0,
+          "singleton_spins": 0,
+          "max_axes": 2
+        },
+        {
+          "weight": 4,
+          "new_cosets": 24,
+          "dimension": 10,
+          "symplectic_rank": 0,
+          "singleton_spins": 2,
+          "max_axes": 18
+        },
+        {
+          "weight": 5,
+          "new_cosets": 96,
+          "dimension": 10,
+          "symplectic_rank": 0,
+          "singleton_spins": 2,
+          "max_axes": 18
+        },
+        {
+          "weight": 6,
+          "new_cosets": 224,
+          "dimension": 62,
+          "symplectic_rank": 8,
+          "singleton_spins": 2,
+          "max_axes": 74
+        },
+        {
+          "weight": 7,
+          "new_cosets": 64,
+          "dimension": 82,
+          "symplectic_rank": 48,
+          "singleton_spins": 2,
+          "max_axes": 114
+        },
+        {
+          "weight": 8,
+          "new_cosets": 588,
+          "dimension": 184,
+          "symplectic_rank": 112,
+          "singleton_spins": 2,
+          "max_axes": 248
+        },
+        {
+          "weight": 9,
+          "new_cosets": 2624,
+          "dimension": 224,
+          "symplectic_rank": 192,
+          "singleton_spins": 2,
+          "max_axes": 328
+        },
+        {
+          "weight": 10,
+          "new_cosets": 10576,
+          "dimension": 256,
+          "symplectic_rank": 256,
+          "singleton_spins": 0,
+          "max_axes": 384
+        },
+        {
+          "weight": 11,
+          "new_cosets": 23296,
+          "dimension": 256,
+          "symplectic_rank": 256,
+          "singleton_spins": 0,
+          "max_axes": 384
+        }
+      ],
+      "geometric_caps": [
+        2,
+        2,
+        2,
+        2,
+        18,
+        18,
+        74,
+        114,
+        248,
+        328
+      ],
+      "grid_cut_control": 115,
+      "witness": {
+        "cost": 2118,
+        "histogram": {
+          "4": 16,
+          "6": 36,
+          "7": 12,
+          "8": 57,
+          "9": 32,
+          "10": 59,
+          "11": 34,
+          "12": 39,
+          "13": 14,
+          "14": 19,
+          "16": 18,
+          "17": 5,
+          "18": 13,
+          "19": 5,
+          "20": 11,
+          "21": 1,
+          "22": 6,
+          "24": 4,
+          "25": 1,
+          "26": 2
+        }
+      }
+    },
+    {
+      "L": 16,
+      "threshold": 11,
+      "cosets": 268405,
+      "analytic_lower": 6636,
+      "enumerated_lower": 6636,
+      "counts": [
+        {
+          "weight": 0,
+          "new_cosets": 1,
+          "dimension": 2,
+          "symplectic_rank": 0,
+          "singleton_spins": 0,
+          "max_axes": 2
+        },
+        {
+          "weight": 1,
+          "new_cosets": 0,
+          "dimension": 2,
+          "symplectic_rank": 0,
+          "singleton_spins": 0,
+          "max_axes": 2
+        },
+        {
+          "weight": 2,
+          "new_cosets": 0,
+          "dimension": 2,
+          "symplectic_rank": 0,
+          "singleton_spins": 0,
+          "max_axes": 2
+        },
+        {
+          "weight": 3,
+          "new_cosets": 0,
+          "dimension": 2,
+          "symplectic_rank": 0,
+          "singleton_spins": 0,
+          "max_axes": 2
+        },
+        {
+          "weight": 4,
+          "new_cosets": 24,
+          "dimension": 10,
+          "symplectic_rank": 0,
+          "singleton_spins": 2,
+          "max_axes": 18
+        },
+        {
+          "weight": 5,
+          "new_cosets": 224,
+          "dimension": 10,
+          "symplectic_rank": 0,
+          "singleton_spins": 2,
+          "max_axes": 18
+        },
+        {
+          "weight": 6,
+          "new_cosets": 928,
+          "dimension": 126,
+          "symplectic_rank": 8,
+          "singleton_spins": 2,
+          "max_axes": 138
+        },
+        {
+          "weight": 7,
+          "new_cosets": 64,
+          "dimension": 146,
+          "symplectic_rank": 48,
+          "singleton_spins": 2,
+          "max_axes": 178
+        },
+        {
+          "weight": 8,
+          "new_cosets": 1228,
+          "dimension": 632,
+          "symplectic_rank": 240,
+          "singleton_spins": 2,
+          "max_axes": 760
+        },
+        {
+          "weight": 9,
+          "new_cosets": 6080,
+          "dimension": 736,
+          "symplectic_rank": 448,
+          "singleton_spins": 2,
+          "max_axes": 968
+        },
+        {
+          "weight": 10,
+          "new_cosets": 49680,
+          "dimension": 1024,
+          "symplectic_rank": 1024,
+          "singleton_spins": 0,
+          "max_axes": 1536
+        },
+        {
+          "weight": 11,
+          "new_cosets": 210176,
+          "dimension": 1024,
+          "symplectic_rank": 1024,
+          "singleton_spins": 0,
+          "max_axes": 1536
+        }
+      ],
+      "geometric_caps": [
+        2,
+        2,
+        2,
+        2,
+        18,
+        18,
+        138,
+        178,
+        760,
+        968
+      ],
+      "grid_cut_control": 339,
+      "witness": {
+        "cost": 10176,
+        "histogram": {
+          "4": 16,
+          "6": 82,
+          "7": 12,
+          "8": 284,
+          "9": 70,
+          "10": 270,
+          "11": 72,
+          "12": 256,
+          "13": 18,
+          "14": 24,
+          "15": 24,
+          "16": 60,
+          "17": 26,
+          "18": 50,
+          "19": 18,
+          "20": 106,
+          "21": 18,
+          "22": 4,
+          "23": 2,
+          "24": 16,
+          "25": 2,
+          "26": 6,
+          "27": 4,
+          "28": 6,
+          "30": 8,
+          "31": 6,
+          "32": 28,
+          "34": 10,
+          "36": 14,
+          "40": 4,
+          "42": 16,
+          "44": 4
+        }
+      }
+    }
+  ]
+}
