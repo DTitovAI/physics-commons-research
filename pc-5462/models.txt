@@ -1,0 +1,7 @@
+Glide root exchange, covariance and boundary values +I,-I: OK
+Glide parent Hermiticity, antisymmetry, gap polynomial and sector phases: OK
+Screw c=+1 kappa=+1: fourth power, gap, symmetry, restriction OK
+Screw c=+1 kappa=-1: fourth power, gap, symmetry, restriction OK
+Screw c=-1 kappa=+1: fourth power, gap, symmetry, restriction OK
+Screw c=-1 kappa=-1: fourth power, gap, symmetry, restriction OK
+Two-copy contraction for all parameters: both endpoints, unitarity, covariance OK
