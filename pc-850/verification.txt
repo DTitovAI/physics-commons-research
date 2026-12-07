@@ -1,0 +1,7 @@
+Orbit order: [(0, 0), (0, 1), (0, 2), (1, 1), (1, 2), (2, 2)]
+Cauchy rows: 144
+Enclosures below in units of 1e-9, lower inclusive and upper exclusive.
+lambda: [(16245610, 16245611), (4886293, 4886294), (1727829, 1727830), (-9244180, -9244179), (477972, 477973), (102271, 102272)]
+cost: (528517, 528518)
+affine slack at 0, 2: (932384435, 932384436) (3381, 3382)
+PASS. Range-two rational certificate checked. The analytic argument is in proof.md.
