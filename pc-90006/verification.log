@@ -1,0 +1,15 @@
+697..745  probes=7  leaves=891  depth=30  endpoints=0  cost_floor_1e6_capped_151=150002680  sha256=604fe0544f555dbb147d113cb31bd284c394d7aab28f358ea8246175ae519526
+745..805  probes=7  leaves=834  depth=30  endpoints=0  cost_floor_1e6_capped_151=150007484  sha256=aefe74640160abf39673da05a07c56a636cb351d7f6ded1f1dc6a8e77d5e0262
+805..870  probes=7  leaves=455  depth=19  endpoints=0  cost_floor_1e6_capped_151=150037579  sha256=a61c6f51d6bec293ec189db11606b8209aa32a86dbb54e8be605c6ed31b2b6b4
+870..935  probes=7  leaves=286  depth=15  endpoints=0  cost_floor_1e6_capped_151=150018642  sha256=cd15d743e5d14577082621c7cacf48eecd90990940c9dc5e36c54cff14f2002b
+935..968  probes=8  leaves=1311  depth=27  endpoints=0  cost_floor_1e6_capped_151=150007014  sha256=210dab6e5110dfe96430588469b28dc5a8872802d538a4beec817861eb0dc7de
+968..990  probes=7  leaves=1485  depth=28  endpoints=7  cost_floor_1e6_capped_151=150009628  sha256=9fc326df9ed6f3299a7cc09666fccc9040882b1af4ba894b0a630222871887b4
+990..1005  probes=7  leaves=2050  depth=36  endpoints=1  cost_floor_1e6_capped_151=150000567  sha256=36dc23fa41dcd15c1b476b098c55215471f18de24643649b16f7bf0102617a8d
+1005..1020  probes=7  leaves=2118  depth=37  endpoints=1  cost_floor_1e6_capped_151=150000674  sha256=8bb4bb29470e892bc9fd020a5c558bb3f4d2194278e572d122aab5918cc712ba
+1020..1040  probes=7  leaves=1960  depth=37  endpoints=1  cost_floor_1e6_capped_151=150008715  sha256=2873b23c9aaa22995f6e66b81411feb5c3b316b09804478f64578618847da60c
+1040..1075  probes=8  leaves=1635  depth=33  endpoints=0  cost_floor_1e6_capped_151=150000496  sha256=21e58a1e750bb8a5782174d178a70ca94b54825e18f913a662f6dd4bcf04c30a
+1075..1105  probes=8  leaves=1140  depth=33  endpoints=0  cost_floor_1e6_capped_151=150000102  sha256=2a3d1943b58ff0e6697b7cf11f601ea15e1cfb754a7b8d3537ad184f58e3ca86
+1105..1124  probes=8  leaves=454  depth=24  endpoints=0  cost_floor_1e6_capped_151=150002771  sha256=9631daf8a12e5ee969050bc4dfe0918e253e10180360b28b3c8e8b85aca62914
+PASS   terminals=14619   caps=7392   dual leaves=14145   endpoints=10   over budget=464
+Only the 145-velocity winner can cover an interval with ratio >= 3859/1000.
+Universal upper bound: unique real root in (3.8597785836,3.8597785837).

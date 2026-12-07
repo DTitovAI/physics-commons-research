@@ -1,0 +1,13 @@
+box1005-3820.json.gz optimal-support terminal nodes 1
+box1020-3878.json.gz optimal-support terminal nodes 0
+box1040-3936.json.gz optimal-support terminal nodes 0
+box1075-4013.json.gz optimal-support terminal nodes 0
+box1105-4148.json.gz optimal-support terminal nodes 0
+box1124-4264.json.gz optimal-support terminal nodes 0
+box745-2689.json.gz optimal-support terminal nodes 0
+box805-2874.json.gz optimal-support terminal nodes 0
+box870-3106.json.gz optimal-support terminal nodes 0
+box935-3357.json.gz optimal-support terminal nodes 0
+box968-3608.json.gz optimal-support terminal nodes 0
+box990-3735.json.gz optimal-support terminal nodes 0
+PASS  direct velocity enumeration, alternative integer scaling, recomputed interval coverage.

@@ -1,0 +1,7 @@
+segment 1 rank 11, 55 moment coefficient identities, ordinary positivity pieces 10
+segment 2 rank 11, 55 moment coefficient identities, ordinary positivity pieces 10
+segment 3 rank 11, 55 moment coefficient identities, ordinary positivity pieces 11
+segment 4 rank 11, 55 moment coefficient identities, ordinary positivity pieces 11
+segment 5 rank 11, 55 moment coefficient identities, ordinary positivity pieces 11
+segment 6 rank 11, 55 moment coefficient identities, ordinary positivity pieces 10
+PASS   145 velocities, 13 shells, all six closed intervals, [1,rho*] attained.
