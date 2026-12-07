@@ -1,0 +1,4 @@
+Worst guaranteed signed expectation at least 7159/7401
+Canonical root and factor recovery PASS for 44323 modulus-square pairs
+Two weighted cycles and normalized branch readout PASS for 48 small examples
+Finite tests do not establish a complexity lower bound.
