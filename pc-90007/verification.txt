@@ -1,0 +1,3 @@
+Doubled Dyson coefficients including wrap sign, all outcomes PASS {'mark patterns': 112, 'nonzero disconnected': 976, 'antisymmetric signal': 320, 'multiple crossings': 36}
+Three-slot coefficients and counting factors k=1..40 PASS
+Threshold arithmetic PASS. These finite checks supplement the uniform proof.
