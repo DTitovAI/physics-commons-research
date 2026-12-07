@@ -1,0 +1,10 @@
+T=2 eta=0.8 b=1 cap=0.2
+one-decision predicted gain/B^2 = 2.80632142335e-05, optimal = 0.000302212345272
+B=0.03  finite gain vs principal pump / B^2 = 3.66354093551e-05  relative error=0.30546
+B=0.01  finite gain vs principal pump / B^2 = 3.28359130511e-05  relative error=0.17007
+B=0.003  finite gain vs principal pump / B^2 = 3.06230369959e-05  relative error=0.091216
+B=0.001  finite gain vs principal pump / B^2 = 2.95260865453e-05  relative error=0.052128
+B=0.0003  finite gain vs principal pump / B^2 = 2.88595683929e-05  relative error=0.028377
+B=0.0001  finite gain vs principal pump / B^2 = 2.85215807135e-05  relative error=0.016333
+B=3e-05  finite gain vs principal pump / B^2 = 2.83137853862e-05  relative error=0.0089288
+B=1e-05  finite gain vs principal pump / B^2 = 2.82078065062e-05  relative error=0.0051524
