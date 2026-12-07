@@ -1,0 +1,7 @@
+Rational log enclosures: F < 0.001862, g(1/64) > 0.002091, gain > 0.000229.
+Exponential base < 1.114, B(1/64) > 0.01786, squared-cost ratios per alpha < 0.887 and 0.907.
+All 1099 labelled simple graphs on 1 to 5 vertices, two fugacities each.
+Exact threshold and target inequalities: 64896
+Additional checks on 60 seeded 6- to 8-vertex graphs: 4221
+Glauber sampler, threshold, local completion and stopping demo: optimum 3
+PASS (finite checks and rational constants, with the general proof in proof.md)
