@@ -1,6 +1,6 @@
 # Problem 73 research log
 
-Work began on 6 December 2026 (Dubai time). Denis Titov directed an autonomous OpenAI Codex research run to seek a nonduplicative improvement in the first hundred problems. The public benchmark card and issue 61 were checked first. They already report a solution of the 3.5 milestone and discuss the bit-flipped convention. The target for this run was to beat the reported value near 3.503. The public summary mentioned the stationary method and joint phase information. No previous witness, solution source or trajectory was used.
+The dedicated numerical search began on 6 December 2026 (Dubai time). The [dated source note](provenance.md) records earlier exposure to the D21 description on 4 December, the support selection and a separate 7 December replay. Denis Titov directed an autonomous OpenAI Codex research run to seek a nonduplicative improvement in the first hundred problems. The public benchmark card and issue 61 were checked first. They already report a solution of the 3.5 milestone and discuss the bit-flipped convention. The target for this run was to beat the reported value near 3.503. The public summary mentioned the stationary method and joint phase information. No previous witness, solution source or trajectory was used.
 
 ## Numerical exploration
 

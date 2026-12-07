@@ -78,6 +78,28 @@ $$
 
 Equivalently, mixing the vectors' normalized states with first probability $-b_2/(b_1-b_2)$ gives a strictly negative expectation independent of $x$, about $-0.00780782055$. [obstruction.py](obstruction.py) rebuilds the matrices from the eleven inputs, checks the vector and matrix data, and evaluates the rational forms. This rules out the stated one-parameter repair of this fixed local operator. A negative local direction gives no lower-energy state on the full lattice, and changing the eleven coefficients is outside this test.
 
+## Charge replay for issue 277
+
+The [original rational inputs and guide](https://github.com/DTitovAI/physics-commons-research/tree/2968ef7ef339c5229666f32baa0d55576b1d4b60/problem-98-refinement) have not changed. From this directory in a complete checkout, with the dependencies under [Reproduction](#reproduction) installed and assertions enabled, run the following.
+
+~~~sh
+out=$(mktemp -d)
+export VECLIB_MAXIMUM_THREADS=4 OPENBLAS_NUM_THREADS=4 OMP_NUM_THREADS=4
+python -B replay_charges.py "$out/new"
+~~~
+
+[replay_charges.py](replay_charges.py) checks the seven input hashes, insists on a fresh output directory, runs [exact.py](exact.py) to reconstruct and factor every matrix, then runs [audit.py](audit.py) on **that new proof**. The latter stage reassembles all 16 matrices, checks their hashes against the fresh report, checks the physical conversion and rejects five mutations. Its message about not refactoring refers only to that second stage. Neither stage reads a saved proof from the output directory of a previous run. The driver checks both parities for every mask, the sector dimensions and the proof digest, then writes a rational charge calculation for every row. It requires the worst parity for each mask to match the separately computed floor in the bound report.
+
+For each block, $b$ is the population count of its mask and $d=102400000000$. Write $m$ for the verified integer residual margin and $k$ for the residual's binary scale (for the two order-1,715 blocks, $k=62-\mathrm{scale\_power}$). The driver checks
+
+$$
+10^8m-4d\,2^k\,218b>0
+$$
+
+as an integer. Dividing by $10^8\cdot 4d\,2^k$ gives the exact surplus over the charge $218b/10^8$ in physical coordinates. For mask 7 both order-37,037 blocks must cover $0.00000654$. The surplus at parity $+1$ is $3794895707/214748364800000000$, and at parity $-1$ it is $2162002607/429496729600000000$. The latter is the smallest of the 16 surpluses.
+
+The 7 December 2026 replay verified all 16 blocks with total dimension 184,754. The fresh factorization stage reported 458.65 seconds and peak resident memory of 3,651,928,064 bytes on this run. Matrix hashes match the submitted proof. Timing and memory can vary. The [full replay log](charge-replay/replay.txt), [residual and matrix report](charge-replay/proof.json), [independent matrix reconstruction and bound report](charge-replay/bound.json), and [16 exact charge rows](charge-replay/charges.json) are included for comparison. The hashes of the reports themselves include timing data. Compare the block hashes and rational tests across machines. No new bound is claimed.
+
 ## Reproduction
 
 Use a complete checkout of this commit. Keep the sibling Problem 98 directories. Run from `problem-98-refinement`, with Python assertions enabled. Reference versions were Python 3.12.14, NumPy 2.3.5, SciPy 1.18.1, SymPy 1.14.0, python-flint 0.9.0 and Clarabel 0.11.1. Use several GB of free scratch space for the serial disk-backed factorizations. The optional search caches and compiled search library are unnecessary.
