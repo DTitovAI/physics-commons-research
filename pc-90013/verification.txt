@@ -1,0 +1,8 @@
+Bounds for p17, p10, p3, E[H], E[G] checked.
+Prefix splicing and variance lower bound checked.
+h = 0 majorant mean 287137719/10000000 contradiction margin > 80642699/6000000
+h = 1 majorant mean 5054954243/300000000 contradiction margin > 29642399/6000000
+h = 2 majorant mean 704557143/100000000 contradiction margin > 13862099/6000000
+h = 3 majorant mean 78284127/25000000 contradiction margin > 10501799/6000000
+Independent vertex test: 54 nonnegative five-node representations.
+PASS. All finite rational inequalities checked. See proof.md for the mathematical reductions.
