@@ -1,0 +1,15 @@
+rational stability test: |w| <= 2560/1519 < 2 if Re(w)<=s
+contradiction: upper bound 13/320 < lower bound 1/20
+P_gamma(11/20) = -23/4000   P_s(11/20) = 7/1600
+alpha_2(example) = 0.590781894552   scalar optimum = 0.603456102602   limiting upper bound = 0.549306144334
+4096 mesh intervals: min singular value 0.500000000000   winding 1.00000000
+L= 2   max Im=-0.33125099  G=5.07462687   rel.err=0
+L= 3   max Im=-0.32823730  G=12.2457627   rel.err=2.22e-16
+L= 4   max Im=-0.32637536  G=18.5221489   rel.err=0
+L= 7   max Im=-0.32397742  G=117.264199   rel.err=2.22e-16
+L=10   max Im=-0.32316955  G=680.237776   rel.err=4.44e-16
+L=13   max Im=-0.32280996  G=4013.82509   rel.err=4.44e-16
+L=16   max Im=-0.32262025  G=23607.7182   rel.err=2.22e-16
+L=  100  log(G)/L via roots=0.59695090708
+L= 1000  log(G)/L via roots=0.59139879581
+L=10000  log(G)/L via roots=0.59084358468
