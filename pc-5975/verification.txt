@@ -1,0 +1,7 @@
+certified F for k=4 T=64 > 2.114014
+certified F for k=6 T=32 > 2.192711
+certified F for k=8 T=32 > 2.236325
+certified F for k=10 T=32 > 2.225071
+certified F for k=20 T=64 > 2.400720
+Walsh identity and mean inequality PASS
+Node AMP gauge covariance PASS. Finite checks do not establish the limiting comparison.
