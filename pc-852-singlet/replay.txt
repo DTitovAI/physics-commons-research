@@ -1,0 +1,9 @@
+Bell test: 6 x 51 settings. Classical maxima by click count: [0, 28, 40, 48, 48, 48, 48]
+729 patterns; equality count: 262
+Threshold strictly between 0.63509207805479045 and 0.63509207805479046
+K_D >= reciprocal threshold, strictly greater than 11/7.
+Prepare/measure: 4096 codebook pairs, classical 102, no-click 54. Tangent identities PASS.
+All five-subsets, independent, distinct rays modulo sign: (32801517, 30527286, 742032)
+Exact contacts: {(1, 0): 6, (2, -2): 15, (3, 2): 30, (6, 10): 6}
+Other 741975 primitive normals: unnormalized support gap > 0.028.
+PASS
