@@ -1,0 +1,8 @@
+# Redacted research trajectory
+
+* [discovery.jsonl](discovery.jsonl) is a selection of 67 technical call records from the Codex session on 7 December 2026, with UTC times, command excerpts and selected numerical outputs. It includes intermediate scripts, unsuccessful attempts, refitting and the change to rational arithmetic. It is a redacted technical export. It excludes unrelated conversation, private material, local account paths, credentials, interface operations, external source text and licensed benchmark materials. Some asynchronous outputs are attached to the later collection step. Empty output lists mean no selected numerical lines were retained.
+* [white59.out](white59.out), [try236.out](try236.out) and [dual-final.txt](dual-final.txt) record the two original numerical runs and their final LP refit. The timing fields in the iteration logs are elapsed seconds.
+* [replay.jsonl](replay.jsonl) contains fresh executions with the exact public witness. Commands use portable path names. The final replay includes the linear comparison. The official program returns process status zero with a JSON rejection. Its JSON verdict determines the benchmark status.
+* [rediscovery](rediscovery/) contains the second certificate, optimization logs and full exact check outputs following a fresh run of the [cleaned search](../search/README.md). Its certificate SHA-256 is `1dba32ab5c1bbec76f58b031985ebe63430b4a61faa005705413dcd9ee88e0e3`. It is supplied to make the repeat calculation auditable.
+
+The working snippets are historical evidence. Use the [replay instructions](../README.md) for the finished proof. See the [work log](../log.md) for sources, use of public status information and scope.

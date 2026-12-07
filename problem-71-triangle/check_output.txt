@@ -1,0 +1,1 @@
+{"level": "invalid", "message": "Invalid fields for certificate. Using built-in records.", "milestone": "invalid", "records_version": "eb4f7ae64f1b", "score": 0, "valid": false}

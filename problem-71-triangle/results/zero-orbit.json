@@ -1,0 +1,1 @@
+{"assignments": 16777216, "bernstein": ["0", "0", "0"], "exact_margin": "0", "minimizing_event_little_endian": "000000000000", "minimum_integer": 0, "orbits": 15418, "positive": false, "quadratic_form": [[0, 0, 0], [0, 0, 0], [0, 0, 0]], "replacement": "59/2500", "ties": 15418, "white_max": "0"}

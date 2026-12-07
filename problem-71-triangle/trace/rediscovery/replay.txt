@@ -1,0 +1,13 @@
+SHA-256 1dba32ab5c1bbec76f58b031985ebe63430b4a61faa005705413dcd9ee88e0e3
+orbit verified 1537543386956803552339084089/7812500000000000000000
+simplex verified 634888733846646778012003508685831/8192000000000000000000000000
+positive coefficients 680 visibility starting at 14109/20000
+born verified
+linear verified
+tensor verified 1537543386956803552339084089/7812500000000000000000
+target verified 1293712463476129970031/32000000000000
+uniform-orbit rejected as expected -2709619659657/512
+uniform-tensor rejected as expected -2709619659657/512
+zero-orbit rejected as expected 0
+zero-tensor rejected as expected 0
+PASS
