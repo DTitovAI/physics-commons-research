@@ -1,0 +1,12 @@
+T=0.5  lambda=0.426634748075   C/eta^2=4.22649588246e-07   32-64 difference=1.48e-21
+T=1  lambda=0.738810809416   C/eta^2=1.73060762942e-05   32-64 difference=1.08e-19
+T=2  lambda=1.14931043267   C/eta^2=0.000472206789488   32-64 difference=3.14e-18
+T=5  lambda=1.65460302489   C/eta^2=0.0126280820126   32-64 difference=1.32e-16
+matrix T=1  n= 48   lambda=0.7389219128   C/eta^2=1.72475441633e-05  relative error=-0.00338217
+matrix T=1  n= 96   lambda=0.7388385850   C/eta^2=1.72914298466e-05  relative error=-0.000846318
+matrix T=1  n=192   lambda=0.7388177533   C/eta^2=1.7302413842e-05  relative error=-0.000211628
+matrix T=1  n=384   lambda=0.7388125454   C/eta^2=1.73051606286e-05  relative error=-5.29101e-05
+matrix T=2  n= 48   lambda=1.1496896170   C/eta^2=0.000470623027184  relative error=-0.00335396
+matrix T=2  n= 96   lambda=1.1494052282   C/eta^2=0.000471810451095  relative error=-0.000839332
+matrix T=2  n=192   lambda=1.1493341315   C/eta^2=0.00047210767997  relative error=-0.000209886
+matrix T=2  n=384   lambda=1.1493163574   C/eta^2=0.00047218201055  relative error=-5.24748e-05
