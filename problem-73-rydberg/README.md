@@ -1,5 +1,7 @@
 # A 3.53118 exposure floor for a bit-flipped CCZ under global drive
 
+**Post-freeze follow-up to D21.** The lower bound **3.53118** strengthens the approximately **3.503** reported for [D21](https://openrsi.foundation/openrsi-physics/#D21). I am submitting this improvement for post-freeze review only. I do not claim credit under the 24 November 2026 source cutoff.
+
 Denis Titov (DTitovAI), independent researcher. Research and computation with OpenAI Codex (GPT-6).
 
 For [Physics Commons Problem 73](https://openrsi.foundation/openrsi-physics/#task-frontier-rydberg3-exposure) the dimensionless integrated Rydberg population of **every exact bit-flipped CCZ** in the shared-drive, perfect-blockade model satisfies
@@ -8,13 +10,13 @@ $$
 \Omega_{\max}T_R\ \ge\ \frac{31060611855295}{8796093022208}\ >\ 3.53118.
 $$
 
-The [official local replay](check_output.txt) returns **valid, L4, 100**. The published benchmark summary reports about **3.503** for D21. The improvement is approximately **0.028**. The threshold of 3.5 was already reached before this submission. Neither the exact optimum nor the existence of a pulse attaining this bound is claimed.
+The [official local replay](check_output.txt) returns **valid, L4, 100**. The increase over D21 is about **0.028**. The threshold of 3.5 was already reached before this submission. Neither the exact optimum nor the existence of a pulse attaining this bound is claimed.
 
 The [proof](proof.md) also gives a bound for imperfect endpoints. If each final spinor lies within Euclidean distance $\epsilon\le1/70$ of the corresponding ideal spinor for a common phase, the exposure is at least $31060611855295/8796093022208-140\epsilon^2$. In particular it is still greater than 3.5. This corollary has a separate proof and [coefficient check](robust_output.txt).
 
 ## Reproduction
 
-Only [submission/certificate.json](submission/certificate.json) goes to the upstream checker. The 17,457,772-byte file has SHA-256 `be09685f8a0e3678cb28ef0d002c52eb3d86fd4ab7e07a07cb2fe7aef47b46c0`. Run from this material directory with Python 3.12. The first two checks need only the standard library.
+The primary witness is [submission/certificate.json](submission/certificate.json). For the separate 7 December file, see [direct replay](#direct-replay-of-the-7-december-witness). The 17,457,772-byte file has SHA-256 `be09685f8a0e3678cb28ef0d002c52eb3d86fd4ab7e07a07cb2fe7aef47b46c0`. Run from this material directory with Python 3.12. The first two checks need only the standard library.
 
 ~~~sh
 python3 -I audit.py
@@ -32,6 +34,20 @@ python3 -I negative.py "$CHECKER"
 ~~~
 
 The [negative controls](negative_output.txt) check that increasing the numerator by one unit and separately deleting one block both cause rejection. They run on temporary copies.
+
+## Direct replay of the 7 December witness
+
+The [second exact certificate](replay-2026-12-07/certificate.json) matches the hash in the [7 December transcript](https://github.com/DTitovAI/physics-commons-research/blob/71702b5bd55a41e5dfeec3210516b2e32028329a/problem-73-rydberg/search/repeat-2026-12-07.txt). It is 17,448,878 bytes and its SHA-256 is `32360e7c292ed3fd26fe68512681bdefd162a4516b3a1a7d9e430497cb17b352`. It gives $496969767689273/140737488355328 = 3.531182583239975\ldots$. This is slightly weaker than the primary certificate in `submission/`. The repeat uses the same Gram support selected after exposure to the D21 summary. It provides a reproducibility check only.
+
+From this directory, use the same `CHECKER` as above. Pass the two witness directories separately. The following commands verify the second file directly without running the numerical solver.
+
+~~~sh
+python3 -I -c 'import hashlib, pathlib, sys; p = pathlib.Path("replay-2026-12-07/certificate.json"); h = hashlib.sha256(p.read_bytes()).hexdigest(); print(h); sys.exit(h != "32360e7c292ed3fd26fe68512681bdefd162a4516b3a1a7d9e430497cb17b352")'
+python3 -I audit.py replay-2026-12-07/certificate.json
+python3 -I "$CHECKER" "$PWD/replay-2026-12-07"
+~~~
+
+The [exact audit output](search/repeat-audit.txt) records the drift identity, endpoint jump and positive residual margins for 143 blocks. The [local benchmark verdict](search/repeat-verdict.json) records L4 and 100 for this file. Neither test assesses eligibility under the source cutoff.
 
 ## Optional numerical search
 

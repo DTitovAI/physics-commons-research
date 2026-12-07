@@ -17,3 +17,9 @@ Rounded the storage on a radical-weighted dyadic grid. Solved the linear zero-ex
 Ran `python3 -I check.py submission` using the upstream file identified in the [README](README.md). The submitted bound is exactly $31060611855295/8796093022208$. Ran `python3 -I audit.py` with independent coordinate elimination and root enclosures, then `python3 -I robust.py` to check the coefficient sum controlling imperfect endpoints. The upstream checker rejected both intentional mutations from `python3 -I negative.py /path/to/check.py`. See the four output files in this directory. The robustness statement is a separate corollary and is not part of the upstream score.
 
 The file proves a universal lower bound in the specified model. An exact optimizer and the optimal exposure are still open. No experimental error rate is inferred.
+
+## 7 December 2026 · Second review request
+
+The [second request](https://github.com/OpenRSI-Foundation/physics-commons/issues/288#issuecomment-7475010979) asks for the post-freeze scope and the file behind the repeat transcript. The original 3.53118 floor is a post-freeze improvement over D21 (about 3.503). No credit under the 24 November source cutoff is requested. The 7 December numerical repeat reused the same support. Its purpose was to test reconstruction.
+
+The retained [second file](replay-2026-12-07/certificate.json) matches the SHA-256 in the earlier transcript. Replayed each certificate separately with the unmodified benchmark checker and the exact audit on 7 December. Both returned L4/100 in the local checker and passed the identity, endpoint and 143-block audit. The [instructions](README.md#direct-replay-of-the-7-december-witness) give the commands. The primary witness and all numerical claims remain unchanged.

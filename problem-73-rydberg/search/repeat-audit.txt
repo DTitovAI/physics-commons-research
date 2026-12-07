@@ -1,0 +1,5 @@
+SHA256 32360e7c292ed3fd26fe68512681bdefd162a4516b3a1a7d9e430497cb17b352
+Storage terms 5676 max degree 15
+Blocks 143 largest 276
+Minimum certified row margin (lower enclosure) 16145443041905895079743697/324518553658426726783156020576256
+Exact drift identity and endpoint jump verified 496969767689273/140737488355328
