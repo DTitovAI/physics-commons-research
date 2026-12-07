@@ -1,0 +1,6 @@
+Tables integrated with 10 x 10 Gauss-Legendre per cell: 1640
+Largest absolute traceless moment before correction: 5.804e-14
+Trine and tetrahedral support ratios: 0.490070000 0.495051398
+Smallest observed support ratio over 30000 random families: 0.490070127
+Branch counts including both symmetric cases: {'3 labels': 6130, '4 labels': 9655, 'hemisphere': 14217}
+Trine dual upper bound for the moment lemma alone: 0.490523023088

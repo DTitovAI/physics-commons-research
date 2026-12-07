@@ -1,0 +1,7 @@
+# Redacted technical record
+
+This record covers the construction and verification of the mathematical result. The machine-readable file [replay.jsonl](replay.jsonl) records actual commands and their outputs from a fresh run of the included sources on 7 December 2026, with UTC timestamps. Paths and interpreter names have been made portable. ROOT denotes this directory, SCRATCH an empty writable directory and CHECKER the separately obtained official checker directory. The final commands use a new name for the regenerated payload. The gzip container stores its filename. The comparison in [compare.txt](compare.txt) uses the decompressed bytes.
+
+[discovery.log](discovery.log) is the solver output from the original construction of sharp.json.gz. It records progress, total LP calls counted under LP, subdivisions, use of prior tables within this run, and completion. The released search/generate.py incorporates the final search parameters directly. The discovery run finished with zero unresolved boxes. The independent integer verifier uses no solver data apart from the proposed tree and response tables.
+
+The [work log](../log.md) gives the scope and experimental background. This is a selected technical record, not a complete chat history or a record of every exploratory attempt. Private user messages, account information, personal paths and access-controlled materials are excluded. The main proof is reproducible using only the manuscript, verify_cover.py and sharp.json.gz.

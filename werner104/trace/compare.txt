@@ -1,0 +1,2 @@
+Original and newly generated certificate have identical decompressed JSON bytes.
+SHA-256 (uncompressed) 9d29d1b40cc9c5087125679be490dcf5b53f6b867401b66be491bf5461810765

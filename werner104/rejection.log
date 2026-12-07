@@ -1,0 +1,8 @@
+REJECT as expected: missing a whole half of the domain - failed geometric exclusion
+REJECT as expected: one constant answer - ('support corner'
+REJECT as expected: wrong probability mass - certificate
+REJECT as expected: illegal subdivision - certificate
+REJECT as expected: binary projective axis - residual is not positive semidefinite
+REJECT as expected: negative effect - invalid effect
+REJECT as expected: incomplete measurement - incomplete measurement
+PASS seven negative controls
