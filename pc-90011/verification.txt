@@ -1,0 +1,24 @@
+All 1332 one- and two-column cases agree with exhaustive labellings.
+Reachable states: 16 and all reach (0,1,1,0).
+p = 1/10 gamma_1 = 726/437 gamma_2 = 350677141962755762/221998323510910879 entropy saving >= 7147/25000000
+p = 1/4 gamma_1 = 50/39 gamma_2 = 117943136630/99240725901 entropy saving >= 507/256000
+p = 1/2 gamma_1 = 18/23 gamma_2 = 3144738/4460503 entropy saving >= 3/320
+Poisson witness h at p=1/2 in lexicographic order
+(0, 0, 0, 0) 0
+(0, 0, 1, 0) 0
+(0, 0, 1, 1) 346986/4460503
+(0, 1, 1, 0) 1062822/4460503
+(0, 1, 1, 1) 1818170/4460503
+(0, 1, 1, 2) 1956905/4460503
+(0, 2, 1, 1) 1828082/4460503
+(0, 2, 1, 2) 1986641/4460503
+(0, 2, 1, 3) 1996553/4460503
+(1, 0, 1, 0) 864376/4460503
+(1, 0, 2, 1) 1315765/4460503
+(1, 1, 1, 0) 2974334/4460503
+(1, 1, 2, 0) 2974334/4460503
+(2, 1, 1, 0) 3529274/4460503
+(2, 1, 2, 0) 3529274/4460503
+(3, 1, 2, 0) 3608570/4460503
+p = 3/4 gamma_1 = 98/271 gamma_2 = 1725526130258/5419844139007 entropy saving >= 6369/256000
+PASS: finite identities and strip certificates only. See proof.md for the theorems.
