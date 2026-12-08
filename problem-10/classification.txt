@@ -1,0 +1,18 @@
+  search nodes 661
+110 candidates 4 valid 2 terminal-labelled classes 2 admissible splits 0
+  symmetry group 16 orbits 1 bulk counts [6]
+  search nodes 457
+145 candidates 3 valid 2 terminal-labelled classes 2 admissible splits 0
+  symmetry group 4 orbits 1 bulk counts [7]
+  search nodes 217
+146 candidates 5 valid 3 terminal-labelled classes 3 admissible splits 0
+  symmetry group 2 orbits 3 bulk counts [5, 6]
+  search nodes 19
+168 candidates 2 valid 2 terminal-labelled classes 2 admissible splits 0
+  symmetry group 8 orbits 1 bulk counts [8]
+  search nodes 1933
+180 candidates 10 valid 10 terminal-labelled classes 10 admissible splits 0
+  symmetry group 4 orbits 7 bulk counts [5, 6, 7]
+  search nodes 43
+181 candidates 3 valid 3 terminal-labelled classes 3 admissible splits 0
+  symmetry group 2 orbits 3 bulk counts [6, 7]

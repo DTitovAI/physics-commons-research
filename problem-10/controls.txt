@@ -1,0 +1,6 @@
+110 2 representatives valid, changed-weight control rejected
+145 2 representatives valid, changed-weight control rejected
+146 3 representatives valid, changed-weight control rejected
+168 2 representatives valid, changed-weight control rejected
+180 10 representatives valid, changed-weight control rejected
+181 3 representatives valid, changed-weight control rejected

@@ -1,0 +1,7 @@
+110  signatures=16  candidate edges=59  sharp lower bound=18  witness edges=18  PASS
+145  signatures=32  candidate edges=115  sharp lower bound=21  witness edges=21  PASS
+146  signatures=32  candidate edges=134  sharp lower bound=18  witness edges=18  PASS
+168  signatures=64  candidate edges=175  sharp lower bound=25  witness edges=25  PASS
+180  signatures=48  candidate edges=211  sharp lower bound=19  witness edges=19  PASS
+181  signatures=48  candidate edges=282  sharp lower bound=21  witness edges=21  PASS
+Checked minimality for each realized vector. Supply --targets for external vector comparison.
