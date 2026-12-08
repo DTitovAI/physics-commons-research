@@ -1,0 +1,5 @@
+Bloch phases on all 254 sign words of lengths 1 to 7 PASS
+1016 singular-value comparisons, resolvent and disk inequalities PASS
+126 periodic bounded orbits and product estimates PASS
+Both threshold branches on synthetic scalar paths PASS
+Tent localization and adjoint conjugacy PASS
