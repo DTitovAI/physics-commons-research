@@ -1,0 +1,8 @@
+Lorentz strength 0.8, damping 0.27, c=R=1
+Cumulative extinction / budget, cutoffs 8,16,32,64,128: 0.9546594 0.9773339 0.9886633 0.9943307 0.9971651
+Scattering / budget 0.3425853, one electric dipole channel 0.0857022
+Lorentz strength 2.3, damping 0.5, c=R=1
+Cumulative extinction / budget, cutoffs 8,16,32,64,128: 0.8925599 0.9459428 0.9729172 0.9864503 0.9932240
+Scattering / budget 0.4706840, one electric dipole channel 0.0877370
+Lossy Maxwell sphere partial-wave and quadrature checks PASS
+150 polarization and two-beam checks, circular factor and trace PASS

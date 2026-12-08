@@ -1,0 +1,5 @@
+Four coupled quadrant periods, polynomial tests and analytic drift tests PASS
+Smallest singular value of the four-probe period matrix 0.19693932
+Coupled SU(2) x SU(2) x circle, normalized-Haar partition integral 8.96871642
+Two gauge SD identities and two-resolution comparison PASS
+Roots-of-unity filter PASS. The span and tail equivalence are analytic.
