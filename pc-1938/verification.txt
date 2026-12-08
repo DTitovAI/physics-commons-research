@@ -1,0 +1,12 @@
+face upper bound in billionths 112755453
+corner upper bound in billionths 619500581
+8 transverse Walsh blocks positive semidefinite after subtraction from 5/3
+face diagonal cost 3548/140625 phase-box radius lower bound 123/1250
+Exact complex Fourier matrix entries checked 48
+contrast 201/50 gap cap 0 quadratic min 16145947/7089843750
+quadratic A B C 1094448/390625 -426420074/107421875 60513226593/42968750000
+contrast 21/5 gap cap 1/50 quadratic min 124294083/43676171875
+quadratic A B C 4896699236352/1625943765625 -174040081180416/40648594140625 1549339285215732/1016214853515625
+contrast 5 gap cap 1/10 quadratic min 4972919/2460046875
+quadratic A B C 1763666944/445685625 -190278513856/33426421875 5137260265936/2506981640625
+Kerr example, incoming power strictly above 23059204/42144462405 > 1/2000
