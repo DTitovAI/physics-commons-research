@@ -1,0 +1,8 @@
+Exact triangular moments: U=3*sqrt(3)/8, D=2*pi
+Mixed coefficients: 1215/(256*pi^3), 729/(256*pi^3), 22113/(6400*pi^3)
+Mass: 5*sqrt(3)/6
+bias 1 t 0 model signs [-1, 1, 1, -1] half-signature 0
+bias 1 t 1 model signs [1, 1, 1, -1] half-signature 1
+bias -1 t 0 model signs [1, -1, -1, 1] half-signature 0
+bias -1 t 1 model signs [1, -1, -1, -1] half-signature -1
+At |bias|=1/1000: full endpoint gap > 1/2000, spectral-cut endpoint gap > 3/8000
