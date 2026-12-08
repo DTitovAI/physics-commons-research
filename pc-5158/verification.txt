@@ -1,0 +1,15 @@
+Exact box bounds: E*c = 219961/518400 ; mu times envelope integral <= 42000/7279
+Time-domain constants and joint-log derivative constants verified.
+g 0.2500, sample shift 0.0135268, shift from static coupled reference 1.1448e-08
+g 0.1250, sample shift 0.00352742, shift from static coupled reference 2.935e-09
+g 0.0625, sample shift 0.000891394, shift from static coupled reference 7.3852e-10
+Residual at T=.01 and .005: 1.1448e-08 2.8619e-09
+Finite bath quadrature comparison at listed times: discrepancy < 1e-8
+t= 0: return norm 1.000000, empty-start covariance discrepancy 0.679236
+t=10: return norm 0.537464, empty-start covariance discrepancy 0.207472
+t=30: return norm 0.142187, empty-start covariance discrepancy 0.014258
+t=60: return norm 0.019348, empty-start covariance discrepancy 0.000257
+t=90: return norm 0.002633, empty-start covariance discrepancy 0.000005
+Central rate ratio, support, micromotion and divided-difference checks passed.
+Control with an uncoupled mode retains memory.
+PASS
