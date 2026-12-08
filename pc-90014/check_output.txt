@@ -1,0 +1,11 @@
+  t =   1.00   M_est = 8.0481961555e-01   res 2.71e-18  tail 8.65e-17   (4 s)
+  t =   2.00   M_est = 5.2013152622e-01   res 5.37e-18  tail 1.78e-16   (8 s)
+  t =   3.00   M_est = 3.6261577125e-01   res 3.34e-17  tail 3.01e-16   (11 s)
+  t =   4.00   M_est = 2.4932371738e-01   res 3.49e-15  tail 5.42e-16   (14 s)
+  t =   5.00   M_est = 1.8166725658e-01   res 6.96e-12  tail 2.77e-13   (16 s)
+  t =   6.00   M_est = 1.2004758095e-01   res 1.63e-11  tail 7.75e-13   (19 s)
+  t =   7.00   M_est = 7.0124525295e-02   res 2.69e-11  tail 7.95e-13   (22 s)
+  t =   8.00   M_est = 4.0041776474e-02   res 3.65e-11  tail 1.09e-12   (25 s)
+  t =   9.00   M_est = 1.8999957541e-02   res 6.50e-11  tail 2.36e-12   (29 s)
+  t =  10.00   M_est = 7.0348855043e-03   res 6.94e-11  tail 1.74e-11   (33 s)
+{"instance": "MIX-T2-K4", "valid": true, "M_pinned": 0.00703489, "M_cert": 0.007034885694577859, "diverged": false, "M_estimate": 0.007034885504326483, "err_residual": 9.816168493087061e-11, "err_tail": 2.4547570423820496e-11, "err_rounding": 6.754212231719303e-11, "L2_ratio_estimate": 0.1804578497858892, "slabs_rescaled": 0, "taylor_steps": 800, "slabs_refined": 0, "fft_size": 480, "seconds": 32.6, "record_M": "0.00762911", "record_cutoff": "0.00762148", "new_record": true}

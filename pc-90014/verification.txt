@@ -1,0 +1,8 @@
+submission sha256 b304e521443963d6af81613e1c62ecbb0009d3e00b940c2482b9b2777cf2c527
+K 8 steps 800 order 10 defects 8800
+integer transcript sha256 869c1cc8538159affaa99be86e8fb8f1f64b67f68aaf2aa2248d9b464b35a3ca
+normalized terminal and defect upper numerators 8917576124701076 272000 denominator 9007199254740992
+rigorous M upper bound 0.990049833780
+Zero flow: exact transcript and diffusion-only limit OK
+Nonzero flow: all 8801 integers equal the full-plane rational calculation at K=8
+Rejected budget, sign, constant, inexact and off-grid examples
