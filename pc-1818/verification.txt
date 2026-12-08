@@ -1,0 +1,5 @@
+Integer commutators and rational elimination: root rank 6, Lie rank 10
+480 projection, contraction, variance and jump identities passed
+120 selective joint probabilities in both orders passed
+Rare branch: conditional loss 1 with joint discrepancies down to 5e-7
+PASS
