@@ -1,0 +1,11 @@
+Exact boundary matrices over Q: 76 one-edge filtrations, all endpoint and image ranks OK
+Examples (both endpoint ranks, killed, persistent): (1, 1, 0) (1, 0, 1) (4, 2, 2)
+circuit checks, h=6: endpoints 8, predicted rank 2, reconstructed from bits 2
+circuit checks, h=15: endpoints 16, predicted rank 3, reconstructed from bits 3
+circuit checks, h=21: endpoints 32, predicted rank 3, reconstructed from bits 3
+circuit checks, h=35: endpoints 64, predicted rank 5, reconstructed from bits 5
+circuit checks, h=77: endpoints 128, predicted rank 7, reconstructed from bits 7
+Factor input pairs checked: 21824
+Permuted explicit metric 2580 points, degree 328 decoded public data 6 None
+Permuted explicit metric 4001 points, degree 495 decoded public data 15 2
+No expansion of the high-dimensional arithmetic complexes or quantum hardware run.
