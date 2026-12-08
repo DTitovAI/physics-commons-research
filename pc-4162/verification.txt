@@ -1,0 +1,11 @@
+One-site disorder-mean minus probability bounded by 35250078125/521864649604
+Self-overlap lower bound from this estimate: 50932476465178277542329/68085678126576424339204
+Periodic kernel dimensions by full elimination and row recurrence: {2: 0, 3: 0, 4: 0, 5: 0, 6: 0, 7: 6, 8: 0, 9: 0, 10: 0, 11: 0, 12: 0, 13: 0, 14: 12, 15: 12, 16: 0, 17: 0}
+Periods 2^k-1, 2^k and 2^k+1 checked by recurrence for k=2,...,7
+Repair, range, common-disorder swap: 1152 pairs, 958 with multiple union components
+L = 7 : 64 periodic fields; exact mean sign overlap 0, self 1
+L = 8 : only the zero bit field
+L = 9 : only the zero bit field
+L = 15 : 4096 periodic fields; exact mean sign overlap 0, self 1
+L = 16 : only the zero bit field
+L = 17 : only the zero bit field
