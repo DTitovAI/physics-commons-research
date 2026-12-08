@@ -1,0 +1,9 @@
+Exact history unitaries, backtracking and padded readout: p=16/25
+Illustrative conservative bound (floating evaluation): N=8, eps=0.03125, k0=2404269, k1=603336
+N= 4  flat    time=16  signal=1.000097528  absolute radius < 1e-9
+N= 4  switch  time=16  signal=0.996827315  absolute radius < 1e-9
+N= 6  flat    time=36  signal=1.000000002  absolute radius < 1e-9
+N= 6  switch  time=36  signal=0.994888502  absolute radius < 1e-9
+N= 8  flat    time=64  signal=1.000000000  absolute radius < 1e-9
+N= 8  switch  time=64  signal=0.994031964  absolute radius < 1e-9
+N= 6  cut     time=36  signal=0.000000000  absolute radius < 1e-9
