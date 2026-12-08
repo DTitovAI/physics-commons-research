@@ -1,0 +1,18 @@
+Contact, trace, congruence, leakage and compensator checks: 600
+Qubit (5) T 14.993310129 q 0.661111111 leakage <= 0.1
+Discrete instrument consistency: 3 controls of measurement strength, 8 layers
+a=b=1 K=0 D=0.05,1,100,100000: 0.5 0.5 0.5 0.5
+a=b=1 K=4 D=0.05,1,100,100000: 0.308563771 0.300822465 0.199134151 0.166779195
+From 0 D 1000 toward 1/2: numerical 0.50614405 upper 0.70143656
+  Laplace at 3: 0.39324964
+From 0 D 10000 toward 1/2: numerical 0.50084129 upper 0.52024476
+  Laplace at 3: 0.39904738
+From 0 D 100000 toward 1/2: numerical 0.50010709 upper 0.50242470
+  Laplace at 3: 0.39987707
+From 1 D 1000 toward 1/2: numerical 0.10369660 upper 0.12912916
+  Laplace at 3: 0.76067669
+From 1 D 10000 toward 1/2: numerical 0.10058948 upper 0.10335971
+  Laplace at 3: 0.76786369
+From 1 D 100000 toward 1/2: numerical 0.10008176 upper 0.10042001
+  Laplace at 3: 0.76904130
+PASS
