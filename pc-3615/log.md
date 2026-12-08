@@ -9,3 +9,7 @@ Compared the public problem statement and benchmark with related posts and the o
 The final replay uses `python3 -I verify.py` with assertions enabled. [Output](verification.txt) and [machine-readable record](trace/replay.jsonl) are included. This is a local check. The project lists the problem for expert review.
 
 Denis Titov (DTitovAI), independent researcher. OpenAI Codex (GPT-6) assisted with research, derivation, programming, tests and writing.
+
+## Revision for [issue 330](https://github.com/OpenRSI-Foundation/physics-commons/issues/330#issuecomment-7510545425) · 8 December 2026
+
+Checked both multipole identities in the NASA-hosted book and the scalar f-sum in the authors' copy of Yang et al. The two factors in the conversion are minus four from the Hermitian part and minus two pi over k squared from the orientation average. The revised Section 4 separates this scalar consequence from the tensor and weighted results, and gives the simultaneous column and trace hypotheses needed for transfer. The result and scope text now credit the prior scalar argument. Added finite passivity and normalization checks and reran the sphere and angular tests. Numerical checks support conventions only.

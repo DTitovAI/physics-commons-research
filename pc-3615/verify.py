@@ -99,6 +99,22 @@ def angular():
     assert abs(np.vdot(u,K@u)-2.)<1e-12
     print("150 polarization and two-beam checks, circular factor and trace PASS")
 
+def convention():
+    rng=np.random.default_rng(3615)
+    for n in (2,7,19):
+        for k in (.3,1.0,7.1):
+            u=np.linalg.qr(rng.normal(size=(n,n))+1j*rng.normal(size=(n,n)))[0]
+            s=u @ np.diag(np.linspace(.05,.98,n))
+            t=(s-np.eye(n))/2
+            d=s-np.eye(n)
+            q=d.conj().T@d+np.eye(n)-s.conj().T@s
+            sigma=-2*pi/k**2*np.trace(t).real
+            assert norm(q+2*(t+t.conj().T))<1e-12
+            assert abs(np.trace(q)-2*k*k/pi*sigma)<1e-12
+            assert eigvalsh(q)[0]>=-1e-12
+    print("Nine Waterman convention and passivity checks PASS")
+
 if __name__=="__main__":
+    convention()
     spheres()
     angular()
