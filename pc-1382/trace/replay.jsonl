@@ -1,0 +1,2 @@
+{"start_utc": "2026-12-08T06:50:34.169216+00:00", "end_utc": "2026-12-08T06:50:34.174184+00:00", "argv": ["python3", "-V"], "exit": 0, "stdout": "Python 3.12.14\n", "stderr": ""}
+{"start_utc": "2026-12-08T06:50:34.174191+00:00", "end_utc": "2026-12-08T06:50:34.464100+00:00", "argv": ["python3", "-I", "verify.py"], "exit": 0, "stdout": "Auxiliary check of 36 spectral moments through order 10 passed.\nBernstein bidegree 24 8 boxes 16 x 64\nUpper bound for I^2 = 1519925751/268435456 strip 0\nUniform I < 5/2. Uncentered |U| <= 1/5. Centered |U| <= 4/15.\nPASS\n", "stderr": ""}
