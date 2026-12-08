@@ -1,0 +1,11 @@
+# PC-3618 · Research and verification log
+
+8 December 2026, UTC. AI-assisted mathematical work. This is a technical record of approaches, checks and outcomes.
+
+- 16:35–16:38. Read the catalogue, the OQ16 tutorial and prior work on integrated, quasistatic and forward-response bounds. A forward sum rule or an extinction lower bound alone does not give a total scattering lower bound for lossy objects. Kept the real band finite and fixed the incident wave.
+- Investigated the free Maxwell resolvent after factoring out the plane-wave phase. Used subunit shifts followed by compression and an operator-norm limit to obtain the sign of the imaginary part. Chose imaginary-frequency data to quantify how much material couples to the incident wave. The longitudinal rank-one example rules out using volume alone in this class.
+- 16:49–16:52. Wrote the angular conversion using a spherical reproducing polynomial. The off-axis tests depend on direction, so the Taylor orders were separated into fixed volume tests with a summable exceptional-measure budget. Added a boundary argument using square roots of scalar Herglotz functions to avoid an assumed uniform bound on real-axis interior fields.
+- Ran **python3 -I verify.py**. Checked conservative constants by exact fractions, spherical kernel identities including failure one power beyond the cutoff, the first electric dipole normalization at $k=\pi$, and free-symbol identities on 750 basis tests. With the half-volume inventory, the first test at $\xi=2$ gives $N=41$ and a floor above $5.85\times10^{-15}$. The test at $\xi=1/2$ gives $N=39$ and a floor above $6.16\times10^{-12}$ for the same band and inventory.
+- 16:52–16:54. Compared the argument with [PC-3615](https://github.com/OpenRSI-Foundation/physics-commons/issues/330), which gives an all-frequency identity and upper estimates, and with the recent literature. Retained the coupled local susceptibility assumptions. The numerical scale is conservative. No optimality or priority claim is made.
+
+The final rerun with timestamps appears in [the technical replay](trace/replay.jsonl). The program checks auxiliary calculations. The sign, boundary, and harmonic-measure arguments require mathematical review.

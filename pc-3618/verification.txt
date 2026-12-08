@@ -1,0 +1,11 @@
+xi 2 volume fraction 1 N 41 floor exceeds 234209e-19
+xi 2 volume fraction 1/2 N 41 floor exceeds 58552e-19
+xi 1/2 volume fraction 1/2 N 39 floor exceeds 61637676e-19
+Mie electric dipole contribution exceeds 0.11 for the full sphere
+N 2 reproduces all axis powers through N and fails at N+1 as expected
+N 3 reproduces all axis powers through N and fails at N+1 as expected
+N 8 reproduces all axis powers through N and fails at N+1 as expected
+N 16 reproduces all axis powers through N and fails at N+1 as expected
+N 39 reproduces all axis powers through N and fails at N+1 as expected
+N 41 reproduces all axis powers through N and fails at N+1 as expected
+Free Maxwell symbol identities verified on 750 basis tests
