@@ -1,0 +1,12 @@
+Exact moments: both first phase and mean field vanish.
+2048 times A, B, C: 321 521 131
+Qubit eta 0.03, no-click probabilities 0.1545756 0.1525224 0.1491131
+Qubit eta 0.25, no-click probabilities 0.1595532 0.1536262 0.1437843
+Qubit eta 1.00, no-click probabilities 0.1676404 0.1557865 0.1361027
+Two bins, total N <= 2, 35 settings, rank 35 smallest singular value 0.004153485
+Direct probability inversion, Frobenius error < 1e-11
+independent sign rank 19 last retained singular value 0.01100807
+second mode erased rank 8 last retained singular value 0.08375891
+smaller eta rank 35 last retained singular value 0.0008854701
+Simulated linear inversion at 10000000 shots per setting, Frobenius error 0.023254
+PASS
