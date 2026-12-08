@@ -1,0 +1,12 @@
+SME and mismatch identities: 378 cases
+equal static slope 40/41 different Q 0.730198532 0.800562159
+theta=-1.300  Fourier=-0.0423494+0.1978360i  last Q error=3.098e-06
+theta=-1.000  Fourier=-0.0247045+0.1552231i  last Q error=5.208e-06
+theta=-0.100  Fourier=-0.0012710+0.0158133i  last Q error=5.932e-07
+theta= 0.000  Fourier=+0.0000000+0.0000000i  last Q error=0.000e+00
+theta= 0.500  Fourier=+0.0078382-0.0787978i  last Q error=6.886e-06
+theta= 0.800  Fourier=+0.0163384-0.1251917i  last Q error=6.713e-06
+theta= 1.000  Fourier=+0.0247045-0.1552231i  last Q error=5.208e-06
+theta= 1.250  Fourier=+0.0389485-0.1910014i  last Q error=3.399e-06
+growth of S2 and S4 including both boundary exponents OK
+Finite formula checks passed. Convergence and entropy arguments are analytic.
