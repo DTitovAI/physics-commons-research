@@ -1,0 +1,4 @@
+Band-edge occupation and one-site constants PASS
+12 marginal covering, packing and attaining sign-operator checks PASS
+24 frustrated Ising rings, exact energies and witnesses PASS
+Low-window compression with noncommuting fields, ranks 1, 4 and 16 PASS
