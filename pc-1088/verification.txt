@@ -1,0 +1,4 @@
+Mean absorptance upper bound (strict) 121/1400
+Multiresonant proxy lower bound (strict) 999/1000
+3.669246179815 < limiting M times optimum < 3.669246179816
+Rational example checks passed. The Maxwell estimates are analytic.

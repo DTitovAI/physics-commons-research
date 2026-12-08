@@ -1,0 +1,7 @@
+Layered tests 1600 largest error / RHS of (6) 0.124994
+Transform tests passed at 6 positive Laplace points
+M 20 scaled planar absorption 2.752381 mesh difference 1.05e-06
+M 80 scaled planar absorption 3.267669 mesh difference 1.54e-06
+M 320 scaled planar absorption 3.497575 mesh difference 2.69e-07
+M 1280 scaled planar absorption 3.599671 mesh difference 8.55e-05
+These mesh comparisons illustrate the limit. They do not certify it.
