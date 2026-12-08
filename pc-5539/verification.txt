@@ -1,0 +1,10 @@
+Filter mixture including zero frequency PASS
+Half-temperature anticommutator versus centered differences PASS
+Nonadjacent product gates on both legs and compressed MPS sweeps PASS
+4 sites, beta=1.2, merge errors for N=8,32,128: 0.00606 0.00150 0.00037
+4 sites, beta=3.6, merge errors for N=8,32,128: 0.02162 0.00557 0.00141
+Balanced recursion with dense spectral filter as reference PASS
+Exact rational Jacobi contraction and discarded Gram bound PASS
+Reference-distance inequality PASS. The polynomial guarantee is analytic.
+Two-site MPS merge with mixture bins and product gates: 0.003301 0.001229
+End-to-end finite example PASS
