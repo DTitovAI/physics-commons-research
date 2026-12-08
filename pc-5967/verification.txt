@@ -1,0 +1,22 @@
+Emission and Bell projection checks: 48
+Toric stabilizer ranks and pure Z dimensions checked for d=4,6,8,10,12.
+d=4 full 65536 histories, refresh 1 1 1 failure 103419099/976562500
+d=4 full 65536 histories, refresh 0 1/3 1 failure 255049179/976562500
+d=4 full 65536 histories, refresh 1/5 1/7 3/5 failure 266420365965173979/915908813476562500
+Path likelihood, affinity and fair-refresh tilt tests: 24
+One long block, 24 singletons, d=T=100, p=0.1
+ML row error 101302135011629041/625000000000000000000000 ML memory 0.001618865868   blind majority 0.75
+Uniform refresh u = lambda log(d)/d, p=.1, T=d
+lambda    d     memory-failure    row-error * exp(I) * sqrt(1+I)
+   5    128      0.74404174        0.24310856
+   5    512      0.75        0.24262259
+   5   2048      0.75        0.24272465
+   5   4096      0.75        0.24278657
+  10    128      0.0040277395        0.24447904
+  10    512      0.01696373        0.24336134
+  10   2048      0.026127368        0.24327444
+  10   4096      0.028257703        0.24332315
+  15    128      5.0109233e-07        0.25016455
+  15    512      9.2877741e-06        0.24374403
+  15   2048      7.4533135e-06        0.24356205
+  15   4096      4.706056e-06        0.24359719
