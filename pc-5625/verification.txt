@@ -1,0 +1,7 @@
+p=2, torus=4x4, layers=3, flavors=1, commuting pairs=18336, log_p(GSD)=6, ribbons=22
+p=3, torus=3x3, layers=4, flavors=1, commuting pairs=10296, log_p(GSD)=8, ribbons=89
+p=5, torus=3x3, layers=3, flavors=1, commuting pairs=5778, log_p(GSD)=6, ribbons=631
+p=2, torus=3x3, layers=3, flavors=2, commuting pairs=23220, log_p(GSD)=12, ribbons=28
+p=3, torus=3x3, layers=5, flavors=2, commuting pairs=64620, log_p(GSD)=20, ribbons=101
+P=t, p=2, all 4096 ordered pairs: fusion, polarization and trivial radical OK
+P=t, p=3, all 531441 ordered pairs: fusion, polarization and trivial radical OK
