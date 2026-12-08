@@ -1,0 +1,10 @@
+Displaced orbital test passed. Omitting translation averaging changes the map.
+Short-window filter bound passed for g=2, W=6, n=80.
+Exact reverse recurrence passed, including Jordan and zero sequences.
+Two-pump direct enumeration passed. Correlated-shift control differs.
+flat    d=2 mass=+1 fitted rank=3 C=+0.99951 band integral=+1.00000 kernel error < 1e-14
+warped  d=2 mass=-1 fitted rank=3 C=-1.00000 band integral=-1.00000 kernel error < 1e-14
+plain   d=2 mass=+3 fitted rank=3 C=+0.00000 band integral=-0.00000 kernel error < 1e-13
+mixed   d=3 mass=+1 fitted rank=8 C=+1.00001 band integral=+1.00000 kernel error < 1e-10
+double  d=4 mass=+1 fitted rank=3 C=+2.00001 band integral=+2.00000 kernel error < 1e-09
+PASS
