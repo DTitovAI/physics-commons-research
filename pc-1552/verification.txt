@@ -1,0 +1,28 @@
+6 and only 6 repeated-root couplings on 0 <= t <= 1
+Exponents refer to |p_phi|, |response numerator| at stationarity, A and B.
+t 0.00537796143085   pole 0.493246519174   power-10 lower exponents -7 -13 -10 -8
+t 0.03665604264084   pole 0.318955591137   power-10 lower exponents -7 -10 -8 -7
+t 0.13731582385719   pole 0.225977191401   power-10 lower exponents -6 -8 -7 -6
+t 0.14172904033796   pole 0.638075723131   power-10 lower exponents -4 -4 -4 -4
+t 0.57117951969915   pole -0.302774691844   power-10 lower exponents -7 -8 -7 -6
+t 0.57147272419171   pole -0.302769467312   power-10 lower exponents -7 -9 -7 -7
+QFI at eta=1, then eta=1/2 (A, B in each pair)
+0.00537796143085 0.000024009644 0.511815475368 0.000012004754 0.255905707812
+0.03665604264084 0.001114271636 0.510669066679 0.000556986895 0.255242911514
+0.13731582385719 0.015395537821 0.486629134267 0.007664065111 0.242869058696
+0.14172904033796 0.016381138662 0.484317753676 0.008152032446 0.241767583538
+0.57117951969915 0.117360390579 0.041945558482 0.055623444757 0.018666975649
+0.57147272419171 0.117314206862 0.041810759704 0.055604095676 0.018604652687
+0.52000000000000 0.121517969090 0.070800893805 0.057314177587 0.032506087087
+0.00200000000000 0.000003320617 0.511836356054 0.000001660307 0.255917897151
+All 0 < eta <= 1: slope signs A ++++--, B ------
+Regular/each EP: A > 1.01 at 13/25, B > 1.00003 at 1/500
+Versus EP 4: regular 13/25 wins on A by > 6.9x, loses on B by > 5.5x
+Regular B at 1/500: F/eta > 0.511835
+EP 1 arbitrary one-photon input with reference: F/eta < 255913/500000
+EP 2 arbitrary one-photon input with reference: F/eta < 639/1250
+EP 3 arbitrary one-photon input with reference: F/eta < 249/500
+EP 4 arbitrary one-photon input with reference: F/eta < 497/1000
+EP 5 arbitrary one-photon input with reference: F/eta < 1/4
+EP 6 arbitrary one-photon input with reference: F/eta < 1/4
+PASS

@@ -1,0 +1,2 @@
+16 unit-collection QFIs agree within 1e-9.
+144 sampled input-efficiency tests under the stated EP bounds.
