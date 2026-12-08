@@ -1,0 +1,5 @@
+40 passive networks, resolved patterns, fidelity and nontrivial row bounds: OK
+Exact NS amplitudes, two-photon interference and flag circuits d=4,8,16: OK
+60 rail and packed Choi comparisons including endpoints: OK
+Two blocks: 0.9216000000 < 0.9271490877 < 0.9468285660
+Finite checks passed. General statements require the proof.
