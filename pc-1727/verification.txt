@@ -1,0 +1,6 @@
+Partition, Gibbs input, two witnesses, cross norm and 120 pinching tests: OK
+beta=1, Delta=log(3): C=0, R*=0.4054651081; unchanged H: R*=0.7768361992
+48 energy-conserving unitary tests of the mean and exponential moment: OK
+Polar decoder: 32 noncommuting tests and two false-position weights: OK
+12 shifted dilations and 36 mixed-clock QFI checks: OK
+Finite checks passed. The general and asymptotic arguments require review.
