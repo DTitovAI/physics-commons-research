@@ -1,0 +1,12 @@
+C3 projector tests: 2401. Energy and helicity checks: 4.
+Sharp polygon completions and supporting spectra: 297
+L= 4  n=2  phase=pi  t_sep=0.707106781  t_quantum=0.866025404
+L= 6  n=2  phase=pi  t_sep=0.866025404  t_quantum=1.000000000
+L= 8  n=2  phase=pi  t_sep=0.923879533  t_quantum=1.043230336
+L=10  n=2  phase=pi  t_sep=0.951056516  t_quantum=1.062058821
+L=12  n=2  phase=pi  t_sep=0.965925826  t_quantum=1.071794761
+L=16  n=2  phase=pi  t_sep=0.980785280  t_quantum=1.080948151
+All six pair covariances admit coherent mixtures. Four edge-deletion tests passed.
+Witness slack 4(sqrt(3)-sqrt(2)) = 1.2713489808
+Single-pair Fock check to occupation 179: n=2, g2=2, pair moment sqrt(6).
+Unequal edge tests with a primal/dual comparison: 140
