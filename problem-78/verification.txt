@@ -1,0 +1,10 @@
+Maximum cell probability at most 7/2560
+Matching-count probabilities attaining the classical cap [(0, '27/512'), (1, '15/32'), (3, '63/160'), (4, '21/256'), (8, '7/2560')]
+pair1 cases 24 multiplier 210 moment sum 336 bound 8/5
+pair2 cases 42 multiplier 150 moment sum 276 bound 46/25
+rectangle_upper cases 180 multiplier 3 moment sum 16 bound 16/3
+rectangle_lower cases 180 multiplier -3 moment sum -16 bound 16/3
+Equality case shell counts {0: 1, 4: 70, 5: 112, 6: 112, 7: 176, 8: 41}
+Cuts 35 surviving pairs before phase contradiction 315
+All exact finite checks passed. AME existence remains undecided.
+Trace distance obstruction for support <= 511: at least 1/1792
