@@ -1,0 +1,3 @@
+Strict cutoff deficit 1/6000000000000000000 inner norm product <= 5621/10000 < 1
+Outer norm product <= 13024/15625 < 1. Disks disjoint and positive.
+Inertias: inner 1 -> 0, outer 0 -> 1. Reference: one mode per direction.
