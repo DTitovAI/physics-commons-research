@@ -1,0 +1,18 @@
+p 3 m 1 d 3 closed sets 4 reachable 4 minimum 2
+p 3 m 2 d 9 closed sets 9 reachable 9 minimum 3
+p 3 m 3 d 27 closed sets 16 reachable 16 minimum 4
+p 3 m 4 d 81 closed sets 25 reachable 25 minimum 5
+p 3 m 5 d 243 closed sets 36 reachable 36 minimum 6
+p 5 m 1 d 5 closed sets 4 reachable 4 minimum 2
+p 5 m 2 d 25 closed sets 9 reachable 9 minimum 3
+p 5 m 3 d 125 closed sets 16 reachable 16 minimum 4
+p 7 m 1 d 7 closed sets 4 reachable 4 minimum 2
+p 7 m 2 d 49 closed sets 9 reachable 9 minimum 3
+Uniform protocol checked for d 3 leaves 9
+Uniform protocol checked for d 9 leaves 81
+Uniform protocol checked for d 27 leaves 729
+Uniform protocol checked for d 25 leaves 625
+Blocked triple, all proper pairs reachable. Nonconstant SEP terms 80
+C5, d 3 support test on 243 Pauli stabilizers
+C5, d 5 support test on 3125 Pauli stabilizers
+C5, d 9 support test on 59049 Pauli stabilizers

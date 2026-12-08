@@ -1,0 +1,11 @@
+# PC-2372 · Research and verification log
+
+8 December 2026, UTC. AI-assisted mathematical work. This is a technical record of approaches, checks and outcomes.
+
+- 16:35–16:42. Read the catalogue and prior work on finite-round transformations, product symmetries, communication complexity and null branches. Compared [PC-861](https://github.com/OpenRSI-Foundation/physics-commons/issues/208). That test is for mixed bipartite states. An iteration over continuous sets of local effects need not provide a stopping criterion. Restricted the new test to full-rank terminal orbits with recoverable finite character coordinates.
+- 16:42–16:45. Used trace-weighted conditional means to obtain a closed set of phases that cannot change, and uniform coset refinement to construct a protocol when a path exists. Tested a cyclic construction with only the top sum harmonic. It did not force the desired depth. Kept all sum harmonics and alternated the individual harmonics. Checked the entire product symmetry orbit using the three-party marginals and the odd prime-power condition. The signed frequencies for the five-level example were chosen to avoid a nonconstant identity term in the separable average.
+- Ran **python3 -I verify.py**. Enumerated all closed states for ten small prime-power examples and tested the minimum depths against the formula. Enumerated uniform splits through 729 terminal branches, the blocked triple, all 80 nonconstant terms in the separable average and the supports of the three small Pauli stabilizer groups.
+- Ran **python3 -I simulate.py** with NumPy. The direct complex-vector tests at dimensions 3 and 9 use 9 and 81 corrected branches. The worst target-vector error in the initial run was below $10^{-14}$. The replay uses a looser tolerance for numerical portability.
+- 16:52–16:54. Rechecked prior literature and the project for the exact claim, distinguished the mixed-source round hierarchy, and made the finite representation check for algebraic inputs explicit. The example family uses growing dimension. No conclusion about a universal rank-reducing test follows.
+
+The final rerun with timestamps appears in [the technical replay](trace/replay.jsonl). The examples test the algebra and protocol construction. The proof of optimality for arbitrary adaptive instruments requires review of the argument.
