@@ -1,0 +1,17 @@
+3x4 s=0: 12 energies, 0 evanescent, dense match <5e-7, left/right residuals <1e-10
+4x3 s=1.5: 12 energies, 4 evanescent, dense match <5e-7, left/right residuals <1e-10
+4x6 s=1: 24 energies, 0 evanescent, dense match <5e-7, left/right residuals <1e-10
+5x10 s=1.09: 50 energies, 0 evanescent, dense match <5e-7, left/right residuals <1e-10
+5x10 s=1.1: 50 energies, 0 evanescent, dense match <5e-7, left/right residuals <1e-10
+5x10 s=1.11: 50 energies, 5 evanescent, dense match <5e-7, left/right residuals <1e-10
+6x5 s=2: 30 energies, 6 evanescent, dense match <5e-7, left/right residuals <1e-10
+900 sampled label pairs, physical phase and cubic tests passed
+s 1.01 sampled distance/d* = 0.899709 (finite grid only)
+s 1.20 sampled distance/d* = 0.899709 (finite grid only)
+s 1.50 sampled distance/d* = 0.899707 (finite grid only)
+s 2.00 sampled distance/d* = 0.899702 (finite grid only)
+xi=-1  M^2 d_max, M=2048: -4.114506, limit -4.115858
+xi=0.5  M^2 d_max, M=2048: -1.357720, limit -1.358533
+xi=1.5  M^2 d_max, M=2048: 1.657053, limit 1.658530
+xi=2  M^2 d_max, M=2048: 3.663321, limit 3.667256
+PASS
