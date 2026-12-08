@@ -1,0 +1,20 @@
+code.json sha256 69f3c9125bc1ce71b05c73469eb98c6b5acf7ca45dfdc3ff0ca8a5fd7d0b0ca9
+Raw nonzero amplitudes 512 per logical word 32
+All 15 raw matrix Grams equal 2 I_256
+Moment identity spot checks passed. General formula is proved in proof.md.
+low digit pair 0 1 row kernel 31 column kernel 32 polar 1
+low digit pair 0 2 row kernel 27 column kernel 128 polar 1
+low digit pair 0 3 row kernel 7 column kernel 171 polar 1
+low digit pair 0 4 row kernel 31 column kernel 410 polar 1
+low digit pair 0 5 row kernel 3 column kernel 73 polar 1
+low digit pair 1 2 row kernel 30 column kernel 160 polar 1
+low digit pair 1 3 row kernel 30 column kernel 256 polar 1
+low digit pair 1 4 row kernel 31 column kernel 217 polar 1
+low digit pair 1 5 row kernel 18 column kernel 381 polar 1
+low digit pair 2 3 row kernel 30 column kernel 491 polar 1
+low digit pair 2 4 row kernel 20 column kernel 419 polar 1
+low digit pair 2 5 row kernel 17 column kernel 500 polar 1
+low digit pair 3 4 row kernel 9 column kernel 305 polar 1
+low digit pair 3 5 row kernel 25 column kernel 125 polar 1
+low digit pair 4 5 row kernel 11 column kernel 87 polar 1
+Identical to existing tensor
