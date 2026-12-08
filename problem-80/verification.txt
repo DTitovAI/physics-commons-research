@@ -1,0 +1,8 @@
+Sections 2-3: W/delta <= 69/25 T/delta <= 831759/12500 sector variance/delta <= 4127/100
+Sections 4-5: leading tie error <= 471185011/625000000 omission norm <= 969739/19531250
+Decision error sum <= 123615181/250000000 failure trace >= 126384819/125000000 versus <= 25001/25000
+Bell order Phi+, Phi-, Psi+, Psi-
+Pattern count 126 unique counts [4, 5, 22, 20]
+Per-input success 1/4 1/4 1 1 mean 5/8
+Exact arithmetic passed. Universal inequalities require the written proofs.
+Outside-model check: rank-four auxiliary pair gives 1/2 1/2 1 1 mean 3/4

@@ -1,0 +1,6 @@
+Fourier fixture: 2/3 for general maximally entangled effects, 4/9 for fixed Bell labels.
+Known analyzer and 12-mode fan-out: 5/8. Identity: 0.
+Checked first and second factorial moments, angular inequalities and commutators on 120 complex networks.
+Checked the coherent expansion, termwise leakage bounds and phase formula on 60 sector or perturbed networks.
+Finite tests only. No numerical optimization used to infer a universal bound.
+Checked the sharp subcase on 32 sector networks with complex changes of basis.
