@@ -1,0 +1,11 @@
+52 one- and two-qubit channels recovered under both common orientations
+hidden flags: identical full branch tables, distinct component channels
+tilt 0.30000 ratio 0.9489465
+tilt 0.05000 ratio 1.3143714
+tilt 0.01000 ratio 1.3932621
+tilt 0.00100 ratio 1.4120949
+tilt 0.00010 ratio 1.4140015
+tilt 0.00001 ratio 1.4141923
+280 isometry and partial-trace bounds passed
+20 unitary targets: Pauli cancellation, remainder and constant-output bound passed
+PASS
