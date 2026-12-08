@@ -1,0 +1,13 @@
+full spin space 4 wall states 3 embedding, field, observable OK
+full spin space 64 wall states 7 embedding, field, observable OK
+full spin space 1024 wall states 11 embedding, field, observable OK
+L=  4  derivative 0.012500000  scaled local 0.025000000  min tested mean shift 0.000389859
+L=  8  derivative 0.014036697  scaled local 0.029724771  min tested mean shift 0.000438234
+L= 12  derivative 0.014361069  scaled local 0.030773718  min tested mean shift 0.000448501
+L= 16  derivative 0.014477961  scaled local 0.031156302  min tested mean shift 0.000452222
+L= 32  derivative 0.014592389  scaled local 0.031533198  min tested mean shift 0.000455903
+L= 64  derivative 0.014621263  scaled local 0.031628674  min tested mean shift 0.000456858
+L=128  derivative 0.014628499  scaled local 0.031652622  min tested mean shift 0.000457111
+L=256  derivative 0.014630309  scaled local 0.031658614  min tested mean shift 0.000457181
+reduced-state Fisher normalization and mixture example OK
+Finite checks passed. See proof.md for the uniform statements and limits.
