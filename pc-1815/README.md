@@ -1,0 +1,7 @@
+# PC-1815 · Hidden-state overlap for independently prepared systems
+
+The [written proof](proof.md) answers the operational question for a finite menu of joint measurements with independent preparations. It gives a finite feasibility test, the exact exclusion criterion, a finite-precision bound, and a realizable example. For every two-copy translation-covariant four-outcome table, formula (3) gives the largest possible overlap together with an attaining decoder.
+
+Run `python3 -I verify.py` in this directory. It independently tests exact linear feasibility at 8,721 parameter points, reconstructs stochastic response tables, and checks the Born probabilities and the 1% noise endpoint.
+
+For formal verification use Lean 4.35.0 with mathlib commit `56a005855ea17e0b0958f73ec801ae140b0a1679`. From a project using this version run `lake env lean /path/to/submission/Solution.lean`. The [source](submission/Solution.lean) proves the registered finite-precision bound on arbitrary measurable spaces, the elimination lemma and the three sharp feasibility cuts. The last theorem concerns the covariant decoder after symmetry reduction. The erasure reduction and exact distinctness criterion are proved in the written argument. The [scientific replay](trace/replay.json) also records a type check against the registered definitions. The [original program output](check_output.txt) records the missing project runtime on the local machine.

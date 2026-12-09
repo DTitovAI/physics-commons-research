@@ -1,0 +1,42 @@
+{
+  "description": "Selected reproducible scientific checks. Paths in commands are relative or symbolic.",
+  "python": "3.9.6",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "lean": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "registered_interface_sha256": "90527fe7d6aaa0b9451aef38c998f622d739eef7e00a66c77f5fd804189d5529",
+  "submitted_lean_sha256": "6f9210d879189e4b8820022d841dc34fdcd60b3ee183ea574d6ed84044990246",
+  "runs": [
+    {
+      "started_utc": "2026-12-09T12:46:54.588856+00:00",
+      "finished_utc": "2026-12-09T12:46:54.629783+00:00",
+      "command": "python3 -I verify.py",
+      "file_sha256": "9b8dec763674536fb98aef8006fd28edd97d27e7f616aa52b377fac6be30eb9e",
+      "exit_code": 0,
+      "stdout": "Hydride trial energy -323247/631072, rigorous convexity margin 7711/631072 hartree.\nThree exact evaluations verify the quadratic identity over Q[sqrt(2)].\nHelium constant exceeds 0.03109 hartree; the linear and quadratic coefficients are positive.\nClosed-shell direct sums agree for k=1,...,25; at N=10, Z=402 the margin is 31/2 hartree.\n"
+    },
+    {
+      "started_utc": "2026-12-09T12:46:54.659250+00:00",
+      "finished_utc": "2026-12-09T12:46:58.670093+00:00",
+      "command": "lake env lean --root=REGISTERED_MODULES -o REGISTERED_MODULES/Atomic.olean REGISTERED_MODULES/Atomic.lean",
+      "file_sha256": "90527fe7d6aaa0b9451aef38c998f622d739eef7e00a66c77f5fd804189d5529",
+      "exit_code": 0,
+      "stdout": ""
+    },
+    {
+      "started_utc": "2026-12-09T12:47:00.310197+00:00",
+      "finished_utc": "2026-12-09T12:47:02.801699+00:00",
+      "command": "lean AtomicProofReplay.lean (submitted source with three axiom reports)",
+      "file_sha256": "8b951184fe81aeab6ca6c5bc9604c3b389b8db638f4fa30995c31162a1e442c4",
+      "exit_code": 0,
+      "stdout": "'atomic_baseline' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TwoElectronConvexity.from_energy_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TwoElectronConvexity.uniform_positive_margin' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "started_utc": "2026-12-09T12:47:02.801896+00:00",
+      "finished_utc": "2026-12-09T12:47:02.879283+00:00",
+      "command": "python3 -I OFFICIAL_CHECKER/check.py submission",
+      "file_sha256": "00d0819a1e4ff7a9092753146850edfe2c1cd6415ce998bf0eb3cf2432894adc",
+      "exit_code": 0,
+      "stdout": "{\"valid\": false, \"level\": null, \"milestone\": null, \"score\": 0, \"message\": \"invalid submission: [Errno 2] No such file or directory: '/opt/lean-env/elan/toolchains/leanprover--lean4---v4.35.0/bin/lake'; built-in frozen records (local ledger unavailable)\", \"records_version\": \"cbe37450712c\"}\n"
+    }
+  ]
+}

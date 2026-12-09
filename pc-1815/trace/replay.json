@@ -1,0 +1,41 @@
+{
+  "description": "Selected reproducible scientific checks. Paths in commands are relative or symbolic.",
+  "python": "3.9.6",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "lean": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "registered_interface_sha256": "df16648021600d4f16786cc0aaa334e7fd99150839243616ddb4316693e4c35c",
+  "runs": [
+    {
+      "started_utc": "2026-12-09T12:41:02.950787+00:00",
+      "finished_utc": "2026-12-09T12:41:03.103503+00:00",
+      "command": "python3 -I verify.py",
+      "file_sha256": "527461b5cc0826e5b11a5b592753073f3c8e24d3b2a27fe43c3b48acf95ede23",
+      "exit_code": 0,
+      "stdout": "8721 exact polygon tests, 2339 feasible; reconstructed 103 full stochastic decoders.\nAll 16 ideal Born probabilities verified. Exact endpoint decoder at 1% white noise, overlap 1/10.\n"
+    },
+    {
+      "started_utc": "2026-12-09T12:41:03.133161+00:00",
+      "finished_utc": "2026-12-09T12:41:09.879642+00:00",
+      "command": "lake env lean submission/Solution.lean (pinned mathlib)",
+      "file_sha256": "724747cd9a1c3863131d0daac8dfff984b03d25aa92ebc893c99bcb15313791a",
+      "exit_code": 0,
+      "stdout": "'PhysicsCommons.PC001815.finite_precision_overlap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'XorOverlap.cell_capacity_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'XorOverlap.sharp_overlap_test' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "started_utc": "2026-12-09T12:41:09.880903+00:00",
+      "finished_utc": "2026-12-09T12:41:13.710024+00:00",
+      "command": "lake env lean RegisteredTypeReplay.lean (private local type test)",
+      "file_sha256": "58b0ac14a304e168c926d6ed693c87441c8c257c8b8c752e7b75af5f8155921d",
+      "exit_code": 0,
+      "stdout": "'PhysicsCommons.PC001815.finite_precision_overlap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "started_utc": "2026-12-09T12:41:13.710178+00:00",
+      "finished_utc": "2026-12-09T12:41:13.772896+00:00",
+      "command": "python3 -I OFFICIAL_CHECKER/check.py submission",
+      "file_sha256": "9b8c8fdff37b2ac39f6905f4ec9339f6c32c522b01ceb5b441b91a28f83de1b0",
+      "exit_code": 0,
+      "stdout": "{\"valid\": false, \"level\": null, \"milestone\": null, \"score\": null, \"message\": \"Lean environment not found at /opt/lean-env\"}\n"
+    }
+  ]
+}
