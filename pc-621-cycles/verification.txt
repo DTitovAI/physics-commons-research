@@ -1,0 +1,10 @@
+uncoupled O(3) square: exact covariance 1/27
+uncoupled O(5) square: exact covariance 1/125
+uncoupled O(7) square: exact covariance 1/343
+interacting O(3) square: covariance in [0.00818100088713, 0.00818100088714]
+interacting O(5) square: covariance in [0.00093580838622, 0.00093580838623]
+interacting O(7) square: covariance in [0.00020145473840, 0.00020145473841]
+Frontier-format O(5) ring example: covariance in [0.00800139507405, 0.00800139507406]
+Both independent sphere bounds lie inside the official covariance enclosure.
+Exact equality of transfer and direct sphere contractions for all 28 integrals.
+Interacting enclosures include the Taylor remainder of the Gibbs weights.

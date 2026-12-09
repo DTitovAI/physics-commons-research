@@ -1,0 +1,7 @@
+L=8, 256 visible configurations, 4 Gibbs temperatures: exact-formula and generator checks agree within 2e-13.
+Eight site neighbourhoods, 512 hidden-label/spin outcomes each: the marginal update is the homogeneous Glauber heat bath.
+The generator applied to the full microscopic energy agrees with its visible-plus-transient identity within 3e-13.
+Sine-integral crossing bracket agrees with the dyadic walk enclosure.
+beta=1, scaled signal / predicted asymptote at t=10000: 0.99971570
+beta=1.25, scaled signal / predicted asymptote at t=10000: 1.00108906
+beta=1.5, scaled signal / predicted asymptote at t=10000: 1.00012972

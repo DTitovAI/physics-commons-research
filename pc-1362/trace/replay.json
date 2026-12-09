@@ -1,0 +1,46 @@
+[
+  {
+    "started_utc": "2026-12-09T07:29:17.818841+00:00",
+    "working_directory": ".",
+    "command": [
+      "python3",
+      "-I",
+      "-B",
+      "<authorized copy of the indicated official checker>",
+      "."
+    ],
+    "exit_code": 0,
+    "stdout_file": "check_output.txt",
+    "stdout_sha256": "4f20fbb650960999f747236ea305fdf1519fb48288dcc9194d423d54a6ab1ebb",
+    "program_sha256": "7618ed1aa2dc6b78e6d1c079a4dd3a721cdbbee405cb9e6268ffafd2c85fcb21",
+    "official_git_blob": "27d05d8413e1d2eb0e02efd04ab73d97fb10e0d0"
+  },
+  {
+    "started_utc": "2026-12-09T07:29:17.878499+00:00",
+    "working_directory": ".",
+    "command": [
+      "python3",
+      "-I",
+      "-B",
+      "verify.py"
+    ],
+    "exit_code": 0,
+    "stdout_file": "verification.txt",
+    "stdout_sha256": "25e19a9dea070520d46431a0876907d2b9e2ace54189cc97b350b77e07916460",
+    "program_sha256": "8c9228e573c3c82f45dca10332e575d1d050da2dd85f9db5dfdd7e585fa24954"
+  },
+  {
+    "started_utc": "2026-12-09T07:29:17.939800+00:00",
+    "working_directory": ".",
+    "command": [
+      "python3",
+      "-I",
+      "-B",
+      "crosscheck.py"
+    ],
+    "exit_code": 0,
+    "stdout_file": "crosscheck.txt",
+    "stdout_sha256": "e65cbdf8c7b5fcb4976ea50af6990cc8495c9ec0a6215851e034c019609f6098",
+    "program_sha256": "f4b29540519238ce4e15886180fabdc9a25566031c3065f80cc1cda6db9774b1"
+  }
+]

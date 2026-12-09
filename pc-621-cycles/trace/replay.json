@@ -1,0 +1,48 @@
+[
+  {
+    "started_utc": "2026-12-09T07:29:17.460207+00:00",
+    "working_directory": "frontier64",
+    "command": [
+      "python3",
+      "-I",
+      "-B",
+      "<authorized copy of the indicated official checker>",
+      "submission"
+    ],
+    "exit_code": 0,
+    "stdout_file": "frontier64/check_output.txt",
+    "stdout_sha256": "232822273b40835c73c1ca149a3cb624e1878597a9f1589735c1695e88d52690",
+    "program_sha256": "7764709b672cf6e27dced9c2cbd5272f999b35522c9a08b41c4cf651b36b59b6",
+    "official_git_blob": "9ddcae3abff3f664931a77eb2d89f9627849c695"
+  },
+  {
+    "started_utc": "2026-12-09T07:29:17.590711+00:00",
+    "working_directory": ".",
+    "command": [
+      "python3",
+      "-I",
+      "-B",
+      "<authorized copy of the indicated official checker>",
+      "."
+    ],
+    "exit_code": 0,
+    "stdout_file": "check_output.txt",
+    "stdout_sha256": "4f20fbb650960999f747236ea305fdf1519fb48288dcc9194d423d54a6ab1ebb",
+    "program_sha256": "f00901727183a0c240e2c1ed216b0cd3c5fc1765c76d0b865d5bc2d648e247b4",
+    "official_git_blob": "eb1c92c6637d1e5d593bc45eaaaa68de3ae2c70f"
+  },
+  {
+    "started_utc": "2026-12-09T07:29:17.651112+00:00",
+    "working_directory": ".",
+    "command": [
+      "python3",
+      "-I",
+      "-B",
+      "verify.py"
+    ],
+    "exit_code": 0,
+    "stdout_file": "verification.txt",
+    "stdout_sha256": "a8687e978ffa7237bde35d87f3e6c0da83a2b960134e774a9e16e37d4838cbb5",
+    "program_sha256": "543fa438a327c87c826043ff18330cd79b7d7326daf7652eae57c6d5c4616a67"
+  }
+]

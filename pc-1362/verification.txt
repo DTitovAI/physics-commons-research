@@ -1,0 +1,13 @@
+beta=1: d1(0)=9/80, M1=0, M3=-75/128. Common edge 16/13.
+beta=5/4: d1(0) in [0.0911281530057, 0.0911281530058]; M1 in [0.0215013593202, 0.0215013593203]
+beta=3/2: d1(0) in [0.0620048022730, 0.0620048022731]; M1 in [0.0405739117422, 0.0405739117423]
+at 5.40321: exp(2t) (d_hot-d_warm) in [0.000000108624806, 0.000000108624807]
+at 5.40322: exp(2t) (d_hot-d_warm) in [-0.000000170066088, -0.000000170066087]
+The unique crossover lies strictly between these rational times.
+microscopic energy, coefficient of the visible-bond deviation in [0.1234370305994, 0.1234370305995]
+beta=1: energy excess in [0.3428630990683, 0.3428630990684]; transient in [0.3289764331258, 0.3289764331259]
+beta=5/4: energy excess in [0.2611165538234, 0.2611165538235]; transient in [0.2498679652124, 0.2498679652125]
+beta=3/2: energy excess in [0.1813984278068, 0.1813984278069]; transient in [0.1737447391313, 0.1737447391314]
+at 10.08464: exp(2t) (E_hot-E_warm) in [0.000000294941877, 0.000000294941878]
+at 10.08465: exp(2t) (E_hot-E_warm) in [-0.000000885075573, -0.000000885075572]
+The full microscopic energy also has a unique crossover, strictly between 10.08464 and 10.08465.
