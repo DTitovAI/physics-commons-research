@@ -1,0 +1,62 @@
+{
+  "description": "Selected scientific verification commands actually executed locally. Absolute paths omitted.",
+  "python": "3.12.14",
+  "runs": [
+    {
+      "started_utc": "2026-12-09T11:42:01.221304+00:00",
+      "finished_utc": "2026-12-09T11:42:01.240581+00:00",
+      "command": "python3 certificate.py 2",
+      "file_sha256": "126c5bbf6d21d2667bf9bb2e34d96c0bcf98de21f064daece99be18c93c1c240",
+      "exit_code": 0,
+      "stdout": "{\n  \"same_column\": {\n    \"nonzero\": 6,\n    \"negative\": 0,\n    \"minimum\": 1,\n    \"first_negative\": [],\n    \"strictness_witness\": [\n      [\n        2\n      ],\n      [\n        0\n      ],\n      1\n    ],\n    \"sha256\": \"745d320fa92a2f2ccb0ae0f885333ad6f2578ec0e3cf99ea03ffa7dde5a300b6\"\n  },\n  \"same_terminal\": {\n    \"nonzero\": 4,\n    \"negative\": 0,\n    \"minimum\": 1,\n    \"first_negative\": [],\n    \"strictness_witness\": [\n      [],\n      [\n        1,\n        1\n      ],\n      1\n    ],\n    \"sha256\": \"6ceb59b21e8891875868e9bdf54e1935bb846be12299445da3acfb4b81d1f7f0\"\n  },\n  \"disjoint\": {\n    \"nonzero\": 4,\n    \"negative\": 0,\n    \"minimum\": 1,\n    \"first_negative\": [],\n    \"strictness_witness\": [\n      [],\n      [\n        1,\n        1\n      ],\n      1\n    ],\n    \"sha256\": \"6ceb59b21e8891875868e9bdf54e1935bb846be12299445da3acfb4b81d1f7f0\"\n  }\n}\n"
+    },
+    {
+      "started_utc": "2026-12-09T11:42:01.240681+00:00",
+      "finished_utc": "2026-12-09T11:42:01.259158+00:00",
+      "command": "python3 certificate.py 3",
+      "file_sha256": "126c5bbf6d21d2667bf9bb2e34d96c0bcf98de21f064daece99be18c93c1c240",
+      "exit_code": 0,
+      "stdout": "{\n  \"same_column\": {\n    \"nonzero\": 44,\n    \"negative\": 0,\n    \"minimum\": 1,\n    \"first_negative\": [],\n    \"strictness_witness\": [\n      [\n        2\n      ],\n      [\n        0\n      ],\n      1\n    ],\n    \"sha256\": \"59f5358cd01a751a1571de536c77bb14a54c4c01fec1612d2911e517f5190870\"\n  },\n  \"same_terminal\": {\n    \"nonzero\": 45,\n    \"negative\": 0,\n    \"minimum\": 2,\n    \"first_negative\": [],\n    \"strictness_witness\": [\n      [],\n      [\n        1,\n        1\n      ],\n      2\n    ],\n    \"sha256\": \"4809dbbca483b65f14076d0feedbf666c99084b72fb6ecefc2e4720db84afb39\"\n  },\n  \"disjoint\": {\n    \"nonzero\": 45,\n    \"negative\": 0,\n    \"minimum\": 1,\n    \"first_negative\": [],\n    \"strictness_witness\": [\n      [],\n      [\n        1,\n        1\n      ],\n      1\n    ],\n    \"sha256\": \"38510772668844a0c8a1912db761fc1fb0977429449e552afc8759ae3c5deb34\"\n  }\n}\n"
+    },
+    {
+      "started_utc": "2026-12-09T11:42:01.259248+00:00",
+      "finished_utc": "2026-12-09T11:42:01.298437+00:00",
+      "command": "python3 certificate.py 4",
+      "file_sha256": "126c5bbf6d21d2667bf9bb2e34d96c0bcf98de21f064daece99be18c93c1c240",
+      "exit_code": 0,
+      "stdout": "{\n  \"same_column\": {\n    \"nonzero\": 162,\n    \"negative\": 0,\n    \"minimum\": 1,\n    \"first_negative\": [],\n    \"strictness_witness\": [\n      [\n        2\n      ],\n      [\n        0\n      ],\n      1\n    ],\n    \"sha256\": \"ad6719eda5591c852522ebfa57298691f98a7a33dc7858a8d3813c71eec38c2f\"\n  },\n  \"same_terminal\": {\n    \"nonzero\": 220,\n    \"negative\": 0,\n    \"minimum\": 3,\n    \"first_negative\": [],\n    \"strictness_witness\": [\n      [],\n      [\n        1,\n        1\n      ],\n      3\n    ],\n    \"sha256\": \"30e7c6b1b006aa0dad79e3bbcc4aebe31429e9ff8efc1522ef53de0065e4dcc9\"\n  },\n  \"disjoint\": {\n    \"nonzero\": 220,\n    \"negative\": 0,\n    \"minimum\": 1,\n    \"first_negative\": [],\n    \"strictness_witness\": [\n      [],\n      [\n        1,\n        1\n      ],\n      1\n    ],\n    \"sha256\": \"18577a4d528f317500dd65f108992a2b41bba53a72c9a8b04288834c769e322e\"\n  }\n}\n"
+    },
+    {
+      "started_utc": "2026-12-09T11:42:01.298517+00:00",
+      "finished_utc": "2026-12-09T11:42:01.964804+00:00",
+      "command": "python3 certificate.py 5",
+      "file_sha256": "126c5bbf6d21d2667bf9bb2e34d96c0bcf98de21f064daece99be18c93c1c240",
+      "exit_code": 0,
+      "stdout": "{\n  \"same_column\": {\n    \"nonzero\": 467,\n    \"negative\": 0,\n    \"minimum\": 1,\n    \"first_negative\": [],\n    \"strictness_witness\": [\n      [\n        2\n      ],\n      [\n        0\n      ],\n      1\n    ],\n    \"sha256\": \"18afee4d42144550a90b065c8cd9ee3eee52a14a8d86e145b445810237190e59\"\n  },\n  \"same_terminal\": {\n    \"nonzero\": 776,\n    \"negative\": 0,\n    \"minimum\": 4,\n    \"first_negative\": [],\n    \"strictness_witness\": [\n      [],\n      [\n        1,\n        1\n      ],\n      4\n    ],\n    \"sha256\": \"74ba7737221fabc2513c4e19c2bd8f1395ca768511fccfada00c8156d6405c5c\"\n  },\n  \"disjoint\": {\n    \"nonzero\": 776,\n    \"negative\": 0,\n    \"minimum\": 1,\n    \"first_negative\": [],\n    \"strictness_witness\": [\n      [],\n      [\n        1,\n        1\n      ],\n      1\n    ],\n    \"sha256\": \"6781044992b6606b9566dce1c85f3c26c7bf7d9d9b2cd40f8c8b735f55eaef25\"\n  }\n}\n"
+    },
+    {
+      "started_utc": "2026-12-09T11:42:01.964955+00:00",
+      "finished_utc": "2026-12-09T11:42:26.868044+00:00",
+      "command": "python3 certificate.py 6",
+      "file_sha256": "126c5bbf6d21d2667bf9bb2e34d96c0bcf98de21f064daece99be18c93c1c240",
+      "exit_code": 0,
+      "stdout": "{\n  \"same_column\": {\n    \"nonzero\": 1172,\n    \"negative\": 0,\n    \"minimum\": 1,\n    \"first_negative\": [],\n    \"strictness_witness\": [\n      [\n        2\n      ],\n      [\n        0\n      ],\n      1\n    ],\n    \"sha256\": \"373e5d54801e7213973bc13680f1b8f9f22dc449b824a54a06a72724e00708c6\"\n  },\n  \"same_terminal\": {\n    \"nonzero\": 2271,\n    \"negative\": 0,\n    \"minimum\": 5,\n    \"first_negative\": [],\n    \"strictness_witness\": [\n      [],\n      [\n        1,\n        1\n      ],\n      5\n    ],\n    \"sha256\": \"34580f1c4d3ecdf0c48404f1cba2123a3953f37b95371af3eb8c1375d3ea79a0\"\n  },\n  \"disjoint\": {\n    \"nonzero\": 2271,\n    \"negative\": 0,\n    \"minimum\": 1,\n    \"first_negative\": [],\n    \"strictness_witness\": [\n      [],\n      [\n        1,\n        1\n      ],\n      1\n    ],\n    \"sha256\": \"fb75dc1555dc1f458699ea8073a4c1c1a4d9e3507f4fa65cfb8e23d65566c8d7\"\n  }\n}\n"
+    },
+    {
+      "started_utc": "2026-12-09T11:42:26.868206+00:00",
+      "finished_utc": "2026-12-09T11:42:52.883563+00:00",
+      "command": "python3 crosscheck.py",
+      "file_sha256": "36bb170096835bf29f49ad2cd917b60fa1f63a2887582caaecf39c4d5f41dbc4",
+      "exit_code": 0,
+      "stdout": "K(4,4), rates 1,2,3,5, disjoint: counts (2295020, 823372, 622556, 216712) difference 15236804592 covariance -35270381/26632544256\nIndependent inclusion/exclusion and polynomial evaluations agree: 36\nIndependently varied weights and missing edges: 160 seed 6309 negative/zero/positive covariance [158, 2, 0]\n"
+    },
+    {
+      "started_utc": "2026-12-09T11:42:52.883686+00:00",
+      "finished_utc": "2026-12-09T11:42:52.900600+00:00",
+      "command": "python3 -I OFFICIAL_CHECKER/check.py submission",
+      "file_sha256": "0c20043a4318a50546b16a4739554091521f6a485993aefb872837d3db440960",
+      "exit_code": 0,
+      "stdout": "{\"level\": \"A\", \"message\": \"exact full-forest sums recomputed; valid graph; frontier not reached; built-in records fallback\", \"milestone\": \"L0\", \"records_version\": \"546368dd7a3e\", \"scaled_gap\": \"-30473609184\", \"scaled_sums\": {\"Q\": \"1\", \"Z\": \"4796928\", \"Z_e\": \"1256796\", \"Z_ef\": \"433424\", \"Z_f\": \"1678536\"}, \"score\": 0, \"stats\": {\"bag_width\": 5, \"max_states\": 47, \"processed_states\": 294}, \"valid\": true}\n"
+    }
+  ]
+}

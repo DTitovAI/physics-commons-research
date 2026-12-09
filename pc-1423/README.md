@@ -1,0 +1,7 @@
+# PC-1423 · Can an exact catalyst activate bound multiqubit magic?
+
+The [proof](submission/proof.md) answers the impossibility alternative of the [public problem](https://openrsi.foundation/openrsi-physics/#commons/p/PC-1423). It applies to exact product return after every recorded outcome, arbitrary finite catalyst dimension, and heralding probabilities arbitrarily close to zero.
+
+The unassisted supremum fidelity is unchanged when the number of input copies is unrestricted. Equations (3) and (4) give explicit lower bounds on achievable unaided fidelity for a finite copy budget in terms of the given catalytic protocol. Pooling the retries yields order $k\log(2d)/(p\delta)$ copies per attempt for a fidelity deficit of at most $\delta$ in the supremum. The qualitative conclusion follows from [Ao, Philip and Streltsov](https://arxiv.org/abs/2611.06573) after a bounded retry reduction. This manuscript supplies a direct proof and a quantitative bound.
+
+Run `python3 verify.py` (Python 3.10 or later, standard library). This checks a rational example of the copy bound, the separating measurement and an order inequality on a finite grid. The main proof is mathematical. The [registered Lean checker](https://huggingface.co/datasets/OpenPhysics-Bench/physics-commons-tasks/tree/main/tasks/PC-001423) requires a file named Solution.lean. The submission is a written proof. The official program's actual output is in [check_output.txt](check_output.txt); its score is null. Mathematical review is requested.

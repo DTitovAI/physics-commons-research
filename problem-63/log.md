@@ -1,0 +1,9 @@
+# Research log · December 9, 2026
+
+Compared the live benchmark and Commons records, all open and closed issue titles and bodies, and comments. December 3 work had treated wheels; [the existing issue and our earlier supplement](https://github.com/OpenRSI-Foundation/physics-commons/issues/150#issuecomment-7430303651) deal with wheels and a related random-cluster generalization. The December 9 search found that issue and no existing submission with the present bipartite result.
+
+Started with star-by-star forest enumeration in which unmarked columns had one common activity. Allowing unrelated variables on every ordinary edge of the marked columns did not give coefficientwise positivity in the initial disjoint-pair expansion. This was a limitation of that expression. A negative coefficient there did not establish positive covariance. Reorganized the signed product by active columns in ordered pairs of forests and allowed a separate variable at every right vertex. Fixed left widths from two through six gave positive nonzero integer coefficients in every pair class. No sign for all left widths is inferred.
+
+Reconstructed the expansion separately and counted forests one edge at a time. Equal, unequal and rational rates agreed, and the K(4,4) control matched the exact sums of the official program. A separate seeded search using individual edge weights and deletions did not produce a positive covariance. The accompanying trace records actual verification commands, outputs, times and hashes.
+
+The public problem has a November 10 source cutoff. The literature and duplicate comparison included subsequent public material, including issue 150, its replies and the organizers' published run summaries. This is independent mathematical follow-up after that freeze, with no claim to a cutoff-eligible record. The official single-graph computation is reported separately from the family certificate.

@@ -1,0 +1,22 @@
+{
+  "description": "Selected scientific verification commands actually executed locally. Absolute paths omitted.",
+  "python": "3.12.14",
+  "runs": [
+    {
+      "started_utc": "2026-12-09T11:42:01.221294+00:00",
+      "finished_utc": "2026-12-09T11:42:01.535378+00:00",
+      "command": "python3 verify.py",
+      "file_sha256": "0b2fe763ba30daa571a80beb73145adeaea32baf2e28c7c964e3c3ff72a59953",
+      "exit_code": 0,
+      "stdout": "target Bloch vector (3/5,4/5,0), free stabilizer fidelity: 9/10\nPauli test, free / hypothetical output: 3/4 25/32\np=1/100, N=600, M=80, d=16: success amplification exceeds 997/1000\nexact lower bound on all-pass ratio: (997/960)^80 > 16\nFinite-copy bound (3) exceeds 9/10 using 48000 input batches of size k\nPooled bound (4) exceeds 9/10 at 16000 batches: (23/22)^80 > 32\nPooled Bernoulli tails and stopped-history identities: 108\nexact qubit effect/state comparisons for free replacement: 83011\n"
+    },
+    {
+      "started_utc": "2026-12-09T11:42:01.535517+00:00",
+      "finished_utc": "2026-12-09T11:42:01.553482+00:00",
+      "command": "python3 -I OFFICIAL_CHECKER/check.py submission",
+      "file_sha256": "b11282dc7928e8d0f1ed5e3c6ab118e18a4bf8904b49d6b2a33cec229487b05b",
+      "exit_code": 0,
+      "stdout": "{\"valid\": false, \"level\": null, \"milestone\": null, \"score\": null, \"message\": \"missing submission/Solution.lean\"}\n"
+    }
+  ]
+}

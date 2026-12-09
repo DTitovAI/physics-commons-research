@@ -1,0 +1,7 @@
+# Problem 63 · Column-dependent activities in random bipartite forests
+
+The [proof](proof.md) gives strict negative covariance and explicit positive lower bounds on the Rayleigh difference for every pair of edges of $K_{m,n}$ with $2\le m\le6$, $n\ge2$, and one arbitrary positive activity per right-hand vertex. Both marked edges can have their own individual weights. This excludes an infinite class of candidate counterexamples to [OpenPhysics-Bench Problem 63](https://openrsi.foundation/openrsi-physics/#task-frontier-arboreal-gas-correlation).
+
+Use Python 3.10 or later with the standard library. Regenerate each of the five integer certificates using `python3 certificate.py 4` with the last argument set to 2, 3, 4, 5 and 6. Each report gives coefficient counts, the minimum, a witness of strict positivity and a SHA-256 fingerprint. The separate command `python3 crosscheck.py` reconstructs signed sums from the certificates and compares them with direct edge-by-edge enumeration, then searches 160 edge-weight assignments with varying support. The full output of these checks is in the trace.
+
+The [official checking program](https://huggingface.co/datasets/OpenPhysics-Bench/frontier-arboreal-gas-correlation) takes only a single graph. The supplied example is the $K_{4,4}$ instance from the proof. Its exact negative covariance gives the reported L0 and score 0. That run checks the example only. The mathematical submission is the family-wide theorem and its independent integer certificate. This is a post-freeze contribution for review.
