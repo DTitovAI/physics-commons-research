@@ -1,0 +1,43 @@
+{
+  "topic": "problem-53",
+  "python": "3.12.14",
+  "participant_checker_sha256": "279983af6a19b8473c5fc85f7d36c135b7c18ecd02a5edb5f049ff81099dfbef",
+  "description": "Selected verification commands and their outputs. Paths to private downloads and toolchains omitted.",
+  "source_files": {
+    "README.md": "e992226b6554253061a622731aa20423cc2f0629cfb3d38dca7bf0b453ace7fd",
+    "crossover/packing.json": "0d3cae2c5f987fb23d0b1c3a6198e41bb71227055143a2da79618eacdc91ba55",
+    "crossover-verdict.json": "e49b0f59adc093a66126857ebaf2958a5afa180f476ca81304c0d7f8646dc71c",
+    "intermediate/packing.json": "7d6a249f341acee9d806026082ee4d6f513b1f1c3890d680beac44b7c3f47c45",
+    "intermediate-verdict.json": "100fcdd4f3a4efbaf7a98c57fb16991459926c1d5a0ff0268bb06abc134e5272",
+    "submission/packing.json": "40207664b8bcdf2a0f46f023476b5b96b5207e837de4fbd8c91955b92bcdca0a",
+    "submission-verdict.json": "92627309912399b5d345a5e3554db4f7f2fa7a9296c6595213f3f3f445aeb98e",
+    "verify.py": "bc079bf56fd67b124497cedfe249896dab5c1b6df46f6b1f9c8ac258e9f86952"
+  },
+  "runs": [
+    {
+      "utc": "2026-12-09T16:53:01.942092+00:00",
+      "command": "python3 -I verify.py",
+      "exit_code": 0,
+      "output": "submission: a^2=1, squared density ratio=1\nintermediate: a^2=3/2, squared density ratio=32/81\ncrossover: a^2=15/8, squared density ratio=32768/50625\nSix tetrahedron edges, four cosets, cell determinant and both profile endpoints verified."
+    },
+    {
+      "utc": "2026-12-09T16:53:01.961465+00:00",
+      "command": "python3 -I OFFICIAL/check.py submission",
+      "exit_code": 0,
+      "output": "{\"centers_per_period\": 4, \"density_over_record_squared_exact\": \"1\", \"det_gram_exact\": \"64\", \"elapsed_seconds\": 0.000368, \"image_candidates\": 221, \"image_tests\": 220, \"level\": \"A\", \"message\": \"all periodic images certified; density/record = sqrt(1); no frontier points; using built-in records (ledger unavailable)\", \"milestone\": \"L2\", \"records_version\": \"d7b9c6a1d58d\", \"score\": 0, \"squared_separation_lower_bound\": \"2\", \"valid\": true}"
+    },
+    {
+      "utc": "2026-12-09T16:53:01.978525+00:00",
+      "command": "python3 -I OFFICIAL/check.py intermediate",
+      "exit_code": 0,
+      "output": "{\"centers_per_period\": 4, \"density_over_record_squared_exact\": \"32/81\", \"det_gram_exact\": \"162\", \"elapsed_seconds\": 0.000396, \"image_candidates\": 221, \"image_tests\": 220, \"level\": \"A\", \"message\": \"all periodic images certified; density/record = sqrt(32/81); no frontier points; using built-in records (ledger unavailable)\", \"milestone\": \"L1\", \"records_version\": \"d7b9c6a1d58d\", \"score\": 0, \"squared_separation_lower_bound\": \"2\", \"valid\": true}"
+    },
+    {
+      "utc": "2026-12-09T16:53:01.995267+00:00",
+      "command": "python3 -I OFFICIAL/check.py crossover",
+      "exit_code": 0,
+      "output": "{\"centers_per_period\": 4, \"density_over_record_squared_exact\": \"32768/50625\", \"det_gram_exact\": \"50625/512\", \"elapsed_seconds\": 0.000494, \"image_candidates\": 457, \"image_tests\": 456, \"level\": \"A\", \"message\": \"all periodic images certified; density/record = sqrt(32768/50625); no frontier points; using built-in records (ledger unavailable)\", \"milestone\": \"L1\", \"records_version\": \"d7b9c6a1d58d\", \"score\": 0, \"squared_separation_lower_bound\": \"2\", \"valid\": true}"
+    }
+  ],
+  "dataset": "OpenPhysics-Bench/frontier-d5-packing"
+}

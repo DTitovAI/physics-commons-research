@@ -1,0 +1,42 @@
+{
+  "topic": "pc-1422",
+  "python": "3.12.14",
+  "participant_checker_sha256": "b8bd233ff0efd5bbe8a4a6e8d611c7d9beb58d29ddcbe8ea16b9f841446f913e",
+  "description": "Selected verification commands and their outputs. Paths to private downloads and toolchains omitted.",
+  "source_files": {
+    "README.md": "3af32d9005ee80e556a6e514381fb0b1250e3c81e544acd6750e27b7de5b9de2",
+    "checker-verdict.json": "a6a19f7476423df74380ce1cda739cd78b5e18e074227f0a9e942972b126c0e6",
+    "submission/Solution.lean": "689cf33acd36a36c3d5bf499dc49c896ca2adb17a9fbae3b810487a6b200dabc",
+    "verify.py": "95ff5c16e19f093e07490ed3f2af0b939f25454454b3a9d6d1030bb5498d3705"
+  },
+  "runs": [
+    {
+      "utc": "2026-12-09T16:53:02.012976+00:00",
+      "command": "python3 -I verify.py",
+      "exit_code": 0,
+      "output": "Exact finite sums reproduce both fourth-moment identities.\nconditional count mean lower: 239997/25600 (approximately 9.3748828125)\nsorter MSE upper: 851875661/29296875000000 (approximately 2.9077355895e-05)\ndirect MSE lower: 1683/4000000 (approximately 0.00042075)\nworst-case bound ratio lower: 2900390625/200441332 (approximately 14.470022705)"
+    },
+    {
+      "utc": "2026-12-09T16:53:02.029427+00:00",
+      "command": "python3 -I verify.py --simulate",
+      "exit_code": 0,
+      "output": "Exact finite sums reproduce both fourth-moment identities.\nconditional count mean lower: 239997/25600 (approximately 9.3748828125)\nsorter MSE upper: 851875661/29296875000000 (approximately 2.9077355895e-05)\ndirect MSE lower: 1683/4000000 (approximately 0.00042075)\nworst-case bound ratio lower: 2900390625/200441332 (approximately 14.470022705)\nSampling check only, 200000 trials per scene (uncertainties are one standard error)\nd=0.02 eta=0.50 offset=-0.002: MSE=1.229209e-05 +/- 4e-08\nd=0.02 eta=0.75 offset=+0.000: MSE=7.67966e-06 +/- 2.5e-08\nd=0.02 eta=1.00 offset=+0.002: MSE=6.662109e-06 +/- 2.2e-08\nd=0.05 eta=0.50 offset=-0.002: MSE=1.090239e-05 +/- 3.4e-08\nd=0.05 eta=0.75 offset=+0.000: MSE=7.191786e-06 +/- 2.3e-08\nd=0.05 eta=1.00 offset=+0.002: MSE=5.569253e-06 +/- 1.8e-08\nd=0.08 eta=0.50 offset=-0.002: MSE=1.074012e-05 +/- 3.4e-08\nd=0.08 eta=0.75 offset=+0.000: MSE=7.142366e-06 +/- 2.3e-08\nd=0.08 eta=1.00 offset=+0.002: MSE=5.4303e-06 +/- 1.7e-08"
+    },
+    {
+      "utc": "2026-12-09T16:53:02.219678+00:00",
+      "command": "lake env lean Solution.lean with #print axioms on the three exported lemmas",
+      "exit_code": 0,
+      "output": "'BinarySorter.rootCountRisk' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BinarySorter.endpointLoss' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BinarySorter.riskThresholds' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "utc": "2026-12-09T16:53:04.921336+00:00",
+      "command": "python3 -I OFFICIAL/verifier/check.py submission",
+      "exit_code": 0,
+      "output": "{\"valid\": false, \"level\": null, \"milestone\": null, \"score\": null, \"message\": \"Lean environment not found at /opt/lean-env\"}"
+    }
+  ],
+  "lean": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "numpy": "2.3.5",
+  "dataset": "OpenPhysics-Bench/physics-commons-tasks"
+}
