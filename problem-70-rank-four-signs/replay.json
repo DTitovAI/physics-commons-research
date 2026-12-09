@@ -1,0 +1,46 @@
+{
+  "scope": "Exact finite checks and five Lean scalar lemmas. The general geometric and neighborhood arguments are written proofs. No official benchmark score.",
+  "time_utc": "2026-12-09T22:54:05.032517+00:00",
+  "python_sympy": "3.12.14 1.14.0",
+  "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "checks": [
+    {
+      "command": "python verify.py",
+      "exit": 0,
+      "output": {
+        "all_checks_passed": true,
+        "exact_edge_fixtures": 72,
+        "sharp_endpoint": "9*(10-sqrt(17))/83",
+        "sharp_NPT_fixture": true,
+        "complex_reconstruction": true,
+        "frustrated_phase_fixture": true,
+        "uniform_noise": "135/199",
+        "overlap_fixtures": [
+          "1/25",
+          "36/25"
+        ],
+        "affine_upper_margins": [
+          "-2113/230400",
+          "-89/25600"
+        ]
+      }
+    },
+    {
+      "command": "lean Bounds.lean with the stated Mathlib version on LEAN_PATH",
+      "exit": 0,
+      "output": [
+        "'RankFourNoise.exchange_rayleigh' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'RankFourNoise.mixed_one_edge' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'RankFourNoise.mixed_two_edges' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'RankFourNoise.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'RankFourNoise.unrestricted_margin' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    }
+  ],
+  "sha256": {
+    "README.md": "509122e6d273828ffb3c9adb21a3086264532705324708762d926c1cbe315c44",
+    "verify.py": "dbc5fdba6d7a272873131078b4eafb463eab7c41cae26f5ff7cb480e5b064d9d",
+    "Bounds.lean": "75a19daa41a70be3cb97d2b485e706e4446d340782ab7fc0ba8df441407f26fd"
+  }
+}
