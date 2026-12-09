@@ -1,0 +1,10 @@
+$ python3 -I verify.py
+phase noise m=3, chi=1, optimal error=7/250
+phase noise m=7, chi=4, optimal error=93559/625000
+phase noise m=15, chi=11, optimal error=56369622635117/125000000000000
+heralded erasures chi=2, attempts=4, success=1/2: error=11/64
+complement decoder equals the separable-input converse for m=1..10 at three noise rates
+
+$ python3 -I matrix_check.py
+eight projectors have four equal Schmidt coefficients
+explicit noisy parity readout: reference-output trace distance 0.23000000

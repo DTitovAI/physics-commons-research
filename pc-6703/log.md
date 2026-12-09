@@ -1,0 +1,7 @@
+# Research record, 9 December 2026
+
+The site requests Pauli-compatible moments with a comoving energy coordinate, Eulerian conserved variables and angular closures, ultimately embedded in a general-relativistic solver. We compared the static fermion result, the velocity expansion, the special-relativistic Maxwell–Boltzmann construction, rank-three benchmarks and the general lift-zonoid support identity. An unweighted flux ball would ignore the observer's directional weight. The two endpoint light-cone inequalities also leave unphysical points.
+
+We evaluated the spherical-cap support integral at arbitrary boost and obtained an exact polynomial inequality. An initially considered entropy inversion was unnecessary: a ray from the isotropic occupation reaches a uniquely occupied cap, so a convex mixture recovers both tensor orders. Complementary angular sectors with identical input yield sharp scalar ambiguity limits at half occupation. A dipole gives a separate finite closure-error example.
+
+The implementation tests rational boundaries without a floating tolerance, including exterior displacements of one billionth. It also compares the reconstructed moments against direct integration in a tilted frame. Separate integrations of the sector masks realize the opposite shear and third-harmonic limits. The expanding-universe example passes across an energy-bin edge. Commands and numeric outputs are in the README and replay. Full supernova benchmarks, flux-conservative discretization and coupled collisions remain outside this submission.

@@ -1,0 +1,6 @@
+$ python3 -I verify.py
+36 exact cap boundaries, interior mixtures, particle-hole twins and exterior perturbations
+tilted interior mixture: ranks 0 through 3 versus direct angular integration, max error 3.8e-14
+smooth dipole: pressure agrees, true Qzzz=3/40, closure Qzzz=1/16, absolute error=1/80
+opposite azimuthal witnesses: sharp half-widths 2/(3*pi) and 3/16, at three boosts
+FLRW two-bin overlap, occupied and empty weights: 37/189 152/189

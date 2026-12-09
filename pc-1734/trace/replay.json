@@ -1,0 +1,23 @@
+{
+  "scope": "Selected computational replay and output of the public verification programs. The research notes and mathematical derivations are in log.md and proof.md.",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "commands": [
+    {
+      "command": "python3 -I verify.py",
+      "utc_start": "2026-12-09T08:41:42.268691+00:00",
+      "utc_end": "2026-12-09T08:41:42.384764+00:00",
+      "exit": 0,
+      "stdout": "phase noise m=3, chi=1, optimal error=7/250\nphase noise m=7, chi=4, optimal error=93559/625000\nphase noise m=15, chi=11, optimal error=56369622635117/125000000000000\nheralded erasures chi=2, attempts=4, success=1/2: error=11/64\ncomplement decoder equals the separable-input converse for m=1..10 at three noise rates\n",
+      "stdout_sha256": "d3c8826c89abe9726c0cb54d6b46818cb70ed266e2b892d30b72d7e8c13089d1"
+    },
+    {
+      "command": "python3 -I matrix_check.py",
+      "utc_start": "2026-12-09T08:41:42.384789+00:00",
+      "utc_end": "2026-12-09T08:41:42.417727+00:00",
+      "exit": 0,
+      "stdout": "eight projectors have four equal Schmidt coefficients\nexplicit noisy parity readout: reference-output trace distance 0.23000000\n",
+      "stdout_sha256": "4a27b414c12c74b7892cab9da73f5e8f35f94d2d668d8313a6267cea290b38c5"
+    }
+  ]
+}

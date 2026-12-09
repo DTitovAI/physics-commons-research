@@ -1,0 +1,16 @@
+{
+  "scope": "Selected computational replay and output of the public verification programs. The research notes and mathematical derivations are in log.md and proof.md.",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "commands": [
+    {
+      "command": "python3 -I verify.py",
+      "utc_start": "2026-12-09T08:41:42.551100+00:00",
+      "utc_end": "2026-12-09T08:41:42.974081+00:00",
+      "exit": 0,
+      "stdout": "36 exact cap boundaries, interior mixtures, particle-hole twins and exterior perturbations\ntilted interior mixture: ranks 0 through 3 versus direct angular integration, max error 3.8e-14\nsmooth dipole: pressure agrees, true Qzzz=3/40, closure Qzzz=1/16, absolute error=1/80\nopposite azimuthal witnesses: sharp half-widths 2/(3*pi) and 3/16, at three boosts\nFLRW two-bin overlap, occupied and empty weights: 37/189 152/189\n",
+      "stdout_sha256": "d77e30fa535d94045c1753d72096f7a957287c001a5f9782a64ea6d68792a51a"
+    }
+  ],
+  "sympy": "1.14.0"
+}

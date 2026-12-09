@@ -1,0 +1,7 @@
+# Research record, 9 December 2026
+
+We compared PC-1734 with the original layout question, published 2D layout and hierarchical-memory constructions, and Chu's 2026 cut theorem. The initial approach using three binary ranks and a Schmidt-rank bound for imperfect extraction already occurs in [Chu, sections 3.2–3.5](https://arxiv.org/html/2609.39705v1). We retained those results with attribution and moved to the optimal error for an arbitrary noisy shared state.
+
+Two deterministic conversions give equality for mixed-state resources. We used the separable uniform phase mixture for a converse and a parity/coset decoder for attainment. Counting only successful heralds as useful gives an unnecessarily pessimistic answer for small shortages, because output with fewer than the ideal number of Bell pairs can still have positive overlap. The calculations use the entire instrument; the resulting diamond distances are not estimates of a classical syndrome-bit error rate.
+
+We enumerated all erasure patterns for four attempts, all Hamming-block phase patterns at three sizes and repetition patterns at three phase probabilities. A separate matrix calculation constructs all eight projectors of a three-qubit test and computes the Choi output of a noisy remote parity measurement. Commands and outputs are in the README and the verification record. No repository checker exists for this expert-reviewed problem.
