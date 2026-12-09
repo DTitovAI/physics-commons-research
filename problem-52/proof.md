@@ -12,6 +12,8 @@ $$
 $$
 The constant term is greater than $0.03109$ hartree. Thus removing the more tightly bound electron takes strictly more energy than the adjacent removal in the comparison of the one-, two- and three-electron energies.
 
+**Prior result.** Briet, Duclos and Hogreve proved the strict ordering $E_1-E_2>E_2-E_3$ for the three-electron isoelectronic series at integer $Z\ge2$. At $Z=1$, nonbinding of a third electron gives $E_3=E_2$, and binding of the negative hydrogen ion gives $E_2<E_1$. Hence $\Delta_2=E_1-E_2>0$ also there. These earlier results already give the strict sign for every positive integer charge. Theorem 1 supplies an alternative derivation and explicit quantitative margins. [Briet, Duclos and Hogreve, 1987](https://doi.org/10.1007/BF00955202) · [Lieb, 1984](https://doi.org/10.1103/PhysRevA.29.3018) · [Chandrasekhar, 1944](https://ui.adsabs.harvard.edu/abs/1944ApJ...100..176C/abstract)
+
 ### Charge comparison including dissociation thresholds
 
 For a normalized antisymmetric trial vector denote the kinetic, nuclear-attraction magnitude at unit charge, and pair-repulsion expectations by $T,V,W$. Dilation through scale $s>0$ gives $s^2T-s(ZV-W)$. Taking the infimum over all dilations and trial vectors gives
@@ -54,6 +56,8 @@ $$
 $$
 In particular it is strictly positive for $Z\ge 2D_k/\delta_k$. Equation (3) itself gives a slightly better test. It applies whenever the quadratic on the right is positive within its domain.
 
+For fixed $k$, the usual dilation of the atomic Hamiltonian gives a free shell gap $\delta_k Z^2$ and a repulsion expectation of order $Z$ on a fixed filled-shell trial. This already implies positive curvature for sufficiently large $Z$. The contribution of (3) is its explicit charge condition and margin as functions of $k$.
+
 Indeed, use the determinant of all orbitals through principal shell $k$ with trial charge $a>0$. Its kinetic and attraction energies are $ka^2$ and $-2kZa$. Dropping the nonnegative exchange term bounds the pair repulsion above by half the Coulomb self-interaction of its one-particle density. Each fully occupied shell has a spherical density with mass $2s^2$ and normalized mean inverse radius $a/s^2$. By Newton's theorem the angularly averaged interaction of two unit radial shells is $1/\max(r,r')$. Its expectation is at most $a/\max(s,t)^2$ for two normalized shell densities. Therefore the direct upper bound is
 $$
 \frac{a}{2}\sum_{s,t\le k}\frac{(2s^2)(2t^2)}{\max(s,t)^2}
@@ -62,5 +66,7 @@ $$
 Optimizing over $a$ yields $E_{N_k}(Z)\le-k(Z-D_k/(2k))^2$. For both neighbours, discard the positive repulsion to bound their energies from below. With a completely filled shell the free $N_k-1$ energy exceeds the free $N_k$ energy by $Z^2/(2k^2)$, and the free $N_k+1$ energy adds $-Z^2/[2(k+1)^2]$. Their sum is $-2kZ^2+\delta_k Z^2$, proving (3). For example, (3) is positive at $k=2,N_k=10,Z=402$.
 
 ### Scope and sources
+
+For ten electrons, a sharper finite-charge illustration follows directly from Tables 14 and 16 of Friesecke and Goddard. They give the expectation of the repulsion in the normalized filled $1s^2 2s^2 2p^6$ determinant at charge one as $c=2455271/279936$. At orbital charge $s$, dilation gives trial energy $2s^2-4Zs+cs$. This is an exact variational expectation at finite $Z$. Dropping the repulsion for the adjacent sectors gives $E_9+E_{11}\ge(-4+5/72)Z^2$. Setting $s=Z$ gives $\Delta_{10}\ge5Z^2/72-2cZ$, positive for every integer $Z\ge253$. Optimizing at $s=Z-c/4>0$ gives the stronger bound $5Z^2/72-2cZ+c^2/4$, positive for every integer $Z\ge252$. The optimized margin at $Z=402$ exceeds 4189.98 hartree, whereas the uniform-in-$k$ estimate (3) gives $31/2$ there. At $Z=252$ the optimized margin exceeds 8.73 hartree. These comparisons credit the published determinant and coefficient. [Friesecke and Goddard, Tables 14 and 16](https://arxiv.org/pdf/0807.0628) · [Rational check](review_check.py)
 
 This is a partial answer to Simon's atomic-energy question. It supplies an explicit inequality for the exact energies, with elementary constants. Monotonicity of a lower envelope of the energies alone would not imply (1). High-charge closed-shell convexity at each fixed shell is already suggested by the free hydrogenic gap and standard scaling. Equation (3) supplies a charge range uniform in the shell index. Neither the two-electron case nor that range settles arbitrary electron number and charge. This is an independent follow-up for mathematical review. It uses established charge bounds, a classical trial state and the public OpenPhysics question. We do not claim priority for two-electron binding, a sharp atomic energy, or a blind benchmark score. Later accounts of helium and lithium binding were consulted for overlap after the task's November 6 source cutoff and are not used in either proof. [Simon, Problem 10A](https://math.caltech.edu/SimonPapers/R27.pdf) · [Di Marino, Lewin and Nenna](https://arxiv.org/abs/2409.08632) · [OpenPhysics-Bench Problem 52](https://huggingface.co/datasets/OpenPhysics-Bench/frontier-atomic-convexity)
