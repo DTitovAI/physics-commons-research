@@ -1,0 +1,40 @@
+{
+  "description": "Selected verification commands and actual outputs, with the locally downloaded checker path redacted. Code provenance and experiments are described in the work log.",
+  "python": "3.9.6",
+  "participant_checker_sha256": "279983af6a19b8473c5fc85f7d36c135b7c18ecd02a5edb5f049ff81099dfbef",
+  "source_files": {
+    "README.md": "0a5a5fd8819b2943872e4879779e22768cc4292040536230e97242c7973f51f2",
+    "verify_cell.py": "b9b14b3ff46dcf43eecac5fd9734c10264d63a58c347c91eb7c75ba4f0c63576",
+    "crosscheck.py": "be3826a48db52dca7ee831c55c66c9e3f4403afebe5f7430bd63fed55fccda08",
+    "trade.py": "aa2e619072acb5787a1d8c8e8e4c71a6a1b519ba8bd66d1637260c61a70e14c1",
+    "submission/packing.json": "c17cf85ef564960dd6b27a17affcc77473e666b295afefa95ea35dc00b0268fb",
+    "check_output.txt": "3198d12a3aab34168ac07ac1ab5b929f46bdce8e7f90509e41a5347c8bba2aaf",
+    "log.md": "d121697b5cc3ceb4e3f412dcd020d6a60c23175bb07b2360ad106d0df8ebbd74"
+  },
+  "runs": [
+    {
+      "utc": "2026-12-09T18:14:55.532009+00:00",
+      "command": "python3 -I verify_cell.py",
+      "exit_code": 0,
+      "output": "N=17: 132653 boxes, depth 10, volume 1, population bound 797/47, squared ratio < 26074793511/26214400000.\nN=18: 70041 boxes, depth 8, volume 1, population bound 8747/487, squared ratio < 200564019/204800000.\nN=19: 123269 boxes, depth 9, volume 1, population bound 9274/489, squared ratio < 2511435013173/2560000000000.\nN=20: 364605 boxes, depth 10, volume 1, population bound 4932/247, squared ratio < 20356013806517907/20480000000000000."
+    },
+    {
+      "utc": "2026-12-09T18:14:55.532662+00:00",
+      "command": "python3 -I crosscheck.py",
+      "exit_code": 0,
+      "output": "N=17: ternary certificate, 625396 boxes, depth 6.\nN=18: ternary certificate, 301480 boxes, depth 5.\nN=19: ternary certificate, 550585 boxes, depth 6.\nN=20: ternary certificate, 1622650 boxes, depth 6."
+    },
+    {
+      "utc": "2026-12-09T18:14:55.533419+00:00",
+      "command": "python3 -I trade.py",
+      "exit_code": 0,
+      "output": "Eight retained, eight removed, eight inserted. All 120 torus distances checked.\nThe minimum squared separation is exactly 2, the density ratio exactly 1."
+    },
+    {
+      "utc": "2026-12-09T18:14:55.534127+00:00",
+      "command": "python3 -I OFFICIAL/check.py submission",
+      "exit_code": 0,
+      "output": "{\"centers_per_period\": 16, \"density_over_record_squared_exact\": \"1\", \"det_gram_exact\": \"1024\", \"elapsed_seconds\": 0.001142, \"image_candidates\": 449, \"image_tests\": 448, \"level\": \"A\", \"message\": \"all periodic images certified; density/record = sqrt(1); no frontier points; using built-in records (ledger unavailable)\", \"milestone\": \"L2\", \"records_version\": \"d7b9c6a1d58d\", \"score\": 0, \"squared_separation_lower_bound\": \"2\", \"valid\": true}"
+    }
+  ]
+}
