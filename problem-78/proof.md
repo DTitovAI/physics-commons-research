@@ -1,4 +1,4 @@
-# Any eight-ququart perfect tensor needs at least 512 product coordinates
+# Conditional structure at 512 product coordinates and a trace-distance obstruction below 512
 
 ## 1. Statements
 
@@ -11,7 +11,9 @@ Let $c_x$, $x\in\{0,1,2,3\}^8$, be the coefficients of a normalized pure state i
 
 These are necessary conditions over arbitrary complex coefficients. They neither construct an AME(8,4) state nor prove nonexistence.
 
-## 2. Moment bound and its stability under small tails
+## 2. Application of the classical moment bound and its stability under small tails
+
+For any fixed string, its eight single-site match indicators are four-wise independent Bernoulli variables with success probability $1/4$. [Berend, Ernst, Kontorovich and Kumar, Theorem 2.5](https://arxiv.org/html/2407.18688v1) gives the exact classical value $M(8,4,1/4)=7/2560$. Substituting in their formula gives $(1/4)^2(1-6/4+15/16)/10$. This is the classical input to the support threshold. The following polynomial verifies this special case directly and is also used in the approximate estimate in Section 7.
 
 Draw $X$ with probability $|c_x|^2$. All marginals on at most four positions are uniform. Fix a word $z$ and let $J$ be the number of positions in which $X$ agrees with $z$. Then $\mathbb E\binom Jt=\binom8t 4^{-t}$ for $0\le t\le4$. The polynomial $g(j)=j(j-1)(j-3)(j-4)$ is nonnegative at every integer. It gives
 
@@ -26,7 +28,7 @@ Group all words by four fixed coordinates. Each of the 256 bins has mass $10/256
 
 ## 3. Rectangles and integer certificates
 
-At equality, all four-position bins have exactly two words. This is an index-two orthogonal array. Across a balanced cut the coefficient matrix multiplied by 16 is unitary, and each row and column has two nonzeros. Whenever two rows share a column they must share another, by orthogonality. Those two rows and two columns are then exhausted. This proves the rectangle decomposition. In each rectangle the products of the coefficients on the two diagonals have opposite phases. Indeed $a\bar c+b\bar d=0$ gives $(ad)/(bc)=-|d|^2/|c|^2$ for the rows $(a,b),(c,d)$.
+At equality, all four-position bins have exactly two words. This is an index-two orthogonal array. The combinatorial sparsity theorem of [Beasley, Brualdi and Shader, Theorem 2.2 of *Combinatorial Orthogonality*](https://link.springer.com/chapter/10.1007/978-1-4613-8354-3_11) gives a useful structural proof. Independently permute rows and columns to split the unitary into connected support components. Each component has equally many rows and columns because both its rows and its columns are orthonormal. A component of order $m$ is fully indecomposable: a square block triangular unitary is block diagonal, so a further triangular decomposition would disconnect its support. Its zero pattern is combinatorially orthogonal because two distinct rows or columns cannot have exactly one common nonzero. The theorem gives at least $4(m-1)$ nonzeros for $m\ge2$. Every row and column has at least two nonzeros by Section 2, excluding components of order one. A component of order $m\ge3$ would therefore have at least $2m-4\ge2$ entries in excess of $2m$. At total support $512=2\cdot256$ there is no such excess. All components are full $2\times2$ blocks. The following direct row argument gives the phase relation needed below. Across a balanced cut the coefficient matrix multiplied by 16 is unitary, and each row and column has two nonzeros. Whenever two rows share a column they must share another, by orthogonality. Those two rows and two columns are then exhausted. This proves the rectangle decomposition. In each rectangle the products of the coefficients on the two diagonals have opposite phases. Indeed $a\bar c+b\bar d=0$ gives $(ad)/(bc)=-|d|^2/|c|^2$ for the rows $(a,b),(c,d)$.
 
 The next two elementary counting lemmas use the attached integer polynomials. Here are their full specification and verification procedure. The machine-readable coefficients are in [dual.json](dual.json). [verify.py](verify.py) uses no solver. It checks all pointwise inequalities on the finite grids and evaluates their sums in exact arithmetic.
 
@@ -81,7 +83,9 @@ Fix a site and a symbol different from its symbol in $x$. Let $u_d$ count distan
 
 ## 6. A one-term excess
 
-For support 513 every cut has one row of degree three and one column of degree three. All others have degree two. For the three columns of the exceptional row, the number of remaining incident entries is three or four. Any other row meeting them must use exactly two such entries, so the number must be four. The resulting two degree-two rows meet in at least one column. They cannot meet in exactly one by orthogonality, and identical pairs would require two degree-three columns. Thus 513 is excluded.
+Apply [Beasley, Brualdi and Shader, Theorem 2.2 of *Combinatorial Orthogonality*](https://link.springer.com/chapter/10.1007/978-1-4613-8354-3_11) to the connected unitary components in any balanced cut, as in Section 3. At total support $513=2\cdot256+1$ the sum of the component excesses over twice their order is one. Each excess is nonnegative by the two-entry row minimum. A component of order at least three already contributes at least two, whereas a component of order two is full and contributes zero. Thus a total excess of one is impossible.
+
+The following elementary check gives the same exclusion. For support 513 every cut has one row of degree three and one column of degree three. All others have degree two. For the three columns of the exceptional row, the number of remaining incident entries is three or four. Any other row meeting them must use exactly two such entries, so the number must be four. The resulting two degree-two rows meet in at least one column. They cannot meet in exactly one by orthogonality, and identical pairs would require two degree-three columns. Thus 513 is excluded.
 
 This leaves support 512 subject to the stated restrictions, and supports of size at least 514. The analysis is independent of stabilizer and affine ansatzes.
 

@@ -1,8 +1,8 @@
-# Problem 78 · Product-basis obstructions for AME(8,4)
+# Problem 78 · Hamming distance, equal moduli and phase restrictions at support 512, and a trace-distance bound for short supports
 
-If a pure state of eight four-level systems is maximally mixed on every group of four, its expansion in **every** local orthonormal product basis must have at least **512** nonzero coefficients. The earlier exclusion of minimal support rules out exactly 256. The [proof](proof.md) also excludes 513. At 512 it forces equal magnitudes, minimum Hamming distance four and a balance law for the six unused distance-eight partners of each word. Whether 512 is attainable and whether any such state exists remain open.
+At support 512, a hypothetical AME(8,4) state must have equal nonzero coefficient moduli and Hamming distance at least four in that product basis. Its phases obey a rectangle sign constraint on every balanced cut. The 35 opposite corners associated with each word are distinct, and its six remaining distance-eight partners satisfy a symbol balance law. Every normalized state on at most 511 product-basis strings has a four-site marginal at trace distance at least **1/1792** from the maximally mixed state.
 
-A robust version applies even to approximate states. With at most 511 terms, some four-site marginal has trace distance at least **1/1792** from the maximally mixed state. Section 7 gives the extension to a small probability tail.
+The support threshold of 512 is an application of the classical four-wise independence bound of [Berend, Ernst, Kontorovich and Kumar, Theorem 2.5](https://arxiv.org/html/2407.18688v1). Their exact maximum match probability is 7/2560 for eight indicators with marginal probability 1/4. Each four-site bin must carry mass 1/256 and so contains at least two nonzero coefficients. Across a balanced cut, [Beasley, Brualdi and Shader, Theorem 2.2 of *Combinatorial Orthogonality*](https://link.springer.com/chapter/10.1007/978-1-4613-8354-3_11) then gives the two-by-two support blocks at 512 and excludes 513. The existence of the state and attainability at 512 remain open. The [proof](proof.md) includes a bound for distributions with a small tail outside 511 strings.
 
 ## What to check
 
