@@ -1,0 +1,40 @@
+{
+  "topic": "pc-1936",
+  "description": "Selected technical trajectory, reproducible commands and unedited results. Authentication and personal paths omitted.",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "checker_sha256": "a61061bbfa463399376cc93b429d80383a9d43459f13a4f175edd63f6c309e72",
+  "files": {
+    "fibre_test.py": "58418fe2cd7b00b11be6e3c3282f73b8ab4277abbd3cb81abbb83447f1d0db36",
+    "submission/Solution.lean": "7f9790ef18c6ef53547515d3158194d2708f853d7575f30ae8a470282d61841d",
+    "verify.py": "014904ee5457073302638f1416e0141dd890c24ae15c34cf7a1f178161a835a1"
+  },
+  "runs": [
+    {
+      "command": "python3 -I verify.py",
+      "utc": "2026-12-09T15:52:41.191736+00:00",
+      "exit_code": 0,
+      "output": "FCC shells [(0, 1), (2, 12), (4, 6), (6, 24), (8, 12), (10, 24)] uniform field-loss bound > 2^-180\nsquare first common gap: zero-width limiting index floor 1.452966314513558\ncomparison from the empty lattice 1.4142135623730951"
+    },
+    {
+      "command": "python3 -I fibre_test.py",
+      "utc": "2026-12-09T15:52:41.204778+00:00",
+      "exit_code": 0,
+      "output": "index=136 empty squared=10.21875000 projected squared=6.87183708 alpha=0.0560177 beta=0.0126672\nindex=137 empty squared=10.17968750 projected squared=6.98880991 alpha=0.0710133 beta=0.0078510"
+    },
+    {
+      "command": "lake env lean Solution.lean with #print axioms on all three lemmas",
+      "utc": "2026-12-09T15:52:41.350542+00:00",
+      "exit_code": 0,
+      "output": "'MaxwellOverlap.overlap_forces_one_loss' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MaxwellOverlap.product_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MaxwellOverlap.strict_index_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "command": "python3 -I OFFICIAL/verifier/check.py submission",
+      "utc": "2026-12-09T15:52:44.337239+00:00",
+      "exit_code": 0,
+      "output": "{\"valid\": false, \"level\": null, \"milestone\": null, \"score\": null, \"message\": \"Lean environment not found at /opt/lean-env\"}"
+    }
+  ],
+  "lean": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+}

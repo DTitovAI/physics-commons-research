@@ -1,0 +1,39 @@
+{
+  "topic": "problem-69",
+  "description": "Selected technical trajectory, reproducible commands and unedited results. Authentication and personal paths omitted.",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "checker_sha256": "147d8b94ca5fe6448010b44eb76de8fbd540ce4901e09e4cd0c4f621136c8c03",
+  "files": {
+    "bcc-control/crystal.json": "6357d50d7bb82a2c6bbe6f605755170e7ab758aba0110b39e18153ec4c84c8d3",
+    "certificate.py": "a4c2081e3f112a8eb191650f61b6e75035fc0926f872eb5fbc5615565b291b5d",
+    "ewald_test.py": "bd798e1e4e91ef072dfe8b22db338e4df1162c681e0d4725ec12600916cb5a46",
+    "submission/crystal.json": "efadba6b4336d594b914942407a9577f98ceb42a08f386f020641d791c0cf12e"
+  },
+  "runs": [
+    {
+      "command": "python3 -I certificate.py",
+      "utc": "2026-12-09T15:52:40.353512+00:00",
+      "exit_code": 0,
+      "output": "t=5/12, K/q >= 480059718420987395586933/10000000000000000000000000, omitted normalized penalty <= 11423085211924381/2500000000000000000000000\ncertified K/q > 1/25; q >= 145898121698678259208287/2000000000000000000000000\nt=1/2, K/q >= 6706221435975533583804387/10000000000000000000000000, omitted normalized penalty <= 207029230641017/10000000000000000000000000\ncertified K/q > 2/3; q >= 216069591318861248872087/5000000000000000000000000"
+    },
+    {
+      "command": "python3 -I ewald_test.py",
+      "utc": "2026-12-09T15:52:40.413932+00:00",
+      "exit_code": 0,
+      "output": "p=2 t=0.500000000 E=-1.444230751527 a(E-E*)=0.000000000000 D=0.000000000\np=3 t=0.416666667 E=-1.290159869166 a(E-E*)=0.203756621859 D=2.005122311\np=4 t=0.500000000 E=-1.429672061610 a(E-E*)=0.018342799886 D=0.366742145\np=1 t=0.600000000 E=-1.408269158802 a(E-E*)=0.042362525162 D=1.277479066"
+    },
+    {
+      "command": "python3 -I OFFICIAL/check.py submission",
+      "utc": "2026-12-09T15:52:40.792791+00:00",
+      "exit_code": 0,
+      "output": "{\"coarse_energy\": [\"-1.42967206160975472735586536008412745448\", \"-1.42967206160975463529693652069774940316\"], \"coarse_work\": [[3, 2401, 444], [9, 1964]], \"fine_energy\": [\"-1.42967206160975472735570653260395644209\", \"-1.42967206160975472735569321269388267253\"], \"fine_work\": [[4, 5103, 984], [9, 1964]], \"level\": \"L1\", \"message\": \"at or below the simple-cubic calibration line (built-in records)\", \"milestone\": \"L1\", \"records_version\": \"8da565f9eea1\", \"reference_energy\": [\"-1.44423075152697006360136925678100000001\", \"-1.44423075152697006360136925677999999999\"], \"score\": 0, \"sites\": 4, \"valid\": true}"
+    },
+    {
+      "command": "python3 -I OFFICIAL/check.py bcc-control",
+      "utc": "2026-12-09T15:52:41.115650+00:00",
+      "exit_code": 0,
+      "output": "{\"coarse_energy\": [\"-1.44423075152697006360145456491766894740\", \"-1.44423075152696997154421979142579949676\"], \"coarse_work\": [[3, 1029, 190], [9, 1964]], \"fine_energy\": [\"-1.44423075152697006360136925680629031823\", \"-1.44423075152697006360135593810790689910\"], \"fine_work\": [[4, 2187, 408], [9, 1964]], \"level\": \"L2\", \"message\": \"the energy enclosures overlap the published BCC line (built-in records)\", \"milestone\": \"L2\", \"records_version\": \"8da565f9eea1\", \"reference_energy\": [\"-1.44423075152697006360136925678100000001\", \"-1.44423075152697006360136925677999999999\"], \"score\": 0, \"sites\": 4, \"valid\": true}"
+    }
+  ]
+}
