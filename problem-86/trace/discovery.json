@@ -1,0 +1,40 @@
+{
+  "scope": "Public technical actions. Timestamps are modification times of corresponding local research artifacts, not publication times.",
+  "events": [
+    {
+      "artifact_time_utc": "2026-12-09T04:52:57.305369+00:00",
+      "action": "Discovery script fit.py",
+      "outcome": "One-ratio comparison gave a rational candidate."
+    },
+    {
+      "artifact_time_utc": "2026-12-09T04:54:56.795259+00:00",
+      "action": "Exact verification of the original one-ratio boundary",
+      "outcome": "Exact bound 1686289/3392174."
+    },
+    {
+      "artifact_time_utc": "2026-12-09T05:01:50.863173+00:00",
+      "action": "Consulted public quantitative comparison for PC-25",
+      "outcome": "Previously reported endpoint 0.498647. The two community threads were also compared."
+    },
+    {
+      "artifact_time_utc": "2026-12-09T05:03:29.116586+00:00",
+      "action": "Numerical fit of a degree-(2,2) pressure correction",
+      "outcome": "Exact upper sign check passed after rounding."
+    },
+    {
+      "artifact_time_utc": "2026-12-09T05:06:41.506054+00:00",
+      "action": "Adaptive search for a degree-(3,3) correction",
+      "outcome": "Testing the rounded grid candidate on the entire domain detected a derivative failure."
+    },
+    {
+      "artifact_time_utc": "2026-12-09T05:08:15.848433+00:00",
+      "action": "Exact subdivision of the pressure boundary",
+      "outcome": "A rational interpolation passed the sign tests."
+    },
+    {
+      "artifact_time_utc": "2026-12-09T05:10:45.297139+00:00",
+      "action": "Degree-16 radial polynomial tube",
+      "outcome": "69 adjoining cells for the specified central energy coordinate."
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"valid": false, "level": null, "milestone": null, "score": 0, "message": "invalid submission: [Errno 2] No such file or directory: 'submission.json'; built-in frozen records (local ledger unavailable)", "records_version": "4fafe60d0d90"}

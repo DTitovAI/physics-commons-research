@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-09",
+  "scope": "Verification tools and returned outputs. The format test did not start the Lean kernel.",
+  "checks": [
+    {
+      "check": "preliminary univariate boundary",
+      "started_utc": "2026-12-09T05:19:44.240150+00:00",
+      "command": [
+        "python3",
+        "-B",
+        "verify.py"
+      ],
+      "exit_code": 0,
+      "stdout": "P: positive, 1 interval(s), maximum depth 0\nQ: positive, 1 interval(s), maximum depth 0\nQ-P: positive, 1 interval(s), maximum depth 0\nminus derivative numerator: positive, 1 interval(s), maximum depth 0\ninward derivative numerator: positive, 5 interval(s), maximum depth 3\nF(1) = 1686289/3392174 < 0.497112"
+    },
+    {
+      "check": "Bernstein upper certificate",
+      "started_utc": "2026-12-09T05:19:44.272828+00:00",
+      "command": [
+        "python3",
+        "-B",
+        "verify_pressure.py"
+      ],
+      "exit_code": 0,
+      "stdout": "denominator: strictly positive on the closed square (1 rectangles, depth 0)\npositive numerator: strictly positive on the closed square (1 rectangles, depth 0)\nbarrier below one: strictly positive on the closed square (1 rectangles, depth 0)\ndecreasing in u: strictly positive on the closed square (23 rectangles, depth 13)\nexcess moment sign: strictly positive on the closed square (21 rectangles, depth 11)\ninward at zero excess: strictly positive on the closed square (147 rectangles, depth 12)\nF(1,w) = 1678661696761/3392174000000 = 0.494863086847 (display rounded)"
+    },
+    {
+      "check": "independent Taylor upper certificate",
+      "started_utc": "2026-12-09T05:19:44.305727+00:00",
+      "command": [
+        "python3",
+        "-B",
+        "independent.py"
+      ],
+      "exit_code": 0,
+      "stdout": "denominator: positive (3 Taylor boxes, depth 2)\nnumerator: positive (307 Taylor boxes, depth 16)\nupper: positive (7 Taylor boxes, depth 3)\ndecreasing: positive (188 Taylor boxes, depth 18)\nexcess: positive (205 Taylor boxes, depth 19)\ninward: positive (1527 Taylor boxes, depth 17)\nEndpoint: 1678661696761/3392174000000"
+    },
+    {
+      "check": "continuous-profile lower certificate",
+      "started_utc": "2026-12-09T05:19:45.101800+00:00",
+      "command": [
+        "python3",
+        "-B",
+        "verify_lower.py"
+      ],
+      "exit_code": 0,
+      "stdout": "69 contiguous cells from 0 through 69/40. All exact sign checks passed.\nmass positive: 69 positive polynomial interval(s)\nspeed above 0.85: 69 positive polynomial interval(s)\nspeed below 1.01: 69 positive polynomial interval(s)\nspeed below cutoff: 69 positive polynomial interval(s)\nstatic metric: 69 positive polynomial interval(s)\nupper mass face: 69 positive polynomial interval(s)\nupper speed face: 69 positive polynomial interval(s)\nlower mass face: 69 positive polynomial interval(s)\nlower speed face: 69 positive polynomial interval(s)\nAdmissible continuous-profile equilibrium at the endpoint: 0.494853008 < 2m/r < 0.494853009\nExact lower tube endpoint: 64861373506269320114590496962369976130748059/131072000000000000000000000000000000000000000\nExact upper tube endpoint: 64861373536017205491793988344306526694654309/131072000000000000000000000000000000000000000"
+    },
+    {
+      "check": "deliberately invalid controls",
+      "started_utc": "2026-12-09T05:19:45.167112+00:00",
+      "command": [
+        "python3",
+        "-B",
+        "trace/controls.py"
+      ],
+      "exit_code": 0,
+      "stdout": "Corrupted pressure.json rejected: ValueError: decreasing in u: check failed at box t=1/2^1, w=0/2^0\nCorrupted mono-tube.json rejected: ValueError: 18 upper mass face: could not certify a strictly positive sign (depth 1)"
+    },
+    {
+      "check": "diagnostic high-precision quadrature",
+      "started_utc": "2026-12-09T05:19:45.252174+00:00",
+      "command": [
+        "python3",
+        "-B",
+        "trace/moments.py"
+      ],
+      "exit_code": 0,
+      "stdout": "s = 1.0 maximum discrepancy divided by delta = 0.402378357705608\ns = 0.9 maximum discrepancy divided by delta = 0.0330116249499862\ns = 0.859 maximum discrepancy divided by delta = 0.019875755425817"
+    },
+    {
+      "check": "lower certificate regeneration",
+      "started_utc": "2026-12-09T05:19:45.322231+00:00",
+      "command": [
+        "python3",
+        "-B",
+        "trace/build_tube.py",
+        "69",
+        "16",
+        "rebuilt-mono-tube.json"
+      ],
+      "exit_code": 0,
+      "stdout": "Trial at z=69/40: 0.4948530084315739654784564411418018448845 s 0.85875090047563032418781304545563363911"
+    },
+    {
+      "check": "byte comparison with mono-tube.json",
+      "command": [
+        "cmp",
+        "mono-tube.json",
+        "rebuilt-mono-tube.json"
+      ],
+      "exit_code": 0,
+      "sha256": "adad8d1d4caa7038a0e005e1de60f93ee002705985c0e037850f4fb940ca672e"
+    },
+    {
+      "check": "official input-format test on this written package",
+      "started_utc": "2026-12-09T05:19:45.430446+00:00",
+      "command": [
+        "python3",
+        "-I",
+        "check.py",
+        "<written-materials-directory>"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"valid\": false, \"level\": null, \"milestone\": null, \"score\": 0, \"message\": \"invalid submission: [Errno 2] No such file or directory: 'submission.json'; built-in frozen records (local ledger unavailable)\", \"records_version\": \"4fafe60d0d90\"}"
+    }
+  ]
+}
