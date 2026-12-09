@@ -1,0 +1,22 @@
+$ python -I -B verify.py
+Symbolic SU(2) trace, unit determinants and W hopping coefficient: PASS
+GHZ phase/resource/time inequalities: 4118 sizes, through N=1099511627777
+N  copied-block size  GHZ schedule duration
+64 2 1.0427280376
+256 4 0.8342138171
+1024 8 0.5723784673
+4096 16 0.3638743813
+65536 64 0.1299392226
+1048576 256 0.0422570792
+16777216 1024 0.0130105018
+N=4096: rational inequalities certify time < 0.37 < pi/8
+W exact phase schedule tested at N=3..48; max amplitude-ratio residual 1.92e-14
+
+$ python -I -B check_pulses.py
+full GHZ pulse trajectory N=6, K=2, dense=True: vector residual 2.72e-15
+full GHZ pulse trajectory N=7, K=2, dense=True: vector residual 3.48e-15
+full GHZ pulse trajectory N=9, K=2, dense=False: vector residual 9.68e-16
+full GHZ pulse trajectory N=16, K=4, dense=False: vector residual 2.59e-15
+complex superposition including its relative phase: residual 7.83e-16
+intentionally mistimed pulse detected: vector residual 0.21
+full W Pauli Hamiltonians N=3..7: maximum vector residual 6.93e-16

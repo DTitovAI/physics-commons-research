@@ -1,0 +1,44 @@
+{
+  "task": "PC-3082",
+  "scope": "Selected reproducible computation events. Mathematical claims are proved in submission/proof.md.",
+  "python": "3.12.14 for numerical verification",
+  "numpy": "2.3.5",
+  "sympy": "1.14.0",
+  "BLAS_threads": 1,
+  "events": [
+    {
+      "command": "python -I -B verify.py",
+      "started_utc": "2026-12-09T09:41:06.209245+00:00",
+      "completed_utc": "2026-12-09T09:41:06.411142+00:00",
+      "exit_status": 0,
+      "stdout": "Symbolic SU(2) trace, unit determinants and W hopping coefficient: PASS\nGHZ phase/resource/time inequalities: 4118 sizes, through N=1099511627777\nN  copied-block size  GHZ schedule duration\n64 2 1.0427280376\n256 4 0.8342138171\n1024 8 0.5723784673\n4096 16 0.3638743813\n65536 64 0.1299392226\n1048576 256 0.0422570792\n16777216 1024 0.0130105018\nN=4096: rational inequalities certify time < 0.37 < pi/8\nW exact phase schedule tested at N=3..48; max amplitude-ratio residual 1.92e-14\n"
+    },
+    {
+      "command": "python -I -B check_pulses.py",
+      "started_utc": "2026-12-09T09:41:06.411156+00:00",
+      "completed_utc": "2026-12-09T09:41:06.641106+00:00",
+      "exit_status": 0,
+      "stdout": "full GHZ pulse trajectory N=6, K=2, dense=True: vector residual 2.72e-15\nfull GHZ pulse trajectory N=7, K=2, dense=True: vector residual 3.48e-15\nfull GHZ pulse trajectory N=9, K=2, dense=False: vector residual 9.68e-16\nfull GHZ pulse trajectory N=16, K=4, dense=False: vector residual 2.59e-15\ncomplex superposition including its relative phase: residual 7.83e-16\nintentionally mistimed pulse detected: vector residual 0.21\nfull W Pauli Hamiltonians N=3..7: maximum vector residual 6.93e-16\n"
+    },
+    {
+      "command": "python3 -I <official-package>/tests/verifier/check.py submission",
+      "started_utc": "2026-12-09T09:41:06.641123+00:00",
+      "completed_utc": "2026-12-09T09:41:06.701837+00:00",
+      "exit_status": 0,
+      "stdout": "{\"valid\": false, \"level\": null, \"milestone\": null, \"score\": null, \"message\": \"missing submission/Solution.lean\"}\n"
+    }
+  ],
+  "files_sha256": {
+    "submission/proof.md": "9aea6925cecbf0702e7666b73775e5086bc019895f995dd2b98f9125c06e84dc",
+    "verify.py": "83906fd2ac06e11c1a7e19e36b79eb4c07724797f4b715a37eb99e6e23c280df",
+    "check_pulses.py": "5272a1522a643386e2fdd3d868562bb047a00d79adf8f16c27aa03129770f705",
+    "verification.txt": "0678a9988a5f89bf74485131824459b8e80ebd7fdb1d4b858fab46a4e52b8ce7",
+    "check_output.txt": "44d4007d61e459bf0f2befcc4761a3e9a15a9fc4c5404e91b7dd454392cc1da3"
+  },
+  "official_checker": {
+    "source": "https://huggingface.co/datasets/OpenPhysics-Bench/physics-commons-tasks/tree/915e1d190a1902739601a79d43a715ecf02ad283/tasks/PC-003082",
+    "check_py_sha256": "9598eebb8b4b5e67f223c1eb15e2a40cbdf85f4978a4f2b622443f559c55f422",
+    "stage": "submission format",
+    "formal_mathematical_claim_evaluated": false
+  }
+}
