@@ -1,0 +1,103 @@
+{
+  "description": "Local scientific checks and official script invocation. Local Lean checks the baseline and one algebraic implication. The spectral arguments are written.",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "files": {
+    "anchor.json": "95498af94309fe085f7f59d617056368f918017e4b426ef6aaf7b587e4a7fb0a",
+    "channels.py": "e87cc50d134e92db75510545e12ef221dc7b73d192abf5a31f00343cf2d01bb7",
+    "check_basis.py": "a33fac902d898a336c3831a9345253b7f78063140ec28e95f83c700fc32bb5b9",
+    "continuum.py": "9ce6fb1539d1ec5d91f5fbdf1d083169e7339d377dfdc13e4a8af9714fb5487f",
+    "core_channels.py": "9fee918031f7583d044db7a5a1098010721227fd9954b4bfa45527d9df1f7823",
+    "coulomb.py": "03af790b5300891ed83137b4ac612021f4496182f3c119450513a9d4ead202ce",
+    "double_virtual.py": "1d59e63c891038c2924d23aeef0f18fe2ed25b012124c01c1d842c899c88e32c",
+    "gaussians.py": "6d7349d06419241a5e37512c967562dd636397ab253b026a7c5c0635fd26ddd0",
+    "helium.py": "9f6de52590b3f6cd2476928dfb04832651cf68b0cdf7c0e45231c2d123d96185",
+    "hydride.json": "3eabc5672802e5ac1df9da87134eee503a6a247d47114e4648e9eb1316d4c27f",
+    "hydride.py": "74e50625afd9ef96bd61446af0e98fa46b6e752652c0ab009891275903712559",
+    "hydrogen_shell.py": "36e9cd841adfa125281ea7731d0847b3efb17662337b274ed26772b6701857a3",
+    "leakage.py": "128ed601887dc5161513573389ed74f1da1a21ec5dd3575e356dcf38133b82c1",
+    "lithium.json": "5d2e1c0e92fefd90b9cc405b406ccedb77978ff4f44602d2717fd08180d23891",
+    "lithium_trial.py": "de9cf82e1b52a50742a2c9e15de588c01043cd7acdcd7679c23e12f2b0ca1044",
+    "low.json": "29795266ff70aebfbc7bb5f8cd235e93fe6a55e7e4785e39387061061f4768e7",
+    "moments.py": "c6d1425993917c09276868c61a6eb86bfb65cd7ff17943119c4f88364351116e",
+    "pair_floor.py": "b4b5c2eb25a26590665aae64242ed2e5598d15aa37cd32e45cfbe5c18504ee0f",
+    "rydberg.py": "4c8f20bea89251d8872662310c63d63fbb51c6b78cb7856011f7371eb4af9011",
+    "slopes.json": "a5a5936116f80527d804cf84799b3e3ca5fc707c8925554c6ce99fcde2c15499",
+    "spectators.py": "e15811d359bb6bafe69f7de3cccd81646cb40e7c11a21031144aa3d2440c9305",
+    "submission/Solution.lean": "89ba427e670f9f806aa53606ea1ff8ae0cf62436517c9a0dc6bd1a7ff9779b7c",
+    "submission/submission.json": "ae8ae4054d9f4c5c09b5dc0148ed7cc019759f9fe434173db3a6654b20d05ce8",
+    "verify.py": "50907bacad5140fafe8d152f01312f55eb0033e3bd988b5dc47292e323320bf1",
+    "verify_anchor.py": "7522d5bf49388e62a510993c73e64d0d491701486372042ffe3f575651b63814",
+    "verify_lithium.py": "7d587b5586159be4c8a28ea67e9ea0bc7349b9cc83275c6e064105510b8387b1",
+    "verify_low.py": "68e16f9d6805bde188cc7531890742739ffeef05bff0c16e28542f8584145538",
+    "verify_third.py": "725d68d74de11980f5394d0e7a3f84cecd837235334e4909fd1d37d80cb6207f"
+  },
+  "runs": [
+    {
+      "command": "python3 -B verify.py",
+      "start_utc": "2026-12-09T14:35:11.545375+00:00",
+      "finish_utc": "2026-12-09T14:35:14.405043+00:00",
+      "exit_code": 0,
+      "stdout": "N=3: Z >= 64,  D_N/Z > 2229574/10^9\nN=4: Z >= 77,  D_N/Z > 1921583/10^9\nN=5: Z >= 136,  D_N/Z > 1101993/10^9\nN=6: Z >= 183,  D_N/Z > 106204/10^9\nN=7: Z >= 204,  D_N/Z > 130813/10^9\nN=8: Z >= 323,  D_N/Z > 39035/10^9\nN=9: Z >= 419,  D_N/Z > 251256/10^9\nPairwise comparison on all 45 internal two-electron states verified.\nN=3: verified all integers Z >= 21; infinite real tail Z >= 23; D_N/Z > 2219474/10^9.\nN=4: verified all integers Z >= 27; infinite real tail Z >= 30; D_N/Z > 3474376/10^9.\nN=5: verified all integers Z >= 55; infinite real tail Z >= 64; D_N/Z > 365379/10^9.\nN=6: verified all integers Z >= 84; infinite real tail Z >= 99; D_N/Z > 62604/10^9.\nN=7: verified all integers Z >= 101; infinite real tail Z >= 121; D_N/Z > 474991/10^9.\nN=8: verified all integers Z >= 167; infinite real tail Z >= 209; D_N/Z > 499335/10^9.\nN=9: verified all integers Z >= 222; infinite real tail Z >= 286; D_N/Z > 123656/10^9.\n"
+    },
+    {
+      "command": "python3 -B verify_low.py",
+      "start_utc": "2026-12-09T14:35:11.543683+00:00",
+      "finish_utc": "2026-12-09T14:35:12.844486+00:00",
+      "exit_code": 0,
+      "stdout": "N=3  Z=14  D_3 > 70080/10^6 hartree\nN=3  Z=15  D_3 > 303316/10^6 hartree\nN=3  Z=16  D_3 > 520588/10^6 hartree\nN=3  Z=17  D_3 > 724995/10^6 hartree\nN=3  Z=18  D_3 > 919156/10^6 hartree\nN=3  Z=19  D_3 > 1105140/10^6 hartree\nN=3  Z=20  D_3 > 1284552/10^6 hartree\n"
+    },
+    {
+      "command": "python3 -B verify_third.py",
+      "start_utc": "2026-12-09T14:35:11.534199+00:00",
+      "finish_utc": "2026-12-09T14:35:19.477743+00:00",
+      "exit_code": 0,
+      "stdout": "valence= 0 dimension=   1 eigenvalue in (-2/1024,2/1024) above core\nvalence= 1 dimension=   3 eigenvalue in (884/1024,888/1024) above core\nvalence= 2 dimension=  19 eigenvalue in (1834/1024,1838/1024) above core\nvalence= 3 dimension=  64 eigenvalue in (2922/1024,2926/1024) above core\nvalence= 4 dimension= 232 eigenvalue in (4076/1024,4080/1024) above core\nvalence= 5 dimension= 504 eigenvalue in (5297/1024,5301/1024) above core\nvalence= 6 dimension=1110 eigenvalue in (6605/1024,6609/1024) above core\nvalence= 7 dimension=1614 eigenvalue in (7980/1024,7984/1024) above core\nvalence= 8 dimension=2368 eigenvalue in (9421/1024,9425/1024) above core\nvalence= 9 dimension=2368 eigenvalue in (11084/1024,11088/1024) above core\nvalence=10 dimension=2368 eigenvalue in (12827/1024,12831/1024) above core\nvalence=11 dimension=1614 eigenvalue in (14655/1024,14659/1024) above core\nvalence=12 dimension=1110 eigenvalue in (16568/1024,16572/1024) above core\nvalence=13 dimension= 504 eigenvalue in (18561/1024,18565/1024) above core\nvalence=14 dimension= 232 eigenvalue in (20664/1024,20668/1024) above core\nvalence=15 dimension=  64 eigenvalue in (22846/1024,22850/1024) above core\nvalence=16 dimension=  19 eigenvalue in (25113/1024,25117/1024) above core\nvalence=17 dimension=   3 eigenvalue in (27466/1024,27470/1024) above core\nvalence=18 dimension=   1 eigenvalue in (29898/1024,29902/1024) above core\nCertified first-order curvature for N=11,...,27 at least 7/128\nFull-space double-excitation norm squared <= 8.720315192133391\nValence-hole double-excitation norm squared <= 1.534968734968735\nCore-to-valence Fock Hilbert-Schmidt norm squared = 1.2798844581326736\nGuaranteed third-shell charges for N=11,...,27: [169627, 77882, 179334, 181364, 139387, 190658, 198276, 55944, 166493, 158576, 161226, 175003, 125769, 182451, 170454, 170065, 188127]\nD_N(Z)>0 for every 11<=N<=27 and real Z>=200000.\n"
+    },
+    {
+      "command": "python3 -B verify_anchor.py",
+      "start_utc": "2026-12-09T14:53:41.024731+00:00",
+      "finish_utc": "2026-12-09T14:57:01.378451+00:00",
+      "exit_code": 0,
+      "stdout": "Z=6  E4 >= -7427/200  D3 > 2911/10^6 hartree\nZ=7  E4 >= -51961/1000  D3 > 2070/10^6 hartree\nZ=8  E4 >= -69289/1000  D3 > 2992/10^6 hartree\nZ=9  E4 >= -17799/200  D3 > 2224/10^6 hartree\nZ=10  E4 >= -111323/1000  D3 > 2313/10^6 hartree\nZ=11  E4 >= -136151/1000  D3 > 2658/10^6 hartree\nZ=12  E4 >= -4087/25  D3 > 2189/10^6 hartree\nZ=13  E4 >= -48327/250  D3 > 2860/10^6 hartree\nZ=5  E4 >= -24809/1000  D3 > 2730/10^6 hartree\nZ=4  E4 >= -2997/200  D3 > 2428/10^6 hartree\n"
+    },
+    {
+      "command": "python3 -B verify_anchor.py --reference 1",
+      "start_utc": "2026-12-09T14:53:41.024718+00:00",
+      "finish_utc": "2026-12-09T15:01:53.954321+00:00",
+      "exit_code": 0,
+      "stdout": "Z=7  E4 >= -51961/1000  D3 > 2070/10^6 hartree\nZ=8  E4 >= -69289/1000  D3 > 2992/10^6 hartree\nZ=9  E4 >= -17799/200  D3 > 2224/10^6 hartree\nZ=10  E4 >= -111323/1000  D3 > 2313/10^6 hartree\nZ=11  E4 >= -136151/1000  D3 > 2658/10^6 hartree\nZ=12  E4 >= -4087/25  D3 > 2189/10^6 hartree\nZ=13  E4 >= -48327/250  D3 > 2860/10^6 hartree\nZ=6  E4 >= -7427/200  D3 > 2911/10^6 hartree\n"
+    },
+    {
+      "command": "python3 -B verify_lithium.py",
+      "start_utc": "2026-12-09T15:05:04.989901+00:00",
+      "finish_utc": "2026-12-09T15:08:01.974507+00:00",
+      "exit_code": 0,
+      "stdout": "If E4(4) >= -147/10, the certified curvature lower bound is 106844/10^8 hartree.\nIf E4(4) >= -2997/200, the certified curvature lower bound is -10169633/10^8 hartree.\nDirect unrestricted estimate E4(3) >= -7.7445, D3(3) > -0.075822 hartree.\nIt suffices to prove E4(3) >= -7.668678 hartree.\n"
+    },
+    {
+      "command": "python3 -B check_basis.py",
+      "start_utc": "2026-12-09T15:06:08.423843+00:00",
+      "finish_utc": "2026-12-09T15:06:08.523652+00:00",
+      "exit_code": 0,
+      "stdout": "Exact change-of-basis cross-checks for W and W^2 on 406 matrix entries.\n"
+    },
+    {
+      "command": "lean AtomicOpenShellReplay.lean (submitted file and axiom reports)",
+      "start_utc": "2026-12-09T14:39:05.073062+00:00",
+      "finish_utc": "2026-12-09T14:39:12.856408+00:00",
+      "exit_code": 0,
+      "stdout": "'atomic_baseline' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OpenShellCurvature.from_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "registered_interface_sha256": "90527fe7d6aaa0b9451aef38c998f622d739eef7e00a66c77f5fd804189d5529",
+      "submitted_sha256": "89ba427e670f9f806aa53606ea1ff8ae0cf62436517c9a0dc6bd1a7ff9779b7c"
+    },
+    {
+      "command": "python3 -I OFFICIAL_VERIFIER/check.py submission",
+      "start_utc": "2026-12-09T14:48:34.210305+00:00",
+      "finish_utc": "2026-12-09T14:48:34.244736+00:00",
+      "exit_code": 0,
+      "stdout": "{\"valid\": false, \"level\": null, \"milestone\": null, \"score\": 0, \"message\": \"invalid submission: [Errno 2] No such file or directory: '/opt/lean-env/elan/toolchains/leanprover--lean4---v4.35.0/bin/lake'; built-in frozen records (local ledger unavailable)\", \"records_version\": \"cbe37450712c\"}\n"
+    }
+  ]
+}
