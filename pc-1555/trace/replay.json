@@ -1,0 +1,32 @@
+{
+  "description": "Selected local scientific verification commands and outputs. Paths have been made relative.",
+  "runs": [
+    {
+      "started_utc": "2026-12-09T10:22:36.687466+00:00",
+      "finished_utc": "2026-12-09T10:22:36.727907+00:00",
+      "command": "python3 verify_exact.py",
+      "python": "3.12.14",
+      "script_sha256": "68e191500ba60092fce82c5f0f733a56637bade3e954fa42bcc0ed7a9f2d3b0f",
+      "exit_code": 0,
+      "stdout": "Packed spectra on the eighths grid, dimensions 2 through 7: 11430\nConditional visibility, exact: 1/81, 11/27, 1/7. Initial and integrated fractions: 9/10, 9/91.\nMixed-photon equal-efficiency witness: at most 65/81 for residual dimension up to eight.\nExact loss factor and Lyapunov identity checked entrywise on six eigenmodes.\nAll 256 pulse inner products through degree 15 verified by exact integration.\n"
+    },
+    {
+      "started_utc": "2026-12-09T10:22:36.687401+00:00",
+      "finished_utc": "2026-12-09T10:22:40.161842+00:00",
+      "command": "python3 verify_dynamics.py",
+      "python": "3.12.14",
+      "script_sha256": "0471a9b239fb9ba21d9e0a9f99bad41c173b68dbacc803e16ba1413e305f4889",
+      "exit_code": 0,
+      "stdout": "Ten-site step refinement, error at 0.01 and 0.005: 1.115e-07, 6.913e-09.\nDirect propagation of 14 real/complex passive arrays, including zero, unit and repeated eigenvalues.\nLargest collection-matrix error (operator norm): 6.913e-09\nIntegrated common bright-channel probability 0.0989010990, visibility 1.0000000000.\nPerturbed coupling detected, collection-matrix discrepancy 6.076e-03.\nMixed-photon tests for d=1..4, eight contractions. Nine residual dimensions give V=1 at p=0.9.\n",
+      "numpy": "2.3.5"
+    }
+  ],
+  "sha256": {
+    "README.md": "113142b3fba19e9e7a8cac5d9e73e9ace723487fe29fda3956c430ce4efbd79a",
+    "proof.md": "c81c57b0f72eb7ab3c81a62e5312e7f6b16ffbf0b2fcf6ff8e9443c23e2512a4",
+    "verify_exact.py": "68e191500ba60092fce82c5f0f733a56637bade3e954fa42bcc0ed7a9f2d3b0f",
+    "verify_dynamics.py": "0471a9b239fb9ba21d9e0a9f99bad41c173b68dbacc803e16ba1413e305f4889",
+    "verification.txt": "b0d2cb77ba68abf036ddcb550d5bb099f19addcd0b987bd3f5d909dfb516276c",
+    "log.md": "1fc476184a7b6e6f200a175a1e3713804d0487adaf837fdf4d964323cf258b19"
+  }
+}

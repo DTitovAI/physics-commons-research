@@ -1,0 +1,14 @@
+$ python3 verify_exact.py
+Packed spectra on the eighths grid, dimensions 2 through 7: 11430
+Conditional visibility, exact: 1/81, 11/27, 1/7. Initial and integrated fractions: 9/10, 9/91.
+Mixed-photon equal-efficiency witness: at most 65/81 for residual dimension up to eight.
+Exact loss factor and Lyapunov identity checked entrywise on six eigenmodes.
+All 256 pulse inner products through degree 15 verified by exact integration.
+
+$ python3 verify_dynamics.py
+Ten-site step refinement, error at 0.01 and 0.005: 1.115e-07, 6.913e-09.
+Direct propagation of 14 real/complex passive arrays, including zero, unit and repeated eigenvalues.
+Largest collection-matrix error (operator norm): 6.913e-09
+Integrated common bright-channel probability 0.0989010990, visibility 1.0000000000.
+Perturbed coupling detected, collection-matrix discrepancy 6.076e-03.
+Mixed-photon tests for d=1..4, eight contractions. Nine residual dimensions give V=1 at p=0.9.
