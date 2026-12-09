@@ -1,0 +1,46 @@
+{
+  "scope": "Exact checks of the scalar identities, finite fixtures and supporting Lean lemmas. The two universal statements over the specified families have written proofs.",
+  "time_utc": "2026-12-09T22:14:10.360817+00:00",
+  "python_sympy": "3.12.14 1.14.0",
+  "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "checks": [
+    {
+      "command": "python verify.py",
+      "exit": 0,
+      "output": {
+        "verified": true,
+        "white_noise_new": "3/(sqrt(2) + 3)",
+        "comparison_decimals": [
+          0.6837722339831621,
+          0.6796227589829593,
+          0.6372536068607356
+        ],
+        "chamber_top_sums": [
+          "1/3",
+          "5/12",
+          "1/2",
+          "2/3"
+        ],
+        "swap_negative_multiplicity": 3,
+        "partial_transpose_example": "-1/24",
+        "finite_purity_moment": true
+      }
+    },
+    {
+      "command": "lean Bounds.lean (in the stated Mathlib environment)",
+      "exit": 0,
+      "output": [
+        "'TwoQutrits.residual_purity' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'TwoQutrits.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'TwoQutrits.largest_schmidt_weight' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'TwoQutrits.rank_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    }
+  ],
+  "sha256": {
+    "README.md": "15dac2bf4bfd03dfa967e53c5d9c64a911224cb8d434b1195a433b264433147a",
+    "Bounds.lean": "b4f3042ac803d7352d8bae73c3b6049c2a71eb59dd833cebc2008b6058cd7879",
+    "verify.py": "eef195710ab322dc9ae4ca94d5134a73495def35463c54b15f7ba7ce7be7d82e"
+  }
+}
