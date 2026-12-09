@@ -1,0 +1,65 @@
+{
+  "scope": "Selected local verification commands and outputs. The universal benchmark target was not submitted to its checker.",
+  "lean": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "python_and_sympy": "3.12.14 1.14.0",
+  "runs": [
+    {
+      "command": "lake env lean Bounds.lean",
+      "start_utc": "2026-12-09T21:30:09.907621+00:00",
+      "end_utc": "2026-12-09T21:30:12.652417+00:00",
+      "exit": 0,
+      "output": "'Problem70.row_moments' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Problem70.row_near_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Problem70.row_shifted' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Problem70.far_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "command": "python verify.py",
+      "start_utc": "2026-12-09T21:30:12.652429+00:00",
+      "end_utc": "2026-12-09T21:30:12.830863+00:00",
+      "exit": 0,
+      "output": {
+        "near": {
+          "minors": [
+            [
+              "1/2",
+              "3215/104976",
+              "3215/52488"
+            ],
+            [
+              "1/2",
+              "3215/104976",
+              "3215/52488"
+            ]
+          ],
+          "comparison_determinant": "-10272811/1549681956",
+          "minimum_directed_residual": "410/729"
+        },
+        "far": {
+          "minors": [
+            [
+              "1/8",
+              "71/6400",
+              "71/3200"
+            ],
+            [
+              "1/8",
+              "15/256",
+              "3599/80000"
+            ]
+          ],
+          "minimum_directed_residual": "1061/1600"
+        },
+        "sharpness_and_scope": {
+          "row_overlap": "9/16",
+          "reverse_minor": "-5/4",
+          "unrestricted_npt_expectation": "-1/3"
+        }
+      }
+    }
+  ],
+  "sha256": {
+    "README.md": "e5467d7ef920a0da5e188f5911423d806cd1cd76b76a705469e377bc9da39dfb",
+    "Bounds.lean": "b2e54bac06de108795d768d0f92d3a8e0070729aa5d7a1af4ff7cc5b5576c234",
+    "verify.py": "e52453cca0211e20e98c644f6e0493a618df4ec0d1e2027e9fc077f919bffcf3",
+    "log.md": "ed2b14b8c864978b6de9c92ef8194443dab88e2875c478b0c1940ff43cac1c52"
+  }
+}
