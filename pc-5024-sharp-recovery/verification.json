@@ -1,0 +1,50 @@
+{
+  "multiports": {
+    "trine": {
+      "physical": "8/9",
+      "relaxation": "1",
+      "patterns": 8
+    },
+    "six_axes": {
+      "physical": "5/6",
+      "relaxation": "1",
+      "patterns": 64
+    },
+    "four_planar_axes": {
+      "physical": "(2+sqrt(2))/4",
+      "relaxation": "1",
+      "patterns": 16
+    }
+  },
+  "independent_direct_slab_solves": 896,
+  "slab_controls": [
+    {
+      "permittivity": "2",
+      "unique_mask": 120
+    },
+    {
+      "permittivity": "3",
+      "unique_mask": 60
+    },
+    {
+      "permittivity": "17/5",
+      "unique_mask": 56
+    },
+    {
+      "permittivity": "4",
+      "unique_mask": 28
+    },
+    {
+      "permittivity": "21/5",
+      "unique_mask": 14
+    },
+    {
+      "permittivity": "5",
+      "unique_mask": 7
+    },
+    {
+      "permittivity": "6",
+      "unique_mask": 99
+    }
+  ]
+}

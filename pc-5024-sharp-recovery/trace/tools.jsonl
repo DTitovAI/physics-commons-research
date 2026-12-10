@@ -1,0 +1,6 @@
+{"format": "Allowlisted, redacted excerpts of recorded Codex tool calls and returns. Full reproducible scientific verifier calls and stdout are in verification.jsonl."}
+{"utc": "2026-12-10T17:40:01.659Z", "tool": "functions.exec", "operation": "read_public_sources", "public_urls_in_return": ["https://github.com/OpenRSI-Foundation/physics-commons/issues/195"]}
+{"utc": "2026-12-10T17:44:44.238Z", "tool": "functions.exec", "operation": "read_public_sources", "public_urls_in_return": ["https://github.com/OpenRSI-Foundation/physics-commons/issues/202"]}
+{"utc": "2026-12-10T17:59:21.387Z", "tool": "functions.exec", "operation": "exact_wide_interval_cover", "result": {"intervals": 42, "width_ratio": 210, "floor_ppm": 204461}}
+{"utc": "2026-12-10T18:01:36.664Z", "tool": "functions.exec", "operation": "standalone_official_slab_replay", "verdict": {"valid": true, "level": "A", "milestone": "L3", "score": 205182, "objective": 205182, "improves_record": true, "message": "Certified uniform gap lower bound: 205182 ppm of incident power"}}
+{"utc": "2026-12-10T18:05:46.188Z", "tool": "functions.exec", "operation": "read_public_sources", "public_urls_in_return": ["https://arxiv.org/abs/2303.17691", "https://arxiv.org/abs/0910.5765", "https://github.com/OpenRSI-Foundation/physics-commons/issues/195", "https://github.com/OpenRSI-Foundation/physics-commons/issues/202"]}
