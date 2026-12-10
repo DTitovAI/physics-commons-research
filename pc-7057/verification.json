@@ -1,0 +1,20 @@
+{
+  "posterior": {
+    "posterior_laws": 16,
+    "exact_off_diagonal_pair_moments": 136,
+    "trace_norm_tests": 48,
+    "max_basis_or_matrix_element_residual": 5.551115123125783e-16
+  },
+  "block": {
+    "exact_exclusion_measurements": 16,
+    "exact_probability_rows": 178,
+    "largest_exact_block": 6
+  },
+  "joint_measurements": {
+    "joint_born_probability_rows": 240,
+    "max_normalization_or_mixture_residual": 5.10702591327572e-15
+  },
+  "scaling": {
+    "exact_parameter_pairs": 1666
+  }
+}
