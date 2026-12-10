@@ -1,0 +1,35 @@
+{
+  "exact_moments": [
+    {
+      "sites": 5,
+      "labels": 2,
+      "range": 2,
+      "sectors": 6
+    },
+    {
+      "sites": 5,
+      "labels": 2,
+      "range": 3,
+      "sectors": 6
+    },
+    {
+      "sites": 4,
+      "labels": 3,
+      "range": 2,
+      "sectors": 15
+    },
+    {
+      "sites": 4,
+      "labels": 3,
+      "range": 3,
+      "sectors": 15
+    }
+  ],
+  "cross_face": {
+    "sites": 7,
+    "selected_occupations": 9,
+    "energy_dimension": 6,
+    "word_potential_dimension": 9
+  },
+  "obstructed_triples_N_m_k": 4900
+}

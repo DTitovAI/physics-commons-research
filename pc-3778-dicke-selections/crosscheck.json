@@ -1,0 +1,41 @@
+{
+  "independent_quantum_energy_dimensions": [
+    3,
+    2,
+    6
+  ],
+  "factor_tests": {
+    "centered_number_squared_residual": "1",
+    "seam_factorization_residual": "0",
+    "reconstructed_operator_exact": true
+  },
+  "all_operator_tests": [
+    {
+      "target": [
+        3,
+        0
+      ],
+      "range": 1,
+      "trial": 1,
+      "all_factorize": true
+    },
+    {
+      "target": [
+        2,
+        1
+      ],
+      "range": 1,
+      "trial": 1,
+      "all_factorize": false
+    },
+    {
+      "target": [
+        2,
+        1
+      ],
+      "range": 1,
+      "trial": 2,
+      "all_factorize": false
+    }
+  ]
+}
