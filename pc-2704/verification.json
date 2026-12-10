@@ -1,0 +1,10 @@
+{
+  "isolated_band_examples": 303,
+  "periodic_site_pair_checks": 1772206,
+  "perturbed_toric_torus": 74,
+  "rational_scale_choices": 225,
+  "toric_code": {
+    "contractible_patches": 917,
+    "winding_controls": 39
+  }
+}

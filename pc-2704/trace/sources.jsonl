@@ -1,0 +1,4 @@
+{"operation": "read live card and compare public submissions", "checked_utc": "2026-12-10T11:12:00.686162+00:00", "result": {"title": "Stability of intrinsic topological order along gapped paths with power-law interactions", "status": "open", "year": 2017, "site_solutions": [], "issues": [], "comments": []}, "scan": {"issues": 460, "comments": 2115}}
+{"operation": "read original research question", "source": "https://arxiv.org/html/1702.05368", "observed": "Final paragraph of the outlook asks about stability of topological orders."}
+{"operation": "read interaction norm and physical-time commutator estimate", "source": "https://arxiv.org/html/2507.03319v2", "observed": "Equation (5), Theorem 6 and the applicability statement for spin systems."}
+{"operation": "access task-specific official program", "source": "https://huggingface.co/datasets/OpenPhysics-Bench/physics-commons-tasks", "observed": "HTTP 401 (GatedRepo). No checker verdict."}

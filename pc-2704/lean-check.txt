@@ -1,0 +1,4 @@
+'PC2704.chooseScales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2704.filterParameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2704.widthTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2704.blockBuffer' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+Official participant package access returned HTTP 401 (GatedRepo).
+The official checking program was not run. No JSON verdict or score was produced.
+The separate local Lean output is in lean-check.txt.
