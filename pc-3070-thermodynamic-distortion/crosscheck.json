@@ -1,0 +1,19 @@
+{
+  "marginal_pair_slice_tests": {
+    "line4": 2000,
+    "cycle4": 2000,
+    "star4": 2000,
+    "clique3": 500
+  },
+  "weighted_four_vertex_graphs": {
+    "connected_length_patterns": 3834,
+    "distinct_exact_factors": 16,
+    "factor_min": "1",
+    "factor_max": "3"
+  },
+  "strictly_positive_example": {
+    "static_cost": "193/50",
+    "two_slices": "97/50",
+    "reversible_edge_time_checks": 18
+  }
+}
