@@ -1,0 +1,5 @@
+{"format": "Allowlisted, redacted excerpts of recorded Codex tool calls and returns. Full reproducible scientific verifier calls and stdout are in verification.jsonl."}
+{"utc": "2026-12-10T17:37:22.328Z", "tool": "functions.exec", "operation": "read_public_sources", "public_urls_in_return": ["https://openrsi.foundation/openrsi-physics/#task-frontier-lo-ghz3-measurement"]}
+{"utc": "2026-12-10T17:40:01.659Z", "tool": "functions.exec", "operation": "read_public_sources", "public_urls_in_return": ["https://arxiv.org/abs/2610.41524"]}
+{"utc": "2026-12-10T17:43:28.454Z", "tool": "functions.exec", "operation": "read_public_sources", "public_urls_in_return": ["https://arxiv.org/abs/1410.1506", "https://arxiv.org/abs/quant-ph/0103025"]}
+{"utc": "2026-12-10T18:05:46.188Z", "tool": "functions.exec", "operation": "read_public_sources", "public_urls_in_return": ["https://arxiv.org/abs/1410.1506", "https://arxiv.org/abs/quant-ph/0103025", "https://arxiv.org/abs/2609.01019", "https://arxiv.org/abs/2610.41524", "https://journals.aps.org/pra/abstract/10.1103/PhysRevA.57.2208"]}
