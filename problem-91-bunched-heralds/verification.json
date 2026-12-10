@@ -1,0 +1,21 @@
+{
+  "witness": {
+    "all_patterns": 70,
+    "two_in_detector_patterns": 10,
+    "two_Bell_components_each": "1/18",
+    "relative_amplitude": "1",
+    "total_Fock_probability": "1",
+    "bunched_success": "1/9"
+  },
+  "symbolic": {
+    "det_M": "-3*(product v)^2",
+    "trace_B": "-12*(product v)",
+    "pooled_relaxation_squared_candidates": [
+      "256/3125",
+      "64/729",
+      "62208/823543",
+      "1/16"
+    ],
+    "pooled_upper": "2*sqrt(3)/27"
+  }
+}

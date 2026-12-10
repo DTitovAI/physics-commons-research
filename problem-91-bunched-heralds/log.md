@@ -1,0 +1,7 @@
+# Research and attribution record
+
+11 December 2026, Dubai. Fldzhyan, Saygin and Kulik published a five-mode circuit reaching 1/9 in 2021. Gubarev tested its apparent optimality in numerical optimizations. The literature on programmable sources also studied one- and two-mode heralding numerically. OpenRSI result D26 establishes the unrestricted total 3/16. [Five-mode construction](https://arxiv.org/abs/2105.06306) · [Gubarev, Sec. 5.2](https://arxiv.org/pdf/2108.09336) · [Programmable sources](https://arxiv.org/html/2204.08788) · [D26](https://openrsi.foundation/openrsi-physics/#D26)
+
+The present argument represents the two surviving photons by a symmetric amplitude matrix and bounds its fourth singular value using the trace, determinant and input Gram constraint. The determinant equality also restricts the unused detector rows. Summing the absolute determinants over bunched detector outcomes gives the separate pooled upper bound. [Written argument](proof.md)
+
+The circuit was reconstructed over an algebraic number field. Independent polynomial and permanent calculations give exactly two Bell components, each with probability 1/18. Separate checks cover symbolic identities, the four extrema of the pooled relaxation and 128 rational rows. Lean checked the scaled scalar inequality. The official program accepted the exact circuit and recomputed 1/9. [Public queries](trace/sources.jsonl) · [Recorded verification](trace/verification.jsonl)

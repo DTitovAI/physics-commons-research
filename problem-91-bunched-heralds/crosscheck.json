@@ -1,0 +1,9 @@
+{
+  "independent_permanents": {
+    "patterns": 70,
+    "total": "1",
+    "successful_components": 2,
+    "success": "1/9"
+  },
+  "rational_herald_rows_with_interior_root": 128
+}
