@@ -1,0 +1,104 @@
+{
+  "dicke": {
+    "previous_bound": "625/799",
+    "new_bound_strict": "761/1000",
+    "exact_margins": {
+      "upper_A_squared": "76881/52562500",
+      "drift_quadratic": "4726/453125",
+      "diffusion_quadratic": "206458141/185136290000",
+      "diffusion_last_diagonal": "55173/79900",
+      "excluded_endpoint": "101328467209/3906250000000000"
+    }
+  },
+  "dicke_matrices": {
+    "states_and_drives": 1000,
+    "maximum_matrix_identity_residual": 5.863365348801608e-16
+  },
+  "ghz_matrices": {
+    "density_matrices": 120,
+    "maximum_purity_identity_residual": 4.443059973708341e-16
+  },
+  "ghz_feedback": [
+    {
+      "Gamma_over_mu": 0.25,
+      "holding_angle_radians": 0.09176706169087634,
+      "optimal": 0.8650109462908842,
+      "return_to_target": 0.8590150999382669,
+      "max_hjb_residual": 6.8316130530377e-11,
+      "discrete_models": [
+        {
+          "cells": 40,
+          "lower_discrete": 0.8622559129744654,
+          "upper_discrete": 0.8622559327977128,
+          "iterations": 364
+        },
+        {
+          "cells": 80,
+          "lower_discrete": 0.863652351173513,
+          "upper_discrete": 0.8636523709956908,
+          "iterations": 695
+        },
+        {
+          "cells": 160,
+          "lower_discrete": 0.8643393388007409,
+          "upper_discrete": 0.8643393582325546,
+          "iterations": 1384
+        }
+      ]
+    },
+    {
+      "Gamma_over_mu": 1.0,
+      "holding_angle_radians": 0.21926430076100578,
+      "optimal": 0.7123038771219419,
+      "return_to_target": 0.6944922648241714,
+      "max_hjb_residual": 5.284568338481677e-10,
+      "discrete_models": [
+        {
+          "cells": 40,
+          "lower_discrete": 0.7083280312565512,
+          "upper_discrete": 0.7083280505715233,
+          "iterations": 337
+        },
+        {
+          "cells": 80,
+          "lower_discrete": 0.7103680763120143,
+          "upper_discrete": 0.7103680961313208,
+          "iterations": 651
+        },
+        {
+          "cells": 160,
+          "lower_discrete": 0.7113292811332234,
+          "upper_discrete": 0.711329301084497,
+          "iterations": 1285
+        }
+      ]
+    },
+    {
+      "Gamma_over_mu": 4.0,
+      "holding_angle_radians": 0.3761464280029648,
+      "optimal": 0.5854143280024809,
+      "return_to_target": 0.5686512808492065,
+      "max_hjb_residual": 1.4020061778197146e-09,
+      "discrete_models": [
+        {
+          "cells": 40,
+          "lower_discrete": 0.5824228915544186,
+          "upper_discrete": 0.5824229098378535,
+          "iterations": 193
+        },
+        {
+          "cells": 80,
+          "lower_discrete": 0.5838801538536889,
+          "upper_discrete": 0.5838801733889719,
+          "iterations": 351
+        },
+        {
+          "cells": 160,
+          "lower_discrete": 0.584639494553173,
+          "upper_discrete": 0.5846395144246495,
+          "iterations": 723
+        }
+      ]
+    }
+  ]
+}

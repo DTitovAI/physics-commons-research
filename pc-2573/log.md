@@ -1,0 +1,9 @@
+# Research log
+
+## December 10, 2026
+
+- Compared the problem statement against the published source, the website's solution list, and open and closed Physics Commons issues and comments. The two related discussions located by a reference search concern the weak-pump limit in a different oscillator. [Problem](https://openrsi.foundation/openrsi-physics/#commons/p/PC-2573) · [Oscillator problem](https://github.com/OpenRSI-Foundation/physics-commons/issues/301) · [Oscillator result](https://github.com/OpenRSI-Foundation/physics-commons/issues/310)
+- For the registered Dicke setup, combined time-averaged probability currents with the quadratic variation of a measured population mismatch. Checked the current, noise and population identities against matrices in the orthonormal spin basis. Exact rational estimates exclude average fidelity at or above 0.761. [Derivation](dicke.md) · [Arithmetic and matrix results](verification.json)
+- Rewrote the same estimates as a single polynomial identity on the normalized state sphere and the control disk. Its tangent at $3/20$ yields the sharper explicit rational bound $1514375/1990022$. The official checker expanded the certificate and reported L3. Rebuilt the certificate and compared the result byte for byte. [Builder](build_certificate.py) · [Official verdict](check_output.txt)
+- In the GHZ counting model, compared complete recovery with policies that stop at an intermediate phase. Verified the upper bound for general joint Hamiltonians with a scalar control equation and the attaining protocol with a separate invariant-measure calculation. Checked the purity identity on 120 density matrices and compared the analytic value with nine finite-state optimizations. [GHZ proof](ghz.md) · [Reproduction code](verify.py)
+- The checker addresses the four-qubit Dicke bound. The GHZ optimum and the incomplete-monitoring theorem are submitted for mathematical review.
