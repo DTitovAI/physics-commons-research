@@ -1,0 +1,25 @@
+{
+  "exact_optical_controls": {
+    "2": {
+      "matched_probability": "1/8",
+      "tagged_probability": "5/32",
+      "tagged_GHZ_weight": "3/64",
+      "tagged_fidelity": "3/10"
+    },
+    "3": {
+      "matched_probability": "1/32",
+      "tagged_probability": "3/64",
+      "tagged_GHZ_weight": "3/256",
+      "tagged_fidelity": "1/4"
+    },
+    "4": {
+      "matched_probability": "1/128",
+      "tagged_probability": "7/512",
+      "tagged_GHZ_weight": "3/1024",
+      "tagged_fidelity": "3/14"
+    }
+  },
+  "direct_permanent_cases": 319,
+  "equal_support_branch_cases": 1224,
+  "overlap_required_for_90_percent_at_n100": "228/229"
+}
