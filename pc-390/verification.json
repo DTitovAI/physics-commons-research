@@ -1,0 +1,14 @@
+{
+  "gradient_segment": "guidance, continuity and both Schroedinger residuals vanish identically",
+  "metric": "Born measure dx/f; coordinate current density is constant",
+  "static_examples": {
+    "phase_choices": 8,
+    "times_each": 5,
+    "aligned_grids": 4,
+    "residue_nats": 0.13081203594113697,
+    "max_entropy_discrepancy": 4.718447854656915e-16,
+    "max_half_mass_error": 1.6653345369377348e-16,
+    "max_symmetric_boundary_current": 1.6580761713770016e-16,
+    "max_sampled_asymmetric_flux_to_rigorous_bound": 0.26434578203323605
+  }
+}
