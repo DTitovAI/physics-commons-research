@@ -1,0 +1,5 @@
+{"format": "Selected public Codex tool-call and output fields. Exact terminal transcripts are in verification.jsonl. Browser sessions, personal data and licensed participant files are excluded."}
+{"called_utc": "2026-12-10T15:08:10.876Z", "returned_utc": "2026-12-10T15:08:14.828Z", "operation": "web.open", "public_source_urls_in_output": ["https://link.springer.com/article/10.1140/epjp/s13360-021-01138-z"]}
+{"called_utc": "2026-12-10T15:18:52.929Z", "returned_utc": "2026-12-10T15:18:56.638Z", "operation": "web.open", "public_source_urls_in_output": ["https://github.com/OpenRSI-Foundation/physics-commons/issues/114"]}
+{"called_utc": "2026-12-10T15:19:13.092Z", "returned_utc": "2026-12-10T15:19:19.271Z", "operation": "web.open", "public_source_urls_in_output": ["https://link.springer.com/article/10.1140/epjp/s13360-021-01138-z"]}
+{"called_utc": "2026-12-10T15:26:04.122Z", "returned_utc": "2026-12-10T15:26:04.647Z", "operation": "run_independent_and_official_checkers", "transcript": "verification.jsonl", "reported_milestone": "L3"}

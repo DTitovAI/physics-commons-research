@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L3", "score": 2.192515011213469, "objective": 2.192515011213469, "objective_exact": ["7511401690625097072956349717456773448000/3425929424523226971040157446773064350157", "0"], "improves_record": true, "message": "Exact force cancellation verified in the electric point-dipole model."}

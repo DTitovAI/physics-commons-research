@@ -1,0 +1,61 @@
+{
+  "exact_field_identities": true,
+  "positivity": [
+    {
+      "u": [
+        "0",
+        "1/16"
+      ],
+      "r": [
+        "0",
+        "1"
+      ],
+      "grid_coefficients": 42,
+      "positive_coefficients": 36
+    },
+    {
+      "u": [
+        "0",
+        "1/16"
+      ],
+      "r": [
+        "1",
+        "infinity"
+      ],
+      "grid_coefficients": 42,
+      "positive_coefficients": 36
+    },
+    {
+      "u": [
+        "1/16",
+        "1"
+      ],
+      "r": [
+        "0",
+        "1"
+      ],
+      "grid_coefficients": 30,
+      "positive_coefficients": 30
+    },
+    {
+      "u": [
+        "1/16",
+        "1"
+      ],
+      "r": [
+        "1",
+        "infinity"
+      ],
+      "grid_coefficients": 30,
+      "positive_coefficients": 30
+    }
+  ],
+  "optimum_interval": [
+    "2.19251501121347877",
+    "2.19251501121347878"
+  ],
+  "witness": "7511401690625097072956349717456773448000/3425929424523226971040157446773064350157",
+  "baseline": "6336/20857",
+  "improvement_factor": 7.217374619456964,
+  "witness_deficit_less_than": "1e-13"
+}
