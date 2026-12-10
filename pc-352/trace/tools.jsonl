@@ -1,0 +1,8 @@
+{"format": "Redacted excerpts of Codex tool calls and returned public fields. Complete mathematical verification commands and stdout are in verification.jsonl. Private browser contents, licensed files and account data are omitted."}
+{"called_utc": "2026-12-10T16:14:47.139Z", "returned_utc": "2026-12-10T16:14:49.917Z", "operation": "web.open", "requested_public_urls_present_in_return": ["https://arxiv.org/abs/2312.16288"]}
+{"called_utc": "2026-12-10T16:24:49.675Z", "returned_utc": "2026-12-10T16:24:50.032Z", "operation": "compare_public_submissions", "related_public_issues": [117]}
+{"called_utc": "2026-12-10T16:25:01.203Z", "returned_utc": "2026-12-10T16:25:03.421Z", "operation": "web.open", "requested_public_urls_present_in_return": ["https://github.com/OpenRSI-Foundation/physics-commons/issues/117"]}
+{"called_utc": "2026-12-10T16:29:48.392Z", "returned_utc": "2026-12-10T16:29:50.676Z", "operation": "web.open", "requested_public_urls_present_in_return": ["https://arxiv.org/abs/1806.10933", "https://arxiv.org/abs/2611.36263"]}
+{"called_utc": "2026-12-10T16:34:31.039Z", "returned_utc": "2026-12-10T16:34:31.536Z", "operation": "repeat_variational_search", "stdout": "length 24 baseline 0.11157689155564807 new 0.055490949575110984 min squared overlap 0.9900000049999992 iterations 64"}
+{"called_utc": "2026-12-10T16:34:31.039Z", "returned_utc": "2026-12-10T16:34:31.536Z", "operation": "derive_matrix_certificate_parameters", "result": "21 integer pairs in verify.py, WITNESSES"}
+{"called_utc": "2026-12-10T16:36:15.607Z", "returned_utc": "2026-12-10T16:36:16.484Z", "operation": "run_exact_and_official_verifiers", "result": "PC-352 L3 55490949576 reference 111576891556 mathematical checks passed", "complete_output": "verification.jsonl"}
