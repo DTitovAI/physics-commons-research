@@ -1,0 +1,17 @@
+{
+  "signed_permutation_equivalences": 2,
+  "diagonal_gauge_cases": 2,
+  "outside_example_swap_relative_schmidt_rank": 9,
+  "chirp_distance_dimensions": [
+    3,
+    24
+  ],
+  "assignment_and_Hall_trials": 32,
+  "dimensions": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "max_distance_sq_residual": 2.842170943040401e-14
+}
