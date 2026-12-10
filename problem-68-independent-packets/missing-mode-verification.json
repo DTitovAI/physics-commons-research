@@ -1,0 +1,12 @@
+{
+  "projected_permanent_checks": 1456,
+  "maximum": "3/4",
+  "saturating_missing_mode_before_normalizing": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    0
+  ]
+}

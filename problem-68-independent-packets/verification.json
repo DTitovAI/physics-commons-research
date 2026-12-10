@@ -1,0 +1,25 @@
+{
+  "all_matched": [
+    "1/32",
+    "1/32",
+    "1"
+  ],
+  "comparison_fields": [
+    "herald_probability",
+    "joint_GHZ_weight",
+    "conditional_fidelity"
+  ],
+  "independent_signed_amplitudes": 14560,
+  "one_odd_squared_overlap_9_over_10": [
+    "21/640",
+    "15/512",
+    "25/28"
+  ],
+  "one_orthogonal": [
+    "3/64",
+    "3/256",
+    "1/4"
+  ],
+  "tested_orthogonal_tag_positions": 6,
+  "universal_conditional_fidelity_ceiling_at_9_over_10": "329/330"
+}

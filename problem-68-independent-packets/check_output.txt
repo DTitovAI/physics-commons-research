@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L2", "score": 0, "records_version": "5ef55a709335", "message": "verified 8 exact GHZ herald(s); using built-in frozen records", "success_exact": "1/32"}
