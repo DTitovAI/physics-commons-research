@@ -1,0 +1,8 @@
+# PC-284 research and verification log
+
+December 10, 2026
+
+- Compared the public statement, the downloadable verifier's reference and prior work on conditional independence against a nonsignaling adversary. The $1/10$ comparison is the registered three-setting embedding of the earlier two-setting example. Collins and Gisin already distinguished three-setting violations from CHSH. The public catalogue had no community solution for PC-284 at the comparison time. [Collins and Gisin](https://arxiv.org/abs/quant-ph/0306129) · [Winczewski, Das and Horodecki](https://arxiv.org/html/1903.12154v7)
+- Searched finite families of nonsignaling subboxes and recovered an exactly rational witness of value $1/3$. Its nine decompositions reduce to four deterministic strategies and four complementary subboxes. Enumerated all CHSH expressions and checked every product condition.
+- Bounded the continuous certificate class from above with rectangle relaxations. A single full square per pair gave the loose bound 1. Four half-by-half cells per pair suffice. Recovered the linear-program dual in multiples of $1/9$ and checked all 592 variable slacks exactly. Separately expanded the short CHSH inequality identity and tested the orthogonal-vector obstruction to a quantum realization. [Proof](proof.md) · [Exact checks](verification.json)
+- Replayed the supplied witness with the unmodified project checker. It returned L3, objective exactly $1/3$, maximum CHSH exactly 2. [Checker output](check_output.txt) · [Command transcript](trace/verification.jsonl) · [Selected source and verification tool events](trace/tools.jsonl)

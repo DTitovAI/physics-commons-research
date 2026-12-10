@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L3", "score": 0.3333333333333333, "objective": 0.3333333333333333, "objective_exact": "1/3", "maximum_chsh_exact": "2", "improves_record": true, "message": "Certified I3322 violation with a zero-key upper bound for direct measurement with public settings"}

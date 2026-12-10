@@ -1,0 +1,5 @@
+{"format": "Selected public Codex tool-call and output fields. Exact terminal transcripts are in verification.jsonl. Browser sessions, personal data and licensed participant files are excluded."}
+{"called_utc": "2026-12-10T15:08:10.876Z", "returned_utc": "2026-12-10T15:08:14.828Z", "operation": "web.open", "public_source_urls_in_output": ["https://arxiv.org/abs/quant-ph/0702021"]}
+{"called_utc": "2026-12-10T15:19:13.092Z", "returned_utc": "2026-12-10T15:19:19.271Z", "operation": "web.open", "public_source_urls_in_output": ["https://arxiv.org/abs/quant-ph/0702021", "https://arxiv.org/abs/quant-ph/0306129"]}
+{"called_utc": "2026-12-10T15:21:47.581Z", "returned_utc": "2026-12-10T15:21:50.149Z", "operation": "web.open", "public_source_urls_in_output": ["https://arxiv.org/html/1903.12154v7", "https://arxiv.org/abs/1810.02222"]}
+{"called_utc": "2026-12-10T15:26:04.122Z", "returned_utc": "2026-12-10T15:26:04.647Z", "operation": "run_independent_and_official_checkers", "transcript": "verification.jsonl", "reported_milestone": "L3"}
