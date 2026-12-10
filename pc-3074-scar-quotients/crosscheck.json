@@ -1,0 +1,41 @@
+{
+  "open_ferromagnets": [
+    {
+      "sites": 4,
+      "range": 2,
+      "quotient": 0
+    },
+    {
+      "sites": 5,
+      "range": 2,
+      "quotient": 0
+    },
+    {
+      "sites": 5,
+      "range": 3,
+      "quotient": 0
+    },
+    {
+      "sites": 6,
+      "range": 3,
+      "quotient": 0
+    }
+  ],
+  "AKLT_basis_on_direct_rings": [
+    {
+      "length": 8,
+      "nonzero_tower_levels": 5,
+      "annihilating_sums_checked": 25
+    },
+    {
+      "length": 10,
+      "nonzero_tower_levels": 5,
+      "annihilating_sums_checked": 25
+    },
+    {
+      "length": 12,
+      "nonzero_tower_levels": 7,
+      "annihilating_sums_checked": 35
+    }
+  ]
+}

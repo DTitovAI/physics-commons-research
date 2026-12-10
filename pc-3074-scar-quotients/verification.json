@@ -1,0 +1,236 @@
+{
+  "stable_AKLT": {
+    "1": {
+      "parts": [
+        {
+          "global": 6,
+          "local": 6,
+          "embedding": 6,
+          "joint_local_embedding": 6,
+          "quotient": 0
+        },
+        {
+          "global": 3,
+          "local": 3,
+          "embedding": 3,
+          "joint_local_embedding": 3,
+          "quotient": 0
+        }
+      ],
+      "dimension": 0
+    },
+    "2": {
+      "parts": [
+        {
+          "global": 33,
+          "local": 39,
+          "embedding": 40,
+          "joint_local_embedding": 45,
+          "quotient": 1
+        },
+        {
+          "global": 30,
+          "local": 33,
+          "embedding": 33,
+          "joint_local_embedding": 36,
+          "quotient": 0
+        }
+      ],
+      "dimension": 1
+    },
+    "3": {
+      "parts": [
+        {
+          "global": 149,
+          "local": 188,
+          "embedding": 334,
+          "joint_local_embedding": 372,
+          "quotient": 1
+        },
+        {
+          "global": 144,
+          "local": 180,
+          "embedding": 315,
+          "joint_local_embedding": 348,
+          "quotient": 3
+        }
+      ],
+      "dimension": 4
+    }
+  },
+  "direct_AKLT": {
+    "(1, 4)": {
+      "parts": [
+        {
+          "global": 6,
+          "local": 6,
+          "embedding": 6,
+          "joint_local_embedding": 6,
+          "quotient": 0
+        },
+        {
+          "global": 3,
+          "local": 3,
+          "embedding": 3,
+          "joint_local_embedding": 3,
+          "quotient": 0
+        }
+      ],
+      "dimension": 0
+    },
+    "(1, 6)": {
+      "parts": [
+        {
+          "global": 6,
+          "local": 6,
+          "embedding": 6,
+          "joint_local_embedding": 6,
+          "quotient": 0
+        },
+        {
+          "global": 3,
+          "local": 3,
+          "embedding": 3,
+          "joint_local_embedding": 3,
+          "quotient": 0
+        }
+      ],
+      "dimension": 0
+    },
+    "(2, 6)": {
+      "parts": [
+        {
+          "global": 33,
+          "local": 39,
+          "embedding": 40,
+          "joint_local_embedding": 45,
+          "quotient": 1
+        },
+        {
+          "global": 30,
+          "local": 33,
+          "embedding": 33,
+          "joint_local_embedding": 36,
+          "quotient": 0
+        }
+      ],
+      "dimension": 1
+    },
+    "(2, 8)": {
+      "parts": [
+        {
+          "global": 33,
+          "local": 39,
+          "embedding": 40,
+          "joint_local_embedding": 45,
+          "quotient": 1
+        },
+        {
+          "global": 30,
+          "local": 33,
+          "embedding": 33,
+          "joint_local_embedding": 36,
+          "quotient": 0
+        }
+      ],
+      "dimension": 1
+    },
+    "(3, 8)": {
+      "parts": [
+        {
+          "global": 149,
+          "local": 188,
+          "embedding": 334,
+          "joint_local_embedding": 372,
+          "quotient": 1
+        },
+        {
+          "global": 144,
+          "local": 180,
+          "embedding": 315,
+          "joint_local_embedding": 348,
+          "quotient": 3
+        }
+      ],
+      "dimension": 4
+    }
+  },
+  "direct_ferromagnet": {
+    "1": {
+      "parts": [
+        {
+          "global": 3,
+          "local": 3,
+          "embedding": 3,
+          "joint_local_embedding": 3,
+          "quotient": 0
+        },
+        {
+          "global": 1,
+          "local": 1,
+          "embedding": 1,
+          "joint_local_embedding": 1,
+          "quotient": 0
+        }
+      ],
+      "dimension": 0
+    },
+    "2": {
+      "parts": [
+        {
+          "global": 6,
+          "local": 9,
+          "embedding": 8,
+          "joint_local_embedding": 10,
+          "quotient": 1
+        },
+        {
+          "global": 3,
+          "local": 6,
+          "embedding": 5,
+          "joint_local_embedding": 6,
+          "quotient": 2
+        }
+      ],
+      "dimension": 3
+    },
+    "3": {
+      "parts": [
+        {
+          "global": 15,
+          "local": 26,
+          "embedding": 27,
+          "joint_local_embedding": 35,
+          "quotient": 3
+        },
+        {
+          "global": 11,
+          "local": 22,
+          "embedding": 22,
+          "joint_local_embedding": 28,
+          "quotient": 5
+        }
+      ],
+      "dimension": 8
+    },
+    "4": {
+      "parts": [
+        {
+          "global": 39,
+          "local": 70,
+          "embedding": 101,
+          "joint_local_embedding": 126,
+          "quotient": 6
+        },
+        {
+          "global": 34,
+          "local": 65,
+          "embedding": 92,
+          "joint_local_embedding": 114,
+          "quotient": 9
+        }
+      ],
+      "dimension": 15
+    }
+  }
+}
