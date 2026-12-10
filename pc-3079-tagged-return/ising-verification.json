@@ -1,0 +1,32 @@
+[
+  {
+    "sites": 5,
+    "dimension": 32,
+    "moments_2_and_4": [
+      4,
+      64
+    ],
+    "exact_local_continuity_identities": 5,
+    "spectral_windows_checked": 7
+  },
+  {
+    "sites": 6,
+    "dimension": 64,
+    "moments_2_and_4": [
+      4,
+      64
+    ],
+    "exact_local_continuity_identities": 6,
+    "spectral_windows_checked": 7
+  },
+  {
+    "sites": 7,
+    "dimension": 128,
+    "moments_2_and_4": [
+      4,
+      64
+    ],
+    "exact_local_continuity_identities": 7,
+    "spectral_windows_checked": 7
+  }
+]
