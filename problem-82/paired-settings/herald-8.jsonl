@@ -1,0 +1,2 @@
+{"case": "xy", "q": "1/64", "h": "1/8", "settings": [8, 8], "outcome": "exact_local", "alice_strings_tried": 1465, "rational_strategies": 277, "exact_cells": 576, "seconds": 4.88}
+{"case": "complex", "q": "1/64", "h": "1/8", "settings": [8, 8], "outcome": "exact_local", "alice_strings_tried": 1465, "rational_strategies": 278, "exact_cells": 576, "seconds": 5.35}

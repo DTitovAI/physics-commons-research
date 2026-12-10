@@ -1,4 +1,8 @@
-# Which two-qubit states can be excluded at 66% detection efficiency?
+# Partial results for two-qubit Bell tests at 66% efficiency
+
+Two eight-setting families have sharp limiting efficiency $2/3$ with unrestricted Bell functionals. At fixed $0<q\le1/16$ both have exact threshold $2(1+q)/(3+q)$. [Written proof and certificate replay](paired-settings/paired-proof.md) · [Weak-entanglement analytical model](paired-settings/proof.md)
+
+## Uniform exclusion for a Schmidt interval
 
 Denis Titov (Independent researcher), December 10, 2026.
 

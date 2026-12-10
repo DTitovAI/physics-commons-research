@@ -1,0 +1,6 @@
+{"case": "xy", "q": "1/64", "h": "1/8", "settings": [5, 8], "outcome": "exact_local", "alice_strings_tried": 102, "rational_strategies": 180, "exact_cells": 360, "seconds": 0.15}
+{"case": "real", "q": "1/64", "h": "1/8", "settings": [5, 8], "outcome": "exact_local", "alice_strings_tried": 102, "rational_strategies": 180, "exact_cells": 360, "seconds": 0.15}
+{"case": "complex", "q": "1/64", "h": "1/8", "settings": [5, 8], "outcome": "exact_local", "alice_strings_tried": 102, "rational_strategies": 180, "exact_cells": 360, "seconds": 0.16}
+{"case": "xy", "q": "1/16", "h": "1/4", "settings": [5, 8], "outcome": "exact_local", "alice_strings_tried": 102, "rational_strategies": 180, "exact_cells": 360, "seconds": 0.16}
+{"case": "real", "q": "1/16", "h": "1/4", "settings": [5, 8], "outcome": "exact_local", "alice_strings_tried": 102, "rational_strategies": 180, "exact_cells": 360, "seconds": 0.17}
+{"case": "complex", "q": "1/16", "h": "1/4", "settings": [5, 8], "outcome": "exact_local", "alice_strings_tried": 117, "rational_strategies": 180, "exact_cells": 360, "seconds": 0.23}

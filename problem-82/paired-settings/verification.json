@@ -1,0 +1,268 @@
+{
+  "python": "3.9.6",
+  "events": [
+    {
+      "started_utc": "2026-12-10T10:25:44.231630+00:00",
+      "finished_utc": "2026-12-10T10:25:45.402889+00:00",
+      "command": "python3 -B verify_interval.py xy 1 --low 0 --efficiency twothirds",
+      "exit_code": 0,
+      "stdout": {
+        "geometry": "xy",
+        "h_interval": [
+          "0",
+          "1"
+        ],
+        "q_interval": [
+          "0",
+          "1"
+        ],
+        "denominator_degree": 20,
+        "exact_local_controls": 21,
+        "deterministic_records": 5121,
+        "settings": "8x8",
+        "exact_probability_identities": 576,
+        "exact_evaluations": 12096,
+        "efficiency": "twothirds",
+        "endpoint_efficiency": "2/3"
+      }
+    },
+    {
+      "started_utc": "2026-12-10T10:25:45.402897+00:00",
+      "finished_utc": "2026-12-10T10:25:53.980080+00:00",
+      "command": "python3 -B verify_interval.py complex 9/10 --low 0 --efficiency twothirds",
+      "exit_code": 0,
+      "stdout": {
+        "geometry": "complex",
+        "h_interval": [
+          "0",
+          "9/10"
+        ],
+        "q_interval": [
+          "0",
+          "81/100"
+        ],
+        "denominator_degree": 44,
+        "exact_local_controls": 45,
+        "deterministic_records": 11884,
+        "settings": "8x8",
+        "exact_probability_identities": 576,
+        "exact_evaluations": 25920,
+        "efficiency": "twothirds",
+        "endpoint_efficiency": "2/3"
+      }
+    },
+    {
+      "started_utc": "2026-12-10T10:25:53.980091+00:00",
+      "finished_utc": "2026-12-10T10:26:02.239033+00:00",
+      "command": "python3 -B verify_interval.py complex 1 --low 9/10 --efficiency twothirds",
+      "exit_code": 0,
+      "stdout": {
+        "geometry": "complex",
+        "h_interval": [
+          "9/10",
+          "1"
+        ],
+        "q_interval": [
+          "81/100",
+          "1"
+        ],
+        "denominator_degree": 44,
+        "exact_local_controls": 45,
+        "deterministic_records": 12492,
+        "settings": "8x8",
+        "exact_probability_identities": 576,
+        "exact_evaluations": 25920,
+        "efficiency": "twothirds",
+        "endpoint_efficiency": "2/3"
+      }
+    },
+    {
+      "started_utc": "2026-12-10T10:26:02.239044+00:00",
+      "finished_utc": "2026-12-10T10:26:03.450123+00:00",
+      "command": "python3 -B verify_interval.py xy 1/4 --low 0 --efficiency ch",
+      "exit_code": 0,
+      "stdout": {
+        "geometry": "xy",
+        "h_interval": [
+          "0",
+          "1/4"
+        ],
+        "q_interval": [
+          "0",
+          "1/16"
+        ],
+        "denominator_degree": 20,
+        "exact_local_controls": 21,
+        "deterministic_records": 5177,
+        "settings": "8x8",
+        "exact_probability_identities": 576,
+        "exact_evaluations": 12096,
+        "efficiency": "ch",
+        "endpoint_efficiency": "34/49"
+      }
+    },
+    {
+      "started_utc": "2026-12-10T10:26:03.450132+00:00",
+      "finished_utc": "2026-12-10T10:26:10.396341+00:00",
+      "command": "python3 -B verify_interval.py complex 1/4 --low 0 --efficiency ch",
+      "exit_code": 0,
+      "stdout": {
+        "geometry": "complex",
+        "h_interval": [
+          "0",
+          "1/4"
+        ],
+        "q_interval": [
+          "0",
+          "1/16"
+        ],
+        "denominator_degree": 44,
+        "exact_local_controls": 45,
+        "deterministic_records": 11847,
+        "settings": "8x8",
+        "exact_probability_identities": 576,
+        "exact_evaluations": 25920,
+        "efficiency": "ch",
+        "endpoint_efficiency": "34/49"
+      }
+    },
+    {
+      "started_utc": "2026-12-10T10:26:10.396350+00:00",
+      "finished_utc": "2026-12-10T10:26:10.814699+00:00",
+      "command": "python3 -B verify_neighborhood.py",
+      "exit_code": 0,
+      "stdout": {
+        "independent_equalities": 12,
+        "positive_independent_strategies": 277,
+        "ambient_homogeneous_dimension": 289,
+        "prime": 1009,
+        "q": "1/64",
+        "critical_efficiency": "130/193",
+        "replayed_cells": 576
+      }
+    },
+    {
+      "started_utc": "2026-12-10T10:26:10.814706+00:00",
+      "finished_utc": "2026-12-10T10:26:11.418619+00:00",
+      "command": "python3 -B certificate.py",
+      "exit_code": 0,
+      "stdout": {
+        "uniform_interval": "1/350",
+        "cases": [
+          {
+            "settings": [
+              8,
+              8
+            ],
+            "singular": [
+              8,
+              8
+            ],
+            "q": "1/361",
+            "rare_weight": 0.03711486816670699,
+            "completion": "two independent flags",
+            "density_lower_bound": null,
+            "background_strings_enumerated": 0,
+            "exact_cells": 1152
+          },
+          {
+            "settings": [
+              8,
+              8
+            ],
+            "singular": [
+              4,
+              3
+            ],
+            "q": "1/9216",
+            "rare_weight": 0.0008140924425442511,
+            "completion": "product-density correction",
+            "density_lower_bound": 0.9816453401702943,
+            "background_strings_enumerated": 0,
+            "exact_cells": 1152
+          },
+          {
+            "settings": [
+              3,
+              3
+            ],
+            "singular": [
+              2,
+              2
+            ],
+            "q": "1/9216",
+            "rare_weight": 0.00014467592535800965,
+            "completion": "product-density correction",
+            "density_lower_bound": 0.9992078343524141,
+            "background_strings_enumerated": 144,
+            "exact_cells": 162
+          }
+        ]
+      }
+    },
+    {
+      "started_utc": "2026-12-10T10:26:11.419319+00:00",
+      "finished_utc": "2026-12-10T10:26:11.445131+00:00",
+      "command": "python3 -B control.py CONTROL ",
+      "exit_code": 0,
+      "stdout": {
+        "local_bound": 0,
+        "rational_gap_at_66_percent": "-144772331045752323003651/6728207137209244013635602500",
+        "higher_efficiency": "137/200",
+        "rational_gap_at_higher_efficiency": "994188464250041239749729/107651314195347904218169640000",
+        "control_on_81_local_assignments": true
+      }
+    },
+    {
+      "started_utc": "2026-12-10T10:26:11.445138+00:00",
+      "finished_utc": "2026-12-10T10:26:11.503328+00:00",
+      "command": "python3 -I PACKAGE/task/check.py CONTROL",
+      "exit_code": 0,
+      "stdout": {
+        "calibration_gap": "-327975474571962772998469901772631/24221545693953278449088169000000000000",
+        "level": "A",
+        "local_bound": 0,
+        "message": "Target Bell value at or below the local bound (built-in records)",
+        "milestone": "L1",
+        "records_version": "3607e1b2c9ad",
+        "score": 0,
+        "target_gap": "-144772331045752323003651/6728207137209244013635602500",
+        "valid": true
+      },
+      "checker_sha256": "db0130509087cedb915acb14a349d290ca03b0f24c978dcbde1eae93f65b4994",
+      "authored_witness_sha256": "ac22e6a70d8f627a8f5b2bf21b8961744726719143a89fc56af728f29b208cda"
+    },
+    {
+      "started_utc": "2026-12-10T10:26:11.503428+00:00",
+      "finished_utc": "2026-12-10T10:26:11.528787+00:00",
+      "command": "python3 -B control.py CONTROL --secondary",
+      "exit_code": 0,
+      "stdout": {
+        "local_bound": 0,
+        "rational_gap_at_66_percent": "-5577/361250",
+        "higher_efficiency": "767/1000",
+        "rational_gap_at_higher_efficiency": "8437/36125000",
+        "control_on_81_local_assignments": true
+      }
+    },
+    {
+      "started_utc": "2026-12-10T10:26:11.528793+00:00",
+      "finished_utc": "2026-12-10T10:26:11.586571+00:00",
+      "command": "python3 -I PACKAGE/task/check.py CONTROL",
+      "exit_code": 0,
+      "stdout": {
+        "calibration_gap": "-74218111327/5080078125000",
+        "level": "A",
+        "local_bound": 0,
+        "message": "Target Bell value at or below the local bound (built-in records)",
+        "milestone": "L1",
+        "records_version": "3607e1b2c9ad",
+        "score": 0,
+        "target_gap": "-5577/361250",
+        "valid": true
+      },
+      "checker_sha256": "db0130509087cedb915acb14a349d290ca03b0f24c978dcbde1eae93f65b4994",
+      "authored_witness_sha256": "1f7572bf76a24fac5b4bae4e7dd9b6447c9509946cd6ecf5764aa9372f996699"
+    }
+  ]
+}

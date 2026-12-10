@@ -1,0 +1,6 @@
+{"q": "1/64", "seed": 136, "regular_settings_per_arm": 4, "settings": "8x8", "outcome": "exact_local", "strategies": 281, "checked_cells": 576}
+{"q": "1/64", "seed": 277, "regular_settings_per_arm": 4, "settings": "8x8", "outcome": "exact_local", "strategies": 281, "checked_cells": 576}
+{"q": "1/8", "seed": 136, "regular_settings_per_arm": 4, "settings": "8x8", "outcome": "exact_local", "strategies": 281, "checked_cells": 576}
+{"q": "1/8", "seed": 277, "regular_settings_per_arm": 4, "settings": "8x8", "outcome": "exact_local", "strategies": 281, "checked_cells": 576}
+{"q": "2/5", "seed": 136, "regular_settings_per_arm": 4, "settings": "8x8", "outcome": "exact_local", "strategies": 281, "checked_cells": 576}
+{"q": "2/5", "seed": 277, "regular_settings_per_arm": 4, "settings": "8x8", "outcome": "exact_local", "strategies": 281, "checked_cells": 576}

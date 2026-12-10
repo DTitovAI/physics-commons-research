@@ -1,0 +1,6 @@
+{"m": 8, "n": 8, "q": 0.035, "eta": 0.66, "kind": "polygon", "seed": 8300, "seconds": 79.92, "locality": "feasible_numerical", "max_scaled_eq_error": 1.5128786726012848e-13, "ineq_error": 8.673617379884035e-19}
+{"m": 8, "n": 8, "q": 0.035, "eta": 0.66, "kind": "matched", "seed": 8301, "seconds": 82.82, "locality": "feasible_numerical", "max_scaled_eq_error": 3.5778840493294894e-14, "ineq_error": 7.386127300057499e-19}
+{"m": 8, "n": 8, "q": 0.035, "eta": 0.66, "kind": "real", "seed": 8302, "seconds": 79.24, "locality": "feasible_numerical", "max_scaled_eq_error": 1.0914612554499601e-13, "ineq_error": 2.6020852139652106e-18}
+{"m": 8, "n": 8, "q": 0.11, "eta": 0.66, "kind": "polygon", "seed": 8311, "seconds": 95.69, "locality": "feasible_numerical", "max_scaled_eq_error": 3.0345070612275164e-14, "ineq_error": 1.5070410197548512e-17}
+{"m": 8, "n": 8, "q": 0.11, "eta": 0.66, "kind": "matched", "seed": 8312, "seconds": 88.27, "locality": "feasible_numerical", "max_scaled_eq_error": 9.45997053941034e-14, "ineq_error": 7.535205098774256e-18}
+{"m": 8, "n": 8, "q": 0.11, "eta": 0.66, "kind": "real", "seed": 8313, "seconds": 96.87, "locality": "feasible_numerical", "max_scaled_eq_error": 6.757121813864527e-14, "ineq_error": 1.734723475976807e-18}
