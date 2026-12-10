@@ -1,0 +1,7 @@
+# Scientific work log, 10 December 2026
+
+- Read the public question and its registered scope, Faist et al., and Alexander's December 1 preprint. Compared the definition of deterministic work and full diamond error.
+- Derived the inverse of the qutrit Kraus products and a tensor bound uniform in the bath sizes. Used the projected Choi state to translate error to a rank deficit. Compared the result with the exact zero-error dilation.
+- Checked open and closed discussions. Han's PC-6847 result gives a stronger one-copy obstruction through the symmetric Choi weight. Added that comparison and made the jointly simulated two-copy threshold the numerical example. The earlier PC-1727 work in issue 343 concerned a different channel with a nontrivial Hamiltonian. [Han](https://github.com/OpenRSI-Foundation/physics-commons/issues/408) · [PC-1727](https://github.com/OpenRSI-Foundation/physics-commons/issues/343)
+- Verified the local products using integers and the bounds using fractions. Compared the inverse applied directly to projected matrices with their independently assembled environment Gram matrices, including exact dilations, small coherent perturbations and rank-deficient implementations.
+- Locally kernel-checked five auxiliary Lean lemmas, including the inverse on arbitrary tensor powers and its action on environment columns. The full registered work theorem remains unformalized. See [commands and output](trace/verification.jsonl) and the [judge report](check_output.txt).

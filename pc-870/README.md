@@ -1,0 +1,7 @@
+# Work cost under joint simulation of antisymmetric qutrit channels
+
+For every positive number of copies and arbitrary finite bath dimension, the [proof](proof.md) bounds the deterministic work of a joint implementation from below. The admissible error for the bound requested in PC-870 extends to one over eight times 25 to the power of the copy count, that is, 1/(8·25ⁿ). For two copies this is 1/5000. The exact cost at zero error was known. The strongest single-copy comparison is credited to Jing-Hong Han. [Problem](https://openrsi.foundation/openrsi-physics/#commons/p/PC-870) · [Alexander](https://arxiv.org/abs/2612.02405) · [Han](https://github.com/OpenRSI-Foundation/physics-commons/issues/408)
+
+Run `python3 verify.py` with Python 3 and NumPy. The script checks the local inverse, the normalized Choi test, the reconstruction of the environment Gram matrix, and the constants on finite examples. The [recorded checks](trace/verification.jsonl) give the software versions, inputs and outputs.
+
+With Lean 4.35.0 and Mathlib at commit 56a005855ea17e0b0958f73ec801ae140b0a1679, run `lake env lean submission/Solution.lean` in an environment with these dependencies. Five lemmas verify the one-site identities, the inverse on tensor powers for every copy count, reconstruction with arbitrary environment columns, and the scalar half-rank implication. The norm estimates and full work theorem are supplied as a written proof and require mathematical review. The [official wrapper output](check_output.txt) records a missing Linux judge environment and a null score.

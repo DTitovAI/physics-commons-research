@@ -1,0 +1,15 @@
+{
+  "integer_kraus_products": 9,
+  "exact_threshold_checks_n": [
+    1,
+    40
+  ],
+  "one_copy_old": "1/11664",
+  "one_copy_new": "1/200",
+  "one_copy_ratio_to_Alexander": "1458/25",
+  "two_copy_old": "1/8503056",
+  "two_copy_new": "1/5000",
+  "two_copy_ratio_to_Alexander": "1062882/625",
+  "mixed_environment_isometries": 48,
+  "largest_gram_reconstruction_residual": 5.092524782059798e-15
+}
