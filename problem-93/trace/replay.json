@@ -1,0 +1,21 @@
+{
+  "scope": "Selected local verification record",
+  "utc": "2026-12-10T01:16:40.340362+00:00",
+  "command": "python3 -I verify.py",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "exit_code": 0,
+  "stdout": [
+    "All 40 five-photon permanents verified in Q(2^(1/4)); success 1/16.",
+    "Eight normalized five-photon probes passed independent occupation and herald tests.",
+    "Bypass loss 0.500: full branch difference 0.143840358, certified ceiling 1.06066017.",
+    "Bypass loss 0.170: full branch difference 0.0199877696, certified ceiling 0.157974918.",
+    "Bypass loss 0.010: full branch difference 5.15924114e-05, certified ceiling 0.000596992462.",
+    "Bypass loss 0.003: full branch difference 3.25053643e-06, certified ceiling 5.39189392e-05."
+  ],
+  "sha256": {
+    "proof.md": "2c03aede7ebbfda18bccd82c1342419336790c7da83efc0e5c4ee8b77e4421d5",
+    "verify.py": "82807f3383dea0ae43b3506419cf5864187d8ea68dfd039d3250f5b282fb8f14"
+  },
+  "sympy": "1.14.0"
+}

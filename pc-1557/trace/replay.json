@@ -1,0 +1,23 @@
+{
+  "scope": "Selected local verification record",
+  "utc": "2026-12-10T01:16:40.029100+00:00",
+  "command": "python3 -I verify.py",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "exit_code": 0,
+  "stdout": [
+    "Rational certificate for the 90% fidelity threshold: 99.8883% to 99.8886%.",
+    "eta=0.990000  lower=0.566314334  finite input optimum=0.566638288  upper=0.569020950  trial=0.566314334",
+    "eta=0.998883  lower=0.899797545  finite input optimum=0.899886343  upper=0.899997124  trial=0.899797545",
+    "eta=0.998886  lower=0.900038032  finite input optimum=0.900126436  upper=0.900236660  trial=0.900038032",
+    "Three branches, a^2=15: finite input optimum=0.82164050, trial=0.81940162, limiting optimum=0.82220524, herald=0.33333333",
+    "Three branches, a^2=60: finite input optimum=0.82206271, trial=0.82151256, limiting optimum=0.82220524, herald=0.33333333",
+    "Three branches, a^2=100: finite input optimum=0.82211962, trial=0.82179029, limiting optimum=0.82220524, herald=0.33333333",
+    "Four phases: finite input optimum=0.30455354, trial=0.30369688, limiting optimum=0.30695110, herald=0.25000000",
+    "Two-mode complex coherent-state compression agrees with independent binomial Kraus sums."
+  ],
+  "sha256": {
+    "proof.md": "651cf4ce5fcd42ae55a35296ae080e4fd3713ba999fa09f1bdb565b5f4b705ff",
+    "verify.py": "9f4559bdb046b392029366e0acacd8b4e2bdaf116b3a268e3de13016f3c4b107"
+  }
+}

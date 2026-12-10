@@ -1,0 +1,9 @@
+# Problem 93 · Optical controlled sign with three helper photons
+
+[Proof, assumptions, and comparisons](proof.md). If a helper has transmission probability \(1-\varepsilon\ge1/2\) into a designated detector, removing it and adding only passive attenuation gives amplitude error at most \(6\varepsilon^2\). Two independent single-mode filters between passive two-ports, with lossless bypass rails, have sharp success ceiling \(1/16\). For an arbitrary interferometer \(p\le 2\sigma_2^2\), where the singular value is taken on the four signal output rows and the three occupied helper input columns.
+
+Run `python3 verify.py` with NumPy and SymPy. The replay computes all 40 five-photon permanents for the logical inputs, including bunched outputs, in the exact field \(\mathbb Q(2^{1/4})\). It separately propagates photons through a nine-mode circuit and tests the helper replacement on full two-photon branch maps. The independent-arm upper bound uses the written proof and the published single-mode theorem.
+
+The unrestricted benchmark asks for a circuit above \(2/27\) or a universal proof at that value. [Problem](https://openrsi.foundation/openrsi-physics/#task-frontier-lo-cz-3photons)
+
+The official participant checker confirmed the example at L1, 25 out of 100. The submission encodes the seven-mode contraction using the positive fourth root of two. The independent replay checks its entries against the two-arm construction before testing the photon amplitudes. To reproduce the official verdict, give the absolute path of the [submission directory](submission) to the checker with Python in isolated mode. The class-wide upper bound requires the written proof. [Run output](check_output.txt) · [OpenPhysics-Bench, OpenRSI Foundation (2026)](https://huggingface.co/datasets/OpenPhysics-Bench/frontier-lo-cz-3photons)
