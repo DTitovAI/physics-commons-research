@@ -1,0 +1,45 @@
+{
+  "weights": [
+    10,
+    14,
+    16,
+    16,
+    14,
+    10
+  ],
+  "sector_checks": [
+    {
+      "size": 2079,
+      "positive_trial_columns": 1910,
+      "local_lower_milli": 4949
+    },
+    {
+      "size": 2016,
+      "positive_trial_columns": 1865,
+      "local_lower_milli": 4718
+    },
+    {
+      "size": 1989,
+      "positive_trial_columns": 1846,
+      "local_lower_milli": 4817
+    },
+    {
+      "size": 2051,
+      "positive_trial_columns": 1890,
+      "local_lower_milli": 4980
+    }
+  ],
+  "zero_weight_dimension": 8135,
+  "zero_weight_kernel_dimension": 624,
+  "block_lower": "2359/500",
+  "overlaps": [
+    1104,
+    984,
+    768,
+    516,
+    280,
+    100
+  ],
+  "periodic_lower": "1609/6150",
+  "periodic_min_length": 13
+}

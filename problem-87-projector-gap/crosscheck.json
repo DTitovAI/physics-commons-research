@@ -1,0 +1,20 @@
+{
+  "quartic_projector_entries": 625,
+  "direct_trial_energies": [
+    {
+      "length": 4,
+      "high_spin_energy": "-876/113",
+      "singlet_energy": "-217/11"
+    },
+    {
+      "length": 6,
+      "high_spin_energy": "-23742/2263",
+      "singlet_energy": "-161253/5816"
+    },
+    {
+      "length": 8,
+      "high_spin_energy": "-644568/46817",
+      "singlet_energy": "-10187502/281033"
+    }
+  ]
+}
