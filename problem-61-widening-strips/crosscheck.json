@@ -1,0 +1,58 @@
+{
+  "first_hit_simple_paths_by_extra_length": {
+    "1": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "2": [
+      1,
+      4,
+      8,
+      12,
+      18,
+      28
+    ],
+    "3": [
+      1,
+      6,
+      18,
+      38,
+      70,
+      126
+    ],
+    "4": [
+      1,
+      8,
+      32,
+      88,
+      198,
+      408
+    ],
+    "5": [
+      1,
+      10,
+      50,
+      170,
+      458,
+      1082
+    ]
+  },
+  "full_plane_finite_boundaries": {
+    "blocks_containing_origin": 256,
+    "simple_boundary_cycles": 384,
+    "enclosing_cycles_budget_checked": 256
+  },
+  "transfer_matrix_control": {
+    "free_sector_energies": {
+      "-1": -45,
+      "1": -33
+    },
+    "uniform_gap": 12,
+    "boundary_budget": 4,
+    "boundary_assignments": 16
+  }
+}

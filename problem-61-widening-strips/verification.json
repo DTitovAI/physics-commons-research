@@ -1,0 +1,19 @@
+{
+  "blocks": 100,
+  "basic_certificates": 469,
+  "partition_certificates": 476,
+  "minimizer_bond_comparisons": 15480,
+  "exterior_configurations": 2800,
+  "threshold_example_allowed_products": {
+    "1": [
+      -1
+    ],
+    "2": [
+      -1,
+      1
+    ],
+    "3": [
+      1
+    ]
+  }
+}
