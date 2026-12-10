@@ -1,0 +1,19 @@
+{
+  "arithmetic": "integers and rational fractions",
+  "dimensions": [
+    3,
+    4,
+    5,
+    7
+  ],
+  "exact_greedy_steps": 6912,
+  "exact_paths": 192,
+  "levels_per_path": 36,
+  "quantitative": {
+    "net_budget_checks": 66,
+    "prefix_offset_tests": 251,
+    "qutrit_expected_bit_bound": 483,
+    "rounding_couplings": 49
+  },
+  "scope": "finite controls. Uniform statement follows from the written induction"
+}

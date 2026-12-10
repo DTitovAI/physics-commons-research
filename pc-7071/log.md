@@ -1,0 +1,7 @@
+# Research and verification log, December 10, 2026
+
+1. Compared PC-7071 with the original discussion of epistemic models, the two positive PC-309 constructions, and our adaptive-instrument construction in PC-885. The two PC-309 authors already answer the event-level question in all finite dimensions. In our earlier adaptive construction a residual label can carry the input.
+2. Derived a second qualitative proof by compressing the measurement to a two-dimensional plane and applying a published qubit protocol. This proof has poor continuity across different planes.
+3. Constructed a single countable model by allocating a common atom to pairs of nearby caps and spending the remaining Born probabilities through a discrete multiscale representation. A finite prefix and its tail have explicit probabilities. The outer pair distribution yields a positive polynomial bound. A common rounding seed yields a small-distance bound approaching unit overlap.
+4. Bounded the expected length of a prefix-free message by encoding successive label offsets. Checked normalization, zero Born outcomes, complex bases, the induction along individual paths, the net budget and the coding bounds. These finite checks supplement the proof.
+5. Ran five Lean lemmas locally, then ran the unmodified project wrapper. The wrapper reported its required Linux environment missing. The quantitative result was proved in writing. [Exact checks](verification.json) · [Lean checks](lean-check.txt) · [Reproduction commands](trace/verification.jsonl)

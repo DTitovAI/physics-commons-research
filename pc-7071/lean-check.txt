@@ -1,0 +1,5 @@
+'SharedRecords.safe_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedRecords.spend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedRecords.exact_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedRecords.share_on_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedRecords.net_cap_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
