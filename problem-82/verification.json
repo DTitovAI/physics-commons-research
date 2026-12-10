@@ -1,0 +1,69 @@
+{
+  "integration": {
+    "max_abs_cell_error": 0.00017774767274780778,
+    "min_integrated_proposal_slack": 0.0629550767542768,
+    "sphere_points": 58800,
+    "tables": 384
+  },
+  "lp": {
+    "additional_searches": [
+      {
+        "feasible": true,
+        "settings": [
+          5,
+          5
+        ],
+        "v": 0.65
+      },
+      {
+        "feasible": true,
+        "settings": [
+          5,
+          6
+        ],
+        "v": 0.998
+      },
+      {
+        "feasible": true,
+        "settings": [
+          6,
+          6
+        ],
+        "v": 0.94
+      },
+      {
+        "feasible": true,
+        "settings": [
+          6,
+          6
+        ],
+        "v": 0.9998
+      }
+    ],
+    "chsh_controls": {
+      "0.80": "feasible",
+      "0.90": "infeasible"
+    },
+    "found_violation": false,
+    "interpretation": "numerical searches only",
+    "settings": [
+      4,
+      8
+    ],
+    "tested_at_target": 12
+  },
+  "mixed_states": {
+    "density_matrices": 48,
+    "max_concurrence_or_reconstruction_error": 3.6637359812630166e-15,
+    "sufficient_test_passed": 24
+  },
+  "rational": {
+    "efficiency": "33/50",
+    "eight_setting_singlet_efficiency": "16/23",
+    "one_sided": "33/67",
+    "v_bracket": [
+      "0.16517656098",
+      "0.16517656100"
+    ]
+  }
+}
