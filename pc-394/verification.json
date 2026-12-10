@@ -1,0 +1,22 @@
+{
+  "time_utc": "2026-12-10T06:51:36.401293+00:00",
+  "command": "python3 -I verify.py",
+  "python": "3.9.6",
+  "exit": 0,
+  "stdout": "Local heat-moment checks: 3200\nRational stationary systems: 16 uniform stars and 48 mixed-current stars\nPower per constituent with unit rate at k=65536: 0.05775880641850127 analytic limit: 0.057762265046662105\n",
+  "stderr": "",
+  "sha256": {
+    "proof.md": "e372d321427f87893b8fe9b4e01449e0547b25607e919254f88272ee49f1fadc",
+    "verify.py": "2a75e4556dac3b1971f0f4fa02a1d2e2e30da8af405da7e7b3a3ff7900973706"
+  },
+  "comparison": {
+    "public_problem": "PC-000394",
+    "catalogue_verification": "checker",
+    "matched_issues": [
+      75
+    ],
+    "issues_checked": 438,
+    "comments_checked": 2041,
+    "existing_site_results": []
+  }
+}
