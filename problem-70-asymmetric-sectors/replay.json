@@ -1,0 +1,34 @@
+{
+  "sympy": "1.14.0",
+  "arithmetic": "exact",
+  "verified_projectors": 248,
+  "at_t": {
+    "2": 235,
+    "3/2": 8,
+    "4/3": 5
+  },
+  "distinct_local_orbits": 248,
+  "supporting_identities": {
+    "eta2_threshold": 0.17548525400275947,
+    "projector_radii": {
+      "4/3": 0.06418430659561106,
+      "3/2": 0.21900399854982427,
+      "2": 0.4777888748362634,
+      "4": 0.7980794398758928
+    },
+    "Tiles_full_state_trace_radius": 0.03610073005999161
+  },
+  "sharp_examples": true,
+  "number_field_crosscheck_monomials": [
+    83,
+    795
+  ],
+  "all_mixed_corners": {
+    "parameter_boxes": 12,
+    "polynomials_per_box": 2,
+    "strictly_positive_scaled_Bernstein_coefficients": {
+      "G": 5940,
+      "F": 51300
+    }
+  }
+}
