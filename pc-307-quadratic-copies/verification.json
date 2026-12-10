@@ -1,0 +1,11 @@
+{
+  "rational_probability_tables": 455,
+  "exact_offset_character_sums": 2928,
+  "exact_batch_phase_words": 5460,
+  "exact_XOR_matrix_entries": 64,
+  "full_statevector_cases": 80,
+  "largest_state_error": 2.01805e-15,
+  "largest_target_qubit_count": 4,
+  "entangled_address_branches": 8,
+  "coherent_control_error": 1.25528e-15
+}

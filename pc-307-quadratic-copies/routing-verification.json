@@ -1,0 +1,5 @@
+{
+  "sorted_batches_and_count_phases": 760,
+  "seed_addresses_reversibly_erased": 12400,
+  "control_network": "bitonic; the proof uses the AKS size theorem"
+}
