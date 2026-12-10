@@ -1,0 +1,6 @@
+{"format": "Redacted excerpts of Codex tool calls and returned public fields. Complete mathematical verification commands and stdout are in verification.jsonl. Private browser contents, licensed files and account data are omitted."}
+{"called_utc": "2026-12-10T16:15:04.824Z", "returned_utc": "2026-12-10T16:15:07.251Z", "operation": "web.open", "requested_public_urls_present_in_return": ["https://arxiv.org/abs/2109.00513"]}
+{"called_utc": "2026-12-10T16:24:49.675Z", "returned_utc": "2026-12-10T16:24:50.032Z", "operation": "compare_public_submissions", "related_public_issues": [121, 280]}
+{"called_utc": "2026-12-10T16:25:01.203Z", "returned_utc": "2026-12-10T16:25:03.421Z", "operation": "web.open", "requested_public_urls_present_in_return": ["https://github.com/OpenRSI-Foundation/physics-commons/issues/121"]}
+{"called_utc": "2026-12-10T16:29:48.392Z", "returned_utc": "2026-12-10T16:29:50.676Z", "operation": "web.open", "requested_public_urls_present_in_return": ["https://arxiv.org/abs/2107.07802"]}
+{"called_utc": "2026-12-10T16:36:15.607Z", "returned_utc": "2026-12-10T16:36:16.484Z", "operation": "run_exact_and_official_verifiers", "result": "PC-444 L3 89/2020 reference 0.2 mathematical checks passed", "complete_output": "verification.jsonl"}

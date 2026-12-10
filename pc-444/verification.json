@@ -1,0 +1,48 @@
+{
+  "reference_slowest_rate": "1/5",
+  "witness_rate": "89/2020",
+  "time_ratio": "404/89",
+  "observables": [
+    "1",
+    "35/12",
+    "7/12",
+    "11/12"
+  ],
+  "moments": [
+    "175/27",
+    "55/36",
+    "7/12",
+    "9/20"
+  ],
+  "uncapped_infimum_enclosure": [
+    "0.04404888292063",
+    "0.04404888292065"
+  ],
+  "cap_2_minimum_enclosure": [
+    "0.05937265031602",
+    "0.05937265031603"
+  ],
+  "witness_excess_above_infimum_percent_less_than": 0.024,
+  "limiting_middle_weight_interval_rounded": [
+    0.7400546699458277,
+    0.7400546699458277
+  ],
+  "cap_2_middle_weight_interval_rounded": [
+    0.6043360236434305,
+    0.6043360236434305
+  ],
+  "rational_cap_2_control": [
+    [
+      "3/50",
+      "13635/268399"
+    ],
+    [
+      "1023/3215",
+      "18063793/29922338"
+    ],
+    [
+      "2",
+      "362425/1048958"
+    ]
+  ]
+}

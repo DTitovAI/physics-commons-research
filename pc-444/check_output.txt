@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L3", "score": 0.04405940594059406, "objective": 0.04405940594059406, "objective_exact": "89/2020", "improves_record": true, "message": "The spectrum matches all four observables exactly."}
