@@ -1,0 +1,9 @@
+{
+  "single_dimer_orbits": 9,
+  "face_orbits": 4,
+  "bulk_correction_words": 88,
+  "small_fragment_words": 85,
+  "final_period_cell_words": 61,
+  "planar_coefficient": "-21/1000000",
+  "triplet_coefficient": "-1/1000000"
+}

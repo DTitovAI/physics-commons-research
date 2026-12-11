@@ -1,0 +1,11 @@
+# Research log
+
+Denis Titov, independent researcher, with OpenAI Codex. 11 December 2026.
+
+1. Compared the frozen benchmark and its post-freeze community submissions. The previous homogeneous endpoint in issue 277 was 0.615758 at interlayer coupling 0.09. Issue 264 gave a target energy interval of [-0.3825,-0.375] per spin in units of J. The local singlet-product energy supplies the upper endpoint. [Issue 277](https://github.com/OpenRSI-Foundation/physics-commons/issues/277) · [Issue 264](https://github.com/OpenRSI-Foundation/physics-commons/issues/264)
+2. Enumerated the planar clusters and the vertical spin windows in the companion work. Verified all 3,284 planar blocks and all 73 vertical intervals in the entanglement-depth argument. The winding of six-dimer clusters is why the seven-dimer conclusion assumes even horizontal periods of at least eight. [Companion log](../problem-98-seven/log.md)
+3. Regenerated the target energy estimate, checked the tiling identity for planar seams and the spin condition on competing states, and tested a trial state in the three-layer window. That trial had energy above the dimer product. The target energy lower bound improved to -0.382475. [Proof and reproducible checks](../problem-98-layers/proof.md)
+4. For the homogeneous model we overlapped a 20-spin bulk and a 12-spin seam with two columns across three layers. We used numerical linear algebra and linear programming to propose face weights and separating vectors, then froze rational weights and integer vectors for the final checks. The proof includes a separate three-layer column comparison which reaches 0.615775.
+5. Rebuilt the two local operators, their vacuum actions and their physical translation identity. Verified sixteen seam characteristic polynomials, sixteen integer Gram residuals and the separate 924-dimensional physical-spin computation. Reconstructed all 32 matrix hashes. The resulting positive gap is uniform across the stated boxes through 0.615783. The upper bound on the specified certificate family uses a separate rational calculation with 56 test vectors and free spectator-dependent exchanges. [Homogeneous proof](proof.md) · [Recorded commands](trace/tools.jsonl)
+
+The target 0.63 at h=0.09 is open in this work. No official benchmark level or score is claimed.

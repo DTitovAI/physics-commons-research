@@ -1,0 +1,872 @@
+{
+  "date": "2026-12-11",
+  "problem": 98,
+  "verification": "local mathematical replay",
+  "sources_sha256": {
+    "audit.py": "d979922e7aa47eb72916421049c779aa4fe26fd0131273c6bf22b63a3db1429e",
+    "ribbon_weights.json": "33a4289b182170002684a429d09094e984692497402f83fb2460727dfac537de",
+    "verify_energy.py": "677009aed36a9d529d3a77e6bc0d1725d895791a13a750129f0cd262fee81e89",
+    "verify_obstruction.py": "5768310a30374d7762d3530978720c105acec9d52ef746a537492d933dc334de",
+    "verify_ribbons.py": "855e02aa47ef784d00a7f7862d575d1696570fd4fa061e4c573e8d40fa4a182a",
+    "verify_spins.py": "b25edbe879d94a28213422ab5f00551cd6041007d0f494965b53ac4faba70ff9",
+    "verify_square.py": "427319cf5abbeb5b086c55fcd6f3fb0d09bfa7a98ae58fc91235526832f4c0e7",
+    "verify_trial.py": "8b661d3ca4f46dd4b49a578ff8d2f3ef01df0e6d29f0f5eeef4ef08efd81576e"
+  },
+  "homogeneous_energy": {
+    "energy_lower_per_spin": "-15299/40000",
+    "old_offset": "3/200",
+    "target_offset": "299/20000",
+    "gram_proposal_offset": "933/62500",
+    "source_sha256": "cb0eacc98c72a4ed69d3936daa56b72e698938edcbe3740a172d2e9fdb1b93a2",
+    "gram_source_sha256": "b4b132e82540db9581e9ee4285ee1c06be95c6a515e3bb0c227fa7e7b72b2272",
+    "parent_sha256": "9e666f28894b34192e9454ace7dfc7248f47cde4b6fc8472a89fb650cea3fd43",
+    "direct_entries_checked": 432,
+    "total_dimension": 184754,
+    "blocks": [
+      {
+        "mask": 0,
+        "parity": 1,
+        "dimension": 1715,
+        "target_sha256": "d675910fd3edb62746a20bb85de6309bec95b8a3c26b6b977e42423278cc3214",
+        "denominator": 102400000000,
+        "proofs": [
+          {
+            "n": 1715,
+            "method": "integer_gram",
+            "margin": 17318341359125,
+            "scale_power": 42
+          }
+        ]
+      },
+      {
+        "mask": 0,
+        "parity": -1,
+        "dimension": 1715,
+        "target_sha256": "4775f31137a87f954add38fa42ca25fcf106cfd7bc01866ed112cdb5e09e3640",
+        "denominator": 102400000000,
+        "proofs": [
+          {
+            "n": 1715,
+            "method": "integer_gram",
+            "margin": 17324921512154,
+            "scale_power": 42
+          }
+        ]
+      },
+      {
+        "mask": 1,
+        "parity": 1,
+        "dimension": 4719,
+        "target_sha256": "37430b7f981394ddf6005d9d967048b7dcaa84789bdad3e38d76b0c5dcefcee9",
+        "denominator": 102400000000,
+        "proofs": [
+          {
+            "order": 4719,
+            "positive_definite": true,
+            "positivity_recomputed": true,
+            "grid": 16,
+            "factor_bits": 29,
+            "shift_bits": 19,
+            "min_integer_margin": 353644816273,
+            "factor_disk_bytes": 46921860,
+            "tile": 256
+          }
+        ]
+      },
+      {
+        "mask": 1,
+        "parity": -1,
+        "dimension": 4719,
+        "target_sha256": "0c5107f0a267ccbc4d84ba5d865c905dce6ad30149a40bf39f864d7e2ea825ac",
+        "denominator": 102400000000,
+        "proofs": [
+          {
+            "order": 4719,
+            "positive_definite": true,
+            "positivity_recomputed": true,
+            "grid": 16,
+            "factor_bits": 29,
+            "shift_bits": 19,
+            "min_integer_margin": 351498926649,
+            "factor_disk_bytes": 46921860,
+            "tile": 256
+          }
+        ]
+      },
+      {
+        "mask": 2,
+        "parity": 1,
+        "dimension": 4719,
+        "target_sha256": "563e68c7f7a547e547a2ae2fce4ff79ed39a6a2dd4a49f2cab9709c449b4fc29",
+        "denominator": 102400000000,
+        "proofs": [
+          {
+            "order": 4719,
+            "positive_definite": true,
+            "positivity_recomputed": true,
+            "grid": 16,
+            "factor_bits": 29,
+            "shift_bits": 19,
+            "min_integer_margin": 370382236324,
+            "factor_disk_bytes": 46921860,
+            "tile": 256
+          }
+        ]
+      },
+      {
+        "mask": 2,
+        "parity": -1,
+        "dimension": 4719,
+        "target_sha256": "73bf3dfc98c5def55c8cb12893931a216f7f8a30ff4fcd402769f7c49bddf092",
+        "denominator": 102400000000,
+        "proofs": [
+          {
+            "order": 4719,
+            "positive_definite": true,
+            "positivity_recomputed": true,
+            "grid": 16,
+            "factor_bits": 29,
+            "shift_bits": 19,
+            "min_integer_margin": 371970028142,
+            "factor_disk_bytes": 46921860,
+            "tile": 256
+          }
+        ]
+      },
+      {
+        "mask": 3,
+        "parity": 1,
+        "dimension": 13156,
+        "target_sha256": "8447ec47d55c55dc1e658543f871c9a73942dc0fbf7faa58a6420cae3cbdc9b4",
+        "denominator": 102400000000,
+        "proofs": [
+          {
+            "order": 13156,
+            "positive_definite": true,
+            "positivity_recomputed": true,
+            "grid": 16,
+            "factor_bits": 29,
+            "shift_bits": 19,
+            "min_integer_margin": 26046578170,
+            "factor_disk_bytes": 352865344,
+            "tile": 256
+          }
+        ]
+      },
+      {
+        "mask": 3,
+        "parity": -1,
+        "dimension": 13156,
+        "target_sha256": "288e248f79be415aa6d6dda119670b72ba6dce226983b2333308ac92b2587951",
+        "denominator": 102400000000,
+        "proofs": [
+          {
+            "order": 13156,
+            "positive_definite": true,
+            "positivity_recomputed": true,
+            "grid": 16,
+            "factor_bits": 29,
+            "shift_bits": 19,
+            "min_integer_margin": 30661015291,
+            "factor_disk_bytes": 352865344,
+            "tile": 256
+          }
+        ]
+      },
+      {
+        "mask": 4,
+        "parity": 1,
+        "dimension": 4719,
+        "target_sha256": "6d672522bd2611857c4958694cb4236e16f0998367ab2f31f68cb182a0721c77",
+        "denominator": 102400000000,
+        "proofs": [
+          {
+            "order": 4719,
+            "positive_definite": true,
+            "positivity_recomputed": true,
+            "grid": 16,
+            "factor_bits": 29,
+            "shift_bits": 19,
+            "min_integer_margin": 375811758813,
+            "factor_disk_bytes": 46921860,
+            "tile": 256
+          }
+        ]
+      },
+      {
+        "mask": 4,
+        "parity": -1,
+        "dimension": 4719,
+        "target_sha256": "8bd8020891a2e91237c201427ffe2b28f9a3a3b4ead678fd71a76cb5480633ad",
+        "denominator": 102400000000,
+        "proofs": [
+          {
+            "order": 4719,
+            "positive_definite": true,
+            "positivity_recomputed": true,
+            "grid": 16,
+            "factor_bits": 29,
+            "shift_bits": 19,
+            "min_integer_margin": 375910554757,
+            "factor_disk_bytes": 46921860,
+            "tile": 256
+          }
+        ]
+      },
+      {
+        "mask": 5,
+        "parity": 1,
+        "dimension": 13156,
+        "target_sha256": "da0cf557fc67b9cbd41ba74917c9dd4d37de38a755d003f9afb26f9f3618b618",
+        "denominator": 102400000000,
+        "proofs": [
+          {
+            "order": 13156,
+            "positive_definite": true,
+            "positivity_recomputed": true,
+            "grid": 16,
+            "factor_bits": 29,
+            "shift_bits": 19,
+            "min_integer_margin": 64143561592,
+            "factor_disk_bytes": 352865344,
+            "tile": 256
+          }
+        ]
+      },
+      {
+        "mask": 5,
+        "parity": -1,
+        "dimension": 13156,
+        "target_sha256": "ec8720e3c5a765de37d28d3c90253ba2a6c3175aadba0d7aba8ed1f937a41020",
+        "denominator": 102400000000,
+        "proofs": [
+          {
+            "order": 13156,
+            "positive_definite": true,
+            "positivity_recomputed": true,
+            "grid": 16,
+            "factor_bits": 29,
+            "shift_bits": 19,
+            "min_integer_margin": 65724805903,
+            "factor_disk_bytes": 352865344,
+            "tile": 256
+          }
+        ]
+      },
+      {
+        "mask": 6,
+        "parity": 1,
+        "dimension": 13156,
+        "target_sha256": "afdbc257f78f4bddbf14725dba3af3c4baf6a0d73905b6709ef007fc037c9579",
+        "denominator": 102400000000,
+        "proofs": [
+          {
+            "order": 13156,
+            "positive_definite": true,
+            "positivity_recomputed": true,
+            "grid": 16,
+            "factor_bits": 29,
+            "shift_bits": 19,
+            "min_integer_margin": 71603633463,
+            "factor_disk_bytes": 352865344,
+            "tile": 256
+          }
+        ]
+      },
+      {
+        "mask": 6,
+        "parity": -1,
+        "dimension": 13156,
+        "target_sha256": "77b44bbc1e09d907e326e537ef13ab6aa57687d7ef971e9ac0d5faba2abdd19e",
+        "denominator": 102400000000,
+        "proofs": [
+          {
+            "order": 13156,
+            "positive_definite": true,
+            "positivity_recomputed": true,
+            "grid": 16,
+            "factor_bits": 29,
+            "shift_bits": 19,
+            "min_integer_margin": 79031943281,
+            "factor_disk_bytes": 352865344,
+            "tile": 256
+          }
+        ]
+      },
+      {
+        "mask": 7,
+        "parity": 1,
+        "dimension": 37037,
+        "target_sha256": "58b291274e2115a72e92735250a14442d9d3492c8cc1c5be3f6a9532e7a2687d",
+        "denominator": 102400000000,
+        "proofs": [
+          {
+            "order": 37037,
+            "denominator": 102400000000,
+            "proposal_grid": 20,
+            "bits": 31,
+            "shift": 20,
+            "minimum_norm": 2,
+            "proposal_residual": -1467175401298,
+            "minimum_added_diagonal": 4724464025600,
+            "target_minimum_margin_lower_bound": 3257288624302
+          }
+        ]
+      },
+      {
+        "mask": 7,
+        "parity": -1,
+        "dimension": 37037,
+        "target_sha256": "b2b9d182cfc881a5ae76ecae5caa89681942563174c1327eca67b2f3106ce19c",
+        "denominator": 102400000000,
+        "proofs": [
+          {
+            "order": 37037,
+            "denominator": 102400000000,
+            "proposal_grid": 20,
+            "bits": 31,
+            "shift": 19,
+            "minimum_norm": 2,
+            "proposal_residual": 2897787855531,
+            "minimum_added_diagonal": 4724464025600,
+            "target_minimum_margin_lower_bound": 7622251881131
+          }
+        ]
+      }
+    ]
+  },
+  "direct_target_reassembly": {
+    "independent_target_block_hashes": 16,
+    "target_offset": "299/20000",
+    "direct_entries_checked": 432,
+    "total_dimension": 184754
+  },
+  "ribbons": {
+    "weights_sha256": "33a4289b182170002684a429d09094e984692497402f83fb2460727dfac537de",
+    "onsite": "851/1000",
+    "gap": "7/500",
+    "physical_geometry_checks": 24,
+    "geometry_terms": [
+      80,
+      120,
+      240
+    ],
+    "exact_blocks": [
+      {
+        "phase": 0,
+        "characters": [
+          1,
+          1
+        ],
+        "dimension": 3299,
+        "grid": 31,
+        "margin": 1044597665239
+      },
+      {
+        "phase": 0,
+        "characters": [
+          1,
+          -1
+        ],
+        "dimension": 3136,
+        "grid": 32,
+        "margin": 1036068562042
+      },
+      {
+        "phase": 0,
+        "characters": [
+          -1,
+          1
+        ],
+        "dimension": 3171,
+        "grid": 31,
+        "margin": 1027542720761
+      },
+      {
+        "phase": 0,
+        "characters": [
+          -1,
+          -1
+        ],
+        "dimension": 3264,
+        "grid": 31,
+        "margin": 1045335763362
+      },
+      {
+        "phase": 1,
+        "characters": [
+          1,
+          1
+        ],
+        "dimension": 3299,
+        "grid": 31,
+        "margin": 1042531173160
+      },
+      {
+        "phase": 1,
+        "characters": [
+          1,
+          -1
+        ],
+        "dimension": 3136,
+        "grid": 32,
+        "margin": 1035751975530
+      },
+      {
+        "phase": 1,
+        "characters": [
+          -1,
+          1
+        ],
+        "dimension": 3171,
+        "grid": 31,
+        "margin": 1033905337495
+      },
+      {
+        "phase": 1,
+        "characters": [
+          -1,
+          -1
+        ],
+        "dimension": 3264,
+        "grid": 31,
+        "margin": 1043191143626
+      }
+    ]
+  },
+  "square": {
+    "onsite": "81/100",
+    "bonds": 12,
+    "gap": "11/200",
+    "exact_blocks": [
+      {
+        "character": [
+          0,
+          0,
+          0
+        ],
+        "dimension": 6194,
+        "grid": 40,
+        "integer_margin": 972764985269
+      },
+      {
+        "character": [
+          0,
+          0,
+          1
+        ],
+        "dimension": 5996,
+        "grid": 40,
+        "integer_margin": 982718526737
+      },
+      {
+        "character": [
+          0,
+          1,
+          0
+        ],
+        "dimension": 6031,
+        "grid": 40,
+        "integer_margin": 973635456693
+      },
+      {
+        "character": [
+          0,
+          1,
+          1
+        ],
+        "dimension": 6089,
+        "grid": 40,
+        "integer_margin": 974986757661
+      },
+      {
+        "character": [
+          1,
+          0,
+          0
+        ],
+        "dimension": 6066,
+        "grid": 40,
+        "integer_margin": 982323360073
+      },
+      {
+        "character": [
+          1,
+          0,
+          1
+        ],
+        "dimension": 6124,
+        "grid": 40,
+        "integer_margin": 970666487618
+      },
+      {
+        "character": [
+          1,
+          1,
+          0
+        ],
+        "dimension": 6159,
+        "grid": 40,
+        "integer_margin": 973860120943
+      },
+      {
+        "character": [
+          1,
+          1,
+          1
+        ],
+        "dimension": 5961,
+        "grid": 41,
+        "integer_margin": 948600574962
+      }
+    ]
+  },
+  "spins": {
+    "pair": {
+      "blocks": [
+        {
+          "occupied": "01",
+          "dimension": 3,
+          "scale": 1000,
+          "determinant_digits": 10
+        },
+        {
+          "occupied": "10",
+          "dimension": 3,
+          "scale": 1000,
+          "determinant_digits": 10
+        },
+        {
+          "occupied": "11",
+          "dimension": 19,
+          "scale": 500,
+          "determinant_digits": 72
+        }
+      ],
+      "charge": "31/500",
+      "leakage": "45/2",
+      "minimum_fraction": "8809339/3225723750"
+    },
+    "triple": {
+      "blocks": [
+        {
+          "occupied": "001",
+          "dimension": 3,
+          "scale": 500,
+          "determinant_digits": 5
+        },
+        {
+          "occupied": "010",
+          "dimension": 3,
+          "scale": 125,
+          "determinant_digits": 8
+        },
+        {
+          "occupied": "011",
+          "dimension": 19,
+          "scale": 500,
+          "determinant_digits": 66
+        },
+        {
+          "occupied": "100",
+          "dimension": 3,
+          "scale": 500,
+          "determinant_digits": 5
+        },
+        {
+          "occupied": "101",
+          "dimension": 19,
+          "scale": 250,
+          "determinant_digits": 39
+        },
+        {
+          "occupied": "110",
+          "dimension": 19,
+          "scale": 500,
+          "determinant_digits": 66
+        },
+        {
+          "occupied": "111",
+          "dimension": 141,
+          "scale": 50,
+          "determinant_digits": 362
+        }
+      ],
+      "charge": "3/50",
+      "leakage": "12",
+      "minimum_fraction": "909607/172038600"
+    },
+    "open_column": [
+      {
+        "occupied": "001",
+        "bound_saturated": false
+      },
+      {
+        "occupied": "010",
+        "bound_saturated": false
+      },
+      {
+        "occupied": "011",
+        "bound_saturated": true
+      },
+      {
+        "occupied": "100",
+        "bound_saturated": false
+      },
+      {
+        "occupied": "101",
+        "bound_saturated": false
+      },
+      {
+        "occupied": "110",
+        "bound_saturated": true
+      },
+      {
+        "occupied": "111",
+        "bound_saturated": true
+      }
+    ]
+  },
+  "trial": {
+    "vertical_edges": [
+      [
+        0,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        5,
+        10
+      ]
+    ],
+    "dimension": 924,
+    "lower_per_dimer": "563/5000",
+    "upper_per_dimer": "1127/10000",
+    "positive_integer_margin": 529983746995,
+    "krylov_steps": 100
+  },
+  "obstruction": {
+    "plane_ratio": [
+      "699283512581/1000000000000",
+      "349641756291/500000000000"
+    ],
+    "open_trimer_exchange": "-3",
+    "full_plane_separate_column_ceiling": [
+      "302440119191/500000000000",
+      "604880238383/1000000000000"
+    ],
+    "seam_ceilings": {
+      "ribbon": [
+        "529520953531/1000000000000",
+        "132380238383/250000000000"
+      ],
+      "square": [
+        "138660178787/250000000000",
+        "554640715149/1000000000000"
+      ]
+    }
+  },
+  "audit": {
+    "mixing": {
+      "ribbon": {
+        "4": {
+          "gap_at_zero_seam": "7/500",
+          "cut_endpoint": "10899/17020",
+          "seam_endpoint": "135774639/523498550",
+          "gap_at_endpoint": "1316316351/4980251105570000"
+        },
+        "8": {
+          "gap_at_zero_seam": "53/2500",
+          "cut_endpoint": "274743/425500",
+          "seam_endpoint": "1028007981/3184492750",
+          "gap_at_endpoint": "9966395229/30295353327850000"
+        },
+        "10": {
+          "gap_at_zero_seam": "2201/100000",
+          "cut_endpoint": "5499963/8510000",
+          "seam_endpoint": "42691425777/129931210000",
+          "gap_at_endpoint": "413887469793/1236087573214000000"
+        }
+      },
+      "square": {
+        "4": {
+          "gap_at_zero_seam": "11/200",
+          "cut_endpoint": "1211/1800",
+          "seam_endpoint": "23706683/51317800",
+          "gap_at_endpoint": "689499041/1464620275560000"
+        },
+        "8": {
+          "gap_at_zero_seam": "311/5000",
+          "cut_endpoint": "30527/45000",
+          "seam_endpoint": "670252583/1408945000",
+          "gap_at_endpoint": "19494018341/40211572089000000"
+        },
+        "10": {
+          "gap_at_zero_seam": "6301/100000",
+          "cut_endpoint": "611107/900000",
+          "seam_endpoint": "13579619053/28462400000",
+          "gap_at_endpoint": "394957587031/812322588480000000"
+        }
+      }
+    },
+    "aligned_square_negative_endpoint_at_height_ten": "-13579619053/85387200000",
+    "square_physical_geometry_checks": 54,
+    "distinct_square_counts": [
+      2,
+      8,
+      12
+    ],
+    "negative_controls_rejected": 2
+  },
+  "vertical_weighted_windows": [
+    {
+      "window": 7,
+      "coefficient": "71/50",
+      "intervals": 28,
+      "largest_order": 393,
+      "minimum_integer_residual": 999999128
+    },
+    {
+      "window": 9,
+      "coefficient": "1411/1000",
+      "intervals": 45,
+      "largest_order": 3139,
+      "minimum_integer_residual": 999934380
+    }
+  ],
+  "isolated_plane": {
+    "coupling": "31859/50000",
+    "per_dimer_lift": "1/50000",
+    "per_square_penalty": "0",
+    "constant_lift": "0",
+    "orbit_differences": 7104,
+    "direct_entries_checked": 108,
+    "total_dimension": 12869,
+    "common_denominator": 25600000000,
+    "periodic_support": {
+      "minimum_even_sides": [
+        4,
+        4,
+        4
+      ],
+      "maximum_coordinate_differences": [
+        4,
+        4,
+        0
+      ]
+    },
+    "square_orbit_weights": {},
+    "full_positivity": true,
+    "blocks": [
+      {
+        "mask": 0,
+        "sector_sha256": "9b5de25241ec6acd506ed4169c79ed7534d969b555eee4d8523235c83b2627b1",
+        "parity": 1,
+        "dimension": 1715,
+        "denominator": 25600000000,
+        "sha256": "2709cb1a39f7c04c56d513aa809515e3034caeee4bc10a2083c1a92459f3f97f",
+        "proofs": [
+          {
+            "n": 1715,
+            "method": "integer_gram",
+            "margin": 17324597610765,
+            "scale_power": 39
+          }
+        ]
+      },
+      {
+        "mask": 0,
+        "sector_sha256": "9b5de25241ec6acd506ed4169c79ed7534d969b555eee4d8523235c83b2627b1",
+        "parity": -1,
+        "dimension": 1716,
+        "denominator": 25600000000,
+        "sha256": "846d94644f5aecdf237aac51d9df7ca2a2902fe3a959c98bd6cc5a419aab80c1",
+        "proofs": [
+          {
+            "n": 1716,
+            "method": "integer_gram",
+            "margin": 4121271322008,
+            "scale_power": 39
+          }
+        ]
+      },
+      {
+        "mask": 1,
+        "sector_sha256": "2be982ac3b84af74460a42bfd92da4303926dc5775673766c3b922703f02cad3",
+        "parity": 1,
+        "dimension": 4719,
+        "denominator": 25600000000,
+        "sha256": "7cbda811235d5d4021fb71fa1851b318415e6a1d10d9cb35da93ce5297592df8",
+        "proofs": [
+          {
+            "order": 4719,
+            "positive_definite": true,
+            "positivity_recomputed": true,
+            "grid": 19,
+            "factor_bits": 29,
+            "shift_bits": 19,
+            "min_integer_margin": 367210241096,
+            "factor_disk_bytes": 46921860,
+            "tile": 256
+          }
+        ]
+      },
+      {
+        "mask": 1,
+        "sector_sha256": "2be982ac3b84af74460a42bfd92da4303926dc5775673766c3b922703f02cad3",
+        "parity": -1,
+        "dimension": 4719,
+        "denominator": 25600000000,
+        "sha256": "8ebd98a98421ee5cf10d603831f9d62b207d315c4398ecf905aa314ca2b6b29f",
+        "proofs": [
+          {
+            "order": 4719,
+            "positive_definite": true,
+            "positivity_recomputed": true,
+            "grid": 19,
+            "factor_bits": 29,
+            "shift_bits": 19,
+            "min_integer_margin": 368447442868,
+            "factor_disk_bytes": 46921860,
+            "tile": 256
+          }
+        ]
+      }
+    ],
+    "interlayer": "0",
+    "certificate_sha256": "26ccfe68adaea321797f097d80d9d44b0efd91365abffb80f1de26b7ed6ff41e"
+  },
+  "public_homogeneous_reference": {
+    "certificate_sha256": "0ee23f7f96ebd30081a67b45abccbc433960aa9049877c679bcb8a5319973825",
+    "proof_sha256": "b9a09e512a66befa37bc87557f8448d74d5006c5a5cd1e72d4a3d0b3d03884d3",
+    "rebuilt_signed_blocks": 16,
+    "total_dimension": 184754,
+    "exact_endpoint": "5049622257/8200654600",
+    "guaranteed_g": "307879/500000",
+    "gap_in_J": "8954533/14270100000000",
+    "mutations_rejected": 5
+  }
+}

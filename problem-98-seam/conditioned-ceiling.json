@@ -1,0 +1,33 @@
+{
+  "vectors": 56,
+  "equalities": 56,
+  "added_fields": [
+    "tri0_Q2",
+    "tri0_Q3",
+    "tri0_Q23",
+    "tri1_Q0",
+    "tri1_Q1",
+    "tri1_Q01",
+    "vA_Q1",
+    "vA_Q3",
+    "vA_Q13",
+    "vB_Q0",
+    "vB_Q2",
+    "vB_Q02",
+    "h0_Q2",
+    "h0_Q3",
+    "h0_Q23",
+    "h1_Q0",
+    "h1_Q1",
+    "h1_Q01",
+    "diagA_Q1",
+    "diagA_Q2",
+    "diagA_Q12",
+    "diagB_Q0",
+    "diagB_Q3",
+    "diagB_Q03"
+  ],
+  "grid_denominator": 1000000000000,
+  "lower_numerator": 615789258682,
+  "upper_numerator": 615789258683
+}

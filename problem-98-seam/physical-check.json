@@ -1,0 +1,19 @@
+{
+  "physical_sites": 12,
+  "zero_magnetization_order": 924,
+  "singlet_support": 64,
+  "trace": "5084667/50000",
+  "squared_trace": "148004679697/10000000000",
+  "singlet_projector_lift": 1,
+  "direct_gram": {
+    "order": 924,
+    "grid": 43,
+    "shift": 26,
+    "factor_bits": 31,
+    "fractional_bits": 8,
+    "recorded_row_margin": 68359218891,
+    "floor_error_allowance": 1848,
+    "margin": 68359217043
+  },
+  "matched_block_traces": 16
+}

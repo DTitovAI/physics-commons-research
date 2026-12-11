@@ -1,0 +1,7 @@
+{
+  "vectors": 32,
+  "exact_equalities": 32,
+  "lower_decimal": "0.615789258682",
+  "upper_decimal": "0.615789258683",
+  "certificate_family_upper": "615790/1000000"
+}

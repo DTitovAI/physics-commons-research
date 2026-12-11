@@ -1,0 +1,2398 @@
+{
+  "graphs": [
+    {
+      "size": 1,
+      "arcs": [],
+      "method": "one-internal-outgoing",
+      "blocks": 0
+    },
+    {
+      "size": 2,
+      "arcs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "method": "one-internal-outgoing",
+      "blocks": 0
+    },
+    {
+      "size": 3,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "method": "allocation",
+      "fields": 2,
+      "blocks": 14,
+      "dimensions_checked": 128,
+      "largest_block": 20,
+      "least_integer_margin": 36752586
+    },
+    {
+      "size": 3,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "method": "one-internal-outgoing",
+      "blocks": 0
+    },
+    {
+      "size": 3,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "method": "one-internal-outgoing",
+      "blocks": 0
+    },
+    {
+      "size": 4,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "method": "allocation",
+      "fields": 3,
+      "blocks": 27,
+      "dimensions_checked": 768,
+      "largest_block": 70,
+      "least_integer_margin": 33353432
+    },
+    {
+      "size": 4,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "method": "allocation",
+      "fields": 3,
+      "blocks": 27,
+      "dimensions_checked": 768,
+      "largest_block": 70,
+      "least_integer_margin": 9463610
+    },
+    {
+      "size": 4,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "method": "allocation",
+      "fields": 3,
+      "blocks": 27,
+      "dimensions_checked": 768,
+      "largest_block": 70,
+      "least_integer_margin": 36488516
+    },
+    {
+      "size": 4,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "method": "one-internal-outgoing",
+      "blocks": 0
+    },
+    {
+      "size": 4,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "method": "one-internal-outgoing",
+      "blocks": 0
+    },
+    {
+      "size": 4,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "method": "one-internal-outgoing",
+      "blocks": 0
+    },
+    {
+      "size": 4,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "method": "one-internal-outgoing",
+      "blocks": 0
+    },
+    {
+      "size": 5,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "method": "allocation",
+      "fields": 3,
+      "blocks": 33,
+      "dimensions_checked": 3072,
+      "largest_block": 252,
+      "least_integer_margin": 19527534
+    },
+    {
+      "size": 5,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "method": "allocation",
+      "fields": 4,
+      "blocks": 44,
+      "dimensions_checked": 4096,
+      "largest_block": 252,
+      "least_integer_margin": 6675924
+    },
+    {
+      "size": 5,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "method": "allocation",
+      "fields": 4,
+      "blocks": 44,
+      "dimensions_checked": 4096,
+      "largest_block": 252,
+      "least_integer_margin": 19361600
+    },
+    {
+      "size": 5,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "method": "allocation",
+      "fields": 4,
+      "blocks": 44,
+      "dimensions_checked": 4096,
+      "largest_block": 252,
+      "least_integer_margin": 7691500
+    },
+    {
+      "size": 5,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "method": "allocation",
+      "fields": 4,
+      "blocks": 44,
+      "dimensions_checked": 4096,
+      "largest_block": 252,
+      "least_integer_margin": 35062824
+    },
+    {
+      "size": 5,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "method": "allocation",
+      "fields": 4,
+      "blocks": 44,
+      "dimensions_checked": 4096,
+      "largest_block": 252,
+      "least_integer_margin": 5206206
+    },
+    {
+      "size": 5,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "method": "allocation",
+      "fields": 4,
+      "blocks": 44,
+      "dimensions_checked": 4096,
+      "largest_block": 252,
+      "least_integer_margin": 30777620
+    },
+    {
+      "size": 5,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "method": "allocation",
+      "fields": 4,
+      "blocks": 44,
+      "dimensions_checked": 4096,
+      "largest_block": 252,
+      "least_integer_margin": 31445478
+    },
+    {
+      "size": 5,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "method": "allocation",
+      "fields": 4,
+      "blocks": 44,
+      "dimensions_checked": 4096,
+      "largest_block": 252,
+      "least_integer_margin": 1142534
+    },
+    {
+      "size": 5,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "method": "allocation",
+      "fields": 4,
+      "blocks": 44,
+      "dimensions_checked": 4096,
+      "largest_block": 252,
+      "least_integer_margin": 147564
+    },
+    {
+      "size": 5,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "method": "allocation",
+      "fields": 3,
+      "blocks": 33,
+      "dimensions_checked": 3072,
+      "largest_block": 252,
+      "least_integer_margin": 21970664
+    },
+    {
+      "size": 5,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "method": "allocation",
+      "fields": 4,
+      "blocks": 44,
+      "dimensions_checked": 4096,
+      "largest_block": 252,
+      "least_integer_margin": 6787030
+    },
+    {
+      "size": 5,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "method": "allocation",
+      "fields": 4,
+      "blocks": 44,
+      "dimensions_checked": 4096,
+      "largest_block": 252,
+      "least_integer_margin": 2027398
+    },
+    {
+      "size": 5,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "method": "one-internal-outgoing",
+      "blocks": 0
+    },
+    {
+      "size": 5,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "method": "one-internal-outgoing",
+      "blocks": 0
+    },
+    {
+      "size": 5,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "method": "one-internal-outgoing",
+      "blocks": 0
+    },
+    {
+      "size": 5,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "method": "one-internal-outgoing",
+      "blocks": 0
+    },
+    {
+      "size": 5,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "method": "one-internal-outgoing",
+      "blocks": 0
+    },
+    {
+      "size": 5,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "method": "one-internal-outgoing",
+      "blocks": 0
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "method": "allocation",
+      "fields": 4,
+      "blocks": 52,
+      "dimensions_checked": 16384,
+      "largest_block": 924,
+      "least_integer_margin": 3206482
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "method": "allocation",
+      "fields": 4,
+      "blocks": 52,
+      "dimensions_checked": 16384,
+      "largest_block": 924,
+      "least_integer_margin": 4265756
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "method": "allocation",
+      "fields": 4,
+      "blocks": 52,
+      "dimensions_checked": 16384,
+      "largest_block": 924,
+      "least_integer_margin": 6710208
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "method": "allocation",
+      "fields": 4,
+      "blocks": 52,
+      "dimensions_checked": 16384,
+      "largest_block": 924,
+      "least_integer_margin": 289630
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "method": "allocation",
+      "fields": 4,
+      "blocks": 52,
+      "dimensions_checked": 16384,
+      "largest_block": 924,
+      "least_integer_margin": 1184982
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "method": "allocation",
+      "fields": 4,
+      "blocks": 52,
+      "dimensions_checked": 16384,
+      "largest_block": 924,
+      "least_integer_margin": 6629422
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "method": "allocation",
+      "fields": 5,
+      "blocks": 65,
+      "dimensions_checked": 20480,
+      "largest_block": 924,
+      "least_integer_margin": 21661192
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "method": "allocation",
+      "fields": 5,
+      "blocks": 65,
+      "dimensions_checked": 20480,
+      "largest_block": 924,
+      "least_integer_margin": 668146
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "method": "allocation",
+      "fields": 5,
+      "blocks": 65,
+      "dimensions_checked": 20480,
+      "largest_block": 924,
+      "least_integer_margin": 2990760
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "method": "allocation",
+      "fields": 5,
+      "blocks": 65,
+      "dimensions_checked": 20480,
+      "largest_block": 924,
+      "least_integer_margin": 292146
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "method": "allocation",
+      "fields": 5,
+      "blocks": 65,
+      "dimensions_checked": 20480,
+      "largest_block": 924,
+      "least_integer_margin": 18137198
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "method": "allocation",
+      "fields": 5,
+      "blocks": 65,
+      "dimensions_checked": 20480,
+      "largest_block": 924,
+      "least_integer_margin": 6887362
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "method": "allocation",
+      "fields": 4,
+      "blocks": 52,
+      "dimensions_checked": 16384,
+      "largest_block": 924,
+      "least_integer_margin": 1527376
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "method": "allocation",
+      "fields": 5,
+      "blocks": 65,
+      "dimensions_checked": 20480,
+      "largest_block": 924,
+      "least_integer_margin": 30676
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "method": "allocation",
+      "fields": 5,
+      "blocks": 65,
+      "dimensions_checked": 20480,
+      "largest_block": 924,
+      "least_integer_margin": 1588046
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "method": "allocation",
+      "fields": 5,
+      "blocks": 65,
+      "dimensions_checked": 20480,
+      "largest_block": 924,
+      "least_integer_margin": 1238682
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "method": "allocation",
+      "fields": 5,
+      "blocks": 65,
+      "dimensions_checked": 20480,
+      "largest_block": 924,
+      "least_integer_margin": 480454
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "method": "allocation",
+      "fields": 5,
+      "blocks": 65,
+      "dimensions_checked": 20480,
+      "largest_block": 924,
+      "least_integer_margin": 23036
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "method": "allocation",
+      "fields": 5,
+      "blocks": 65,
+      "dimensions_checked": 20480,
+      "largest_block": 924,
+      "least_integer_margin": 9805256
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "method": "allocation",
+      "fields": 5,
+      "blocks": 65,
+      "dimensions_checked": 20480,
+      "largest_block": 924,
+      "least_integer_margin": 14736572
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "method": "allocation",
+      "fields": 5,
+      "blocks": 65,
+      "dimensions_checked": 20480,
+      "largest_block": 924,
+      "least_integer_margin": 204030
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "method": "allocation",
+      "fields": 5,
+      "blocks": 65,
+      "dimensions_checked": 20480,
+      "largest_block": 924,
+      "least_integer_margin": 1065010
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "method": "allocation",
+      "fields": 5,
+      "blocks": 65,
+      "dimensions_checked": 20480,
+      "largest_block": 924,
+      "least_integer_margin": 339056
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "method": "allocation",
+      "fields": 5,
+      "blocks": 65,
+      "dimensions_checked": 20480,
+      "largest_block": 924,
+      "least_integer_margin": 2469564
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "method": "allocation",
+      "fields": 5,
+      "blocks": 65,
+      "dimensions_checked": 20480,
+      "largest_block": 924,
+      "least_integer_margin": 1989026
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "method": "allocation",
+      "fields": 5,
+      "blocks": 65,
+      "dimensions_checked": 20480,
+      "largest_block": 924,
+      "least_integer_margin": 60670
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "method": "allocation",
+      "fields": 4,
+      "blocks": 52,
+      "dimensions_checked": 16384,
+      "largest_block": 924,
+      "least_integer_margin": 1688610
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "method": "allocation",
+      "fields": 5,
+      "blocks": 65,
+      "dimensions_checked": 20480,
+      "largest_block": 924,
+      "least_integer_margin": 581758
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "method": "allocation",
+      "fields": 5,
+      "blocks": 65,
+      "dimensions_checked": 20480,
+      "largest_block": 924,
+      "least_integer_margin": 396828
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "method": "allocation",
+      "fields": 5,
+      "blocks": 65,
+      "dimensions_checked": 20480,
+      "largest_block": 924,
+      "least_integer_margin": 370906
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "method": "allocation",
+      "fields": 4,
+      "blocks": 52,
+      "dimensions_checked": 16384,
+      "largest_block": 924,
+      "least_integer_margin": 18422202
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "method": "allocation",
+      "fields": 5,
+      "blocks": 65,
+      "dimensions_checked": 20480,
+      "largest_block": 924,
+      "least_integer_margin": 4625536
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "method": "allocation",
+      "fields": 5,
+      "blocks": 65,
+      "dimensions_checked": 20480,
+      "largest_block": 924,
+      "least_integer_margin": 9501520
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "method": "allocation",
+      "fields": 4,
+      "blocks": 52,
+      "dimensions_checked": 16384,
+      "largest_block": 924,
+      "least_integer_margin": 15262710
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "method": "allocation",
+      "fields": 5,
+      "blocks": 65,
+      "dimensions_checked": 20480,
+      "largest_block": 924,
+      "least_integer_margin": 5733250
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "method": "allocation",
+      "fields": 5,
+      "blocks": 65,
+      "dimensions_checked": 20480,
+      "largest_block": 924,
+      "least_integer_margin": 8870582
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "method": "allocation",
+      "fields": 4,
+      "blocks": 52,
+      "dimensions_checked": 16384,
+      "largest_block": 924,
+      "least_integer_margin": 9515898
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "method": "allocation",
+      "fields": 5,
+      "blocks": 65,
+      "dimensions_checked": 20480,
+      "largest_block": 924,
+      "least_integer_margin": 1476328
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "method": "allocation",
+      "fields": 5,
+      "blocks": 65,
+      "dimensions_checked": 20480,
+      "largest_block": 924,
+      "least_integer_margin": 545458
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "method": "allocation",
+      "fields": 4,
+      "blocks": 52,
+      "dimensions_checked": 16384,
+      "largest_block": 924,
+      "least_integer_margin": 1759184
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "method": "allocation",
+      "fields": 5,
+      "blocks": 65,
+      "dimensions_checked": 20480,
+      "largest_block": 924,
+      "least_integer_margin": 17036888
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "method": "allocation",
+      "fields": 5,
+      "blocks": 65,
+      "dimensions_checked": 20480,
+      "largest_block": 924,
+      "least_integer_margin": 3840188
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "method": "allocation",
+      "fields": 5,
+      "blocks": 65,
+      "dimensions_checked": 20480,
+      "largest_block": 924,
+      "least_integer_margin": 2171980
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "method": "one-internal-outgoing",
+      "blocks": 0
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "method": "one-internal-outgoing",
+      "blocks": 0
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "method": "one-internal-outgoing",
+      "blocks": 0
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "method": "one-internal-outgoing",
+      "blocks": 0
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "method": "one-internal-outgoing",
+      "blocks": 0
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "method": "one-internal-outgoing",
+      "blocks": 0
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "method": "one-internal-outgoing",
+      "blocks": 0
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "method": "one-internal-outgoing",
+      "blocks": 0
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "method": "one-internal-outgoing",
+      "blocks": 0
+    },
+    {
+      "size": 6,
+      "arcs": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "method": "one-internal-outgoing",
+      "blocks": 0
+    }
+  ],
+  "vertical": [
+    {
+      "window": 7,
+      "coefficient": "71/50",
+      "intervals": 28,
+      "largest_order": 393,
+      "minimum_integer_residual": 999999128
+    },
+    {
+      "window": 9,
+      "coefficient": "1411/1000",
+      "intervals": 45,
+      "largest_order": 3139,
+      "minimum_integer_residual": 999934380
+    }
+  ],
+  "per_triplet": [
+    "7/10000",
+    "151/100000"
+  ],
+  "triplet_share_in_witness_negative_layers": [
+    "7/1203",
+    "151/12030"
+  ],
+  "total_blocks": 3284,
+  "total_dimensions": 885120,
+  "largest_block": 924
+}

@@ -1,0 +1,29 @@
+{
+  "vectors": 32,
+  "residuals": {
+    "tri0_QA1": {
+      "grid_denominator": 10000000000,
+      "lower_numerator": 195835414,
+      "upper_numerator": 195835415,
+      "exactly_zero": false
+    },
+    "tri1_QB0": {
+      "grid_denominator": 10000000000,
+      "lower_numerator": -55286828,
+      "upper_numerator": -55286827,
+      "exactly_zero": false
+    },
+    "vA_QB0": {
+      "grid_denominator": 10000000000,
+      "lower_numerator": 61150462,
+      "upper_numerator": 61150463,
+      "exactly_zero": false
+    },
+    "vB_QA0": {
+      "grid_denominator": 10000000000,
+      "lower_numerator": -662809103,
+      "upper_numerator": -662809102,
+      "exactly_zero": false
+    }
+  }
+}
