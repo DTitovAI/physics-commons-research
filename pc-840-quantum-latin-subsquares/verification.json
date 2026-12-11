@@ -1,0 +1,43 @@
+{
+  "applications": [
+    {
+      "n": 10,
+      "gram_off_diagonal_pairs": 4950,
+      "cell_counts": {
+        "hole": 9,
+        "arms": 42,
+        "exterior": 49
+      },
+      "distance_squared_floor": "1/8",
+      "minimum_frame_ceiling": "2/3"
+    },
+    {
+      "n": 11,
+      "gram_off_diagonal_pairs": 7260,
+      "cell_counts": {
+        "hole": 9,
+        "arms": 48,
+        "exterior": 64
+      },
+      "distance_squared_floor": "1/17",
+      "minimum_frame_ceiling": "5/6"
+    }
+  ],
+  "order_ten_universal_loss": "14/3",
+  "order_ten_single_entry_loss": "14/81",
+  "boundary_control": {
+    "frame_identity": "n=m^2=9, an exact third exists and both sides of (1) equal 3 I",
+    "leakage": {
+      "n": 9,
+      "blocks": 7056,
+      "lower_bound": "6",
+      "minimum": 6
+    }
+  },
+  "prime_order_control": {
+    "n": 11,
+    "blocks": 27225,
+    "lower_bound": "8/3",
+    "minimum": 11
+  }
+}
