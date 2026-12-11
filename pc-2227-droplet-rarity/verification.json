@@ -1,0 +1,162 @@
+{
+  "counting_rate": {
+    "legendre_saddle_approx": 1.340862362,
+    "rate_approx": 0.2675334075,
+    "analytic_lower_bound": "8127/31250"
+  },
+  "direct_dressed_spin_checks": [
+    {
+      "length": 5,
+      "max_spectrum_projector_observable_errors_below": 1e-09
+    },
+    {
+      "length": 7,
+      "max_spectrum_projector_observable_errors_below": 1e-09
+    },
+    {
+      "length": 8,
+      "max_spectrum_projector_observable_errors_below": 1e-09
+    },
+    {
+      "length": 9,
+      "max_spectrum_projector_observable_errors_below": 1e-09
+    },
+    {
+      "length": 10,
+      "max_spectrum_projector_observable_errors_below": 1e-09
+    },
+    {
+      "length": 11,
+      "max_spectrum_projector_observable_errors_below": 1e-09
+    }
+  ],
+  "all_subsets": [
+    {
+      "length": 5,
+      "configurations": 10,
+      "energy_groups": 10,
+      "shell": 9,
+      "atypical_in_shell": 2,
+      "shell_mass": 0.94472135955,
+      "exact_ipr": "3/25",
+      "atypical_mass_given_shell": 0.117026337748
+    },
+    {
+      "length": 7,
+      "configurations": 35,
+      "energy_groups": 35,
+      "shell": 32,
+      "atypical_in_shell": 3,
+      "shell_mass": 0.987873738927,
+      "exact_ipr": "15/343",
+      "atypical_mass_given_shell": 0.012275112289
+    },
+    {
+      "length": 8,
+      "configurations": 70,
+      "energy_groups": 41,
+      "shell": 66,
+      "atypical_in_shell": 4,
+      "shell_mass": 0.997319173824,
+      "exact_ipr": "105/4096",
+      "atypical_mass_given_shell": 0.002688032323
+    },
+    {
+      "length": 9,
+      "configurations": 126,
+      "energy_groups": 117,
+      "shell": 119,
+      "atypical_in_shell": 6,
+      "shell_mass": 0.996305830372,
+      "exact_ipr": "35/2187",
+      "atypical_mass_given_shell": 0.002643140417
+    },
+    {
+      "length": 11,
+      "configurations": 462,
+      "energy_groups": 462,
+      "shell": 445,
+      "atypical_in_shell": 11,
+      "shell_mass": 0.999634935392,
+      "exact_ipr": "945/161051",
+      "atypical_mass_given_shell": 0.000137768834
+    },
+    {
+      "length": 12,
+      "configurations": 924,
+      "energy_groups": 289,
+      "shell": 886,
+      "atypical_in_shell": 16,
+      "shell_mass": 0.999735613022,
+      "exact_ipr": "385/110592",
+      "atypical_mass_given_shell": 4.3051983e-05
+    },
+    {
+      "length": 13,
+      "configurations": 1716,
+      "energy_groups": 1716,
+      "shell": 1658,
+      "atypical_in_shell": 28,
+      "shell_mass": 0.999912704259,
+      "exact_ipr": "10395/4826809",
+      "atypical_mass_given_shell": 1.5513599e-05
+    },
+    {
+      "length": 15,
+      "configurations": 6435,
+      "energy_groups": 5340,
+      "shell": 6251,
+      "atypical_in_shell": 52,
+      "shell_mass": 0.999983857538,
+      "exact_ipr": "1001/1265625",
+      "atypical_mass_given_shell": 2.68786e-07
+    },
+    {
+      "length": 17,
+      "configurations": 24310,
+      "energy_groups": 24310,
+      "shell": 23690,
+      "atypical_in_shell": 110,
+      "shell_mass": 0.999996828226,
+      "exact_ipr": "2027025/6975757441",
+      "atypical_mass_given_shell": 6.26e-09
+    },
+    {
+      "length": 19,
+      "configurations": 92378,
+      "energy_groups": 92378,
+      "shell": 90330,
+      "atypical_in_shell": 225,
+      "shell_mass": 0.999999534122,
+      "exact_ipr": "34459425/322687697779",
+      "atypical_mass_given_shell": 7.6e-11
+    }
+  ],
+  "rounded_sine_profiles": [
+    {
+      "length": 61,
+      "energy": 0.02393848,
+      "current": 0.500501604,
+      "log_weight_over_length_squared": -0.066430048
+    },
+    {
+      "length": 251,
+      "energy": 0.278291551,
+      "current": 0.490474855,
+      "log_weight_over_length_squared": -0.061146431
+    },
+    {
+      "length": 1021,
+      "energy": -0.008661703,
+      "current": 0.489996182,
+      "log_weight_over_length_squared": -0.060273545
+    },
+    {
+      "length": 4093,
+      "energy": -0.007737981,
+      "current": 0.490001438,
+      "log_weight_over_length_squared": -0.060087587
+    }
+  ],
+  "target_for_profiles": -0.060024999999999995
+}

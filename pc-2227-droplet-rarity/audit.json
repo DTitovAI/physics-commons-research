@@ -1,0 +1,60 @@
+{
+  "exact_root_of_unity_checks": [
+    {
+      "length": 5,
+      "number_of_energies": 10,
+      "largest_degeneracy": 1,
+      "ipr_momentum_subsets": "3/25",
+      "ipr_distinct_energies": "3/25"
+    },
+    {
+      "length": 7,
+      "number_of_energies": 35,
+      "largest_degeneracy": 1,
+      "ipr_momentum_subsets": "15/343",
+      "ipr_distinct_energies": "15/343"
+    },
+    {
+      "length": 8,
+      "number_of_energies": 41,
+      "largest_degeneracy": 6,
+      "ipr_momentum_subsets": "105/4096",
+      "ipr_distinct_energies": "265/4096"
+    },
+    {
+      "length": 9,
+      "number_of_energies": 117,
+      "largest_degeneracy": 2,
+      "ipr_momentum_subsets": "35/2187",
+      "ipr_distinct_energies": "41/2187"
+    },
+    {
+      "length": 10,
+      "number_of_energies": 121,
+      "largest_degeneracy": 6,
+      "ipr_momentum_subsets": "189/20000",
+      "ipr_distinct_energies": "7617/320000"
+    },
+    {
+      "length": 11,
+      "number_of_energies": 462,
+      "largest_degeneracy": 1,
+      "ipr_momentum_subsets": "945/161051",
+      "ipr_distinct_energies": "945/161051"
+    },
+    {
+      "length": 12,
+      "number_of_energies": 289,
+      "largest_degeneracy": 24,
+      "ipr_momentum_subsets": "385/110592",
+      "ipr_distinct_energies": "872465/47775744"
+    },
+    {
+      "length": 13,
+      "number_of_energies": 1716,
+      "largest_degeneracy": 1,
+      "ipr_momentum_subsets": "10395/4826809",
+      "ipr_distinct_energies": "10395/4826809"
+    }
+  ]
+}
