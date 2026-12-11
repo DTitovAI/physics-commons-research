@@ -1,0 +1,5 @@
+# Research and verification record
+
+Read the catalogue statement, its registered milestone, the [false-positive experiment](https://arxiv.org/abs/2606.20396), the [measurement randomization method](https://arxiv.org/abs/2304.06599), and the [previous nonlinear witness](https://github.com/OpenRSI-Foundation/physics-commons/issues/413). The earlier witness guarantees 21 entangled dimensions in the unmodified apparatus at the stated 61-level point. Our apparatus adds controls on each receiver.
+
+The proof establishes the two-setting local-channel representation, ideal Schmidt-number bound, tight worst-case Bell-input score, histogram inversion and statistical test. Tests include general nonprojective POVMs, independent twirls on both arms, an exact sharp construction and prospective finite-count error probabilities. The computational checks are local. The two-basis construction has not been implemented on a physical optical experiment by the contributor. The public catalogue and prior discussions were checked again before drafting the issue. [Tool records](trace.jsonl)

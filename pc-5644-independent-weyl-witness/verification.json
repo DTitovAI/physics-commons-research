@@ -1,0 +1,22 @@
+{
+  "dimension_61": {
+    "epsilon": "7/1000",
+    "sharp_minimum_Bell_score": "986049/500000",
+    "certified_dimension": 60,
+    "joint_inverse_l1_bound": "250000/243049"
+  },
+  "prospective_decision_rule": {
+    "trials": 100000,
+    "matches_required": 98505,
+    "type_I_bound": 0.05,
+    "type_II_Chernoff_upper": "0.0269034663741712474028919784924291091408642127417283708223002"
+  },
+  "largest_matrix_probability_or_inverse_residual": {
+    "3": 8.881784197001252e-16,
+    "4": 4.440892098500626e-16,
+    "5": 4.441456894274786e-16,
+    "7": 8.881826485513158e-16
+  },
+  "checks": "Generic nonprojective POVMs, both Fourier conventions, full probability tables, ideal rank-k saturators, deconvolution and exact rational sharp examples.",
+  "scope": "Local mathematical verification; no experimental counts or registered Lean verdict."
+}

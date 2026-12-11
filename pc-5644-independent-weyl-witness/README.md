@@ -1,0 +1,7 @@
+# Robust dimensionality certification with two randomized measurements
+
+[Theory and prospective test](proof.md). With independent trusted local Weyl randomization and corrected outcomes, a maximally entangled 61-level pair guarantees certification of at least 60 levels under a 0.7% average calibration-error cap on each of the four fixed POVMs. The finite-data example gives a threshold of 98,505 matched results in 100,000 trials for at most 5% false certification. This is an experimental design and a probability-level guarantee. The public materials contain no measured photon counts.
+
+With Python 3 and NumPy, run **python -B verify.py** from this directory. It compares the explicit sum over Weyl choices with the predicted averaged effects and all joint outcome probabilities on a general entangled input. It checks four dimensions, both Fourier conventions, histogram inversion, exact tight examples, and the finite-count cutoff. [Program](verify.py) · [Output](verification.json)
+
+With Lean 4.35.0 and Mathlib at the version in the [local run record](lean-check.json), run **lake env lean /path/to/Witness.lean** from the Mathlib project. The [Lean file](Witness.lean) proves the collision lower bound for arbitrary finite shift distributions, the threshold arithmetic, and an auxiliary raw-calibration inequality. The published mathematical evidence addresses a modified protocol. The official formal target concerns the unmodified witness.
