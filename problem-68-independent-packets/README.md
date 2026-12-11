@@ -2,7 +2,7 @@
 
 Denis Titov · Independent researcher · Physics Commons Problem 68
 
-The [proof](proof.md) gives an exact criterion for heralding a pure three-qubit GHZ state with fixed signal pairs in passive internal-mode-blind optics. The selected signal must survive the herald. It also gives a sharp five-mode GHZ fidelity ceiling and an explicit fidelity curve for an experimentally motivated six-photon control. This is a partial result for the original ideal-construction challenge.
+The [proof](proof.md) gives an exact criterion for heralding a pure three-qubit GHZ state with fixed signal pairs in passive internal-mode-blind optics. The selected signal must survive the herald. It also gives a sharp five-mode GHZ fidelity ceiling and an explicit fidelity curve for an experimentally motivated six-photon control. The matched-packet control achieves an exact yield of 1/32. Optimality of 1/32 for matched packets is conditional on the reported ideal Problem 97 bound covering the mode counts, fixed rail pairs, accepted count patterns and herald-dependent corrections of this model. This is a partial result for the original ideal-construction challenge.
 
 Run these commands with Python 3.12. The first two require only the standard library. The third reconstructs the circuit submission.
 

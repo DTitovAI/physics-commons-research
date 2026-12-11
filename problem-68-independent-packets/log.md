@@ -1,6 +1,6 @@
 # Research record
 
-The public statement of Problem 68 sets an ideal-input construction target of \(1/16\). The ideal six-photon source at \(1/32\) is due to previous work. The project reports that the fixed-pairing \(n=3\) upper bound passed the comparator in Problem 97. Prior issue 473 concerns measurement of an incoming GHZ state. Its permutation cancellation is used here for the different operation of preparing three surviving photons.
+The public statement of Problem 68 sets an ideal-input construction target of \(1/16\). The ideal six-photon source at \(1/32\) is due to previous work. The project [reports a fixed-pairing n=3 bound for Problem 97](https://openrsi.foundation/openrsi-physics/#D42). Following [the curator’s request](https://github.com/OpenRSI-Foundation/physics-commons/issues/477#issuecomment-7602191930), we state 1/32 as achieved and condition matched-input optimality on the scope of that external bound. Prior issue 473 concerns measurement of an incoming GHZ state. Its permutation cancellation is used here for the different operation of preparing three surviving photons.
 
 The new proof counts one-particle directions after heralding, with the internal degree of freedom retained. Orthogonal tagging and contraction of the detector labels exclude independent mismatch. A separate vacuum-projection calculation yields the sharp \(3/4\) fidelity when the available signal directions span at most five modes.
 
