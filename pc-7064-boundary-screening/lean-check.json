@@ -1,0 +1,13 @@
+{
+  "tool": "Lean 4 with Mathlib",
+  "command": "lake env lean Boundary.lean",
+  "started_utc": "2026-12-11T19:24:48.162005+00:00",
+  "finished_utc": "2026-12-11T19:24:58.575688+00:00",
+  "lean_version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "sha256": "96b73e809c4380f51f0a444f8be454be0e5e8c3cbff877e94acc0a1b96e2d9a4",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "scope": "Supplementary lemmas; this is not a registered benchmark submission."
+}

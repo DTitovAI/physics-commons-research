@@ -1,0 +1,29 @@
+{
+  "binary_boundary_powers_checked": 12,
+  "binary_example_global_gap_lower_bound": "1/5",
+  "binary_two_step_collar_2001_rows_trace_norm_strictly_above": "3/2",
+  "coupled_uniform_gap_bound": "1/2",
+  "direct_partial_trace_inner_lengths_at_collar_two": [
+    1,
+    2
+  ],
+  "exact_annulus_assignments": 80,
+  "exact_commutator_entry": "63/4000",
+  "exact_perpendicular_commutator_entry": "1331519/382205952",
+  "exact_plaquette_assignments": 6561,
+  "exact_reset_index": 2,
+  "finite_three_site_spectra": [
+    {
+      "dimension": 729,
+      "kernel": 9,
+      "positive_gap_numeric": 0.9408392022
+    },
+    {
+      "dimension": 64,
+      "kernel": 4,
+      "positive_gap_numeric": 0.8076923077
+    }
+  ],
+  "largest_numeric_trace_norm_residual": 2.7e-16,
+  "positive_example_global_gap_lower_bound": "3/5"
+}
