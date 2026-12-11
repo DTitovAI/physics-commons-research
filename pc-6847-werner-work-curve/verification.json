@@ -1,0 +1,17 @@
+{
+  "exact_zero_bit_sector": "25/27",
+  "exact_one_bit_sector": "1/2+sqrt(2)/3",
+  "one_bit_interpolating_isometry": "exact quadratic coefficients passed",
+  "work_bits_at_errors_0.06_0.07_0.18_for_t_0.99_certified": [
+    2,
+    1,
+    0
+  ],
+  "interpolation_controls": 31,
+  "reference_input_checks": 520,
+  "errors_at_t_0.99_for_0_1_2_bits": [
+    0.17457623529,
+    0.069694488457,
+    0.0
+  ]
+}
