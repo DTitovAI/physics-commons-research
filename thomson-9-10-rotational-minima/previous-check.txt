@@ -1,0 +1,9 @@
+  N=9 piece 0 global: LB=25.700676120000 E_up=25.759986531270 excluded=False boxes=25136 11.0s
+  N=9 piece 1 minimum pair product bounded below: LB=25.765386480000 E_up=25.759986531270 excluded=True boxes=37262 0.2s
+  N=9 piece 2 maximum pair product bounded above: LB=25.765386480000 E_up=25.759986531270 excluded=True boxes=1440 0.1s
+  N=9 piece 3 close pair present: LB=25.765386480000 E_up=25.759986531270 excluded=True boxes=368886 1.0s
+  N=10 piece 0 global: LB=32.661962100000 E_up=32.716949460148 excluded=False boxes=46130 0.2s
+  N=10 piece 1 minimum pair product bounded below: LB=32.723699400000 E_up=32.716949460148 excluded=True boxes=27552 0.1s
+  N=10 piece 2 maximum pair product bounded above: LB=32.723699400000 E_up=32.716949460148 excluded=True boxes=4628 0.1s
+  N=10 piece 3 close pair present: LB=32.723699400000 E_up=32.716949460148 excluded=True boxes=1024502 2.7s
+{"valid": true, "level": "A", "milestone": "L0", "score": 4.914974, "message": "N=9: progress 0.069, global lower bound 25.7006761200 (rel gap 2.30e-03), remaining area fraction 7.78e-02; N=10: progress 0.071, global lower bound 32.6619621000 (rel gap 1.68e-03), remaining area fraction 7.34e-02", "results": {"9": {"progress": 0.069329, "progress_parts": [0.0, 0.277316, 0.0, 0.0], "covered": true, "global_LB": 25.70067612, "rel_gap": 0.0023024239911237864, "remaining_fraction": 0.0777562880207667, "remaining_box": [-1.0, -0.675, 0.275, 0.75], "localised": false, "unique": false, "E_up": 25.759986531269835}, "10": {"progress": 0.070878, "progress_parts": [0.0, 0.28351, 0.0, 0.0], "covered": true, "global_LB": 32.6619621, "rel_gap": 0.0016806994816930588, "remaining_fraction": 0.07344438411460749, "remaining_box": [-1.0, -0.675, 0.35, 0.8], "localised": false, "unique": false, "E_up": 32.71694946014759}}, "bnb_kernel": "numba"}
