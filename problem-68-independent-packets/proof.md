@@ -84,11 +84,13 @@ If the odd photon survives, its signal state factors from the two ordinary photo
 \]
 Local corrections or combining records with their own corrections preserve the bound. Sharpness of this quantitative ceiling is open.
 
-## A twelve-mode control with a measured effect on fidelity
+## The balanced circuit with one odd photon
 
 At each of three sites put two photons through a balanced beamsplitter, then tap each resulting rail with intensity \(1/2\). Keep the six untapped rails. Interfere the tap of rail 0 at site \(j\) with the tap of rail 1 at site \(j-1\), cyclically, on another balanced beamsplitter. Accept one count per last beamsplitter, with either sign output. Matched photons at a site bunch into a two-rail NOON state. For the three successful counts, each site must contribute once because both its photons can reach only one final beamsplitter in either NOON branch. All three choices of branch must agree. The signal then has the two GHZ alternatives with equal magnitude and a known sign. This gives eight heralds of probability \(1/256\) and total \(1/32\), consistent with the known ideal source. [Varnava et al.](https://doi.org/10.1103/PhysRevLett.100.060502) · [Chin, Ryu and Kim](https://doi.org/10.1103/PhysRevLett.133.253601)
 
-The integer Fock expansion in the accompanying verifier gives probability \(3/64\) and joint GHZ weight \(3/256\) with any one of the six photons orthogonally tagged. For arbitrary squared overlap \(s\), the corresponding sums over the eight heralds are
+Christopher Sparrow computed the matched and one-distinguishable-photon sectors of this balanced GHZ generator. Equation (6.23) gives total herald probability \(1/32\) for matched photons. With one orthogonal photon it gives \(3/64\), including \(2/64\) in the logical subspace. Equations (6.24)–(6.25) give the target weight within that logical subspace as \(3/24+3/12=3/8\), hence the joint probability of a herald and its corrected target is \((2/64)(3/8)=3/256\). [Sparrow, PhD thesis, §6.6.2, Eqs. (6.23)–(6.25)](https://doi.org/10.25560/67638)
+
+The curve below is the exact one-odd-photon specialization of Sparrow's sector calculation. With five matched packets and one packet of squared overlap \(s\), there can be at most one orthogonal tag. After tracing internal labels, the herald probability and joint target weight are the sums of their two sector values with weights \(s\) and \(1-s\). This identity holds over the whole interval \(0\le s\le1\). The accompanying integer Fock calculation reproduces the two sector values for every position of the odd photon. Summing over the eight heralds gives
 \[
  p_h=\frac{3-s}{64},\qquad p_hF_h=\frac{3+5s}{256},\qquad
  F_h=\frac{3+5s}{4(3-s)} .

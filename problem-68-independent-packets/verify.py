@@ -124,8 +124,10 @@ def verify():
     p = s*matched[0] + (1-s)*tagged[0]
     target = s*matched[1] + (1-s)*tagged[1]
     out["one_odd_squared_overlap_9_over_10"] = [str(p), str(target), str(target/p)]
-    out["universal_conditional_fidelity_ceiling_at_9_over_10"] = str(1-(1-s)/(6*(1+5*s)))
-    assert target/p <= 1-(1-s)/(6*(1+5*s))
+    universal_ceiling = 1 - (1 - s) / (4 * (1 + 5 * s))
+    assert universal_ceiling == Fraction(219, 220)
+    assert target / p <= universal_ceiling
+    out["universal_conditional_fidelity_ceiling_at_9_over_10"] = str(universal_ceiling)
     out["comparison_fields"] = ["herald_probability", "joint_GHZ_weight", "conditional_fidelity"]
     out["independent_signed_amplitudes"] = total
     out["tested_orthogonal_tag_positions"] = 6
