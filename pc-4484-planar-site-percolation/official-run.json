@@ -1,0 +1,9 @@
+{
+  "tool": "official local checker",
+  "command": "python3 -IB <official-checker>/check.py submission",
+  "started_utc": "2026-12-11T23:17:48.098110+00:00",
+  "completed_utc": "2026-12-11T23:17:48.176151+00:00",
+  "exit_code": 0,
+  "output": "{\"valid\": false, \"level\": null, \"milestone\": null, \"score\": null, \"message\": \"missing submission/Solution.lean\"}\n",
+  "checker_sha256": "bdb003c20e176a62aff2ec6545cb62216dc033ffc1575c085ef8dc8392df4eb8"
+}
