@@ -1,0 +1,16 @@
+{
+  "uniform_3_spin_coverage_exact": "25/216",
+  "stability_coefficient_exact": "25/3708",
+  "exact_NPT_control_eigenvalue": "-1/48 at every one-spin cut for six singlet pairs",
+  "ensembles_checked": 112,
+  "positive_shift_determinant_checks": 152,
+  "unrestricted_four_spin_weight_tests": 32,
+  "exact_four_spin_log2_penalty": "33/50",
+  "sites_tested": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "entropy_unit": "nat"
+}
