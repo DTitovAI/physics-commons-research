@@ -1,12 +1,14 @@
-# A sharp single-detector bound for heralded Bell pairs
+# An upper bound of 2√3/27 on the total probability of bunched Bell-pair heralds
 
 Denis Titov · Independent researcher
 
 Four mutually indistinguishable single photons occupy distinct input modes of a fixed passive interferometer. All other inputs are vacuum. Fix the signal outputs and count photons in the remaining modes. A successful branch leaves an exact dual-rail Bell pair, up to the allowed choice of rails and local corrections. A **bunched herald** records two photons in one detector and zero in every other detector.
 
-**Theorem.** For any number of vacuum modes, one specified bunched herald succeeds with probability at most **1/9**. The bound is attained. Attainment requires squared overlap 1/6 of the herald mode with each occupied input, and then all other herald modes have zero overlap with every occupied input. In a single network, the **total** probability of successful bunched heralds is at most **2√3/27**. The latter is an upper bound, with no claim of optimality.
+**Pooled bound.** In one fixed network, the sum of the probabilities of all successful bunched heralds is at most **2√3/27**, for any finite number of vacuum input modes. This is an upper bound from a relaxation. Whether an optical network attains it remains open. At the unrestricted optimum 3/16, at least 3/16 − 2√3/27 of the probability must therefore come from distinct-detector outcomes.
 
-Fldzhyan, Saygin and Kulik constructed a five-mode source attaining 1/9 in 2021. Gubarev subsequently reported numerical evidence for optimality in five modes. The 2023 follow-up on programmable two-qubit sources used numerical optimization for the one-mode frontier. The project separately reports a Lean proof that the optimum **over all patterns together** is 3/16. The result here is an upper bound for a specified detection event, its equality conditions, and the restriction on pooling these events. [Five-mode source](https://arxiv.org/abs/2105.06306) · [Gubarev, Sec. 5.2](https://arxiv.org/pdf/2108.09336) · [Programmable sources](https://arxiv.org/html/2204.08788) · [Stanisic et al.](https://arxiv.org/abs/1702.05209) · [OpenRSI result D26](https://openrsi.foundation/openrsi-physics/#D26)
+For one specified bunched detector the sharp probability 1/9 and the four equal optimal input intensities 1/6 follow from [Yi Yu, Theorem 3](https://doi.org/10.5281/zenodo.24696359) at n=4. We give an alternative trace–determinant proof below, including the equality condition on unused detector rows. Our pooled estimate starts from Yu’s determinant probability formula for an exact bunched Bell outcome and bounds the sum over the different detectors in the same device. [Yi Yu, §6](https://doi.org/10.5281/zenodo.24764497)
+
+Fldzhyan, Saygin and Kulik constructed a five-mode source attaining 1/9 in 2021. Gubarev subsequently reported numerical evidence for optimality in five modes. The 2023 follow-up on programmable two-qubit sources used numerical optimization for the one-mode frontier. The project separately reports a Lean proof that the optimum **over all patterns together** is 3/16. The two totals describe different events. The 3/16 figure includes separated detector clicks, while our 2√3/27 bound counts only successful events with both photons in one detector. [Five-mode source](https://arxiv.org/abs/2105.06306) · [Gubarev, Sec. 5.2](https://arxiv.org/pdf/2108.09336) · [Programmable sources](https://arxiv.org/html/2204.08788) · [Stanisic et al.](https://arxiv.org/abs/1702.05209) · [OpenRSI result D26](https://openrsi.foundation/openrsi-physics/#D26)
 
 ## Reduction to a four-by-four matrix
 
@@ -14,7 +16,7 @@ Let S contain the signal rows on the four occupied columns. Write v for the spec
 
 The occupied columns are isometric before detection, so S†S ≤ I−vvᵀ. Write S=K S₀ with S₀=(I−vvᵀ)¹ᐟ² and a contraction K. The factorization follows by defining K on the range of S₀ and extending by zero. For x=1 the rank is at most three. If T=0 the determinant of M vanishes and a Bell output is impossible. Hence take x<1 and T>0. For B=S₀ M S₀, the fourth singular value of K B Kᵀ is at most the fourth singular value of B by the singular-value ideal inequality. This includes rectangular S.
 
-## Sharp upper bound and equality
+## Alternative trace–determinant proof of the single-detector bound
 
 Let J denote the four-by-four all-ones matrix and D=diag(v). Then M=T D⁻¹(J−I)D⁻¹. Congruence gives B one positive and three negative eigenvalues. Two invariants suffice:
 
@@ -34,7 +36,7 @@ For an explicit attainment choose vᵢ=1/√6, c=1/√3 and S₀=I+(c−1)P. The
 
 ## Pooling all bunched heralds
 
-For a detector row h (now possibly complex), applying the absolute determinant formula to S M Sᵀ shows that, whenever this pattern succeeds, its probability is
+For a detector row h (now possibly complex), Yu’s bunched Bell probability formula, with the retained-mode Gram matrix written as S†S, gives the following expression whenever this row heralds an exact Bell pair. [Yi Yu, §6](https://doi.org/10.5281/zenodo.24764497)
 
     pₕ = 4√3 √det(S†S) ∏ᵢ|hᵢ|.
 

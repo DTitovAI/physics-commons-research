@@ -1,8 +1,8 @@
-# A sharp single-detector limit for an exact optical Bell pair
+# An upper bound on pooled bunched Bell-pair heralds
 
 Denis Titov · Independent researcher
 
-Four single photons enter four different modes of a static passive interferometer. Both detected photons must arrive in one specified number-resolving detector, with all other herald detectors empty. For the remaining two photons to form an exact dual-rail Bell pair, the optimal unconditional probability of that event is 1/9 with any finite number of vacuum inputs. The proof gives all necessary input intensities at equality and a separate upper bound 2√3/27 for pooling successful bunched events. [Written proof](proof.md)
+Four single photons enter four different modes of a static passive interferometer. Sum over all detector records in which both detected photons arrive at one detector, every other herald detector is empty, and the signal is an exact dual-rail Bell pair. This total is at most 2√3/27 for any finite number of vacuum inputs. Attainment is open. For one prescribed detector we give an alternative proof of Yi Yu’s sharp 1/9 theorem. The pooled estimate uses Yu’s determinant formula. [Written proof](proof.md) · [Yi Yu, Theorem 3](https://doi.org/10.5281/zenodo.24696359) · [Yi Yu, §6](https://doi.org/10.5281/zenodo.24764497)
 
 ## Reproducing the checks
 
