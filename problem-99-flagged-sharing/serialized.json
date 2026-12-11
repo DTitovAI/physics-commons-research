@@ -1,0 +1,14 @@
+{
+  "forward": {
+    "last_positive": 38,
+    "first_negative": 39
+  },
+  "reverse": {
+    "last_positive": 3,
+    "first_negative": 4
+  },
+  "forward_with_nine_live": {
+    "last_positive": 349,
+    "first_negative": 350
+  }
+}

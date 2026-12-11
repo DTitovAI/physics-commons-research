@@ -1,0 +1,29 @@
+{
+  "trace_of_each_effect_before_scaling": 1485979,
+  "normalizing_denominator": 1485980,
+  "one_step_first_exclusive": {
+    "largest_integer": 1,
+    "positive_minors": 10,
+    "next_negative_principal_order": 9
+  },
+  "one_step_second_exclusive": {
+    "largest_integer": 1,
+    "positive_minors": 6,
+    "next_negative_principal_order": 4
+  },
+  "two_steps_first_then_second_exclusive": {
+    "largest_integer": 38,
+    "positive_minors": 10,
+    "next_negative_principal_order": 10
+  },
+  "two_steps_second_then_first_exclusive": {
+    "largest_integer": 3,
+    "positive_minors": 6,
+    "next_negative_principal_order": 2
+  },
+  "forward_nine_live_upper_bound": {
+    "largest_integer": 349,
+    "positive_minors": 10,
+    "next_negative_principal_order": 10
+  }
+}
