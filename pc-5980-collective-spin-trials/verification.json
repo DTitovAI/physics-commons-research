@@ -1,0 +1,10 @@
+{
+  "max_spins": 6,
+  "sector_vectors": 49,
+  "field_projector_tests": 45,
+  "exchange_eigenvectors": 149,
+  "hundred_spin_denominator": 2601,
+  "hundred_spin_equal_sector_denominator": 5151,
+  "increase_over_equal_sectors": "101/51",
+  "generic_domination_denominator": 176851
+}

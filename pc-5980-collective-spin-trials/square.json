@@ -1,0 +1,16 @@
+{
+  "levels": [
+    "-7/4",
+    "-3/4",
+    "-1/4",
+    "5/4"
+  ],
+  "multiplicities": [
+    1,
+    4,
+    6,
+    5
+  ],
+  "ground_space_weight_on_either_neel_product": "1/3",
+  "gap": "1"
+}

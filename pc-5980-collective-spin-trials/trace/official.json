@@ -1,0 +1,6 @@
+{
+  "checker_public_git_blob": "7c0374344f707bfd3152b1fb9187124fe86b7e56",
+  "checker_sha256": "a7619504885c558f01bcf04810b2ad6aa6115dc94dd27f36e5f0a46b269f1f0b",
+  "output_sha256": "44d4007d61e459bf0f2befcc4761a3e9a15a9fc4c5404e91b7dd454392cc1da3",
+  "scope": "The registered target requires a Lean theorem for every even square. This packet contains no such theorem; the participant program assigned no score."
+}

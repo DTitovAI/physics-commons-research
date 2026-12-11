@@ -1,0 +1,22 @@
+{
+  "2": {
+    "matchings": 1,
+    "singlet_dimension": 1,
+    "numerator": 1
+  },
+  "4": {
+    "matchings": 3,
+    "singlet_dimension": 2,
+    "numerator": 1
+  },
+  "6": {
+    "matchings": 15,
+    "singlet_dimension": 5,
+    "numerator": 1
+  },
+  "8": {
+    "matchings": 105,
+    "singlet_dimension": 14,
+    "numerator": 1
+  }
+}
