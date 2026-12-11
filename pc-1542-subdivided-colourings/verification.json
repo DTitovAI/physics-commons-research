@@ -1,0 +1,11 @@
+{
+  "base_degree_10_length_4_four_colour_row_sum": "10/41",
+  "base_degree_10_length_4_three_colour_row_sum": "10/11",
+  "conditional_fields_compared": 2088,
+  "enumerated_cycle_colourings": 126,
+  "four_colour_star_transitions": 9216,
+  "frozen_three_colour_cycle_length": 12,
+  "max_observed_route_length": 8,
+  "pin_assignments_compared": 1156,
+  "sharp_edge_constants_attained": 18
+}
