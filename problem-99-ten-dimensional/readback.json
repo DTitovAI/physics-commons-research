@@ -1,0 +1,7 @@
+{
+  "identical_integer_entries": 10000,
+  "integer_core_trace": 8333334450048,
+  "published_source_entry": 10077696,
+  "first_physical_marginal_residual_before_exact_correction": 4.2062983830219647e-13,
+  "second_physical_marginal_residual_before_exact_correction": 4.206270487505255e-13
+}

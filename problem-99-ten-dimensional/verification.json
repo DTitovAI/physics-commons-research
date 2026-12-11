@@ -1,0 +1,31 @@
+{
+  "dot_arithmetic": "signed_int64",
+  "core_rank": 80,
+  "symmetric_face": 350,
+  "antisymmetric_face": 270,
+  "face_checks": [
+    {
+      "sign": 1,
+      "rows": 200,
+      "sigma_lower": 0.25,
+      "basis_error": 1.7653376997841015e-10,
+      "field_error": 1.7028422382585519e-09
+    },
+    {
+      "sign": -1,
+      "rows": 180,
+      "sigma_lower": 0.25,
+      "basis_error": 1.481067335574137e-10,
+      "field_error": 1.4729421712467616e-09
+    }
+  ],
+  "gram_shift": 2,
+  "gram_error": 2.357397507137569e-10,
+  "marginal_operator_error": 1.1660541921428302e-07,
+  "minimum_singular_value_above": 1,
+  "candidate_margin": 4.76837158203125e-07,
+  "marginal_residual_upper": 3.901194797716592e-09,
+  "correction_frobenius_upper": 3.901194797716592e-09,
+  "positive_margin_after_correction_lower": 4.729359634049355e-07,
+  "exact_two_receiver_extension": true
+}
