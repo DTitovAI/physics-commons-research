@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L3", "score": 5, "objective": 5, "improves_record": true, "message": "Verified 12 logical Pauli pairs and a barrier lower bound of 5 \u00d7 2J."}

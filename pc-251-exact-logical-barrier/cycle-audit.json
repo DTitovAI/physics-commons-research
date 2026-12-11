@@ -1,0 +1,8 @@
+{
+  "X_stabilizer_rank": 337,
+  "vertices": 36016,
+  "single_qubit_moves_tested": 24706976,
+  "undirected_edges": 48020,
+  "independent_graph_cycles": 12005,
+  "cycles_trivial_modulo_physical_X_stabilizers": true
+}

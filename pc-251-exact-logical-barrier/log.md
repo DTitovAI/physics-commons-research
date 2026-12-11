@@ -1,0 +1,7 @@
+# Research and verification record
+
+On 11 December 2026 UTC we constructed the CSS syndrome graph from the public polynomials and reduced logical equivalence by binary elimination. A breadth-first traversal closed the entire four-defect vacuum component. A search in a single 49-site plane provided a five-defect upper path, and translations in two embeddings generated the full Pauli logical space. Eliminating two of the three polynomial variables independently explained the number of encoded qubits.
+
+A second implementation tested 24,706,976 one-qubit transitions without reading the first one's logical basis. Both gave 36,016 reachable syndromes and 48,020 undirected edges at cap four. After downloading the authorized verifier, a first serialized table convention reproduced the record value three. We corrected the order of the inverted syndrome-center indices when exporting the certificate. The geometry, logical spaces and upper paths are identical. The final official local run verified all twelve pairs and the lower bound five. Its verdict covers the lower bound. The upper bound and all-class strengthening are in the written argument and finite tests.
+
+The prior Xu–Xu preprint, the card's two primary scientific sources, and the public open and closed Physics Commons discussions were compared. Issue 580 addresses another problem and refers to the generic three-dimensional construction. The finite-temperature storage question in the PC-251 card remains open.

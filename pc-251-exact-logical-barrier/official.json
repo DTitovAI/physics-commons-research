@@ -1,0 +1,17 @@
+{
+  "participant_run_utc": "2026-12-11T20:48:38.410364+00:00",
+  "finished_utc": "2026-12-11T20:48:40.085209+00:00",
+  "dataset": "OpenPhysics-Bench/physics-commons-tasks",
+  "revision": "dae5be249ad02623ba54ac2201d97532e498ae38",
+  "checker_sha256": "544293ce6ee255013bc68b30db87b3a3715eac2308bad7919e00c2da6d0737d6",
+  "exit_code": 0,
+  "verdict": {
+    "valid": true,
+    "level": "A",
+    "milestone": "L3",
+    "score": 5,
+    "objective": 5,
+    "improves_record": true,
+    "message": "Verified 12 logical Pauli pairs and a barrier lower bound of 5 × 2J."
+  }
+}
