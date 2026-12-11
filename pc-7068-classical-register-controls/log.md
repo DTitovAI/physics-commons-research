@@ -1,0 +1,5 @@
+# Research and verification record
+
+The catalogue asks about general local state spaces. The dedicated milestone selects balls of different dimensions. Source comparison found [Damböck's prior unequal-ball proof](https://github.com/misterjac/physics-commons-pc7068/blob/d198e0b490655b5eaaa050c8d07135ef91ba3427/proof.md), which even allows disconnected joint groups. The connected-ball argument is included and credited as supplementary.
+
+The claim for review concerns classical labels controlling a complex quantum system. The basis is the direct-sum state space, the Kadison symmetry theorem and the subdirect-product structure of simple groups. The proof identifies all intermediate controls including the exceptional qubit signs and couplings to permutations. Exact finite tests include exhaustive checks of the finite sign quotient on up to three labels and a simple finite-group control. Lean checks a two-label group theorem and lemmas used in the geometric supplement. [Tool records](trace.jsonl)

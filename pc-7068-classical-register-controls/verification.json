@@ -1,0 +1,81 @@
+{
+  "arithmetic": "exact integer enumeration and matrix multiplication",
+  "all_binary_subspaces": {
+    "2": {
+      "all_codes": 5,
+      "invariant": 3,
+      "qubit_groups": [
+        6,
+        4
+      ],
+      "higher_groups": [
+        5,
+        3
+      ]
+    },
+    "3": {
+      "all_codes": 16,
+      "invariant": 4,
+      "qubit_groups": [
+        8,
+        6
+      ],
+      "higher_groups": [
+        6,
+        4
+      ]
+    },
+    "4": {
+      "all_codes": 67,
+      "invariant": 4,
+      "qubit_groups": [
+        8,
+        6
+      ],
+      "higher_groups": [
+        6,
+        4
+      ]
+    },
+    "5": {
+      "all_codes": 374,
+      "invariant": 4,
+      "qubit_groups": [
+        8,
+        6
+      ],
+      "higher_groups": [
+        6,
+        4
+      ]
+    }
+  },
+  "invariant_partitions": {
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 2,
+    "6": 2
+  },
+  "A5_two_label_group_orders": [
+    60,
+    3600
+  ],
+  "all_sign_permutation_extensions": {
+    "2": {
+      "all_subgroups": 10,
+      "some_permutation_without_pure_lift": 2
+    },
+    "3": {
+      "all_subgroups": 98,
+      "some_permutation_without_pure_lift": 50
+    }
+  },
+  "basis_pairs_with_nonzero_bracket_defect_for_tested_cross_products": {
+    "3x3": 0,
+    "3x6": 15,
+    "3x7": 21,
+    "7x6": 15
+  },
+  "scope": "Finite tests. The register and unequal-dimension general arguments are written proofs."
+}
