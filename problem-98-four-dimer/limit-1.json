@@ -1,0 +1,29 @@
+{
+  "vectors": 57,
+  "constraints_cancelled": 56,
+  "fields": 1,
+  "basis_pairs": [
+    [
+      [
+        1,
+        3,
+        6,
+        8
+      ],
+      [
+        0,
+        1,
+        2,
+        7
+      ]
+    ]
+  ],
+  "all_pair_cancellations": 1,
+  "upper": [
+    615789664039,
+    615789664040,
+    1000000000000
+  ],
+  "target_excluded": "77/125",
+  "positive_multipliers": 57
+}

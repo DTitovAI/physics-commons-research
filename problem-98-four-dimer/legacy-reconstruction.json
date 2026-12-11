@@ -1,0 +1,7 @@
+{
+  "physical_block_hashes": {
+    "seam": 16,
+    "bulk": 16
+  },
+  "referenced_gram_and_polynomial_record_sha256": "cecd26a269a1503a7bb7d219d371bd2d39437a8e23f534b39f7852009e18be06"
+}

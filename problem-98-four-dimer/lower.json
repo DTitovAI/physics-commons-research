@@ -1,0 +1,372 @@
+{
+  "g": "61579/100000",
+  "h": "9/100",
+  "uniform_gap": "1/1000000",
+  "weights_sha256": "331f834103c100f80fdda84700143f7443bdafff51a8e674be2cfa9b5fed7ed1",
+  "group_sha256": "0ee23f7f96ebd30081a67b45abccbc433960aa9049877c679bcb8a5319973825",
+  "parent_sha256": "d9c9c04666b166be2eb1e9a3c9982a57cfc25223735b50385c979d8f8a834149",
+  "physical_site_permutation": [
+    2,
+    5,
+    1,
+    6,
+    7,
+    3,
+    4,
+    0,
+    8
+  ],
+  "physical_orbits": [
+    [
+      30,
+      [
+        0,
+        -2,
+        0
+      ]
+    ],
+    [
+      19,
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      11,
+      [
+        -2,
+        0,
+        0
+      ]
+    ],
+    [
+      5,
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      27,
+      [
+        0,
+        2,
+        0
+      ]
+    ],
+    [
+      19,
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      6,
+      [
+        2,
+        -2,
+        0
+      ]
+    ],
+    [
+      5,
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      11,
+      [
+        -2,
+        0,
+        0
+      ]
+    ],
+    [
+      5,
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      11,
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      6,
+      [
+        2,
+        -2,
+        0
+      ]
+    ],
+    [
+      0,
+      [
+        2,
+        0,
+        0
+      ]
+    ],
+    [
+      19,
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      11,
+      [
+        -2,
+        0,
+        0
+      ]
+    ]
+  ],
+  "vacuum_words": 11413,
+  "controls": {
+    "exact_entry_comparisons": 35,
+    "positive_and_indefinite_controls": 2
+  },
+  "blocks": [
+    {
+      "mask": 0,
+      "parity": 1,
+      "order": 1715,
+      "denominator": 6000000000,
+      "sha256": "c5c7c212c50cca4b46d8e17420692edfb522f74aa9e586772e98239dd5c6eabf",
+      "grid": 24,
+      "shift": 26,
+      "factor_bits": 31,
+      "fractional_bits": 8,
+      "recorded_row_margin": 67748074841,
+      "floor_error_allowance": 3430,
+      "margin": 67748071411
+    },
+    {
+      "mask": 0,
+      "parity": -1,
+      "order": 1715,
+      "denominator": 6000000000,
+      "sha256": "d9538649ce2fab546dd560342bad8093b46067abb622d23fd026b864e77546b1",
+      "grid": 24,
+      "shift": 26,
+      "factor_bits": 31,
+      "fractional_bits": 8,
+      "recorded_row_margin": 67711982348,
+      "floor_error_allowance": 3430,
+      "margin": 67711978918
+    },
+    {
+      "mask": 1,
+      "parity": 1,
+      "order": 4719,
+      "denominator": 6000000000,
+      "sha256": "df074170c747c2ac56015aab624016b1e1af3960e9fb9c503e90cfe647c501b6",
+      "grid": 24,
+      "shift": 26,
+      "factor_bits": 31,
+      "fractional_bits": 8,
+      "recorded_row_margin": 65804126647,
+      "floor_error_allowance": 9438,
+      "margin": 65804117209
+    },
+    {
+      "mask": 1,
+      "parity": -1,
+      "order": 4719,
+      "denominator": 6000000000,
+      "sha256": "bd298339106d9547e072faeb01f329aa85966873cd75e26def133e12b66dc59a",
+      "grid": 24,
+      "shift": 26,
+      "factor_bits": 31,
+      "fractional_bits": 8,
+      "recorded_row_margin": 65821308749,
+      "floor_error_allowance": 9438,
+      "margin": 65821299311
+    },
+    {
+      "mask": 2,
+      "parity": 1,
+      "order": 4719,
+      "denominator": 6000000000,
+      "sha256": "f392424eb47ec856276f0cc55d7ace0ae6eb261d139482e11cb2c484ddcaba23",
+      "grid": 24,
+      "shift": 26,
+      "factor_bits": 31,
+      "fractional_bits": 8,
+      "recorded_row_margin": 65918622504,
+      "floor_error_allowance": 9438,
+      "margin": 65918613066
+    },
+    {
+      "mask": 2,
+      "parity": -1,
+      "order": 4719,
+      "denominator": 6000000000,
+      "sha256": "a8404f079de9e068c3fcd78e93e4fb3fa7816a8664005504eb8145f1802222bb",
+      "grid": 24,
+      "shift": 26,
+      "factor_bits": 31,
+      "fractional_bits": 8,
+      "recorded_row_margin": 65969031487,
+      "floor_error_allowance": 9438,
+      "margin": 65969022049
+    },
+    {
+      "mask": 3,
+      "parity": 1,
+      "order": 13156,
+      "denominator": 6000000000,
+      "sha256": "5a7f6dbd9e832fafdbd396d94274945da753df661e7febf2ff7ad37980ff6fd5",
+      "grid": 24,
+      "shift": 26,
+      "factor_bits": 31,
+      "fractional_bits": 8,
+      "recorded_row_margin": 60794484961,
+      "floor_error_allowance": 26312,
+      "margin": 60794458649
+    },
+    {
+      "mask": 3,
+      "parity": -1,
+      "order": 13156,
+      "denominator": 6000000000,
+      "sha256": "8c9e50b003bf6f02b67c8f36d27435e992de85e4c5d2eb1e88cbd6eb14b648dc",
+      "grid": 24,
+      "shift": 26,
+      "factor_bits": 31,
+      "fractional_bits": 8,
+      "recorded_row_margin": 60736908572,
+      "floor_error_allowance": 26312,
+      "margin": 60736882260
+    },
+    {
+      "mask": 4,
+      "parity": 1,
+      "order": 4719,
+      "denominator": 6000000000,
+      "sha256": "3e60338efb58564b1f252a03574648efc26346143f6a44960e30189dd5fd21d4",
+      "grid": 24,
+      "shift": 28,
+      "factor_bits": 31,
+      "fractional_bits": 8,
+      "recorded_row_margin": 14609610593,
+      "floor_error_allowance": 9438,
+      "margin": 14609601155
+    },
+    {
+      "mask": 4,
+      "parity": -1,
+      "order": 4719,
+      "denominator": 6000000000,
+      "sha256": "2a102d4db6722dd6b617fcccee9a8f202f610e54948ed30c5dd7844fa8deddf5",
+      "grid": 24,
+      "shift": 26,
+      "factor_bits": 31,
+      "fractional_bits": 8,
+      "recorded_row_margin": 66123930749,
+      "floor_error_allowance": 9438,
+      "margin": 66123921311
+    },
+    {
+      "mask": 5,
+      "parity": 1,
+      "order": 13156,
+      "denominator": 6000000000,
+      "sha256": "fb7c1add9ed52e159b2689e0434106b80062511fc83a4107544278e7fb7f668a",
+      "grid": 24,
+      "shift": 26,
+      "factor_bits": 31,
+      "fractional_bits": 8,
+      "recorded_row_margin": 61358623660,
+      "floor_error_allowance": 26312,
+      "margin": 61358597348
+    },
+    {
+      "mask": 5,
+      "parity": -1,
+      "order": 13156,
+      "denominator": 6000000000,
+      "sha256": "96844cee74096302209c689e03676a1a77271f681e016d0849870abef067d231",
+      "grid": 24,
+      "shift": 26,
+      "factor_bits": 31,
+      "fractional_bits": 8,
+      "recorded_row_margin": 61357984191,
+      "floor_error_allowance": 26312,
+      "margin": 61357957879
+    },
+    {
+      "mask": 6,
+      "parity": 1,
+      "order": 13156,
+      "denominator": 6000000000,
+      "sha256": "763161e8e502cada96c4a55588b6c07214e9581f2a01bb71da24c2e63b2f5097",
+      "grid": 24,
+      "shift": 26,
+      "factor_bits": 31,
+      "fractional_bits": 8,
+      "recorded_row_margin": 61477498077,
+      "floor_error_allowance": 26312,
+      "margin": 61477471765
+    },
+    {
+      "mask": 6,
+      "parity": -1,
+      "order": 13156,
+      "denominator": 6000000000,
+      "sha256": "80c9cdd446cc23668ed627b045c645e343516c810e0c3b5f6a2e84682bcbc234",
+      "grid": 24,
+      "shift": 26,
+      "factor_bits": 31,
+      "fractional_bits": 8,
+      "recorded_row_margin": 61442669815,
+      "floor_error_allowance": 26312,
+      "margin": 61442643503
+    },
+    {
+      "mask": 7,
+      "parity": 1,
+      "order": 37037,
+      "denominator": 6000000000,
+      "sha256": "262d678250d8508edcda04c8c70f91df0341764ab023d0cd34b865b617b85d6c",
+      "grid": 24,
+      "shift": 26,
+      "factor_bits": 31,
+      "fractional_bits": 8,
+      "recorded_row_margin": 46133431976,
+      "floor_error_allowance": 74074,
+      "margin": 46133357902
+    },
+    {
+      "mask": 7,
+      "parity": -1,
+      "order": 37037,
+      "denominator": 6000000000,
+      "sha256": "f5820ac5023ca398794a7d8c28547f27a18a7a87d2c892f223de578266abeb6a",
+      "grid": 24,
+      "shift": 26,
+      "factor_bits": 31,
+      "fractional_bits": 8,
+      "recorded_row_margin": 46010192926,
+      "floor_error_allowance": 74074,
+      "margin": 46010118852
+    }
+  ]
+}

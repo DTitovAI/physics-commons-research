@@ -6,7 +6,7 @@ import json
 from itertools import product
 from pathlib import Path
 
-from cells import COORDS, OLD, T, add, dot, endpoints, face_polys, geometry, norm_word, orbit, total, triangle
+from cells import COORDS, OLD, T, add, dot, endpoints, face_polys, geometry, groups_at, norm_word, orbit, total, triangle
 from verify_join import ANCHOR, G, LAMBDA, SITE
 
 
@@ -42,7 +42,10 @@ def run(output):
                           -LAMBDA*va, -LAMBDA*vb), poly):
             terms.append((w,op))
         return total(terms)
-    charge = [(y,projector(i)) for i,y in zip(points,SITE,strict=True)]
+    physical_pairs = groups_at(points)
+    declared = [tuple(tuple(p) for p in pair) for pair in spec["groups"] if len(pair) == 2]
+    ordered = [points[physical_pairs.index(pair)] for pair in declared]
+    charge = [(y,projector(i)) for i,y in zip(ordered,SITE,strict=True)]
     extra = total(charge + [(F(1,2),fcell(face)) for face in faces])
     A0,B0,A1,B1,A2,B2 = COORDS
     small = total(list(zip((a/2,b/2,c,d,a/2,b/2), map(projector,COORDS), strict=True)) + [
