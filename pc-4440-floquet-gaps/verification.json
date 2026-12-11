@@ -1,0 +1,14 @@
+{
+  "generator_spans": {
+    "3": 30,
+    "4": 126,
+    "5": 510,
+    "6": 2046,
+    "7": 8190,
+    "8": 32766
+  },
+  "exact_finite_spectra": 30,
+  "largest_even_sector": 8192,
+  "cyclic_gaps_and_fine_block_determinants_checked": true,
+  "absolute_dressed_polarization": "157601/160801"
+}

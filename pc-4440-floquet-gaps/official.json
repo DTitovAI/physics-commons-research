@@ -1,0 +1,15 @@
+{
+  "participant_run_utc": "2026-12-11T20:48:16.001543+00:00",
+  "finished_utc": "2026-12-11T20:48:16.018855+00:00",
+  "dataset": "OpenPhysics-Bench/physics-commons-tasks",
+  "revision": "dae5be249ad02623ba54ac2201d97532e498ae38",
+  "checker_sha256": "ea23ef1857c1842b43dd90fa2aab9c33c31aebae8bd02f59ec38e26571f3ae8c",
+  "exit_code": 0,
+  "verdict": {
+    "valid": false,
+    "level": null,
+    "milestone": null,
+    "score": null,
+    "message": "missing <submission>/Solution.lean"
+  }
+}
