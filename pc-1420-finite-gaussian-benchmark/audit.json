@@ -1,0 +1,33 @@
+{
+  "direct_tensor_comparisons": [
+    {
+      "copies": 1,
+      "return_cutoff": 5,
+      "idler_cutoff": 4,
+      "full_dimension": 30,
+      "all_eigenvalues_agree_within": 1e-13
+    },
+    {
+      "copies": 2,
+      "return_cutoff": 4,
+      "idler_cutoff": 3,
+      "full_dimension": 150,
+      "all_eigenvalues_agree_within": 1e-13
+    },
+    {
+      "copies": 3,
+      "return_cutoff": 3,
+      "idler_cutoff": 2,
+      "full_dimension": 200,
+      "all_eigenvalues_agree_within": 1e-13
+    }
+  ],
+  "bounds": {
+    "half_overlap": [
+      "0.99963015053425",
+      "0.99963015053426"
+    ],
+    "quantum_to_coherent_exponent_ratio_lower": "1.51490341",
+    "coherent_four_pair_error_strictly_above": "0.48236"
+  }
+}

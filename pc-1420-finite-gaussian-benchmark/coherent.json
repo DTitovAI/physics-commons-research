@@ -1,0 +1,9 @@
+{
+  "full_coherent_helstrom_error": [
+    "0.483347847615",
+    "0.483347849374"
+  ],
+  "single_displaced_mode_cutoff": 200,
+  "photon_tail_contribution_upper": "0.000000001759",
+  "rounding_and_scalar_contribution_upper": "0.000000000001"
+}

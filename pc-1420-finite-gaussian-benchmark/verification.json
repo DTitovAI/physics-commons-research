@@ -1,0 +1,48 @@
+{
+  "small_cutoff": {
+    "copies": 4,
+    "cutoff_return": 130,
+    "cutoff_idler": 9,
+    "full_compressed_dimension": 9181136965,
+    "distinct_blocks": 1310,
+    "largest_block": 10,
+    "cutoff_measurement_error": [
+      "0.478913865934",
+      "0.478913865935"
+    ],
+    "certified_helstrom_error": [
+      "0.478887330196",
+      "0.478913865935"
+    ],
+    "cutoff_measurement_ratio_upper": "1.000055411235",
+    "contribution_eigensystem_rounding_upper": "0.00000000000001",
+    "contribution_cutoff_upper": "0.000026535738",
+    "tails_upper": [
+      "0.00000000069599",
+      "0.00000000071236"
+    ]
+  },
+  "larger_cutoff": {
+    "copies": 4,
+    "cutoff_return": 245,
+    "cutoff_idler": 17,
+    "full_compressed_dimension": 935698646610,
+    "distinct_blocks": 4428,
+    "largest_block": 18,
+    "cutoff_measurement_error": [
+      "0.478913865886",
+      "0.478913865887"
+    ],
+    "certified_helstrom_error": [
+      "0.478913865708",
+      "0.478913865887"
+    ],
+    "cutoff_measurement_ratio_upper": "1.000000000372",
+    "contribution_eigensystem_rounding_upper": "0.00000000000001",
+    "contribution_cutoff_upper": "0.000000000178",
+    "tails_upper": [
+      "0.00000000000001",
+      "0.00000000000001"
+    ]
+  }
+}
