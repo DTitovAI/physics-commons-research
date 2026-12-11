@@ -1,0 +1,33 @@
+{
+  "precision_bits": 192,
+  "sharp_interval": {
+    "sharp_interval_units": "m=hbar=1, time [-2,2]",
+    "trial_momentum_support": [
+      0,
+      3
+    ],
+    "trial_dimension": 3,
+    "sinc_taylor_order_in_y_squared": 28,
+    "uniform_kernel_error": "[3.05522589400473665490853208046146417613655132632950351433e-25 +/- 4.79e-82]",
+    "certified_eigenvalue_lower_bounds_in_descending_order": [
+      "0.0267",
+      "0.000018",
+      "0.0000000019"
+    ],
+    "tail_upper_at_T_P_squared_over_m_hbar_100": "[0.0132886523651518854946527499652291215640600244426973052696 +/- 5.20e-59]"
+  },
+  "z_star_bracket": [
+    "0.02795064597634911670",
+    "0.02795064597634911672"
+  ],
+  "root_function_at_endpoints": [
+    "[1.202426080819051006252749470953788942e-19 +/- 3.11e-56]",
+    "[-1.578212363105840627704622491601092447e-19 +/- 5.76e-56]"
+  ],
+  "negative_L2_state_at_z_0.027": {
+    "integral_divided_by_width_squared_before_normalization": "[-7.3 +/- 0.0343]",
+    "normalized_kernel_expectation": "[-5.77e-10 +/- 7.39e-13]"
+  },
+  "factor_two_total_negative_flux_upper_bound": "[0.030330085889910643300633271578636779463626953266355527441 +/- 5.83e-58]",
+  "minimum_outside_mass_at_flux_0.03845_with_U_0.0725": "[0.0004192453095782951780170953265275326927667577258310070817 +/- 8.62e-59]"
+}
