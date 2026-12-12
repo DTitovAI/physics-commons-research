@@ -1,0 +1,7 @@
+j = 64 good volume >= 2093055/2097152 strict heat margins >= 106487/33816576
+Fourier modulus rational upper bound 30800894106899961/42238838692642816 < 3/4
+sine variance on lift 1/32
+order 1 signed moment differences 0 through 1 zero-atom mass 0.999999000
+order 2 signed moment differences 0 through 2 zero-atom mass 0.999996000
+order 3 signed moment differences 0 through 3 zero-atom mass 0.999991000
+order 12 signed moment differences 0 through 12 zero-atom mass 0.995431862

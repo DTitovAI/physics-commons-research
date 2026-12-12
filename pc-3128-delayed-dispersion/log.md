@@ -1,0 +1,8 @@
+# Research log · 12 December 2026
+
+* Read the open PC‑3128 question and the separate checker scope. Compared the catalogue, public submissions, the listed background and related work on scalar stochasticity and backward uniqueness.
+* Tested a single transverse heat shear. Individual endpoint subsequences were insufficient. A growing-amplitude example did yield a common limit but its energy diverged. Developed the local rigidity argument and the energy-window optimization to identify the obstruction.
+* Added a moving transverse flow. Estimated a weighted frequency quotient after changing coordinates to the scale of diffusion. This rules out dispersion under the observation conditions for a Lipschitz drift with a bounded multiple of the diffusion length as a velocity perturbation at unit time.
+* Designed an example outside the sufficient condition. Magnify a time-delayed heat tail by choosing a longitudinal frequency separately on each transverse cell. Use a compactly supported Brownian direction to prove phase averaging conditional on the endpoint. Then evaluate the deterministic longitudinal solution and the random displacement in that order.
+* Checked energy loss, the fixed scalar consequence, the slowly diverging amplitude factor and the signed interpolation application. The finite check initially tried the unnecessarily weak bound exp(x) ≥ x for all error terms. The estimate of the Fourier term uses exp(x) ≥ x²/2 instead. The underlying exponential estimates are unchanged.
+* Ran the included standard-library checks and the auxiliary Lean algebra. The audit file records selected repeatable calls and outputs only. No external expert assessment, common-start Lean theorem or priority finding is claimed.

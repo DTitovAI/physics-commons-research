@@ -1,0 +1,8 @@
+eta squared (7613116791, 7613116792) times 10^-18
+max V/M^2 (4062973744973711, 4062973744973712) times 10^-18
+Sc 0.25 tested small and large frequency constants
+Sc 0.5 tested small and large frequency constants
+Sc 1 tested small and large frequency constants
+Sc 2 tested small and large frequency constants
+Sc 5 tested small and large frequency constants
+tested 98 support lines against 200 radii per lattice

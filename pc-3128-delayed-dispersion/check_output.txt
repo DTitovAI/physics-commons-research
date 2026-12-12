@@ -1,0 +1,5 @@
+Official status: no checker run or official verdict.
+The catalogue's scoped Lean target requires a single smooth initial datum. This
+partial result uses viscosity-dependent starts. Bounds.lean is supplementary
+algebra. It is not a Solution.lean submission for the registered theorem.
+See delay.txt, inverse.txt, moments.txt and lean-check.json for local tests.
