@@ -1,0 +1,6 @@
+X 2 modes 24 ordered pairs 552 equal-radii pairs 104 max line count 5 proxy cut 7/2
+X 4 modes 48 ordered pairs 2256 equal-radii pairs 240 max line count 7 proxy cut 13/2
+X 8 modes 100 ordered pairs 9900 equal-radii pairs 620 max line count 11 proxy cut 29/2
+X 16 modes 196 ordered pairs 38220 equal-radii pairs 1292 max line count 15 proxy cut 45/2
+X 32 modes 404 ordered pairs 162812 equal-radii pairs 3100 max line count 23 proxy cut 93/2
+PASS: finite pairing and kernel sign checks only
