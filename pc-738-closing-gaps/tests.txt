@@ -1,0 +1,3 @@
+25 sector-gradient controls, largest remainder divided by h 0.2222633
+500 angular deficit identities, incorrect half-coefficient rejected
+297 exact quadratic controls including separation of the two flat cases

@@ -1,0 +1,1 @@
+No checking program for this problem. The Physics Commons catalogue specifies expert review. Local controls and auxiliary Lean statements are separate from verification of the written proof.
