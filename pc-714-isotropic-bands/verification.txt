@@ -1,0 +1,6 @@
+OK: all 64 residues, 8 shifts of a single label, 8x8 character orthogonality
+OK: synthetic divergence-free pair, shell 3 energies 0 and 2, shell 4 unchanged
+OK: orders 2..12, 814 tensor monomials and signed probability checks
+OK: compact divergence correction on 343 cells with 147 zero net line fluxes
+OK: block fractions, gap margin, cutoff distances and 1000 ring bounds
+All finite checks passed. Analytic claims require mathematical review.
