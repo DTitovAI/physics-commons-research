@@ -1,0 +1,1 @@
+Official checker not run. The public type is Lean. Anonymous task access returned HTTP 401. There is no formal submission of the PDE theorem and no official score. Local auxiliary output is in lean-check.json and check.txt.

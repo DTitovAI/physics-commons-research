@@ -1,0 +1,3 @@
+signed chart: points 4290 high 2204 low 2086 at kinks 20 negative divergence 1051
+scale comparisons 7212
+near and far: radius power -1, log power 1/2; after Young: log power 1
