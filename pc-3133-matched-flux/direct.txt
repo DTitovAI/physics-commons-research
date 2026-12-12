@@ -1,0 +1,10 @@
+N=256 r=1/16 signed per shear flux and length 1.4935196
+N=1024 r=1/32 signed per shear flux and length 1.5091333
+N=4096 r=1/64 signed per shear flux and length 1.5053438
+N=16384 r=1/128 signed per shear flux and length 1.4981596
+N=65536 r=1/256 signed per shear flux and length 1.5000063
+core dimensionless variance, b=4 3.452267
+core dimensionless variance, b=8 3.786166
+core dimensionless variance, b=16 3.926365
+core dimensionless variance, b=32 3.981653
+Signed, core and square checks passed.

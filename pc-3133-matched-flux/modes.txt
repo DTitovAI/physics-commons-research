@@ -1,0 +1,19 @@
+N 16 degree 1 velocity modes 10 force modes 20 low force 0, inverse flux 4417/33410
+N 73 degree 1 velocity modes 10 force modes 20 low force 0, inverse flux 241558241/1819192960
+N 257 degree 1 velocity modes 10 force modes 20 low force 0, inverse flux 37083145001/279219241600
+N 23 degree 2 velocity modes 18 force modes 40 low force 0, inverse flux 5943984943057/894552043320
+N 45 degree 4 velocity modes 34 force modes 80 low force 0, inverse flux 689819746757447913201111/25289463937218659045920
+N 100 degree 9 velocity modes 74 force modes 180 low force 0, inverse flux 572739161431265209549216765912450401758467816989207466245244255480511657/3608529897591433606950969741605123925703688118072590454819854859697152
+Signed coefficient 3/2, l = 17/32. Checks passed.
+ramp degree 1 carrier modes 30 low residual 0, without correction nonzero
+ramp degree 1 carrier modes 30 low residual 0, without correction nonzero
+ramp degree 1 carrier modes 30 low residual 0, without correction nonzero
+ramp degree 1 carrier modes 30 low residual 0, without correction nonzero
+ramp degree 3 carrier modes 64 low residual 0, without correction nonzero
+ramp degree 3 carrier modes 64 low residual 0, without correction nonzero
+ramp degree 3 carrier modes 64 low residual 0, without correction nonzero
+ramp degree 3 carrier modes 64 low residual 0, without correction nonzero
+All time-dependent support checks passed.
+Matched sign-averaged tensors: 42 components through order 3. Eighth powers differ.
+27 fourth-difference checks passed, including carrier-only and shear-only observations.
+Fourth coefficients D4 and E4: 297/16384 6129/256

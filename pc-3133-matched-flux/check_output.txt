@@ -1,0 +1,9 @@
+No checking program for this problem. PC-3133 is listed for expert review.
+No official score, grade or independent verdict is claimed.
+
+Local supporting checks
+modes.txt    exact finite tests from modes.py
+direct.txt   floating-point consistency checks from direct.py
+lean-check.json   local Lean 4 check of 18 auxiliary lemmas in Bounds.lean
+
+See README.md for reproduction and limits. The main results are written proofs.
