@@ -1,0 +1,1 @@
+PC-90025 is listed for expert verification. The proposal's check.py scores JSON textures in the pinned discretization for part (a). No texture is submitted. There is no official checker verdict for these continuum inequalities in part (b). See check.txt for the two local rational calculations and lean-check.json for auxiliary algebra.
