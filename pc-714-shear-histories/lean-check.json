@@ -1,0 +1,13 @@
+{
+  "tool": "Lean 4 with Mathlib",
+  "command": "lake env lean Gap.lean",
+  "started_utc": "2026-12-12T10:02:12.796502+00:00",
+  "finished_utc": "2026-12-12T10:02:15.802309+00:00",
+  "lean_version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "sha256": "a88ddda1e26666ef2e71ae04d25b5692e9f4700b49c9570c568a0c4fe99c99e8",
+  "exit_code": 0,
+  "stdout": "'HistoryGap.hidden_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]\n'HistoryGap.independent_weighting' depends on axioms: [propext, Classical.choice, Quot.sound]\n'HistoryGap.attenuation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'HistoryGap.numerical_gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'HistoryGap.common_prediction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'HistoryGap.midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'HistoryGap.halving' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "stderr": "",
+  "scope": "Supplementary lemmas; this is not a registered benchmark submission."
+}

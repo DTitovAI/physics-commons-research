@@ -1,0 +1,8 @@
+Certified conservative lower bound for the normalized gap: 8933989/9000000 = 0.992665444
+Energy gap > 99/400. Worst absolute energy error > 99/800.
+Odd q terms with balanced signs through order 10: 138676
+Discrete illustration only: equal two-time entries: 1296
+Discrete later squared-mean gap (without transverse damping): 1152324371506782079/2594073385365405696 = 0.444214253
+Finite continuation coefficient-error tests: 870
+Exact two-step polynomial reconstructions checked: 25
+PASS. Finite tests supplement the written probability and PDE arguments.
