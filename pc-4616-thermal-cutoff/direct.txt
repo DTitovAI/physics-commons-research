@@ -1,0 +1,6 @@
+Gaussian endpoint and work integral: 800 scalar log-density identities passed.
+Five 52-coordinate 3D Galerkin drifts: phase divergence and energy tested.
+80 angular quadrature tests. Geometric / largest damping for L=1 through 32:
+0.64361 0.43398 0.34933 0.31161 0.29371 0.28495
+32 correlated Gaussian controls passed with the cross terms. Omitting one fails all 32.
+Finite diagnostics, not a simulation of a limiting Euler law.

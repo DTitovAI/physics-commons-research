@@ -1,0 +1,5 @@
+Conjugations: 400. Deliberate opposite work sign rejected: 375
+Projected stress matrices: 342
+14 cube cutoffs. First two angular coefficients 1/15 and -1/420.
+299 cutoff exponents, 59 Holder exponents. Critical variance power 4.
+These checks do not establish a positive resolved variance.

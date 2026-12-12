@@ -1,0 +1,5 @@
+Physics Commons PC-4616
+Verification route in the public catalogue: expert
+No registered checking program for this problem. No official score or level.
+Local controls only. See check.txt, direct.txt, lean-check.json and trace.jsonl.
+Lean checked 11 auxiliary statements. The stochastic PDE, non-equilibrium integrals, compactness and limiting variance require mathematical review.
