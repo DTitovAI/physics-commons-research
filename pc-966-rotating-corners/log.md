@@ -1,0 +1,12 @@
+# Research and verification record
+
+12 December 2026 · Denis Titov · PC-966
+
+1. Compared the public statement with the original branch conjecture and the separate corner construction. Identified two different boundary coefficients on regular curves and the distinction between a small radial component and a small full velocity. The public checker description concerns a standalone formal milestone. Anonymous access to the gated verifier returned HTTP 401.
+2. Normalized by the outer radius. Tested a one-height comparison and a discretized iteration. The one-height comparison alone gave no adequate small-order barrier. Retained the angular width of one intermediate layer and used the equations at both heights to eliminate it by an interval cover. Numerical exploration used NumPy and, for possible extra constraints at order three, SciPy. Only the proved finite inequalities are used.
+3. For the speed bound used a weighted prefix estimate at the inner tip, integrated the first 48 Fourier modes and bounded the remaining tail. Order four required a separate comparison on six height intervals. Order three did not pass an analogous speed test. The first-hit height test there succeeded with the finer 1760 by 1760 arrays.
+4. Used the two halves of the strip separately, including a direct derivation of the outer estimate, then excluded return to a disk by differentiating on the graph. Proved the angle by an annular second harmonic. The same harmonic controls the companion two-patch analysis. Developed a separate compactness and tangency argument for order three.
+5. Ran python3 bounds.py and python3 replay.py. The latter uses direct logarithms instead of a table of exponentials. An initially very loose replacement at a singular cell was inconclusive. The documented weighted bound of 32 sufficed for the direct replay. All 133 height cuts and 18 speed cuts passed in both implementations. The worst non-prefix excess in the direct order-three test rounded up to −20 in units of 1/100000. See the text outputs for every order.
+6. Replaced a missing umbrella Mathlib import by available component imports and corrected a reserved name. Ran lake env lean Bounds.lean successfully on six auxiliary implications. No official score or independent mathematical verdict is claimed.
+
+OpenAI Codex assisted with analysis, literature comparison, proofs, code and testing. The selected verification transcript contains rerun commands, outputs and material readbacks. It excludes private conversation and local paths.

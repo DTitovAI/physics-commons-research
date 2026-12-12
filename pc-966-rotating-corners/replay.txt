@@ -1,0 +1,15 @@
+m 3 L 1760 number of cuts 38 worst signed excess excluding strict-prefix test in 1/100000 -20
+m 4 L 400 number of cuts 25 worst signed excess excluding strict-prefix test in 1/100000 -27
+m 5 L 200 number of cuts 10 worst signed excess excluding strict-prefix test in 1/100000 -91
+m 6 L 200 number of cuts 10 worst signed excess excluding strict-prefix test in 1/100000 -700
+m 7 L 200 number of cuts 10 worst signed excess excluding strict-prefix test in 1/100000 -1199
+m 8 L 200 number of cuts 10 worst signed excess excluding strict-prefix test in 1/100000 -1615
+m 9 L 200 number of cuts 10 worst signed excess excluding strict-prefix test in 1/100000 -1964
+m 10 L 200 number of cuts 10 worst signed excess excluding strict-prefix test in 1/100000 -2261
+m 11 L 200 number of cuts 10 worst signed excess excluding strict-prefix test in 1/100000 -2516
+m 4 L 368 number of cuts 1 worst signed excess excluding strict-prefix test in 1/100000 -2519
+m 4 L 384 number of cuts 2 worst signed excess excluding strict-prefix test in 1/100000 -86
+m 4 L 400 number of cuts 3 worst signed excess excluding strict-prefix test in 1/100000 -94
+m 4 L 416 number of cuts 3 worst signed excess excluding strict-prefix test in 1/100000 -80
+m 4 L 432 number of cuts 4 worst signed excess excluding strict-prefix test in 1/100000 -76
+m 4 L 448 number of cuts 5 worst signed excess excluding strict-prefix test in 1/100000 -91

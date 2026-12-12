@@ -1,0 +1,22 @@
+height 3 4.4 all cuts excluded
+height 4 2.8 all cuts excluded
+height 5 2.9 all cuts excluded
+height 6 2.9 all cuts excluded
+height 7 2.9 all cuts excluded
+height 8 2.9 all cuts excluded
+height 9 2.9 all cuts excluded
+height 10 2.9 all cuts excluded
+height 11 2.9 all cuts excluded
+speed 4 through 23 tenths: all cuts excluded
+speed 4 through 24 tenths: all cuts excluded
+speed 4 through 25 tenths: all cuts excluded
+speed 4 through 26 tenths: all cuts excluded
+speed 4 through 27 tenths: all cuts excluded
+speed 4 through 28 tenths: all cuts excluded
+speed 4 2.2 bound in units 1/10000 9312
+speed 5 2.9 bound in units 1/10000 11928
+speed 6 2.9 bound in units 1/10000 12369
+speed 7 2.9 bound in units 1/10000 12689
+speed 8 2.9 bound in units 1/10000 12931
+speed 9 2.9 bound in units 1/10000 13121
+speed 12 4 bound in units 1/10000 17953
