@@ -1,0 +1,4 @@
+L 4 all lower powers vanish, first two coefficients 137/2048 -19889/1024
+L 6 all lower powers vanish, first two coefficients -15961/663552 30454913/2985984
+L 8 all lower powers vanish, first two coefficients 67745897/8589934592 -19164662653/4294967296
+R 21178908 lower coefficient 1295532809/20000000000 > 1/16
