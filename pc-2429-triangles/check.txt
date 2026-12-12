@@ -1,0 +1,5 @@
+strain identities: 6561
+nonzero wave tests: 6480
+affine face tests: 450
+Pointwise two-distance identity verified on all 40 coordinate impulses.
+All exact checks passed.

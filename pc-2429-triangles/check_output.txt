@@ -1,0 +1,9 @@
+No checking program for this problem. PC-2429 is listed for expert review.
+No official score, grade or independent verdict is claimed.
+
+Local supporting checks
+check.txt    exact finite tests from check.py
+direct.txt   floating-point consistency checks from direct.py
+lean-check.json   local Lean 4 check of 9 auxiliary lemmas in Bounds.lean
+
+See README.md for reproduction and limits. The main results are written proofs.

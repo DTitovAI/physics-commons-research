@@ -1,0 +1,2 @@
+36 direct physical convolutions match projected convection plus transport.
+All three divergence-free tests passed.
