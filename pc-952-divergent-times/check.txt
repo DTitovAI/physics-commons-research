@@ -1,0 +1,2 @@
+horizon 1, base 8 last 41 pieces 34 error cap 1/8589934592
+time derivative and viscosity signs: 5832 exact comparisons

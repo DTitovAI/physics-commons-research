@@ -1,0 +1,1 @@
+The registered Lean scope asks for uniqueness for every finite-energy datum. This written submission addresses a class of data. Anonymous access to the package returned HTTP 401. No official checker run, formal submission or score. See lean-check.json for local auxiliary Lean checks and check.txt for the exact finite tests.
