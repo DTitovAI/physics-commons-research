@@ -1,0 +1,4 @@
+No checking program for this problem. The catalogue requests expert review.
+certificate.txt is the output of the local exact-arithmetic residual check
+for three one-way examples. Other outputs are local consistency tests.
+No official score or independent mathematical verification is claimed.

@@ -1,0 +1,6 @@
+limiting curve 0.80884878 0.32455693
+ell 8.0000 mass 1.0000000000 residual 6.9e-15 defect 2.37e-06 fluxes 0.849808 0.375205 0.849808 0.375205
+ell 16.0000 mass 1.0000000000 residual 2.5e-14 defect 9.23e-08 fluxes 0.840135 0.352017 0.840135 0.352017
+ell 32.0000 mass 1.0000000000 residual 8.9e-14 defect 2.88e-08 fluxes 0.827286 0.338346 0.827286 0.338346
+ell 64.0000 mass 1.0000000000 residual 1.6e-12 defect 2.09e-08 fluxes 0.818324 0.331444 0.818324 0.331444
+Checks passed for finite matrices. The limiting profile is an analytical result.

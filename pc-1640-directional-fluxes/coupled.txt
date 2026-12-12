@@ -1,0 +1,21 @@
+scale  6 lambda +0.60 sign +1 steps   379 error 0.0695697 opposite 0.021783 energy defect 2.14e-08 residual 0.0611 -> 0.01327
+scale 12 lambda +0.60 sign +1 steps  1121 error 0.0368689 opposite 0.0045805 energy defect 1.13e-07 residual 0.02888 -> 0.001161
+scale 24 lambda +0.60 sign +1 steps  4015 error 0.0201443 opposite 0.00091479 energy defect 1.57e-06 residual 0.014 -> 0.0007909
+scale 12 lambda +0.60 sign +1 steps  2242 error 0.0368688 opposite 0.0045805 energy defect 5.18e-10 residual 0.02888 -> 0.001161
+same cutoff, half-step difference 3.1356e-06
+scale  6 lambda -0.60 sign -1 steps   403 error 0.0980019 opposite 0.011906 energy defect 3.61e-08 residual 0.06293 -> 0.004429
+scale 12 lambda -0.60 sign -1 steps  1195 error 0.0480164 opposite 0.0024787 energy defect 1.75e-07 residual 0.03252 -> 0.000471
+scale 24 lambda -0.60 sign -1 steps  4278 error 0.0245714 opposite 0.00059444 energy defect 1.65e-06 residual 0.01483 -> 0.0002937
+scale 12 lambda -0.60 sign -1 steps  2390 error 0.0480159 opposite 0.0024787 energy defect 1.19e-10 residual 0.03252 -> 0.000471
+same cutoff, half-step difference 4.4102e-06
+scale  6 lambda +0.60 sign -1 steps   403 error 0.0716823 opposite 0.022204 energy defect 1.79e-08 residual 0.05485 -> 0.008892
+scale 12 lambda +0.60 sign -1 steps  1195 error 0.039963 opposite 0.0046106 energy defect 9.51e-08 residual 0.02483 -> 0.001624
+scale 24 lambda +0.60 sign -1 steps  4278 error 0.0223599 opposite 0.00099536 energy defect 1.41e-06 residual 0.01351 -> 0.00112
+scale 12 lambda +0.60 sign -1 steps  2390 error 0.0399631 opposite 0.0046106 energy defect 4.77e-10 residual 0.02483 -> 0.001624
+same cutoff, half-step difference 2.7941e-06
+scale  6 lambda +0.00 sign +1 steps   379 error 0.0676085 opposite 0 energy defect 3.24e-08 residual 0 -> 0
+scale 12 lambda +0.00 sign +1 steps  1121 error 0.0328943 opposite 0 energy defect 1.46e-07 residual 0 -> 0
+scale 24 lambda +0.00 sign +1 steps  4015 error 0.0163283 opposite 0 energy defect 1.73e-06 residual 0 -> 0
+scale 12 lambda +0.00 sign +1 steps  2242 error 0.032894 opposite 0 energy defect 4.16e-10 residual 0 -> 0
+same cutoff, half-step difference 3.9035e-06
+Time-domain checks passed. No inference on the infinite-age limit from finite runs.

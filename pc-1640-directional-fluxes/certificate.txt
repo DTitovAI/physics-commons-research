@@ -1,0 +1,12 @@
+s 8 N 32 L1 defect <= 143 / 10^12
+K 2 parallel (849807717, 849807719) perpendicular (924159469, 924159471) units 10^-9
+K 4 parallel (499494326, 499494328) perpendicular (748381407, 748381409) units 10^-9
+K 6 parallel (107135393, 107135394) perpendicular (375204858, 375204859) units 10^-9
+s 16 N 64 L1 defect <= 1 / 10^12
+K 4 parallel (885370032, 885370033) perpendicular (952327258, 952327259) units 10^-9
+K 8 parallel (474728020, 474728021) perpendicular (730570880, 730570881) units 10^-9
+K 12 parallel (125247119, 125247120) perpendicular (411845368, 411845369) units 10^-9
+s 32 N 128 L1 defect <= 4 / 10^12
+K 8 parallel (875101947, 875101948) perpendicular (947790180, 947790181) units 10^-9
+K 16 parallel (490555208, 490555209) perpendicular (714270316, 714270317) units 10^-9
+K 24 parallel (134172246, 134172247) perpendicular (396940831, 396940832) units 10^-9
