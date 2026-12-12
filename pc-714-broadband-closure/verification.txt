@@ -1,0 +1,31 @@
+Independent shear expansion matches all retained boundary terms.
+Higher polynomial Hessian 0.003498421895
+Edge extremum in 0.633965990000 0.633966010000
+Half range given fourth moments 0.000116882960 0.000116883590
+Fourth-moment error in percentage points 0.01558439 0.01558448
+Bernstein cells, upper edge tests, lower edge tests: [2164, 5, 5]
+M 3 finite error 0.000000000003 S 0.000000085207 L 0.671356950795 bootstrap 0.000000286614 < 0.000000300000
+y 0.196324407738 z 0.000000453087 omitted polynomial 0.000000000069 error 0.000000747335
+M 7/2 finite error 0.000000000005 S 0.000000277062 L 0.750197017132 bootstrap 0.000001252319 < 0.000001300000
+y 0.249357754482 z 0.000001495766 omitted polynomial 0.000000000201 error 0.000002494523
+M 4 finite error 0.000000000008 S 0.000000770930 L 0.828590321067 bootstrap 0.000004913888 < 0.000005000000
+y 0.307092447416 z 0.000005242759 omitted polynomial 0.000000000513 error 0.000009213735
+Center full transfer bounds 0.022927608134 0.022929108135
+Covariance error in percentage points 1.52850720 1.52860721
+Optimal error reduction factor 98.078815 98.085761
+Rounded estimator error (pp) 0.015593812000 with 0.001 absolute noise 0.019687660000
+High-shell H[0..5] bounds: 0.2516948 0.3818515 0.6028939 1.0092247 1.8671433 5.2821752
+Lattice inverse fourth power sum below 16.961028
+Strain integral and amplification below 0.336268334303 1.399714565856
+Dual H[0..3] bounds: 0.2998170 0.9531784 3.6964691 18.6361639
+Quadratic error coefficient below 5.313308596942
+Matched edge slopes above 0.1508199 0.1446388
+Symmetric amplitude slope above 0.1809256
+Centered half-gap coefficient above 0.0128012
+Tail fraction 1/10000 of core. Filtered, bounded, centered filtered, centered bounded (pp)
+upper 0.5171248 0.7106860 0.1255939 0.1329939
+gain above 2.9557 2.1507 12.1701 11.4930
+Tail fraction 1/1000000 of core. Filtered, bounded, centered filtered, centered bounded (pp)
+upper 0.0648470 0.0835371 0.0166939 0.0167679
+gain above 23.5709 18.2972 91.5608 91.1567
+All finite certificates passed.

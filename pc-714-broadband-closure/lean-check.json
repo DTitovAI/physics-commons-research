@@ -1,0 +1,13 @@
+{
+  "tool": "Lean 4 with Mathlib",
+  "command": "lake env lean Robust.lean",
+  "started_utc": "2026-12-12T13:05:39.513697+00:00",
+  "finished_utc": "2026-12-12T13:05:42.239027+00:00",
+  "lean_version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "sha256": "fec02a5604ad61da0b26676a95374dce55c15fdc5e45ffced57d2a439b31e8d0",
+  "exit_code": 0,
+  "stdout": "'FlowObservations.defect_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FlowObservations.clip_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FlowObservations.harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FlowObservations.clip_harmonics' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FlowObservations.rule_perturbation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FlowObservations.paired_edge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FlowObservations.centered_edge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FlowObservations.signed_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FlowObservations.weighted_rate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FlowObservations.patch_error' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FlowObservations.transfer_error' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FlowObservations.band_centered' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FlowObservations.parity_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FlowObservations.transfer_constants' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FlowObservations.scale_slack' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FlowObservations.forecast_gains' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "stderr": "",
+  "scope": "Supplementary lemmas; this is not a registered benchmark submission."
+}
