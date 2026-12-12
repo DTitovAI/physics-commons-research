@@ -1,0 +1,5 @@
+Exact weighted trial bounds checked: 648
+Mode pairs / nonzero / reach low in one step: 50176 47648 1456
+Episode and residual identities checked: 1280
+Running-minimum weighted updates checked: 4374
+Finite checks only. No lifetime or turbulent stationary law estimated.

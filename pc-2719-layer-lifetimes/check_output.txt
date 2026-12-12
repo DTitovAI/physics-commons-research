@@ -1,0 +1,5 @@
+Physics Commons PC-2719
+Verification route in the public catalogue: expert
+No registered checking program for this problem. No official score or level.
+Local controls only. See check.txt, direct.txt, lean-check.json and trace.jsonl.
+Lean checked 7 auxiliary statements. The PDE, hitting-time, control and stationary-law arguments require mathematical review.

@@ -1,0 +1,6 @@
+Equal shell gives no low response. Neighboring pair spans both low phases.
+Low velocity limit in component 1: -4 sin(y)
+epsilon=1e-06  total error 0.08887  low error 2.47e-05
+epsilon=1e-08  total error 0.008887  low error 2.47e-07
+epsilon=1e-10  total error 0.0008887  low error 2.47e-09
+Eight 3D dealiased checks passed for transport cancellation and relative energy.
