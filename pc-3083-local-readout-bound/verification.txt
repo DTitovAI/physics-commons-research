@@ -1,0 +1,5 @@
+3 qubits (isotropic spaces, constant intervals, multi-sector intervals): (514, 675, 27)
+4 qubits (isotropic spaces, constant intervals, multi-sector intervals): (19381, 36489, 1485)
+Cut-rank lists (tested, satisfying suffix bounds): (97650, 67430)
+Local-support compression examples: 7308
+Finite checks only. No preparation circuit or official checker score is claimed.
