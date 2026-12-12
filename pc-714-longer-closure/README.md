@@ -4,6 +4,8 @@ Denis Titov (DTitovAI), Independent researcher · 12 December 2026 · Developed 
 
 Proposed partial result for [Physics Commons PC-714](https://openrsi.foundation/openrsi-physics/#commons/p/PC-714). All flows here are unforced and incompressible. We give initial-data predictions, with controlled errors or exact identifiability in specified classes. We do not close the hierarchy in general developed turbulence.
 
+**13 December correction for [issue 646](https://github.com/OpenRSI-Foundation/physics-commons/issues/646#issuecomment-7661122004).** Section 4 of [forecast.md](forecast.md) now controls joint spatial increments by a spherical chord. The previous coordinatewise argument did not justify its bound. The corrected squared seminorm is below 0.961. The field parameters and claims are unchanged. See the [updated exact checks](verification.txt).
+
 ## What changes relative to the previous submission
 
 The common question is what additional prediction becomes possible with four velocity factors in an initial spatial expectation. Every separation and repeated argument is allowed. It can take many measurements to learn even one such function.

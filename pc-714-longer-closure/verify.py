@@ -102,7 +102,11 @@ def pairs():
     assert K<1<K*K+Q*Q and Q<F(1,2)<K
     assert A*A+B*B+C*C<1
     assert K*K*(B*B+C*C)+Q*Q*(A*A+C*C)<1
-    assert F(3,2)*(K**3*(B*B+C*C)+K*Q**2*C*C+Q**3*(A*A+C*C)+Q*K*K*C*C)<1
+    # Simultaneous increments via the unit sphere, forecast.md Section 4.
+    assert 0<Q<=K
+    chord=F(3,2)*(K**3*(B*B+C*C)+K*Q**2*C*C+Q**3*A*A)
+    assert chord==F(122958617507079,128000000000000)<F(961,1000)
+    print('Squared gradient half-Holder bound via chords:',chord,'< 0.961')
     m=F(1,100)*Q*Q/8
     heat=1-F(2,800)
     # Odd and even walk bounds for |A*K*t|<=0.09

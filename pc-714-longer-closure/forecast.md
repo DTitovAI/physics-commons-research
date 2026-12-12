@@ -84,7 +84,21 @@ $$
  r(A\cos(qz),\ B\cos(kx)-C\sin(kx)\cos(qz),\ 0),
  \qquad (A,B,C)=(0.59,0.50,0.625),\quad |r|\le1 .
 $$
-These starts have strict slack in the initial bounds. Squared speed and gradient are at most $A^2+B^2+C^2$ and $k^2(B^2+C^2)+q^2(A^2+C^2)$. For a single harmonic in one coordinate use $4\sin^2(y/2)\le1.5|y|$, by checking the maximum of $\sin^2 x-3x/4$ for $x\ge0$ at zero and the first local maximum. Split the gradient difference into its $x$ and $z$ increments. For the $x$ variation the sum of squared amplitudes is at most $k^2(B^2+C^2)+q^2C^2$. For $z$ it is at most $q^2(A^2+C^2)+k^2 C^2$. Cauchy–Schwarz bounds the squared half-Hölder seminorm by 1.5 times the sum of these bounds weighted respectively by $k,q$. The result is below one.
+These starts have strict slack in the initial bounds. Squared speed and gradient are at most $A^2+B^2+C^2$ and $k^2(B^2+C^2)+q^2(A^2+C^2)$. The following simultaneous-increment estimate replaces the coordinate splitting in the original version.
+
+For two physical points at distance $d$, set $\theta=kx$, $\phi=qz$ and use the unit vector
+$$
+ F(\theta,\phi)=(\sin\theta,\ \cos\theta\cos\phi,\ \cos\theta\sin\phi).
+$$
+Along the straight segment between the physical points its spherical length is at most $kd$ because the squared line element is $d\theta^2+\cos^2\theta\,d\phi^2$ and $q\le k$. Its endpoint angle $\alpha$ is at most both $kd$ and $\pi$. Consequently the squared chord is $4\sin^2(\alpha/2)\le(3/2)\alpha\le(3/2)kd$. To see the scalar inequality, maximize $\sin^2 y-3y/4$ on $[0,\pi/2]$. At the possible interior maximum $y=(\pi-\arcsin(3/4))/2$ we have $\sin^2 y=1/2+\sqrt7/8<3y/4$ by $\arcsin(3/4)<0.85$ and $\pi>3.14$. The endpoints also suffice. The same chord bound holds for a shift of $\theta$ by $\pi/2$.
+
+Now $\partial_x a_2=-rk(B F_1+C F_2)$, $\partial_z a_2=rq C\sin\theta\sin\phi$ uses the third coordinate after a shift up to sign, and $\partial_z a_1=-rq A\sin\phi$ only needs the circle bound with speed $q$. Apply Cauchy–Schwarz to the first two components of **one** chord. Sum squares over the three distinct matrix entries to obtain
+$$
+ [\nabla a]_{1/2}^2
+ \le \tfrac32\left(k^3(B^2+C^2)+kq^2 C^2+q^3 A^2\right)
+ =\frac{122958617507079}{128000000000000}<0.961 .
+$$
+This uses no orthogonality between the increments in $x$ and $z$. All matched fields and the band predictions below are unchanged.
 
 The first velocity is a free heat mode. The second is $r e^{-\nu k^2t}\operatorname{Re}(e^{ikx}f(t,qz))$ with
 $$

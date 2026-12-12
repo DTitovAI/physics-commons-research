@@ -6,6 +6,7 @@ horizon | s upper | orders 2, 3 and 4 upper bounds divided by t, t^2 and t^3
 1/10 0.16369629 2.08630829 2.86735455 7.21547266
 1/8 0.30993653 2.10783036 3.14903344 9.02737971
 Covered time greater than 12520626 / 100000000. Endpoint upper bounds U, G, B: 3.27887377 13.10022431 202.85673684
+Squared gradient half-Holder bound via chords: 122958617507079/128000000000000 < 0.961
 Matched-pair lower coefficients above 2303413/10000000 477155/10000000 73361/10000000
 Time 3006/625 upper bounds for |J0|, viscous comparison and strain integral: 0.00001327 0.00001002 1.81437983
 Amplification below 6.13726883 missing fractions below 0.00001155 0.00756035
