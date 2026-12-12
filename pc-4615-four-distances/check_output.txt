@@ -1,0 +1,4 @@
+PC-4615 is listed for expert verification in the public Founding Collection.
+No checking program for this problem. No official verdict, grade or score.
+The exact-arithmetic verifier checks interpolation errors, the near-minimax bounds and the viscosity multiplier. The direct NumPy calculation is a finite test of the normalization and storage correction. Lean checks five auxiliary inequalities.
+See certificate.txt, direct.txt, lean-check.json and the accompanying written arguments.

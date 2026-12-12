@@ -1,0 +1,5 @@
+equilibrium 12 ordered triples
+direct 6.300000000, corrected 6.300000000, storage 0.000000000
+instantaneous 102 ordered triples
+direct 0.024699799, corrected 0.024699799, storage 0.000376178
+Direct checks passed

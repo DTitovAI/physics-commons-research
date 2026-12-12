@@ -1,0 +1,12 @@
+Radii 1 162522147/100000000 128002069/50000000 3
+Weights (L1 error < 1e-17) 2.35183117685511604288 -1.86560567071939818633 0.85509971256625690402 -0.34330461928437610585
+Primal norm < 5.415841181
+Interpolation norm for r^2 in 0 10 below 5.415841181 subintervals 1 max depth 0
+Interpolation norm for r^2 in 1 9 below 1.6747 subintervals 8 max depth 7
+Dual coefficients -300.69893362830876 1140.53008121500242 -1443.90185749662003 609.48655108935152
+Bernstein subintervals 31 max depth 16 dual norm <= 1+1e-10
+Lower bound > 5.415841178
+For every integer n >= 5, -0.112 < Psi_n < 0.999
+n Psi_n in (-5.5,11.1), tail absolute bound 3.7547836 + 1e-7
+Largest finite values of n Psi_n near n 15 50
+All checks passed
