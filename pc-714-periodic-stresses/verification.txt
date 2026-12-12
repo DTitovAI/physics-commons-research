@@ -1,0 +1,10 @@
+Tensor interpolation, degrees 1..12: 818 exact monomial tests.
+Cyclic Euler polynomial degree 7 T = 1/4 modes per coefficient [6, 12, 18, 48, 90, 156, 264, 384]
+Integral gradient upper 0.899206945790 viscous residual upper 0.000000367502
+Integral polynomial residual upper 0.000000782043 L2 error upper 0.000002825179
+Integrated outward transfer 0.022924507381 0.022931945337
+Initial-energy fraction 0.030566009842 0.030575927116
+Reynolds pairing at T 0.721502357163 0.721527077508
+Polynomial 3/4 minus first-shell energy 0.022928413859 0.022928413860
+Polynomial stress pairing 0.721514717335 0.721514717336
+All strict rational endpoints in example.md verified.

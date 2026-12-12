@@ -1,0 +1,13 @@
+{
+  "tool": "Lean 4 with Mathlib",
+  "command": "lake env lean Closure.lean",
+  "started_utc": "2026-12-12T10:45:07.363520+00:00",
+  "finished_utc": "2026-12-12T10:45:20.112353+00:00",
+  "lean_version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "sha256": "c8c56ac7983193526de9769737c3a2b640f358c8f99cefc1f7a09ecd40549cef",
+  "exit_code": 0,
+  "stdout": "'PeriodicClosure.match_test' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PeriodicClosure.covariance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PeriodicClosure.energy_margin' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PeriodicClosure.force_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PeriodicClosure.net_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PeriodicClosure.improve_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PeriodicClosure.contraction_ball' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "stderr": "",
+  "scope": "Supplementary lemmas; this is not a registered benchmark submission."
+}
