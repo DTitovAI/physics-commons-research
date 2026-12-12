@@ -1,0 +1,1 @@
+No checking program for this problem. PC-714 is designated for expert evaluation. No official score or external verdict. See check.txt for the finite exact tests and lean-check.json for the local auxiliary lemmas.

@@ -1,0 +1,6 @@
+Exact physical convolution: 50 feedback fields, 100 moving-cutoff fields, 5 mean tests.
+Low pair transfer at unit amplitude +/-3/8. Moving sphere +/-L*c_L^2/4.
+Projection, 2L generation, energy balance, matched spectra and mean identity passed.
+D = 1 samples per law = 128 exact covariance and observation law matched, signed trace gain = 3/4
+D = 2 samples per law = 512 exact covariance and observation law matched, signed trace gain = 3/4
+Kernel projector, two restrictions and leverage checks passed for D = 1, 2, 7, 13.
