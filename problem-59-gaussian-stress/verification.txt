@@ -1,0 +1,6 @@
+Spectral triples: 969 feasible traceless diagonals: 161601
+Full rational matrix checks: 6000
+Two branch maxima (rounded): 0.362089955684 0.362089955684
+Reduction compared with 4/9 in the defect bound: 18.529760%
+Gaussian realization basis: all 49 Gram entries correct
+PASS. These checks do not test a general Euler solution.
