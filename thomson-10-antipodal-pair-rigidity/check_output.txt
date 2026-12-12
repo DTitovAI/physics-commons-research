@@ -1,0 +1,17 @@
+  N=9 piece 0 close pair present: LB=25.765386480000 E_up=25.759986531270 excluded=True boxes=368886 11.4s
+  N=9 piece 1 pair exclusion: LB=25.760999999988 E_up=25.759986531270 excluded=True boxes=3197412 7.9s
+  N=9 piece 2 pair exclusion: LB=25.760999999988 E_up=25.759986531270 excluded=True boxes=29734 0.1s
+  N=9 piece 3 pair exclusion: LB=25.760999999988 E_up=25.759986531270 excluded=True boxes=9782 0.1s
+  N=9 piece 4 three-point exclusion: LB=25.759999999980 E_up=25.759986531270 excluded=True boxes=3531178 26.9s
+  N=9 piece 5 three-point exclusion: LB=25.759999999980 E_up=25.759986531270 excluded=True boxes=622290 6.7s
+  N=9 piece 6 three-point exclusion: LB=25.759999999980 E_up=25.759986531270 excluded=True boxes=1585698 12.8s
+  N=9 piece 7 three-point energy bound: LB=25.757499999996 E_up=25.759986531270 excluded=False boxes=4079450 33.4s
+  N=10 piece 0 close pair present: LB=32.723699400000 E_up=32.716949460148 excluded=True boxes=1024502 2.3s
+  N=10 piece 1 pair exclusion: LB=32.717999999970 E_up=32.716949460148 excluded=True boxes=3655040 9.2s
+  N=10 piece 2 three-point exclusion: LB=32.716999999980 E_up=32.716949460148 excluded=True boxes=1344366 11.0s
+  N=10 piece 3 three-point exclusion: LB=32.716999999980 E_up=32.716949460148 excluded=True boxes=2212646 19.2s
+  N=10 piece 4 mid55: LB=32.717000000000 E_up=32.716949460148 excluded=True boxes=4842632 46.9s
+  N=10 piece 5 edge8f: LB=32.716970000000 E_up=32.716949460148 excluded=True boxes=6728448 79.0s
+  N=10 piece 6 m95b: LB=32.716970000000 E_up=32.716949460148 excluded=True boxes=11844486 149.9s
+  N=10 piece 7 cap8: LB=32.715880000000 E_up=32.716949460148 excluded=False boxes=12641432 164.2s
+{"valid": true, "level": "A", "milestone": "L1", "score": 17.121742, "message": "N=9: progress 0.196, global lower bound 25.7575000000 (rel gap 9.65e-05), remaining area fraction 1.68e-02; N=10: progress 0.281, global lower bound 32.7158800000 (rel gap 3.27e-05), remaining area fraction 3.01e-03", "results": {"9": {"progress": 0.195575, "progress_parts": [0.338451, 0.443849, 0.0, 0.0], "covered": true, "global_LB": 25.757499999996, "rel_gap": 9.652687515995658e-05, "remaining_fraction": 0.016772692411928948, "remaining_box": [-0.88, -0.7, 0.335, 0.52], "localised": false, "unique": false, "E_up": 25.759986531269835}, "10": {"progress": 0.281362, "progress_parts": [0.495203, 0.630247, 0.0, 0.0], "covered": true, "global_LB": 32.71588, "rel_gap": 3.268825540435945e-05, "remaining_fraction": 0.0030131029380351788, "remaining_box": [-1.0, -0.95, 0.4, 0.52], "localised": false, "unique": false, "E_up": 32.71694946014759}}, "bnb_kernel": "numba"}
