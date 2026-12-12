@@ -1,0 +1,8 @@
+moving tube: ball 5/3 cubic 5/3 4/3 near M,Z 2 1 far M,Z 2 1
+line: smoothing 19/14 p 60/19 stretch Z 209/210 Young Y 421/211
+cylindrical divergence: exact identities 432
+pinch gamma 1/10 powers: positive integral -3 M^2 Z -53/20
+pinch gamma 1/4 powers: positive integral -3 M^2 Z -23/8
+pinch gamma 1/3 powers: positive integral -3 M^2 Z -3
+slope identity incl. sign reversals: 10000
+PASS: algebra and scale checks only

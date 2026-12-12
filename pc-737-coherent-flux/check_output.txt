@@ -1,0 +1,5 @@
+PC-737 · no official verdict.
+The public catalog lists Lean verification. The anonymous request for environment/task/task.md in the registered problem package returned HTTP 401. No authenticated data were used. No official check was run. There is no submission/Solution.lean in this written-proof package.
+
+The local Lean file establishes seven auxiliary lemmas only. The Python run checks finite identities. The moving-chart argument, both interpolation estimates, the weak–strong passage and the sharpness construction require mathematical review.
+See lean-check.json for compiler output and check.txt for reproducible local arithmetic. Neither is an official grade.
