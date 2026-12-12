@@ -1,0 +1,13 @@
+{
+  "tool": "Lean 4 with Mathlib",
+  "command": "lake env lean Minimax.lean",
+  "started_utc": "2026-12-12T11:59:01.811966+00:00",
+  "finished_utc": "2026-12-12T11:59:04.555208+00:00",
+  "lean_version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "sha256": "86fd85bf4b8a6ff3f51626e7f30bf1aac0cd562fc7f7874589669dbba3b8bb51",
+  "exit_code": 0,
+  "stdout": "'ShellMinimax.p_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShellMinimax.recover_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShellMinimax.leading_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShellMinimax.worst_case' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShellMinimax.midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShellMinimax.edge_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShellMinimax.bootstrap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShellMinimax.ratio_check' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "stderr": "",
+  "scope": "Supplementary lemmas; this is not a registered benchmark submission."
+}

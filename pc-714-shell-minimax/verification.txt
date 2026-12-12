@@ -1,0 +1,31 @@
+Edge extremum in 0.633965990000 0.633966010000
+Half range given fourth moments 0.000116882960 0.000116883590
+Fourth-moment error in percentage points 0.01558439 0.01558448
+degree 1 P,D terms 6 6
+degree 2 P,D terms 12 12
+degree 3 P,D terms 18 18
+degree 4 P,D terms 60 60
+degree 5 P,D terms 132 132
+degree 6 P,D terms 252 252
+degree 7 P,D terms 498 498
+degree 8 P,D terms 840 840
+degree 9 P,D terms 1410 1410
+degree 10 P,D terms 2172 2172
+degree 11 P,D terms 3378 3378
+degree 12 P,D terms 4788 4788
+degree 13 P,D terms 7008 7008
+degree 14 P,D terms 9492 9492
+Independent shear expansion matches all retained boundary terms.
+Higher polynomial Hessian 0.003498421895
+Bernstein cells, upper edge tests, lower edge tests: [2164, 5, 5]
+M 3 finite error 0.000000000003 S 0.000000085207 L 0.671356950795 bootstrap 0.000000286614 < 0.000000300000
+y 0.196324407738 z 0.000000453087 omitted polynomial 0.000000000069 error 0.000000747335
+M 7/2 finite error 0.000000000005 S 0.000000277062 L 0.750197017132 bootstrap 0.000001252319 < 0.000001300000
+y 0.249357754482 z 0.000001495766 omitted polynomial 0.000000000201 error 0.000002494523
+M 4 finite error 0.000000000008 S 0.000000770930 L 0.828590321067 bootstrap 0.000004913888 < 0.000005000000
+y 0.307092447416 z 0.000005242759 omitted polynomial 0.000000000513 error 0.000009213735
+Center full transfer bounds 0.022927608134 0.022929108135
+Covariance error in percentage points 1.52850720 1.52860721
+Optimal error reduction factor 98.078815 98.085761
+Rounded estimator error (pp) 0.015593812000 with 0.001 absolute noise 0.019687660000
+Uniform complex errors and strict concavity verified.
