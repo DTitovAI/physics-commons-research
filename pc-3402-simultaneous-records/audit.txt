@@ -1,0 +1,1 @@
+144 mixed states, M=2,3,4: entropy, shared variance and local record checks passed

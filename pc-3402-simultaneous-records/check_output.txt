@@ -1,0 +1,1 @@
+No checking program for this problem. The public verification type is expert. Auxiliary checks only. See lean-check.json, audit.txt and check.txt. No score or external assessment is claimed.

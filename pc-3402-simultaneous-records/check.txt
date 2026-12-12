@@ -1,0 +1,3 @@
+M=2..12: double commutators, Casimir, interaction and spin dimensions agree
+YY derivative for the real product at time 0: s^2 + 2/M
+10001 rational square-completion checks
