@@ -1,0 +1,16 @@
+Pressure, transport, and comparison constants passed.
+horizon | s upper | orders 2, 3 and 4 upper bounds divided by t, t^2 and t^3
+1/64 0.01647950 2.02664713 2.50884344 5.39121844
+1/32 0.03454590 2.02825172 2.52859367 5.49485053
+1/16 0.07897950 2.05505462 2.65325331 6.06677840
+1/10 0.16369629 2.08630829 2.86735455 7.21547266
+1/8 0.30993653 2.10783036 3.14903344 9.02737971
+Covered time greater than 12520626 / 100000000. Endpoint upper bounds U, G, B: 3.27887377 13.10022431 202.85673684
+Matched-pair lower coefficients above 2303413/10000000 477155/10000000 73361/10000000
+Time 3006/625 upper bounds for |J0|, viscous comparison and strain integral: 0.00001327 0.00001002 1.81437983
+Amplification below 6.13726883 missing fractions below 0.00001155 0.00756035
+Robust nonlinear exit above 99.2% of initial band energy.
+Fourth-order endpoint statistics: 0 and 1/256
+Parallel amplification in the large-region limit below 3.83559307
+Perturbed-region separation above 88 percentage points under the stated hypotheses.
+All rational checks passed.

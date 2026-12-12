@@ -1,0 +1,13 @@
+{
+  "tool": "Lean 4 with Mathlib",
+  "command": "lake env lean Closure.lean",
+  "started_utc": "2026-12-12T13:54:08.696648+00:00",
+  "finished_utc": "2026-12-12T13:54:11.346343+00:00",
+  "lean_version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "sha256": "a7fe0f3e6dcbfafcb0d95ed13f0efaba8b03c1a0840f7395e850ae7b44c6f5b2",
+  "exit_code": 0,
+  "stdout": "'AngularFlow.strain_eigenvalue' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AngularFlow.strain_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AngularFlow.comparison_ode' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AngularFlow.ratio_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AngularFlow.order_four_residual' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AngularFlow.even_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AngularFlow.third_match' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AngularFlow.fifth_gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AngularFlow.cubic_detected' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AngularFlow.angular_radius' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AngularFlow.first_angle_test' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AngularFlow.missing_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AngularFlow.half_gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'AngularFlow.perturbed_separation' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "stderr": "",
+  "scope": "Supplementary lemmas; this is not a registered benchmark submission."
+}

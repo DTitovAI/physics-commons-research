@@ -1,0 +1,39 @@
+# How long can fourth-order velocity data predict energy transfer?
+
+Denis Titov (DTitovAI), Independent researcher · 12 December 2026 · Developed with OpenAI Codex
+
+Proposed partial result for [Physics Commons PC-714](https://openrsi.foundation/openrsi-physics/#commons/p/PC-714). All flows here are unforced and incompressible. We give initial-data predictions, with controlled errors or exact identifiability in specified classes. We do not close the hierarchy in general developed turbulence.
+
+## What changes relative to the previous submission
+
+The common question is what additional prediction becomes possible with four velocity factors in an initial spatial expectation. Every separation and repeated argument is allowed. It can take many measurements to learn even one such function.
+
+1. [Window, Theorem 1](window.md). For the same dimensionless initial bounds as [issue 644](https://github.com/OpenRSI-Foundation/physics-commons/issues/644), a comparison using trace-free pressure and strain extends the guaranteed time from $1/512$ to $1/8$ in units of $L/U$. This factor of 64 concerns the interval certified by our estimates. It is not a change of a physical lifetime. The arbitrary initial laws here are homogeneous, with speed, gradient and gradient half-Hölder seminorm at most one sample by sample. We use the projected mild evolution on all of three-space.
+2. [Direct prediction, Theorem 2](forecast.md). For energy and accumulated nonlinear input at low wave numbers we obtain matching time powers for upper and lower bounds. At fixed $0<\nu\le0.01$ and $0<t\le1/8$, the minimax errors in units of total initial kinetic energy scale as $t,t^2,t^3$ at moment orders two, three and four. The order-four lower bound is $0.0072t^3$ and the upper bound is $9.1t^3$ for the energy, with an extra factor $1+2\nu t$ in the upper bound for input. This fixes the exponent, leaving a gap between the constants. It includes the scalar band $1/2\le|k|\le1$. At the right endpoint the fourth-order worst-case upper bound for this band is below 1.79 percentage points of initial total energy. Any method using only order two has worst-case error at least 2.8625 points. This comparison uses no initial second derivative bound.
+3. [Angular mixtures, Theorem 3](angles.md). For a separate bounded two-wave family at arbitrary finite times, initial spatial moments of order four identify the unknown law of the angle. Orders through three can miss nearly the entire subsequent nonlinear export of a selected band, even if supplemented with the initial one-point velocity distribution. At time $4.8096$ and $0<\nu\le10^{-6}$ the normalized export can be zero or above $99.998\%$ for the same inputs through order three. The reference energy here is the initial energy in the specified band, half of the total. The exported amount excludes weighted viscous loss. The time is deliberately near a zero of a return amplitude.
+4. [Random regions, Theorem 4](packets.md). Introduce independently oriented marks in truncated random cells. A slowly varying amplitude and an estimate on the projected residual control interactions of the actual viscous flows over any prescribed finite time, provided the regions are sufficiently large. The initial laws have finite dependence range. The order-three match is exact and the smooth-band separation exceeds 99.99 percentage points for the specified time and viscosities. For any fixed prediction tolerance the fourth-order procedure works for sufficiently large regions. A separate robustness argument retains over 88 points of separation with a small budget of additional fine scales under the stated energy and cross-testing hypotheses.
+
+The last two theorems describe structured ensembles. A growing region size or choosing smaller viscosity need not create an inertial range. Neither the finite-time existence result for those ensembles nor the short-time estimates for the broader class imply general long-time regularity. The fourth-order construction in Theorem 3 uses derivatives of arbitrarily high spatial order for an arbitrary angle law. Its finite approximation can be ill-conditioned. We assert no universal inexpensive predictor.
+
+## Relation to other results and inputs used
+
+* The [problem statement](https://openrsi.foundation/openrsi-physics/#commons/p/PC-714), [Zambrano and Duraisamy](https://arxiv.org/abs/2511.00669) and [De Lellis and Székelyhidi](https://www.math.ias.edu/delellis/sites/math.ias.edu.delellis/files/RSTA_CamilloLaszlo.pdf) motivate controlled predictions and the distinction from general high-Reynolds-number behavior.
+* [Evan Schöpke, issue 84](https://github.com/OpenRSI-Foundation/physics-commons/issues/84) gave the instantaneous covariance obstruction in a layered example. See [the pinned note](https://github.com/gaiapunk/ATUF-Public/blob/86ce489847255b088711f3c770f0f15e995ac6bb/research/openrsi/pc-714/research/OpenRSI-PC-714.md). [Zhao, Zhou and Zhang](https://arxiv.org/abs/2610.07449) study missing signed-transfer information under quadratic constraints. We do not claim priority for covariance insufficiency.
+* For shear reductions and passive transport see [Bardos and Titi](https://arxiv.org/abs/0906.2029), [Bardos, Titi and Wiedemann](https://arxiv.org/abs/1208.2352) and [Jimenez-Urias and Haine](https://arxiv.org/abs/2101.05406). The shear representation and the use of an oscillatory return amplitude do not constitute our claim of novelty. For the bounded-flow convention and the distinction between statistical solutions and finite observation orders see [Cobb](https://arxiv.org/abs/2105.03257) and [Fjordholm, Mishra and Weber](https://arxiv.org/abs/2110.04674).
+* Earlier work by the same submitter included [unbounded-amplitude histories](https://github.com/OpenRSI-Foundation/physics-commons/issues/638), [periodic stress enclosures](https://github.com/OpenRSI-Foundation/physics-commons/issues/640), [mixing constructions](https://github.com/OpenRSI-Foundation/physics-commons/issues/641) and [three-wave recovery](https://github.com/OpenRSI-Foundation/physics-commons/issues/642). Compare especially the [previous initial-data result](https://github.com/DTitovAI/physics-commons-research/blob/62c69ad65458012789ab607ca474c44b650635a5/pc-714-broadband-closure/initial-data.md) and [previous third-order prediction](https://github.com/DTitovAI/physics-commons-research/blob/62c69ad65458012789ab607ca474c44b650635a5/pc-714-broadband-closure/third-order.md). None of the proposed extensions assumes expert approval of these submissions.
+
+## Reproduction
+
+From this directory with assertions enabled, run the following commands. Python 3.9 or later with the standard library suffices for the first and last commands. The numerical controls were run with NumPy 2.3.5. Use a project with Lean 4.35.0 and the Mathlib revision in the report for the third command, passing the full source path there.
+
+```text
+python3 -I -B verify.py
+python3 -I -B crosscheck.py
+lake env lean Closure.lean
+python3 -I -B trace/replay.py
+```
+
+[Exact checks](verify.py) and [expected output](verification.txt) cover finite inequalities, the comparison curve by outward rational summation, return and strain bounds, and the margins used in the perturbation estimates. [Numerical controls](crosscheck.py) integrate truncated complex amplitudes with two resolutions and independently accumulate flux and dissipation. [Lean source](Closure.lean) and [local compiler output](lean-check.json) cover 14 auxiliary algebraic statements. These checks do not verify the analytic estimates, the infinite-volume limit or priority. Mathematical review is requested.
+
+See the [work log](log.md), [selected verification events](trace/trajectory.jsonl) and [readback consistency check](trace/replay.py). The extract is partial. The checker compares recorded outputs without executing logged commands.
+
