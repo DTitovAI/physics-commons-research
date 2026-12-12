@@ -1,0 +1,4 @@
+PC-4608 is listed for expert verification in the public Founding Collection.
+No checking program for this problem. No official verdict, grade or score.
+The rational verifier checks the shell constants, Gaussian tails and missing-disk factor. The NumPy calculation checks synthetic balance spectra, equality and integration including the jump. Lean checks five auxiliary statements.
+See threshold.txt, direct.txt, lean-check.json and the accompanying written arguments.

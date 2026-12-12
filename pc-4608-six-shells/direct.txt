@@ -1,0 +1,5 @@
+1000 uneven spectra and 20 equality cases passed
+disk 0.125, relative error 0.00015748, bound 0.00033039, jump/4 0.00006734
+disk 0.250, relative error 0.00042830, bound 0.00531252, jump/4 0.00210668
+disk 0.500, relative error 0.00089623, bound 0.09236022, jump/4 0.02093108
+Disk and threshold checks passed

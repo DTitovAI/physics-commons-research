@@ -1,0 +1,11 @@
+r in 0.47041769451855 to +1 last place
+injection wavenumber in 2.125770 to +1 last place
+tau in 4.38556555 to +1 last place
+beta in 0.00285147952 to +1 last place
+A in 3.18341479 to +1 last place
+B in 1.20142745 to +1 last place
+shape threshold in 2.64969373195 to +1 last place
+monotone floor in 0.13079245264 to +1 last place
+coarse upper in 0.77450103873 to +1 last place
+Disk relative constant < 0.00532 at radius 1/4
+All rational interval checks passed
