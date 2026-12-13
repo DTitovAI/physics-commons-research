@@ -1,0 +1,11 @@
+Exact pressure tests: 45 cases with 7 retained slow modes each.
+Direct constrained derivative agrees with (4) including both corrections.
+Reconstruction identity (10) and discarded-product formula agree.
+Nonzero compressed curl commutators: 45
+Exact two-family convolutions with heat-rate check: 108
+Signed reference histories, matched covariance and variance inequalities: 24832
+Exact moment-matching identities for degree budgets 0 through 80: 3321
+Shrinking-time comparison constants passed.
+Exact shell tests, both carrier signs through degree eight: 69
+Quadratic changes in ball and carrier-pair energy: -1/16 -1/8
+Two shear laws: matched orders 0-3, 201 phase identities, 405 moment-error tests.
