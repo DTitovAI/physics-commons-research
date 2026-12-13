@@ -1,4 +1,4 @@
-# Work log · 13 December 2026, Dubai
+# Work log · [local dateline redacted]
 
 Interactive research with OpenAI Codex. No numerical input dataset was used.
 
