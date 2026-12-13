@@ -1,0 +1,7 @@
+exact variance/2 9/16 instantaneous 5/16 lag one 1/4
+projected phase labels 125 nonzero lag recovered
+delta 0.04 reduced-generator error 0.011628
+delta 0.02 reduced-generator error 0.0049445
+delta 0.01 reduced-generator error 0.0023446
+delta 0.005 reduced-generator error 0.0011542
+all fixed-point and trace tests passed

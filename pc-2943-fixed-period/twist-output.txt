@@ -1,0 +1,4 @@
+ring size 3 phase labels 57 spatial modes 3
+ring size 4 phase labels 121 spatial modes 4
+ring size 5 phase labels 221 spatial modes 5
+intertwining tests 36 all within 1e-10: True
