@@ -1,6 +1,6 @@
 # PC-966 research and verification record
 
-12-13 December 2026, Dubai · Denis Titov · AI-assisted
+[local dateline redacted] · Denis Titov · AI-assisted
 
 1. Compared the open problem, HMW Theorem 1.1 and Conjecture 1.3, HTZ (3.1) and (5.2), and the earlier partial manuscript in issue 660. The previous threefold height bound was 4.4. The outer-half estimate would have needed a speed bound of 1/4 that was unavailable.
 2. Explored the occupied-sector integrals numerically with Python, NumPy and SciPy. A bound using only the difference between potential and height times derivative lost too much at high layers. Keeping a second inequality for the derivative gave a uniform comparison. Derived an endpoint maximum for each outer layer via the curvature at stationary widths. The comparison now only requires a speed of 1/6.
