@@ -1,0 +1,15 @@
+Pair LP 4/5 energy >= 163618497/5000000 terminal boxes 3
+Pair LP 17/25 energy >= 3271799999997/100000000000 terminal boxes 4
+Triples with 0 high edges, cumulative certified 3429 pruned 1230 depth 22
+Triples with 1 high edges, cumulative certified 4207 pruned 1300 depth 22
+Triples with 2 high edges, cumulative certified 4224 pruned 1305 depth 22
+Triples with 3 high edges, cumulative certified 4225 pruned 1305 depth 22
+Three-point exclusion energy >= 1635849999999/50000000000
+PASS: energy <= 8179237365037/250000000000 implies max inner product < 59/100 and all distances > 9/10.
+Direct kernel checks: 22
+Triples with 0 high edges, cumulative certified 3429 pruned 1230 depth 22
+Triples with 1 high edges, cumulative certified 4207 pruned 1300 depth 22
+Triples with 2 high edges, cumulative certified 4224 pruned 1305 depth 22
+Triples with 3 high edges, cumulative certified 4225 pruned 1305 depth 22
+Three-point exclusion energy >= 1635849999999/50000000000
+PASS with quadratic Bernstein determinant filter.
