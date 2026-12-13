@@ -1,0 +1,3 @@
+Exact rational cases (phase and drift, pulse continuity, cutoff): 5656 372 2838
+Signed radial harmonic tail square integrable for d>=5:
+power integrability test passed for d=3,...,199

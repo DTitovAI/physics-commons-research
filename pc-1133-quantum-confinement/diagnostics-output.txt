@@ -1,0 +1,4 @@
+d=3 independent radial vs phase equations on [5,128]
+maximum discrepancy < 2e-7 and refinement improves it by > 7
+log amplitude change divided by integrated h at 2048: -0.25627
+The diagnostic uses a power envelope, not the general slow-growth schedule.
