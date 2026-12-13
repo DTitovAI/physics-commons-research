@@ -1,0 +1,5 @@
+Signed collar identities and bounds 5376
+Relative flux, zero set, symmetrization 324
+Cubic law, sampled clock inequality 2001
+Two-family slope checks 405
+Unit cell, midpoint step versus ramp, symmetric cost 1/12
