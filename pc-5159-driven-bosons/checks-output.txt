@@ -1,0 +1,5 @@
+number transfer energy identities 5244
+matrix element cancellations 17712 including zero gap 696
+two-site predicted coefficient 2.3652608e-06
+T = 0.8, 0.4, 0.2, 0.1, 0.05, energy divided by predicted leading term
+0.977200 0.994255 0.998561 0.999640 0.999910

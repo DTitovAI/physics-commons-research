@@ -1,0 +1,11 @@
+# PC-5159 work log
+
+13 December 2026, UTC. Interactive research assisted by OpenAI Codex. See the [source list and reproduction instructions](README.md).
+
+* Checked the canonical problem and its overlap with PC-5592. Searched the public project issues, the review's outlook, statistical heating work, finite expansions and boson moment literature. The conditional equilibrium settings in the cited works motivated a proof staying within each fixed-number sector.
+* Used a transfer into a low-occupation site to control equilibrium tails. Kept the factorial on the source and a normalized shift on the target. Summing the target commutator before bounding its neighbor term uses exactly the number constraint.
+* Constructed the occupation corrector including the equal-energy extension. Checked the need for a smooth hopping taper by retaining the one-site field commutator. A hard edge need not have a bounded commutator. The forward state for that correction differs from the full state, so an additional comparison is required.
+* Put the larger hopping threshold in the backward evolution in both Duhamel comparisons. Verified the power counts for the two tails, including the growing order and the cost of restoring unbounded observables. Closed the remaining second moment with the effective energy on the full system. Added a fixed-range version.
+* Calculated the leading dimer transition separately to test the interpretation of exponential suppression. The positive term at one period permits much slower subsequent secular heating.
+* Reproduced the rational transfer and matrix element tests and the numerical coefficient check. The three-site calculation checks 60 nonzero matrix equalities for four fixed-number sectors. The shared word expansion was tested through degree 10. After fixing a logarithm import and a rewrite, eight supplementary lemmas passed Lean.
+* The formal package instructions requested authentication on anonymous access. No full benchmark proof or official run is supplied. The [technical selection](trace.jsonl) records normalized technical checks and file operations with their outputs. Public paths are relative and local identifiers are removed. It reconstructs the proof, checks, reports and accompanying text.

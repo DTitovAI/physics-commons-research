@@ -1,0 +1,5 @@
+N 4 R 4 states 15 hops 40 nonzero matrix identities 15
+N 8 R 4 states 45 hops 136 nonzero matrix identities 15
+N 10 R 4 states 66 hops 172 nonzero matrix identities 15
+N 13 R 4 states 105 hops 196 nonzero matrix identities 15
+Total 60
