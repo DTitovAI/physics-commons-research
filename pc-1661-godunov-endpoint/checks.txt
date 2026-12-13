@@ -1,0 +1,5 @@
+exp(L-R) = 64, exp(f(L)-f(R)) = 4, shock speed = 1/3
+cell pairs including all boundary and mode tests: 561
+exact centered second differences: 725
+certified A(log(64)) in [6473927982485, 6473927982486] / 10^15
+all finite rational tests passed
