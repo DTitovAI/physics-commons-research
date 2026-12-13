@@ -1,0 +1,3 @@
+Q quadrants 16 leaves 659 max depth 11
+W quadrants 16 leaves 576 max depth 9
+Exact interior interpolation and orthant test passed.

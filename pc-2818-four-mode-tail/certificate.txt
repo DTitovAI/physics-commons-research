@@ -1,0 +1,3 @@
+Q degrees, positive leaves, max binary depth ((4, 6, 4), 445, 10)
+W degrees, positive leaves, max binary depth ((4, 6, 6), 570, 9)
+Both strict margins above 1/100 certified on the entire compact domain.
