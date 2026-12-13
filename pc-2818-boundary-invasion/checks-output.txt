@@ -1,0 +1,2 @@
+26 exact reconstructions on lengths 4 through 16, one or two prescribed ends
+29 predecessor identities and full row ranks exact

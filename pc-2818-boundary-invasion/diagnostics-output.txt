@@ -1,0 +1,4 @@
+pulse 0.04 uniform input mean negative log Jacobian 0.0015995735
+pulse 0.25 uniform input mean negative log Jacobian 0.0618596072
+pulse 0.75 uniform input mean negative log Jacobian 0.5165321948
+pulse 1.5 uniform input mean negative log Jacobian 1.7108803420
