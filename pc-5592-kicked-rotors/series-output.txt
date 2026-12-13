@@ -1,0 +1,2 @@
+drift-kick Dynkin and energy identities through order 10 log word counts [2, 2, 6, 4, 30, 28, 126, 124, 390, 388]
+palindrome Dynkin and energy identities through order 10 log word counts [2, 0, 6, 0, 30, 0, 126, 0, 510, 0]

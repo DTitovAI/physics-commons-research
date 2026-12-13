@@ -1,0 +1,6 @@
+finite ring equality checks 680
+drift and first impulse cancellations 960 scaled error < 5e-14
+order 0 one-step defect ratios under halving 3.9839 3.9921 3.9961
+order 1 one-step defect ratios under halving 7.3584 7.6929 7.8497
+order 2 one-step defect ratios under halving 16.2456 16.1407 16.0749
+limiting targets 4, 8, 16
