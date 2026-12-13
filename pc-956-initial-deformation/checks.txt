@@ -1,0 +1,14 @@
+Rational pressure and gradient projection tests 225
+Response identities in all three damping regimes 72
+Cell scaling passed
+a, a*(v-v_approx), target 2/e = 0.7357588823
+100 0.7646788543
+1000 0.7385306716
+10000 0.7360349183
+100000 0.7357864746
+K, scaled fast-time discrepancy at x=1, numerical RK4 check
+16 0.71210150
+64 0.73144422
+256 0.73478327
+1024 0.73552146
+4096 0.73569993

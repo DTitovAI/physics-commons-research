@@ -1,0 +1,3 @@
+Balanced profile, symmetric form, Hessian and pressure gauge passed
+Residue support and scaled tests passed at N=1,2,7,97,1000003
+One rational Rayleigh quotient at all five scales 36099356/7752299
