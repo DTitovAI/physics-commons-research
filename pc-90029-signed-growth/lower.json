@@ -1,0 +1,36 @@
+{
+  "base": {
+    "certified": true,
+    "admissibility": {
+      "envelope_certified": true,
+      "bernstein_subdivisions": 1024,
+      "minimum_margin": "[7.65499034427040875251318409178719489274688305482359292105e-6 +/- 1.10e-63]"
+    },
+    "root_box": "[0.33326074187 +/- 4.06e-12] + [0.11966631989 +/- 5.70e-12]j",
+    "krawczyk_interior": true,
+    "contraction": true,
+    "growth_lower_endpoint": "[0.0734954654469978254306452448447986908902153300005011260509 +/- 2.40e-59]",
+    "claimed_lower_bound": "0.07349546544",
+    "lower_bound_verified": true,
+    "lower_bound_margin": "[6.9978254306452448447986908902153300005011260509e-12 +/- 4.64e-59]",
+    "input_sha256": "bde3e37587e708023c20169894c5fe6a751c83f783301102f960120a77a6611e",
+    "exact_lower_edge": "3674773272349891271869431602701/50000000000000000000000000000000"
+  },
+  "zhang": {
+    "certified": true,
+    "admissibility": {
+      "envelope_certified": true,
+      "bernstein_subdivisions": 65536,
+      "minimum_margin": "[4.48333145658897551129217766893998517223068768228667945844005766002e-9 +/- 1.46e-75]"
+    },
+    "root_box": "[0.33098932543456 +/- 4.22e-15] + [0.12071267477188 +/- 3.22e-15]j",
+    "krawczyk_interior": true,
+    "contraction": true,
+    "growth_lower_endpoint": "[0.0736352448687487395124471434701901279301717881011768440657760947943 +/- 3.32e-68]",
+    "claimed_lower_bound": "0.07363524486874",
+    "lower_bound_verified": true,
+    "lower_bound_margin": "[8.73951244714347019012793017178810117684406577609479427e-15 +/- 5.97e-69]",
+    "input_sha256": "d1064f5b8e6ca04a7adf0a5b108fc9526a7cc5c52a8c8529c0a11a216bf37139",
+    "exact_lower_edge": "18408811217187184878113193438439/250000000000000000000000000000000"
+  }
+}

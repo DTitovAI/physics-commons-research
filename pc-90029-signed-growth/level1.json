@@ -1,0 +1,136 @@
+{
+  "level": 1,
+  "flags": [
+    "-std=c++17",
+    "-O3",
+    "-fno-fast-math",
+    "-ffp-contract=off"
+  ],
+  "sha256": "802f511058a4a259f3338721b089d3a94a731348902c3ce9e2ea31714c289756",
+  "totals": {
+    "leaves": 65343,
+    "quadratic": 53363
+  },
+  "results": [
+    {
+      "block": 1,
+      "lines": [
+        "sigma=7448/100000 h_level=1 steps=672 blocks=[1,2) limit=10",
+        "block 1 passed, cumulative leaves 926, depth 3, minimum 6.4173894e-05",
+        "VERIFIED blocks=[1,2) leaves=926 direct=603 dual=323 rotated=0 polynomial=0 quadratic=0 attempts=1224 steps=1645056 minimum=6.41738935581e-05"
+      ],
+      "leaves": 926,
+      "quadratic": 0
+    },
+    {
+      "block": 2,
+      "lines": [
+        "sigma=7448/100000 h_level=1 steps=672 blocks=[2,3) limit=10",
+        "block 2 passed, cumulative leaves 392, depth 2, minimum 0.000901469",
+        "VERIFIED blocks=[2,3) leaves=392 direct=23 dual=369 rotated=0 polynomial=0 quadratic=0 attempts=512 steps=688128 minimum=0.000901468999895"
+      ],
+      "leaves": 392,
+      "quadratic": 0
+    },
+    {
+      "block": 3,
+      "lines": [
+        "sigma=7448/100000 h_level=1 steps=672 blocks=[3,4) limit=10",
+        "block 3 passed, cumulative leaves 293, depth 2, minimum 0.0027213103",
+        "VERIFIED blocks=[3,4) leaves=293 direct=12 dual=281 rotated=0 polynomial=0 quadratic=0 attempts=380 steps=510720 minimum=0.00272131031022"
+      ],
+      "leaves": 293,
+      "quadratic": 0
+    },
+    {
+      "block": 4,
+      "lines": [
+        "sigma=7448/100000 h_level=1 steps=672 blocks=[4,5) limit=10",
+        "block 4 passed, cumulative leaves 293, depth 3, minimum 0.001098198",
+        "VERIFIED blocks=[4,5) leaves=293 direct=12 dual=281 rotated=0 polynomial=0 quadratic=0 attempts=380 steps=510720 minimum=0.00109819795967"
+      ],
+      "leaves": 293,
+      "quadratic": 0
+    },
+    {
+      "block": 5,
+      "lines": [
+        "sigma=7448/100000 h_level=1 steps=672 blocks=[5,6) limit=10",
+        "block 5 passed, cumulative leaves 458, depth 4, minimum 0.00087507404",
+        "VERIFIED blocks=[5,6) leaves=458 direct=12 dual=441 rotated=5 polynomial=0 quadratic=0 attempts=600 steps=806400 minimum=0.000875074042069"
+      ],
+      "leaves": 458,
+      "quadratic": 0
+    },
+    {
+      "block": 6,
+      "lines": [
+        "sigma=7448/100000 h_level=1 steps=672 blocks=[6,7) limit=10",
+        "block 6 passed, cumulative leaves 665, depth 5, minimum 0.00011935998",
+        "VERIFIED blocks=[6,7) leaves=665 direct=14 dual=366 rotated=10 polynomial=275 quadratic=0 attempts=1113 steps=1495872 minimum=0.000119359983957"
+      ],
+      "leaves": 665,
+      "quadratic": 0
+    },
+    {
+      "block": 7,
+      "lines": [
+        "sigma=7448/100000 h_level=1 steps=672 blocks=[7,8) limit=10",
+        "block 7 passed, cumulative leaves 1673, depth 5, minimum 4.0375339e-05",
+        "VERIFIED blocks=[7,8) leaves=1673 direct=15 dual=220 rotated=0 polynomial=732 quadratic=706 attempts=3288 steps=4419072 minimum=4.03753393993e-05"
+      ],
+      "leaves": 1673,
+      "quadratic": 706
+    },
+    {
+      "block": 8,
+      "lines": [
+        "sigma=7448/100000 h_level=1 steps=672 blocks=[8,9) limit=10",
+        "block 8 passed, cumulative leaves 4493, depth 7, minimum 3.7424889e-06",
+        "VERIFIED blocks=[8,9) leaves=4493 direct=15 dual=200 rotated=0 polynomial=273 quadratic=4005 attempts=6901 steps=9274944 minimum=3.74248892961e-06"
+      ],
+      "leaves": 4493,
+      "quadratic": 4005
+    },
+    {
+      "block": 9,
+      "lines": [
+        "sigma=7448/100000 h_level=1 steps=672 blocks=[9,10) limit=10",
+        "block 9 passed, cumulative leaves 19337, depth 7, minimum 2.3228836e-07",
+        "VERIFIED blocks=[9,10) leaves=19337 direct=17 dual=189 rotated=0 polynomial=522 quadratic=18609 attempts=30151 steps=40522944 minimum=2.32288358517e-07"
+      ],
+      "leaves": 19337,
+      "quadratic": 18609
+    },
+    {
+      "block": 10,
+      "lines": [
+        "sigma=7448/100000 h_level=1 steps=672 blocks=[10,11) limit=10",
+        "block 10 passed, cumulative leaves 22406, depth 7, minimum 5.4448932e-08",
+        "VERIFIED blocks=[10,11) leaves=22406 direct=17 dual=207 rotated=0 polynomial=1189 quadratic=20993 attempts=40966 steps=55058304 minimum=5.44489320332e-08"
+      ],
+      "leaves": 22406,
+      "quadratic": 20993
+    },
+    {
+      "block": 11,
+      "lines": [
+        "sigma=7448/100000 h_level=1 steps=672 blocks=[11,12) limit=10",
+        "block 11 passed, cumulative leaves 9995, depth 7, minimum 6.4436568e-08",
+        "VERIFIED blocks=[11,12) leaves=9995 direct=17 dual=196 rotated=28 polynomial=1295 quadratic=8459 attempts=17714 steps=23807616 minimum=6.44365682236e-08"
+      ],
+      "leaves": 9995,
+      "quadratic": 8459
+    },
+    {
+      "block": 12,
+      "lines": [
+        "sigma=7448/100000 h_level=1 steps=672 blocks=[12,13) limit=10",
+        "block 12 passed, cumulative leaves 4412, depth 6, minimum 8.1704045e-06",
+        "VERIFIED blocks=[12,13) leaves=4412 direct=17 dual=357 rotated=30 polynomial=3417 quadratic=591 attempts=10459 steps=14056896 minimum=8.17040453327e-06"
+      ],
+      "leaves": 4412,
+      "quadratic": 591
+    }
+  ]
+}
