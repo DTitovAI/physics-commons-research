@@ -1,0 +1,3 @@
+625 nonquadratic covariance and 1875 signed fan checks: OK
+3300 contact entropy directional checks: OK
+960 pulse area and 2880 width checks: OK
