@@ -1,0 +1,4 @@
+Rational two-family checks: 625
+Absolute kernel row-sum bound: 3/47
+Lower slope factor: 41/44
+Both curvature determinants, flux derivatives and four resolutions agree.

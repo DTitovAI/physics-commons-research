@@ -1,0 +1,5 @@
+Cycle and drift sign checked at six points, including negative lifts.
+Label cells per family 48 maximum error below 0.000217
+Label cells per family 192 maximum error below 1.36e-05
+Label cells per family 768 maximum error below 8.48e-07
+The coarse-to-fine error ratios exceed eight. This is a numerical diagnostic.
