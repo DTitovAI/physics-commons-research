@@ -1,0 +1,1 @@
+The public catalogue lists expert verification. The local Lean and Python outputs check only selected calculations. No expert decision or official score.

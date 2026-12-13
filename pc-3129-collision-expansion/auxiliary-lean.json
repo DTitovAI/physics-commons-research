@@ -1,0 +1,13 @@
+{
+  "tool": "Lean 4 with Mathlib",
+  "command": "lake env lean Fusion.lean",
+  "started_utc": "2026-12-13T13:34:43.304010+00:00",
+  "finished_utc": "2026-12-13T13:34:46.849797+00:00",
+  "lean_version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "sha256": "f6ad3140f47eeb0ca9d8933df67baa95503473d06627b683dc67aa890d174273",
+  "exit_code": 0,
+  "stdout": "'Fusion.critical_power' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Fusion.annular_balance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Fusion.duality' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Fusion.ell_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Fusion.pair_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Fusion.pair_chain' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Fusion.three_contractions' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Fusion.residual_margin' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Fusion.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Fusion.example_orders' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "stderr": "",
+  "scope": "Supplementary lemmas; this is not a registered benchmark submission."
+}

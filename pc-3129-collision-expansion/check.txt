@@ -1,0 +1,5 @@
+Full mixed Hessian, axial contributions: 0 -1/4 -16/27
+Normalized lower error certificate: 1/4638564679680
+Independent rectangle, image: -83610829/4860000000 permutation and homogeneity OK
+Two-pair polynomial checks: 156
+Shell homogeneity checks: 4095

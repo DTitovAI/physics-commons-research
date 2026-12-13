@@ -1,0 +1,10 @@
+# Work log · PC-3129 · 13 December 2026 UTC
+
+1. Compared the catalogue problem with the review's outlook and early work on Mellin inversion for slow modes. Checked the pairing bound from the stationary hierarchy. Queried the project repository by PC-3129 across issue states in titles, bodies and comments. There were no indexed hits in that search. This does not certify novelty.
+2. Built a fractional Sobolev estimate by escaping a finite union of codimension-at-least-two planes. Replaced an intended tube estimate for the parameter-dependent pencil by solenoidal interpolation on finitely many cluster sites. The scaled interpolation controls the radial covector uniformly.
+3. Kept each cluster as a separate block. Estimated the mixed coefficients with the same sampling inequality and organized the lower-order shifts in log coordinates. Separated the energy remainder assertion from any pointwise assertion about traces.
+4. Rescaled the Green representation and used the single-pair constant trace. Tested Wick factorization directly against the four-particle equation. For zero forcing integral subtracted all three pair products and retained the full collision region in addition to the two-pair region.
+5. For an explicit three-dimensional example computed a nonzero mixed contraction at a collinear shape. Independently differentiated the Wick products with rational two-variable jets, checked permutation and scaling on a rectangle, compared two derivations of the Jacobi recursion, and checked auxiliary Lean identities. The mathematical arguments, in particular the weighted changes of contour and the simultaneous collision estimates, require independent review.
+
+The technical selection is in time order and includes relevant public-source queries, technical calculations, draft edits and checks. Initial approaches can be superseded by later edits. The README gives the scientific references. The selection is limited to the mathematical materials and checks, and is not a complete session export.
+
