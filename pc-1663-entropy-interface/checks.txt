@@ -1,0 +1,5 @@
+Schur complement exceeds 4384
+Fan coefficient at most 1/16
+Exact rational interface jets 768
+Fan and dual transport checks 1000
+Inflow orientation and shear identity passed

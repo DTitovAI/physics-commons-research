@@ -1,0 +1,3 @@
+Inversion in physical coordinates, tolerance 1e-10, passed
+Entropy chain rule by numerical differentiation, tolerance 1e-6, 252 components passed
+Companion fan plus atom, 20 balance checks passed
