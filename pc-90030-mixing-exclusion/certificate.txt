@@ -1,0 +1,16 @@
+integrated nominal rate, profile error, combined [0.92810000000000000000000000000000 +/- 3.77e-33] [0.03875110047337903384336226795964 +/- 4.61e-33] [1.1606066028402742030601736077578 +/- 2.60e-32]
+early discrepancy integral before padding [0.3498689334526815012581015787618 +/- 4.80e-32]
+exponential factor and integral bound [7.679102214219047112423576611480 +/- 1.05e-31] [641.9742225194066763651108481943 +/- 5.00e-29]
+checked 1 to 5 both parities 23 knots
+checked 1 to 10 both parities 23 knots
+checked 1 to 15 both parities 23 knots
+checked 1 to 20 both parities 23 knots
+checked 1 to 25 both parities 23 knots
+checked 1 to 30 both parities 23 knots
+checked 1 to 35 both parities 23 knots
+checked 1 to 40 both parities 23 knots
+checked 1 to 45 both parities 23 knots
+checked 1 to 50 both parities 23 knots
+gradient majorant [164.247978625379760 +/- 3.96e-16]
+norm bound at T [0.0013488896218756584028223572863795 +/- 4.70e-35]
+ALL CHECKS PASSED
