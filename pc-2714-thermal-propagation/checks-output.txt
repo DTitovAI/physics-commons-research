@@ -1,0 +1,3 @@
+Nine 5-site noncommuting systems, 36 tilts and 27 real-time samples passed.
+Checked energy identity, pressure inequalities, centered cut, transfer,
+Duhamel for both signs, a product insertion and symmetric norm comparison.

@@ -1,0 +1,3 @@
+Touched edge instances tested: 214779
+All 99 rational exponents from 2.01 to 2.99 passed.
+Coarse-cell count and support checks passed.
