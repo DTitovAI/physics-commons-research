@@ -1,0 +1,3 @@
+Exact Cauchy inverse through size 13 passed
+Original spectral sums at delta=0.08, 20 pairs passed
+Maximum discrepancy below 1e-10

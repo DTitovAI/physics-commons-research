@@ -1,0 +1,7 @@
+N 156 bits 224
+Rayleigh quotient [0.174805642477463256255303 +/- 4.04e-25] residual [1.41430e-31 +/- 4.97e-37]
+HS norms [0.175012522635 +/- 2.23e-13] [0.262205594955 +/- 2.54e-13] [0.258819403793 +/- 1.94e-13]
+cost [0.17753922109999 +/- 3.79e-15]
+cost squared correction [-0.1220401188124 +/- 3.97e-14]
+time correction [-3.93406913537 +/- 6.97e-12]
+Endpoint intervals verified

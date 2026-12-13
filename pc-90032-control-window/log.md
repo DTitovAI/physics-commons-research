@@ -1,0 +1,8 @@
+# Research notes · 13 December 2026 UTC
+
+1. Compared [the statement](https://github.com/OpenRSI-Foundation/physics-commons/issues/689) with the endpoint left open on page 5 of [Koike and Laheurte](https://arxiv.org/pdf/2609.35355) and the prior [answer at time 2](https://github.com/OpenRSI-Foundation/physics-commons/issues/719). Chose the moving window and the first finite-diffusivity correction as the additional target.
+2. Used the Cauchy inverse first at finite size. This allows a quotient with one input space. Poisson summation exposes the direct term and an inlet layer. The layer is small in norm but contributes at first order in the state Gram operator. Its coefficient is the sum of two cross terms and one square.
+3. Used the commuting differential operator and the derivative of the Gram kernel to show simplicity. Inverted the cost expansion by monotonicity in time. The first numerical check found a sign error in the code for the inverse coefficient. Correcting it to agree with the negative derivative in the theorem restored the cancellation test. Both quadrature runs passed.
+4. For a certified value at the endpoint, used polynomial lifting of Gauss samples, a residual estimate and bounds on the remaining spectrum. Checked the coefficients with Arb. Also compared the original Fourier modes directly with the paired contour to test the normalization and signs. These checks have different roles, as explained in the [guide](README.md).
+
+The [technical records](trace.jsonl) include selected source lookups, the kernel construction, proof and code edits and check results. They permit replay of the submitted file changes. They are a normalized technical selection with UTC record times.
