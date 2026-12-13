@@ -1,0 +1,8 @@
+Polynomial tests: cofactor, inverse, volume, flux, differentiated flux and predictor passed
+Shear primitive checked algebraically
+Exact shear identities: 9 rational cases passed
+Shear diagnostic a=1, unit coefficient, K and scaled errors
+16 0.99999989 0.94117467
+64 1.00000000 0.98461538
+256 1.00000000 0.99610895
+1024 1.00000000 0.99902439

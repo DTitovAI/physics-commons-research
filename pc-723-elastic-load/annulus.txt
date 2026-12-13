@@ -1,0 +1,4 @@
+Radial bracket for n=2 in powers of r/R0-1: -3 0 225/4 405/4 765/16
+Certified upper bound throughout the annulus: -958167447/320000000
+Divergence, integrated determinant and pressure-square identities passed for n=1,...,12
+Load-time substitution and rescaled growth identities passed in 400 rational tests
