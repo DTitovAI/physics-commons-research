@@ -1,0 +1,1 @@
+No registered checker run. Anonymous access to the registered task returned HTTP 401. The auxiliary Lean file checks individual algebraic statements and does not inhabit the benchmark's formal target. No official score.

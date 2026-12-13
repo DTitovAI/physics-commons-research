@@ -1,0 +1,13 @@
+{
+  "tool": "Lean 4 with Mathlib",
+  "command": "lake env lean Viscosity.lean",
+  "started_utc": "2026-12-13T13:34:39.313377+00:00",
+  "finished_utc": "2026-12-13T13:34:43.273960+00:00",
+  "lean_version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "sha256": "baf99947b33a1341d24077627c604de53fd18120d80c1820696cf9162bcbe002",
+  "exit_code": 0,
+  "stdout": "'Viscosity.physical_ellipticity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Viscosity.convexity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Viscosity.entropy_dissipation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Viscosity.characteristic_change' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Viscosity.eig_energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Viscosity.no_neutral_mode' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Viscosity.slow_residual' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Viscosity.variation_loss' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Viscosity.rates' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Viscosity.mass_flux' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Viscosity.viscous_block' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Viscosity.entropy_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Viscosity.noncommutation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Viscosity.peak_scaling' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "stderr": "",
+  "scope": "Supplementary lemmas; this is not a registered benchmark submission."
+}
