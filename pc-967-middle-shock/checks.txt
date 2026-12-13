@@ -1,0 +1,4 @@
+curved = 0 potential terms = 41 eigenvectors, cubic tests, flux planes and entropy identities: OK
+curved = 1 potential terms = 69 eigenvectors, cubic tests, flux planes and entropy identities: OK
+axis divided Jacobian outer determinant = sigma^2 - 16 d^4, at most -3 on both arcs
+all polynomial identities passed

@@ -1,0 +1,19 @@
+# Delayed variation blowup with convex entropy and strictly Liu-admissible shocks
+
+**Denis Titov · Independent researcher · [PC-967](https://openrsi.foundation/openrsi-physics/#commons/p/PC-967)**
+
+**Proposed full answer to the general existence question.** A stationary second-family shock in a polynomial three-field system emits increasingly rapid waves whose amplitudes tend to zero. The waves never cross before the terminal time. Every spatial slice before time one has finite variation, yet the variation diverges as time tends to one. The range remains compact. Strict hyperbolicity and genuine nonlinearity hold throughout an open convex state region, with a strictly convex entropy. The shock is present and satisfies the Liu test along its full branch.
+
+* [Proof](proof.md). A Riemann step, the polynomial flux and its entropy, the divided shock equation, exact characteristic map, variation law and continuation through the terminal trace. The outgoing eigenvectors at the two sides are parallel in this version.
+* [Locally invertible variant](isolated.md). Curve one outgoing family. An incoming signal of finite variation now suffices to generate the divergent outgoing variation. The shock matching determinant is nonzero before time one, but tends to zero. This variant is proved through time one.
+* The question permits a large initial jump. No assertion of a uniform shock stability bound, viscosity selection or small-BV nonuniqueness is made. The scoped Lean problem asks for an isentropic p-system. Both examples use a middle family that is absent from that two-field model.
+
+## Relation to prior results
+
+[Jenssen](https://pure.psu.edu/en/publications/blowup-for-systems-of-conservation-laws/) already constructed finite-time variation blowup in strictly hyperbolic three-field systems. As described in [Krupa, Section 1.1.2](https://arxiv.org/pdf/2403.07784), those examples have linearly degenerate outer families. [Baiti and Jenssen](https://www.aimsciences.org/article/doi/10.3934/dcds.2001.7.837) achieve genuine nonlinearity in a construction with amplitude blowup. [Bressan, Chen and Zhang](https://arxiv.org/abs/1710.03382) study approximate interaction mechanisms for a p-system. [Krupa's published p-system example](https://link.springer.com/article/10.1007/s00021-026-01018-5) has instantaneous blowup and lacks the required convex entropy inequality. [Krupa on the convex-integration ansatz](https://arxiv.org/abs/2609.09353) concerns two-field geometry.
+
+The distinction proposed here is the simultaneous presence of a compact range, genuine nonlinearity, convex entropy, delayed divergence, and a nonvacuous strictly admissible shock in an exact solution. The mechanism is a loss of uniform transversality at a large shock. A convex entropy should not be identified with a shock stability condition. See [Barker, Freistühler and Zumbrun](https://arxiv.org/abs/1211.4489) and [Freistühler and Szmolyan](https://arxiv.org/abs/1102.4279) for stability context. We use the speed test in [Bressan, Definition 2.4](https://arxiv.org/pdf/2310.16707) and standard [scalar entropy theory](https://www.mathnet.ru/eng/sm3372) for the optional continuation. Independent checks of scope, correctness and priority are requested.
+
+## Reproduction
+
+Run **python3 -IB check.py** in this folder for [exact polynomial checks](checks.txt). Run **python3 -IB diagnostic.py** for [sampled arcs](diagnostic.txt) in both directions for both potentials. The samples are diagnostics only. No numerical radius of validity is needed. From the Mathlib checkout in the [Lean report](lean-report.json), run **lake env lean** followed by the path to [Shock.lean](Shock.lean). Its nine auxiliary lemmas check parts of the algebra and order arguments. Compactness, the implicit function theorem application and the PDE argument have not been formalized. No registered checker score is claimed. See [the technical log](log.md).
