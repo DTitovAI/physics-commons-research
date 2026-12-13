@@ -1,0 +1,3 @@
+exact adjacent bracket identities 7
+four-slot checks 100
+scalar and planar angle tests 2450

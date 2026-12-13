@@ -1,0 +1,11 @@
+site 5 D_N 0.168715676
+bond 5 D_N 0.353715676
+site 6 D_N 0.375
+bond 6 D_N 0.625
+site 7 D_N 0.117688643
+bond 7 D_N 1.117688643
+site 10 D_N 0.198658955
+bond 10 D_N 0.623658955
+generator modes 56 max defect < 1e-10: True
+curvatures 8 max error < 1e-6: True
+eliminated rows 32 max defect < 1e-10: True
