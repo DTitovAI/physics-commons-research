@@ -1,0 +1,2 @@
+Cutoff-line constants passed, including the factor 1/10.
+Exact weak-link prefix identities: 2400

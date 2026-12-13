@@ -1,0 +1,8 @@
+Recovered all squared links in 80 rational moment tests.
+Envelope checks: 400 paired cut checks: 2980
+paired K 1 normalized DC 1 ell squared 1
+paired K 2 normalized DC 1 ell squared 1/4
+paired K 10 normalized DC 1 ell squared 1/100
+paired K 1000 normalized DC 1 ell squared 1/1000000
+Equal through degree 15, degree-16 difference 99/100 normalized DC 1 1/100
+Linear-chain weight checks: 1000
