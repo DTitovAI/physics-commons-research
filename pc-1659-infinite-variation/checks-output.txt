@@ -1,0 +1,4 @@
+48 rational groups, including one restart, short heat and localization budgets: OK
+Variation per full group: 1/2048
+63 contact blocks: length < 1, variation per block at least 1/(20j)
+4320 short-time comparisons: OK

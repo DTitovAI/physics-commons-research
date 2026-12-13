@@ -1,0 +1,2 @@
+512 mass conserved, split grid run matched, TV(u), TV(z): 0.1038331 0.0055567
+1024 mass conserved, split grid run matched, TV(u), TV(z): 0.1075715 0.0065523
