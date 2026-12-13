@@ -1,0 +1,5 @@
+d=1 b/t0=100 Q < 2216/1000 F > 2310/1000 margin > 2/1000
+d=2 b/t0=16 Q < 3132/1000 F > 3210/1000 margin > 13/1000
+d=3 b/t0=8 Q < 4485/1000 F > 4773/1000 margin > 49/1000
+d=4 b/t0=5 Q < 5924/1000 F > 6176/1000 margin > 4/1000
+All interval comparisons passed using integer / rational arithmetic.

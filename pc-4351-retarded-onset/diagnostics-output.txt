@@ -1,0 +1,5 @@
+Direct kernel transforms at 6 frequencies match within 1e-7.
+d 1 kernel ratio stress test and time average passed.
+d 2 kernel ratio stress test and time average passed.
+d 3 kernel ratio stress test and time average passed.
+d 4 kernel ratio stress test and time average passed.
