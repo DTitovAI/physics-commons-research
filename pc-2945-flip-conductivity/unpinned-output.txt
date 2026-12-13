@@ -1,0 +1,6 @@
+sites 5 cubic and quintic force 0 0 all sign sectors exact
+sites 5 cubic and quintic force 3/5 0 all sign sectors exact
+sites 5 cubic and quintic force -1/5 2/3 all sign sectors exact
+sites 7 cubic and quintic force 0 0 all sign sectors exact
+sites 7 cubic and quintic force 3/5 0 all sign sectors exact
+sites 7 cubic and quintic force -1/5 2/3 all sign sectors exact

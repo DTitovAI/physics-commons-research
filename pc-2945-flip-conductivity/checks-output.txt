@@ -1,0 +1,4 @@
+5 sites, sign sectors and gradient identity exact, diagonal 352/175
+6 sites, sign sectors and gradient identity exact, diagonal -248/175
+7 sites, sign sectors and gradient identity exact, diagonal 256/175
+8 sites, sign sectors and gradient identity exact, diagonal -864/175
