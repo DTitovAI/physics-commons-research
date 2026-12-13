@@ -1,0 +1,4 @@
+Exact signed eigenline and flux checks: 1554
+Opposite coefficient vanishes precisely on b=0 in the sample.
+Both strict hyperbolicity and positivity checked with rational arithmetic.
+Checks concern the identities and sampled parameters only.

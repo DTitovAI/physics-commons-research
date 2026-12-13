@@ -1,0 +1,4 @@
+Fourier separation at 3 resolutions: passed
+Common beat test for 722 signed bin pairs: passed
+Finite-sum reserve at the saturated scale inequality: 201 start indices
+No claims about entropy production follow from a finite discretization.
