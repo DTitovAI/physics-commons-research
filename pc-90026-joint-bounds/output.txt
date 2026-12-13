@@ -1,0 +1,10 @@
+four: equal-weight gaps 201/2000000 100271/323736750
+four: first three nodes degree 2 positive coefficients 48 min normalized 877/28032
+four: output surplus degree 7 positive coefficients 128 min normalized 357309534794809/1998321196424232960
+four: large-diagonal threshold 500000/57159 smallest-node obstruction 27706889/12949470
+four: K=1/10 bound 1971/5500 previous 4/11 drop 29/5500
+five: largest node exceeds 223333/235800 and is below 239/250
+five: cubic gap 9910811/750000000000
+five: first column gap at 947/1000 is 4195149/15602500000
+five: first column gap at 239/250 is 26769/1950312500
+five: K=1/10 bound 237/550 previous 4749/11000 drop 9/11000

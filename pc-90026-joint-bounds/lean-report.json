@@ -1,0 +1,13 @@
+{
+  "tool": "Lean 4 with Mathlib",
+  "command": "lake env lean Budgets.lean",
+  "started_utc": "2026-12-13T16:08:59.451237+00:00",
+  "finished_utc": "2026-12-13T16:09:03.274095+00:00",
+  "lean_version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "sha256": "7883539119c06ace9374655c13bbb77fff81a9cd33e008476e2670e33d4175a5",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "scope": "Supplementary lemmas; this is not a registered benchmark submission."
+}
