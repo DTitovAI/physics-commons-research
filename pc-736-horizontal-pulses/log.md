@@ -1,0 +1,7 @@
+# How to review this result
+
+The [technical selection](actions.jsonl) contains 35 UTC entries from the development of this result with OpenAI Codex (GPT-6). The entries record the problem and literature checks, the initial idea of an averaged stress, the pulse and cubic estimates, two range arguments, manuscript changes, the periodic diagnostic and auxiliary checks. These are normalized technical events, with local and personal identifiers omitted where applicable. This is a selection rather than a full session export. Dates of file writes and reference checks refer to those operations. Some references were checked again after drafting.
+
+Use **python3 -IB replay.py**. The [replay](replay.py) rebuilds eight files in memory from eleven writes and edits, checks intermediate hashes, compares the resulting files byte for byte and matches the Lean source hash. The log, selection and replay utility are excluded from their own replay. To run the separate tests use the [instructions](README.md). No private benchmark files are required.
+
+The main issues for mathematical review are (i) the non-small returning cubic wave, which must be included before applying the integral stability estimate, (ii) the density argument in the whole-space solenoidal topology, (iii) the order of taking a fixed family, prescribed time, then frequency and spatial cutoff, and (iv) continuity on a parameter simplex. The conditional exclusion of a graph of breakdown data needs no assumption that any such graph exists.
