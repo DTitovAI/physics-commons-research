@@ -1,0 +1,10 @@
+# PC-623 research log
+
+14 December 2026 · UTC · Partial result. Independent mathematical evaluation requested.
+
+* 15:04–15:12. Examined Soffer's formulation, the AIM statement, Soffer–Wu, Soga's proof and pulse criterion. Looked for sharp support constants and general driven-barrier results. A direct absolute-norm bound alone gives a smallness test. The sign constraint suggests separating the real resolvent estimate from the outgoing flux. The derivative of a plane integral has zero mean, which removes the constant mode in the even part.
+* 15:12–15:16. Reduced the nonradiating channel to a clamped variance inequality. Checked the two-sine extremizer. A global equality test alone stops at the critical value. The outer annulus has a strictly negative signed contribution, giving a perturbation of the testing weight. Added the full-time causal inverse and the two-kernel estimate for a drive having small time primitive.
+* 15:17–15:19. Compiled seven auxiliary lemmas with Lean. Checked the residual variance on 240 rational clamped polynomial tests. The branch grid gave minimum 9.86960440109. Independent outgoing radial quadrature on 8192 cells gave maximum error below 0.000000037 and a negative outer integral near -3.792238.
+* From 15:22. Checked open and closed issue references, the previous growing-support result and both catalog and policy records. Clarified the block-length quantifier, the norm-only comparison and distinction between the auxiliary value and a trapping threshold.
+
+Reproduce from this directory with `python3 -IB check.py`, `lake env lean Barrier.lean` in the indicated Mathlib environment, and `python3 -IB replay.py`. The [record](actions.jsonl) is a selected technical chronology. It includes source requests with digests, normalized research checks, manuscript and program edits and their results. Query and audit notes carry the time they were recorded. Local identifiers are removed where applicable. It is not a complete session export. The replay verifies the recorded edits and final file hashes. The official checker tests a full formal solution, which these partial manuscripts do not supply.

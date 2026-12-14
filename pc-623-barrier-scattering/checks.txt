@@ -1,0 +1,6 @@
+Exact clamped polynomial variance tests, even and odd: [120, 120]
+Robin grid minimum b=9.86960440109 at D=0.00, first index 0
+N=256  max error 3.76e-05  far 2.5e-16  quotient 0.0506593202  outer signed integral -3.792456446
+N=1024  max error 2.35e-06  far 6.65e-15  quotient 0.0506605123  outer signed integral -3.792251461
+N=8192  max error 3.68e-08  far 1.77e-14  quotient 0.0506605906  outer signed integral -3.792238009
+Finite diagnostics only. No inference of an optimal trapping threshold.
