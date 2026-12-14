@@ -1,0 +1,2 @@
+active constraint sets 11440 vertices 78
+independent positive substitution boxes 4992 coefficients 149760

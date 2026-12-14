@@ -1,0 +1,12 @@
+# Development record · Problem 93
+
+14 December 2026 UTC. [Selected technical actions](actions.jsonl) include public source checks, normalized derivation steps, edits and test runs. A summary's time marks its recording. Intermediate text is retained to show changes. Only [proof.md](proof.md) states the proposed final results.
+
+1. Compare the monomial-block proof (#787), the single-input relaxation (#807) and the earlier separate-arm and near-bypass results (#433). Diagonalizing the physical helper block as a mode change would alter the input. Singular bases are used for estimates on the actual input only.
+2. Explore contracting one output direction orthogonal to the helpers. A direct effective-map calculation suggested a second singular-value constraint. The shorter annihilation identity makes this comparison possible even with zero permanent. A preliminary attempt to compare smaller singular values without checking the bases was discarded. Applying annihilation twice proves matching of the three nonzero directions in the mixed case.
+3. Remove the bright-bright rank-one term from the two-photon cofactor map. The remaining bound using only $st$ lost too much. A single bright photon paired with a perpendicular photon must put some weight on repeated rows. Retain this loss and the direct amplitude in a common Gram estimate. The scalar endpoints were certified by Lean 4.35.0 with Mathlib.
+4. For an unrestricted comparison, a numerical exploration used the 78 vertices in the public #807 certificate. In the inverse Gram cost, keeping the trace of the positive defect gives a harmonic factor. Weight the triple occupation separately because its overlap with collision-free triples is limited. The grid suggested two penalty values and a cap of $1/5$. An alternative with extra occupation constraints was unnecessary.
+5. The exact calculation then generated all vertices from the means and six caps. A second enumeration by 11,440 tight sets gave the same vertices, also matching #807. An initially chosen common denominator in the second polynomial test did not cover every vertex after reweighting. It was replaced by a computed common multiple. The separate scripts require no downloaded vertex lists.
+6. Cross-check the matrix identities on complex contractions, a vanishing helper permanent, the independent-arm example, and both pure and mixed annihilation directions. These numerical diagnostics are separate from the exact proofs.
+
+See [README.md](README.md) for replay commands. No official circuit score or full formal proof is claimed.

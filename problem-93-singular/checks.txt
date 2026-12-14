@@ -1,0 +1,6 @@
+occupation vertices 78
+a 0 3/8 penalty 1/3 leaves 78 maximum depth 0
+a 3/8 1 penalty 1/7 leaves 92 maximum depth 4
+unrestricted probability <= 1/5
+positive-basis numerators [0, 1139427, 3657393, 5107374, 3840372, 1474767, 210681]
+amplitude 4385/16384 probability 19228225/268435456 gap 17708837/7247757312

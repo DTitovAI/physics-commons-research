@@ -1,0 +1,4 @@
+Known independent-arm gate: 40 equations, p=1/16. Pure and mixed missing directions passed.
+Product of top D singular values 0.5
+96 complex contractions, including zero permanent and zero block
+96 inverse Gram trace comparisons. These diagnostics do not prove the bounds.
