@@ -66,10 +66,13 @@ def checks():
             assert abs((10-b+2*(v+(b-v)*y)).mean()-(10+v))<1e-12
     print("Poisson density tested on 153 pairs")
 
-def asymptotic(n=1024):
-    # At the potential extrema sum angular Fourier squares by Parseval.
-    # Time integrals for T,T',mean(u^2) are independent of the Jacobi calculation.
-    ans = np.zeros(2)
+def asymptotic(power=1,n=1024,angles=256):
+    # Uniform orbit time corresponds to uniform Fourier angle.
+    # The parallel signs have the same squared coefficients.
+    assert power in (1,2) and angles%4==0
+    ans = np.zeros((2,2))
+    harmonics=np.abs(np.fft.fftfreq(angles)*angles)
+    theta=np.arange(angles)[None,:]/angles
     z = (np.arange(192)+0.5)*pi/192
     for j,(l,r) in enumerate(bands):
         e = (l+(np.arange(n)+0.5)*(r-l)/n)[:,None]
@@ -88,15 +91,33 @@ def asymptotic(n=1024):
             var = 2*pi*(4*m*np.cos(v)**2*P).mean(axis=1)/T
         omega = 2*pi/T
         dw = -omega*dT/T
+        mu=(e+1)/2
+        if j:
+            velocity=2*np.sqrt(mu)*jacobi(np.sqrt(mu)*T[:,None]*theta,1/mu)[2]
+        else:
+            velocity=2*np.sqrt(mu)*jacobi(T[:,None]*theta,mu)[1]
+        signal=velocity**power
+        spectrum=np.abs(np.fft.fft(signal,axis=1)/angles)**2
+        nonzero=spectrum[:,1:].sum(axis=1)
+        if power==1:
+            assert np.max(abs(nonzero-var))<1e-12
+        else:
+            assert np.max(abs(nonzero-signal.var(axis=1)))<1e-12
+            if not j:
+                assert spectrum[:,1::2].max()<1e-20
+                assert spectrum[:,2].min()>1e-3
+                assert spectrum[:,4].max()>1e-6
+        weighted=(spectrum[:,1:]/harmonics[None,1:]).sum(axis=1)
         E = e.ravel()
         for potential in ([-1,1] if j else [-1]):
             u = np.sqrt(2*(E-potential))
-            V = (2/3)*(r-l)*taper(E,l,r)**2*var/(2*pi*np.abs(dw)*u)
-            ans += [V.mean(),(V*(omega/(u*dw))**2).mean()]
+            for index,mass in enumerate((weighted,nonzero)):
+                V=(2/3)*(r-l)*taper(E,l,r)**2*mass/(2*pi*np.abs(dw)*u)
+                ans[index]+=[V.mean(),(V*(omega/(u*dw))**2).mean()]
     return ans
 
-def rates(t,nu,nz,ntab):
-    # Exact characteristics with a=u(2s-1), midpoint grids in u and z.
+def rates(t,nu,nz,ntab,power=1):
+    # Exact characteristics with a=u^power*(2s-1), midpoint grids in u and z.
     # Use reflection in z, and symmetry to integrate u>0 and multiply by 2.
     z = (np.arange(nz)+0.5)*pi/nz
     co = np.cos(z)
@@ -111,6 +132,16 @@ def rates(t,nu,nz,ntab):
                 v += (2*(e+c))**(-0.5)/64
             mean = 1/v
         else: mean = np.zeros_like(e)
+        if power==2:
+            # Independent time average of squared speed on each branch.
+            p=(np.arange(96)+.5)*pi/96
+            if j:
+                speed=np.sqrt(2*(e[:,None]+np.cos(p)))
+                mean=speed.mean(axis=1)/(1/speed).mean(axis=1)
+            else:
+                mu=(e[:,None]+1)/2
+                dt=(1-mu*np.sin(p/2)**2)**(-.5)
+                mean=(4*mu*np.cos(p/2)**2*dt).sum(axis=1)/dt.sum(axis=1)
         tables.append((*ab(e,t,j),mean))
     accum = np.zeros(4)
     for start in range(0,nu,64):
@@ -133,9 +164,15 @@ def rates(t,nu,nz,ntab):
             A,B,C,m0 = [w0*arr[q]+w1*arr[q+1]+w2*arr[q+2]+w3*arr[q+3]
                          for arr in tables[j]]
             weight = taper(e,l,r)
-            h = weight/(1-C*(1-co[k])/2)
-            total[i,k] = h*u[i,0]*A
-            flux[i,k] = -h*sin2[k]*B
+            inv=1/(1-C*(1-co[k])/2)
+            even=inv*u[i,0]*A
+            odd_factor=inv*B
+            if power==1:
+                total[i,k]=weight*even
+                flux[i,k]=-weight*sin2[k]*odd_factor
+            else:
+                total[i,k]=weight*(even**2+sin2[k]*odd_factor**2)
+                flux[i,k]=-2*weight*even*sin2[k]*odd_factor
             stat[i,k] = weight*m0
         M,N,S = (a.mean(axis=1) for a in (total,flux,stat))
         accum += np.array([t*np.sum((M-S)**2),t**3*np.sum(N**2),
@@ -192,17 +229,28 @@ def memory():
 if __name__ == "__main__":
     checks()
     memory()
-    pred = asymptotic()
-    assert np.max(np.abs(pred/asymptotic(512)-1))<1e-9
-    print("Predicted limits of t mean-error^2 and t^3 flux^2:",*(f"{x:.9f}" for x in pred))
-    print("t, Nu, Nz (half interval), t mean-error^2, t^3 flux^2, t quadratic excess, stationary signal^2")
-    rows = []
-    for t,nu,nz in [(32,512,512),(128,768,768),(512,1536,1536),(1024,2048,2048),(1024,3072,3072)]:
-        A = rates(t,nu,nz,nu*32)
-        rows.append(A)
-        print(t,nu,nz,*(f"{x:.9f}" for x in A),flush=True)
-    assert np.max(abs(rows[-1][:2]/pred-1))<.025
-    assert abs(rows[-1][2]/pred[0]-1)<.025
-    assert np.max(abs(rows[-1]/rows[-2]-1))<.003
-    assert rows[-1][-1]>.01
+    for power in (1,2):
+        print(f"Test a = u^{power} (2s-1)")
+        pred,old=asymptotic(power)
+        assert np.max(abs(pred/asymptotic(power,512,128)[0]-1))<1.e-9
+        print("Weighted predictions:",*(f"{x:.9f}" for x in pred))
+        print("Unweighted comparison only:",*(f"{x:.9f}" for x in old))
+        print("Omission bias, percent:",*(f"{x:.6f}" for x in (100*(old/pred-1))))
+        if power==2:
+            assert np.all(old/pred-1 > [.13,.21])
+        print("t, Nu, Nz (half interval), t mean-error^2, t^3 flux^2, t quadratic excess, stationary signal^2")
+        rows=[]
+        grid=[(32,512,512),(128,768,768),(512,1536,1536),(1024,2048,2048),(1024,3072,3072)]
+        if power==2: grid += [(1024,4096,4096),(1024,5120,5120)]
+        for t,nu,nz in grid:
+            A=rates(t,nu,nz,nu*32,power)
+            rows.append(A)
+            print(t,nu,nz,*(f"{x:.9f}" for x in A),flush=True)
+        print("Final relative errors, percent:",*(f"{x:.6f}" for x in (100*abs(rows[-1][:2]/pred-1))))
+        assert np.max(abs(rows[-1][:2]/pred-1))<.025
+        assert abs(rows[-1][2]/pred[0]-1)<.025
+        assert np.max(abs(rows[-1]/rows[-2]-1))<.003
+        assert rows[-1][-1]>.01
+        if power==2:
+            assert np.all(abs(rows[-1][:2]/old-1)>.1)
     print("Numerical checks passed. No numerical tolerance is used in the proof.")
