@@ -1,0 +1,6 @@
+disk 160 interpolated edge 3.2717159, central depth 0.3916648, two-start L1 1.92e-12
+sphere 160 radial 0.8951025, translation 0.9999752, quadrupole 0.4330728
+disk 320 interpolated edge 3.2717244, central depth 0.3916780, two-start L1 2.42e-12
+sphere 320 radial 0.8889032, translation 0.9999986, quadrupole 0.4313659
+disk 640 interpolated edge 3.2716795, central depth 0.3916842, two-start L1 1.75e-12
+sphere 640 radial 0.8874575, translation 0.9999999, quadrupole 0.4309615
