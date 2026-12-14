@@ -1,6 +1,6 @@
-# Quantitative tests of the equilibrium velocity
+# Spectral-model tests of the equilibrium velocity
 
-All notation refers to the [main proof](proof.md). The examples below are statements about transport spectra. They neither assert a Drude law for every metal nor construct a specific many-body Hamiltonian with each assigned measure.
+All notation refers to the [main proof](proof.md). The examples below are statements about transport spectra. This appendix makes no claim to have derived the lines or altered links from a local Hamiltonian. The microscopic tests are separate calculations in [metal.md](metal.md), [cuts.md](cuts.md) and [channels.md](channels.md).
 
 ## 1. Strong elastic scattering with a controlled high-frequency end
 
@@ -44,6 +44,13 @@ Thus $u_n\ge 3/(16\pi)>1/(2\pi^2)$.
 * If $s_n b>1$, then $u_n=(s_n b)x_n/b^2>r_0/b^2$ or at least the same lower bound.
 
 Consequently $\ell/b\ge1/(2\pi^2)$ and $v^2\ge (3\pi/4)rU^2/(1+2\pi^2)>rU^2/10$. This calculation uses the line shape without a transport coefficient as input to (3). For comparison, the zero-frequency approximate identity in (2) gives $D=U^2\tau$ by continuity at zero. The upper side of (8) now follows from (1).
+
+**Time-scale qualification.** Keep the physical temperature, the line with $r=\tau/b$ and the midpoint filter unchanged. For an auxiliary time $b'>0$ set $v_{b'}^2=V^2\ell/(b'+\ell)$. Then
+$$
+ b' v_{b'}^2-b v_b^2
+ =\frac{V^2\ell^2(b'-b)}{(b'+\ell)(b+\ell)} .
+$$
+Thus for every $b'\ge b$ the fraction $D/10\le b'v_{b'}^2\le D$ holds too. The statement about the fraction supplies no preferred interpolation time. This does not assert the same lower bound on the unscaled squared speed when changing $b'$.
 
 ## 2. A weak link and an inactive reservoir
 

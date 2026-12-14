@@ -1,0 +1,13 @@
+Numerical diagnostics only. NumPy 2.3.5
+2000 exact cut identities and gaps. 16 recurrence steps per limiting law.
+Single band, t=1. W, min pi*D/(b*V^2), charge and heat D/D* at b=40
+0.7 1.045829 0.999276 0.996960
+1.0 1.012120 0.999393 0.997453
+1.8 1.001302 0.999789 0.999115
+3.0 1.000228 0.999951 0.999796
+36 midpoint comparisons, 4 density-pole diagnostics and spectral sum rules.
+1200 heat*(N+1) D,V^2 (0.57108,1.16595) (0.56986,1.16410) (0.56956,1.16365)
+1200 charge*Delta^4 D,V^2 (18.69098,26.03095) (18.67950,26.01316) (18.67662,26.00871)
+2400 heat*(N+1) D,V^2 (0.57108,1.16594) (0.56986,1.16410) (0.56956,1.16365)
+2400 charge*Delta^4 D,V^2 (18.69098,26.03075) (18.67950,26.01307) (18.67662,26.00863)
+Mixed-orbital diagnostics at fixed b=2 are central-window quadratures.
