@@ -1,0 +1,5 @@
+Exact Burgers control: fixed 4/3, enlarged base 4/5
+Cones, finite interval counts 480 7676
+Fixed window, shrinking cone: maximum P ratio 1.3913533 1.0003649
+Maximum positive part of (P_N top - P_N base) / (r (D+N M)) 0.008730441
+These computed maxima apply only to the finite cases tested.

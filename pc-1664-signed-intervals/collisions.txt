@@ -1,0 +1,5 @@
+Sign-loss negative control confirmed exactly
+Paired shock solutions 48 internal collisions, crossings, switching sides 6696 6702 20841
+Largest scaled balance defects for sign parts and circulation 3.953e-17 6.893e-18
+Max of X/D0, Y/(r D0), variation/(r D0), fixed-window P ratio 0.0318911 0.0002921 0.000580145 1.39135
+Finite diagnostics only. Window [-.6,.6] has explicit side fluxes.

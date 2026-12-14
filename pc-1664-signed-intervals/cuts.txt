@@ -1,0 +1,3 @@
+Rational vector partitions 3657 completed cells 8899 simultaneous active thresholds 3915
+Both cut levels can use these bounds independently of the cell count.
+Near-coincident rational hits resolved down to a perturbation of 2^-500.
