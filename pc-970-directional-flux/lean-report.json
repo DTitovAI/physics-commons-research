@@ -1,0 +1,13 @@
+{
+  "tool": "Lean 4 with Mathlib",
+  "command": "lake env lean Budget.lean",
+  "started_utc": "2026-12-14T13:14:15.486128+00:00",
+  "finished_utc": "2026-12-14T13:14:18.510789+00:00",
+  "lean_version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "sha256": "f474712e9a937385e49c8fe92c42590e5ab1d1e28059895de58d62052834e8d0",
+  "exit_code": 0,
+  "stdout": "'StratifiedBudget.balance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StratifiedBudget.oscillator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StratifiedBudget.dissipativeCross' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StratifiedBudget.forcing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StratifiedBudget.boxIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'StratifiedBudget.alternative' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "stderr": "",
+  "scope": "Supplementary lemmas; this is not a registered benchmark submission."
+}

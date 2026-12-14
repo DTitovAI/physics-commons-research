@@ -1,0 +1,6 @@
+Unsteady checks include the actual time derivative. They do not impose stationarity.
+Exact rational snapshots 7 modes, ordered triads, cutoff balances per snapshot (124, 6486, 19)
+12 stationary laminar shears, all cutoffs passed (outside the turbulent regime).
+Distinct marginal assignments checked 3360
+Radial inverse flux gap per viscosity in the array example 200
+All exact tests passed.
