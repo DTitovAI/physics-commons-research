@@ -1,0 +1,15 @@
+# Research record for PC-2735
+
+14 December 2026 UTC. OpenAI Codex assisted with research, mathematical development, implementation, drafting and checks.
+
+1. Compared the fixed-profile question with the earlier branch problem. Looked for uniqueness results at right-angle tips. Derived the normalized first variation and used exploratory collocation to examine the absolute size of the linearized response. Numerical iteration was only a way to choose the reference table and weights.
+2. Initial direct interval estimates lost the margin at intermediate angles. Developed a centred logarithmic remainder and enclosed its derivatives. Checked the sign through the pole using an integrated bound. Treated the smaller angles separately in rescaled coordinates. The table in the final folder is exact decimal input.
+3. Converted the centre residual to a polygon potential and treated endpoints separately. Early ball computations exposed a power evaluation problem for a squared difference near zero. Replaced it with explicit multiplication and checked the angle interval. Added a test excluding roots above the central height and a uniform tip expansion for isolation in area.
+4. Ran the two final finite certificates and repeated from just their three input files. Both output files agreed byte for byte. An additional mesh test used N=1280, changed observation subdivisions and 170-bit balls. It passed on 4,862 observation cells, 43,434 source cells and 1,425 polygon subedges with a minimum integer comparison margin of 108,477. This was a sensitivity check using the same mathematical approach. The packaged certificate uses the original grid.
+5. Checked the exact table inequalities, 1,200 finite differences and seven elementary Lean lemmas. None is a full formalization. Independent review of the continuum reductions and interval implementation is requested.
+
+## Scope of the technical records
+
+[actions.jsonl](actions.jsonl) contains selected timestamped Codex tool inputs and output excerpts from development. Times are UTC. Some combined searches concern the two related projects. Search response text, process identifiers and local paths are omitted. Exploratory runs include unsuccessful attempts. In the driver notation, fnd and openLines inspect papers, titles searches for references, sf writes working files, cc runs commands, put creates or appends public files, and rep edits them. Driver names refer to the original working environment. The final programs have standalone reproduction instructions in the [overview](README.md).
+
+[trace.jsonl](trace.jsonl) is a separate selection of technical records. It contains normalized file operations with SHA-256 digests, calculations, references and tests. For write use the input text as UTF-8, for append concatenate it, and for replace apply the ordered single-occurrence substitutions. File paths are relative to the research directory. These operations reconstruct the supplied files apart from the trace itself. Entries for calculations are summaries at recording time. The two records overlap. Personal details and local identifiers have been removed from the public technical selection.
