@@ -1,0 +1,30 @@
+inner contributions -1.53454741869 0.836466026555 12.1195527788
+tip segment 0 normalized margin 0.539235927592
+tip segment 1 normalized margin 0.517370021801
+tip segment 2 normalized margin 0.490247008206
+tip segment 3 normalized margin 0.462804547974
+tip segment 4 normalized margin 0.435240032721
+tip segment 5 normalized margin 0.407743979969
+tip segment 6 normalized margin 0.380475411654
+tip segment 7 normalized margin 0.353585351094
+tip segment 8 normalized margin 0.327245286347
+tip segment 9 normalized margin 0.301618200628
+tip segment 10 normalized margin 0.276855502141
+tip segment 11 normalized margin 0.253075801981
+tip segment 12 normalized margin 0.23038970583
+tip segment 13 normalized margin 0.208883901579
+tip segment 14 normalized margin 0.188582936449
+tip segment 15 normalized margin 0.169617013726
+observations 576
+prefix 2190 matrix 1961
+minimum W/d 0.521562653046 minimum Ww/d^2 0.00306008213046 maximum defect 0.291093045605
+power 1 computed norm upper 1.43438118241 test with allowance 1.58378466027
+power 2 computed norm upper 0.977263262952 test with allowance 1.37460439489
+power 3 computed norm upper 0.803706874385 test with allowance 1.37152432507
+power 4 computed norm upper 0.568583762619 test with allowance 1.27794543007
+power 5 computed norm upper 0.364002721986 test with allowance 1.1734037691
+power 6 computed norm upper 0.213264723933 test with allowance 1.08673538286
+power 7 computed norm upper 0.116369093623 test with allowance 1.02747354409
+power 8 computed norm upper 0.059855848548 test with allowance 0.99155237673
+power 9 computed norm upper 0.0292710652784 test with allowance 0.971586267074
+power 10 computed norm upper 0.0136928826817 test with allowance 0.96121155124

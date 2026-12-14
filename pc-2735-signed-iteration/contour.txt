@@ -1,0 +1,10 @@
+tip radial derivative [1.892817035605549184505037883777539682 +/- 7.61e-37]
+higher-root test [0.15004664742413025291814918068805339 +/- 4.78e-36]
+through edge 0 subedges 72
+through edge 100 subedges 1704
+through edge 200 subedges 2866
+through edge 300 subedges 3268
+through edge 400 subedges 3668
+All 454 edges passed on 3880 subedges. Endpoint fraction (diagnostic) 0.611877
+First cutoff residual / angle squared [-0.2570113522264909336 +/- 7.44e-20]
+Max depth bracket [1.6347003745498044800000000000000000000000 +/- 2.20e-41] [1.6715666211417795200000000000000000000000 +/- 1.72e-41]
