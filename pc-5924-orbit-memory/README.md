@@ -1,6 +1,6 @@
 # Detecting velocity memory in an exact magnetized plasma wave
 
-[PC-5924](https://openrsi.foundation/openrsi-physics/#commons/p/PC-5924) · Proposed full written answer for a specified regime and instrument. Independent review requested.
+[PC-5924](https://openrsi.foundation/openrsi-physics/#commons/p/PC-5924) · Partial result for a restricted invariant class with a static Bernstein–Greene–Kruskal (BGK) field, a frozen parallel marginal, passive one-dimensional phase mixing and orbit-by-orbit entropy constraints. A separate exchange test assumes uniform resetting of perpendicular energy. The general problem of strongly mixed turbulent collisionless relaxation remains open. Independent review requested.
 
 [Proof and test construction](plasma.md). The regime is a gyrotropic electrostatic slab with an exact self-consistent periodic Bernstein–Greene–Kruskal (BGK) marginal. The detector averages over space and resolves two bins of perpendicular energy with Gaussian parallel-velocity blur. First compute the trapped and signed passing orbit profiles, then project and blur. A support theorem for convolution gives the converse. Conditional entropy is maximized on the orbits. Global invariants alone cannot select the answer.
 

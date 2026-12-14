@@ -9,3 +9,7 @@
 * 13:55–13:56. Recorded the comparison with the refreshed catalog and prior discussion. Added an exact size identity before spatial averaging and documented the normalization of the numerical contrast.
 
 [Selected technical events](actions.jsonl). The [replay](replay.py) checks file versions and hashes in memory. It does not execute instructions from the record or verify the full theorem. For executable checks see [README](README.md).
+
+## Scope correction
+
+2026-12-14 18:39 UTC. Restricted the claim to the static BGK subcase and distinguished the optional resetting model. The mathematical argument, examples and test code are unchanged.
