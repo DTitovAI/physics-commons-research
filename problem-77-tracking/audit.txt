@@ -1,0 +1,4 @@
+PASS tau, time, tracking, strict entropy inequality
+PASS affine products, eight orientations, matrix sums
+PASS 1331 winding examples
+PASS valid input and four rejected perturbations

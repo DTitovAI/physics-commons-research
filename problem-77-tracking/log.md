@@ -1,0 +1,9 @@
+# Development record for Problem 77
+
+14 December 2026 UTC. The [event file](actions.jsonl) selects public-source calls, technical inputs and summaries, edits of the mathematical files and program results. It uses normalized paths and inputs. Local identifiers and private details are removed where applicable. It does not contain every exploratory grid or command. Use [the replay](replay.py) to reconstruct the recorded file versions in memory.
+
+1. Read the problem, earlier thread and binary graph. The diagonal periodic seed has an expanding multiplier near 9.43. Combining separate rotated invariant sets does not establish individual tracking.
+2. Shot the expanding direction toward symmetry lines and solved for offset and flight time. Long direct continuation was unreliable. Two useful half paths were found around 55.62 and 97.62. An extra period before each half reduced the offsets and allowed a smaller chart. The two reflected passages end in different copies of the starting chart.
+3. An initial grid failed several row margins and an arithmetic range check. Moving quarter-turn scaling earlier and changing the mesh and chart sizes resolved those failures. An exact endpoint audit then detected eight ticks of error in each long switch translation. Integer quarter-turn shifts fixed the two entries. The verifier now checks all endpoint ticks.
+4. Both mesh checks passed on 740 flights. The audit also checks 1331 windings and four rejection controls. The generator reproduced the integer table from the retained seeds. The commands are in [the overview](README.md).
+5. Used the eight orientations to steer translations, control elapsed-time errors and cancel displacement in long families of words. Verified margins for bounded tracking and added the autonomous perturbation argument. The proof uses marked crossings. These checks do not certify a new first-return score.
