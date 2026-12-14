@@ -1,0 +1,6 @@
+carriers, triangles, signed unordered resonant pairs 127 63 378
+smallest unintended gap 1.80087238e-08, maximum complex power error 4.44e-16
+lattice L=16010000, maximum frequency mismatch 1.2267e-07
+lattice L=16010000000, maximum frequency mismatch 1.32497e-10
+exit ratio 86.3806, depth 1600, low 0.988555807223, high 0.0114441927771, unfinished 2.49e-18
+exit ratio 1687.95, depth 2200, low 0.999407916797, high 0.000592083203086, unfinished 1.77e-19

@@ -1,0 +1,11 @@
+# Research log for PC-1638
+
+These notes summarize technical work recorded on 2026-12-14 in UTC. The accompanying [technical selection](actions.jsonl) has the recorded times of the included entries, file changes and test outputs. It is a normalized selection, not a complete session export. Times of notes refer to their recording.
+
+- 17:49–17:50. Read the problem and compared numerical results with helical and kinetic work as detailed in [the source notes](sources.md). Sought a connected network rather than the power of a single triad. Chose the two frequencies to match the power fractions. Varying one fraction to an endpoint tests unwanted resonance identities. A stopped tree conserves the radius-weighted power but leaves unfinished branches.
+- 17:50–17:58. An energy-norm comparison across growing trees did not give a depth-independent bound. Used the cube sum of amplitudes to control flux, which is cubic, with a small forcing imbalance at unfinished tips. Chose a separate auxiliary phase for each terminal wavevector to avoid a box-size factor in the stability estimate.
+- 17:58–18:04. Wrote [the geometry](geometry.md), [tree estimates](tree.md) and [equation-level comparison](proof.md). Separated the finite-time single-pair forcing theorem from [the all-time construction](stationary.md) with a small residual force.
+- 18:09–18:18. Lean checked five auxiliary statements. A direct projected-advection calculation on 127 mode pairs gave 378 intended signed unordered couplings and maximum work error below 5e-16. The smallest unintended frequency gap was about 1.8e-8. Added a scalar equal-step example and an integer calculation through depth 2200. It cannot by itself certify distinct wavevectors. Added the perturbation argument and comparison with work on helical triplets.
+- 18:25–18:27. Rechecked the public catalog, prior submissions, source links, numerical output and supplementary Lean statements.
+
+Run `python3 -IB check.py` with NumPy and compare with [the recorded output](checks.txt). Run `lake env lean Power.lean` with the specified Mathlib version. Use `python3 -IB replay.py` to check the edits and final hashes. See [the audit](audit.md) for the separate scopes of these checks.
