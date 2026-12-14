@@ -1,0 +1,6 @@
+order 16 three localized residuals < 2e-10
+mass, drift, curl, cross 0.28856565 0.03722150 0.03914912 -0.24941654
+order 32 three localized residuals < 2e-10
+mass, drift, curl, cross 0.28856565 0.03722150 0.03914912 -0.24941654
+Omitting either drift or curl fails by > 0.001
+This local solution does not have the decay of Problem 58.

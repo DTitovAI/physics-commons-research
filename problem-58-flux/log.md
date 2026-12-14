@@ -1,0 +1,8 @@
+# Development record for Problem 58
+
+14 December 2026 UTC. The [event file](actions.jsonl) selects public-source checks, normalized mathematical steps, edits with intermediate versions, test commands and outputs. Local identifiers and private details are removed where applicable. The selection is limited to technical work, with summaries for source comparisons. [Replay](replay.py) reconstructs the recorded files without running embedded text.
+
+1. Compared the whole-space problem with the head-pressure, integrability and vorticity literature. A coarse flux estimate alone would lose track of the scales bearing the enstrophy.
+2. Tested the Bernoulli equation on a clipped ramp. Its complementary primitive is bounded, concave and positive on nonnegative arguments. This gives an interior bound by the radial transport cost. Applied the curl identity to the complementary region. The common level is chosen inversely proportional to the radial cost.
+3. Kept the thin bands disjoint by choosing deterministic upper bounds on the costs. This led to the logarithmic criterion. A second summation by a geometric series handles transverse shell averages. Varying the cutoff gives a version with exceptional balls. Constructed incompressible patches to test the limits of the product estimate.
+4. Compiled the auxiliary inequalities in Lean. A missing compiled import and redundant tactic were corrected, then the file passed. For sign checks a tilted exponential shear with a third component produces nonzero drift and curl contributions. Two quadrature orders reproduce the localized identities. See [commands and limits](README.md). The full Liouville question remains unresolved.
