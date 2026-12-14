@@ -1,0 +1,11 @@
+exact endpoint polynomial integrations 160
+viscous identities with energy diffusion restored 300
+shear n 16 rms/sqrt(h) 0.0258156
+shear n 64 rms/sqrt(h) 0.0129560
+shear n 256 rms/sqrt(h) 0.0064840
+shear n 1024 rms/sqrt(h) 0.0032428
+shear n 4096 rms/sqrt(h) 0.0016215
+time signal, 1 past samples, range of MSE/h 11.875320 12.792396
+time signal, 3 past samples, range of MSE/h 11.409188 12.467362
+time signal, 6 past samples, range of MSE/h 2.278041 2.545527
+rotation resonance controls passed

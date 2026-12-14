@@ -1,0 +1,13 @@
+{
+  "tool": "Lean 4 with Mathlib",
+  "command": "lake env lean Increments.lean",
+  "started_utc": "2026-12-14T21:30:12.726057+00:00",
+  "finished_utc": "2026-12-14T21:30:15.789331+00:00",
+  "lean_version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "sha256": "5aba38da0e66fb3045cae5cbc1e8be62a13771e90a4bf3f587a725f80eaeff69",
+  "exit_code": 0,
+  "stdout": "'CriticalPaths.localBalance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CriticalPaths.frozenEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CriticalPaths.positiveLag' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CriticalPaths.bandMass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CriticalPaths.bandRemainder' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CriticalPaths.exceptionalBudget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CriticalPaths.lightBand' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "stderr": "",
+  "scope": "Supplementary lemmas; this is not a registered benchmark submission."
+}

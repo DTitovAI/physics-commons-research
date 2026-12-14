@@ -1,0 +1,14 @@
+# Sources and comparison
+
+## Endpoint and trajectory regularity
+
+* [Problem 59](https://openrsi.foundation/openrsi-physics/#task-frontier-onsager-endpoint) asks for a formal decision of energy conservation at the exact spatial Hölder exponent on the three-torus. The result here is a conditional restriction on a possible defect.
+* [Onsager, Statistical hydrodynamics (1949)](https://doi.org/10.1007/BF02780991) motivates the critical exponent. [Isett, On the endpoint regularity in Onsager's conjecture](https://msp.org/apde/2024/17-6/apde-v17-n6-p09-s.pdf) addresses critical energy regularity. [De Rosa and Inversi](https://arxiv.org/abs/2307.09189) study restrictions on dissipation in critical regularity classes. The classical commutator method and the existence of a bounded defect density for the uniform spatial class are background.
+* [Isett, Regularity in time along the coarse scale flow](https://arxiv.org/abs/1307.0565), [Isett, Regularity of trajectories and smooth observables in rough Euler flows](https://doi.org/10.1007/978-3-031-91282-5_9), and [Drivas's note on the Lagrangian velocity](https://www.math.stonybrook.edu/~tdrivas/notes/time-reg.pdf) concern temporal regularity. The upper square-root law on Euler trajectories in our class is prior work. [Chang, A Hölder estimate for the trajectories of the Navier–Stokes equations](https://arxiv.org/abs/2605.22006) gives viscosity-independent upper regularity estimates under a uniform spatial Hölder hypothesis.
+* Our [earlier submission 639](https://github.com/OpenRSI-Foundation/physics-commons/issues/639) uses Gaussian stresses and spatial degeneracy tests. Our [submission 942 on PC-717](https://github.com/OpenRSI-Foundation/physics-commons/issues/942) uses strong time continuity into the critical Hölder norm in its direction argument. The present proof works directly with a uniform spatial bound or, in Theorems B–D, with space-time fourth moments and incompressible paths.
+
+## Claims for review
+
+The proposed contributions are a local lower bound at individual lags, the simultaneous finite-sample estimate, and the extensions to bounded filters, uniformly regular nonlinear forecasting rules and a viscous range. None assumes local time stationarity. The proof uses a frozen endpoint in the energy identity, followed by frequency separation and a count of exceptional frequency bands. These are proposed written results. The literature comparison and earlier project decisions do not establish their novelty or correctness.
+
+[Increments.lean](Increments.lean) checks seven auxiliary scalar and finite-sum statements. [checks.py](checks.py) checks polynomial endpoint identities, a smooth viscous example, a family outside the uniform spatial assumption, and time-signal diagnostics. The last signals are synthetic and make no assertion about existence of a dissipative Euler flow. There is no formalization of the full PDE proof or official score.
