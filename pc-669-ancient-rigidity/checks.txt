@@ -1,0 +1,14 @@
+Ordered pairs 15500 wrong drift detected 15500
+Product-rule antisymmetry 81
+Tilt identity 3
+nested cutoff margin 97/50
+largest radius time average margin 34/25
+first shell margin 1/100
+second shell margin 1/75
+outward drift margin 3/100
+tail pairs margin 1/100
+terminal average margin 43/100
+remote mass margin 119/100
+energy margin 1/20
+Control at 3/2 fails the energy budget as expected
+Log-shell recurrence checked through 200000

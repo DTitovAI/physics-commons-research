@@ -1,0 +1,2 @@
+Cartesian angular means: 15 orbits, 128 samples each, error < 2e-12
+Detected missing rotation commutators and missing multiplier derivative: [15, 15]

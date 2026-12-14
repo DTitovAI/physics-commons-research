@@ -1,0 +1,3 @@
+Exact weighted angular identities 45
+Detected deletions of the four terms 45 45 45 45
+Entropy, dyadic and localization exponents passed
