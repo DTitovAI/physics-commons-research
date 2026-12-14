@@ -1,0 +1,12 @@
+rank-two reference modes 6 rank 2 connected A yes patterns 126 success 1 1/2 3/4 1/4 mean 5/8
+split0 modes 7 rank 3 connected A yes patterns 210 success 0 0 1/2 1 mean 3/8
+bunched0 modes 7 rank 3 connected A yes patterns 210 success 1/32 0 9/16 1 mean 51/128
+split1 modes 6 rank 3 connected A yes patterns 126 success 0 0 1/2 1 mean 3/8
+bunched1 modes 6 rank 3 connected A yes patterns 126 success 0 0 1/2 1 mean 3/8
+split2 modes 8 rank 3 connected A yes patterns 330 success 0 0 1/2 1 mean 3/8
+bunched2 modes 8 rank 3 connected A yes patterns 330 success 0 0 1/2 1 mean 3/8
+split3 modes 9 rank 3 connected A yes patterns 495 success 0 0 1/2 1 mean 3/8
+bunched3 modes 9 rank 3 connected A yes patterns 495 success 0 0 1/2 1 mean 3/8
+large-overlap modes 10 rank 3 connected A yes patterns 715 success 82944/390625 82944/390625 1/2 1 mean 1503651/3125000
+rotated modes 10 rank 3 connected A yes patterns 715 success 82944/390625 0 0 1 mean 473569/1562500
+count subsets 184
