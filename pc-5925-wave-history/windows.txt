@@ -1,0 +1,12 @@
+maps, selected order, rank, rank with extra jet: 1 1 2 3
+maps, selected order, rank, rank with extra jet: 2 2 5 6
+maps, selected order, rank, rank with extra jet: 3 4 13 14
+maps, selected order, rank, rank with extra jet: 4 6 24 25
+maps, selected order, rank, rank with extra jet: 5 8 39 40
+maps, selected order, rank, rank with extra jet: 6 10 58 59
+nodes, value error, derivative error: 2 0.029337 0.19476
+nodes, value error, derivative error: 4 0.0014984 0.019421
+nodes, value error, derivative error: 6 6.8539e-05 0.0013169
+nodes, value error, derivative error: 8 3.0592e-06 7.7929e-05
+nodes, value error, derivative error: 10 1.3579e-07 4.3093e-06
+Auxiliary finite tests passed.
