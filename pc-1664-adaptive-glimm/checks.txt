@@ -1,0 +1,2 @@
+transfer tests 243 zero denominators 27
+triangle mean 0, second moment 1/3, mask separation and 1000 radius tests passed
