@@ -1,0 +1,6 @@
+Exact rational rows and phase bounds 1551
+Exact clipped-count, window and span checks 4446
+Finite energy, displacement and midpoint tests 360
+Inverse-Hessian diagonal tests 5400
+Two-particle quadrature checks 15
+All finite checks passed.

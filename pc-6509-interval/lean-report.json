@@ -1,0 +1,13 @@
+{
+  "tool": "Lean 4 with Mathlib",
+  "command": "lake env lean IntervalGas.lean",
+  "started_utc": "2026-12-14T11:08:16.715876+00:00",
+  "finished_utc": "2026-12-14T11:08:20.386098+00:00",
+  "lean_version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "sha256": "bdd66a1a79434884b724f6337484c3a7a87e1e569c79a4fc157f0172512338d7",
+  "exit_code": 0,
+  "stdout": "'IntervalGas.windowDifference' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IntervalGas.oneReplacement' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IntervalGas.midpointDeficit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IntervalGas.gapCost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IntervalGas.clippedCounts' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IntervalGas.meanSpan' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IntervalGas.dyadicStep' depends on axioms: [propext, Classical.choice, Quot.sound]\n'IntervalGas.phaseError' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "stderr": "",
+  "scope": "Supplementary lemmas; this is not a registered benchmark submission."
+}
