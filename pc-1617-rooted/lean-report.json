@@ -1,0 +1,13 @@
+{
+  "tool": "Lean 4 with Mathlib",
+  "command": "lake env lean Rooted.lean",
+  "started_utc": "2026-12-14T11:07:02.332282+00:00",
+  "finished_utc": "2026-12-14T11:07:05.591620+00:00",
+  "lean_version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "sha256": "804bdd25b364ecbf5fd7e0bcf3f6c169d75633bc25e085a9696380963239c80b",
+  "exit_code": 0,
+  "stdout": "'Rooted.countByRoot' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rooted.escapeCharge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rooted.capUpper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rooted.inverseLipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rooted.narrowBracket' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rooted.normalizedEscape' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "stderr": "",
+  "scope": "Supplementary lemmas; this is not a registered benchmark submission."
+}

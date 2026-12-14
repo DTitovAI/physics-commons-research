@@ -1,0 +1,22 @@
+3x3 ternary patterns 19683 totals 118098 67558 0 25200
+case R sites components long_components escaping_roots
+one 2 455 1 1 455
+one 4 455 1 1 455
+one 6 455 1 0 455
+alternating 2 455 455 0 0
+alternating 4 455 455 0 0
+alternating 6 455 455 0 0
+filaments 2 455 35 35 455
+filaments 4 455 35 35 455
+filaments 6 455 35 0 455
+bottleneck 2 285 1 1 285
+bottleneck 4 285 1 1 285
+bottleneck 6 285 1 0 285
+two-sign 2 455 2 2 455
+two-sign 4 455 2 1 449
+two-sign 6 455 2 0 335
+irregular 2 338 61 2 254
+irregular 4 338 61 1 214
+irregular 6 338 61 0 202
+cube mode and radius pairs 8192
+All finite checks passed.
