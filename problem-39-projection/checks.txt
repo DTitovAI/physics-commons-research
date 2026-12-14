@@ -1,0 +1,16 @@
+production [2699018414, 2699018415] x 10^-10 viscous numerator [738842494319, 738842494320] x 10^-10
+growth [1223959031, 1223959032] x 10^-10 minus K*B [27844, 27845] x 10^-10
+positive inertia by harmonic [5, 4, 4, 3, 2] real dimension >= 42
+shear 2 [1619508646, 1619508647] x 10^-10
+shear 4 [1619508638, 1619508639] x 10^-10
+shear 6 [-266926916, -266926915] x 10^-10
+shear 8 [-191511637, -191511636] x 10^-10
+shear 10 [-52769698, -52769697] x 10^-10
+shear 12 [-17920148, -17920147] x 10^-10
+shear 14 [-6586280, -6586279] x 10^-10
+shear 16 [-2465615, -2465614] x 10^-10
+shear >=17, squared bound [39933321, 39933322] x 10^-10
+second harmonic upper [1576672648, 1576672649] x 10^-10
+PASS  Re >= 50089/100 K = 755737/1000000 B = 5061/31250
+upper counts per phase at 12522/25 [4, 4, 4, 3, 2, 0] [0, 0, 0, 0, 0, 0]
+PASS  single-field obstruction impossible through 12522/25

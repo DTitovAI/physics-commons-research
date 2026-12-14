@@ -1,0 +1,12 @@
+wall dimension 24 quadrature 160
+Re 500.88 lambda41 -0.75574953
+Re 500.89 lambda41 -0.75573663
+penalized maximum, seven positive harmonics -0.000001246
+growth 0.122395903 max shear 0.161950865
+second-harmonic identities passed 48
+wall dimension 36 quadrature 224
+Re 500.88 lambda41 -0.75574953
+Re 500.89 lambda41 -0.75573663
+penalized maximum, seven positive harmonics -0.000001246
+growth 0.122395903 max shear 0.161950865
+second-harmonic identities passed 72

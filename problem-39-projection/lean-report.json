@@ -1,0 +1,13 @@
+{
+  "tool": "Lean 4 with Mathlib",
+  "command": "lake env lean Projection.lean",
+  "started_utc": "2026-12-14T21:27:12.800628+00:00",
+  "finished_utc": "2026-12-14T21:27:20.630741+00:00",
+  "lean_version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "sha256": "571e08e21d2b11602503fcd2265b5a0fed6c24cfd777146e39e5f1c02e7cddc0",
+  "exit_code": 0,
+  "stdout": "'CouetteTrial.tailSurplus' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CouetteTrial.forceBudget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CouetteTrial.zeroStationary' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CouetteTrial.highSquare' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CouetteTrial.noCommonBudget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CouetteTrial.tailConstants' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CouetteTrial.numericalGap' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "stderr": "",
+  "scope": "Supplementary lemmas; this is not a registered benchmark submission."
+}
