@@ -1,0 +1,8 @@
+2000 exact component checks of the dyadic shear
+Nonparallel integer direction pairs hitting the test point: 2112
+All 512 independent retention outcomes: mean 9/20 variance 21/1000
+T=256  mean count 8.7495  estimator variance 0.186752  largest weight 0.337543
+T=4096  mean count 19.1267  estimator variance 0.118643  largest weight 0.222774
+T=65536  mean count 33.4222  estimator variance 0.089982  largest weight 0.172734
+T=1048576  mean count 51.0658  estimator variance 0.074489  largest weight 0.144659
+No simulation or construction of an infinite stationary disk gas.

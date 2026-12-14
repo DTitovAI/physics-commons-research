@@ -1,0 +1,10 @@
+# PC-674 research log
+
+14 December 2026 · UTC · Partial result. Independent mathematical evaluation requested.
+
+* 15:04–15:12. Examined both versions of the disk problem, the AIM formulation and Soga's result. A null set could still carry a continuous distribution. Studied time averages of local marked observations in the moving frame. A time-integrated marginal alone loses the displacement across the observation interval. Retaining scaled time permits the exact shear comparison. Restricting the observed velocities to separated patches bounds each crossing time and makes inverse-probability sampling possible.
+* 15:13–15:14. Wrote the Palm argument, sampling bounds, separation argument and measurability proof. Checked the faster power-decay sampling regime, where the same estimator loses all its signal.
+* 15:16–15:19. The first Lean compile left two determinant goals. Replaced implicit denominator clearing with explicit division identities and updated two conditional rewrites. The revised source compiled cleanly. Exact checks covered 2000 scalar shears, 2112 nonparallel pairs and 512 retention outcomes. A finite stream test measures sampling variance and does not model the required gas.
+* From 15:22. Compared the refreshed problem record, open and closed issues and prior discussion. Specified shrinking neighborhoods of three marks on one speed circle to rule out alignment on an affine line. Reviewed the limits when two candidates approach in the uniform sequence metric.
+
+Reproduce from this directory with `python3 -IB check.py`, `lake env lean Separation.lean` in the indicated Mathlib environment, and `python3 -IB replay.py`. The [record](actions.jsonl) is a selected technical chronology. It includes source requests with digests, normalized research checks, manuscript and program edits and their results. Query and audit notes carry the time they were recorded. Local identifiers are removed where applicable. It is not a complete session export. The replay verifies the recorded edits and final file hashes. No formal solution of the full existence problem was attempted in the local lemma tests.
