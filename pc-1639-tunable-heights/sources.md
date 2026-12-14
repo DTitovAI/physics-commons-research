@@ -1,0 +1,13 @@
+# Position of the result
+
+[PC‑1639](https://openrsi.foundation/openrsi-physics/#commons/p/PC-1639) asks about a critical surface for a turbulent split cascade with a specified drive and dissipation. [Alexakis and Biferale](https://arxiv.org/abs/1808.06186) discuss the general question. [Van Kan and Alexakis](https://arxiv.org/abs/2106.06973) map regimes within a reduced fast-rotation system, and [Alexakis, Marino and Mininni](https://arxiv.org/abs/2508.00340) examine inverse cascades in anisotropic domains. These regimes concern aggregate flux. The branch here need not be an attractor.
+
+## Related mechanisms and proofs
+
+- [Inverse cascades and resonant triads in rotating and stratified turbulence](https://arxiv.org/abs/1704.07319) relates wave resonances and transfer regimes. [Near-inertial parametric subharmonic instability](https://www.mas.ncl.ac.uk/Yue-Kin.Tsang/paper/JFM_607_25.pdf) is earlier analytic work on pumping energy into near-inertial waves. Primary decay, matching the sum of two frequencies and detuning-induced instability thresholds are established ideas.
+- [Cheng and Sakellaris](https://arxiv.org/abs/2202.00757) develop an approximation retaining near-resonant interactions in the full rotating stratified problem on a torus. We use a profile-specific spectral gap and damping to solve for the omitted harmonics. This does not yield a general reduction for every solution on the same torus.
+- [Bianchini, Maspero and Pasquali](https://arxiv.org/abs/2507.10390) analyze internal-wave instability. A particularly close result is [Bianchini, Franzoi and Maspero](https://arxiv.org/abs/2612.05988). They study viscous two-dimensional Boussinesq instability and construct a nonlinear solution on the unstable set. Linear elimination of the remaining modes and complex zero counting have direct precedent. We make no claim to a first instability proof. A steady two-phase branch with nonzero exchange and an orbit leaving an unstable wave are different conclusions.
+
+## Specific claims for independent review
+
+The drive here is at the buoyancy frequency in a rotating system with vertical harmonics constrained by height. The analysis gives the long-horizontal-wave threshold for a selected Fourier ladder, a nearby nonlinear two-phase profile whose saturation and dissipation are computed, and a way to choose the direction on a resonance arc at every sufficiently large height. In particular the tall-box argument retains the slow modes in the complement, admits purely mechanical forcing, and does not assume a generic value of the ratio above its stated cutoff. This targeted comparison does not certify novelty or the conjectured turbulent phase boundary.
