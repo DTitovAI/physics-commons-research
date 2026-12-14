@@ -1,0 +1,7 @@
+mode 4 density first Taylor gap 1/64 lower-mode control detected at order 3
+mode 5 density first Taylor gap -1/128 lower-mode control detected at order 4
+mode 6 density first Taylor gap 1/256 lower-mode control detected at order 5
+mode 7 density first Taylor gap -1/512 lower-mode control detected at order 6
+mode 8 density first Taylor gap 1/1024 lower-mode control detected at order 7
+mode 9 density first Taylor gap -1/2048 lower-mode control detected at order 8
+mode 10 density first Taylor gap 1/4096 lower-mode control detected at order 9

@@ -1,0 +1,15 @@
+First moment: 9 angular tests passed, 9 wrong closures detected
+rho=0.000 D=0.500000000 finite-mode estimates: 0.500213815 0.500053418 0.500013352 0.500003338 0.500000834 0.500000209
+rho=0.125 D=0.533333333 finite-mode estimates: 0.533595177 0.533398744 0.533349683 0.533337420 0.533334355 0.533333589
+rho=0.500 D=0.666666667 finite-mode estimates: 0.667191978 0.666797833 0.666699448 0.666674861 0.666668715 0.666667179
+rho=1.000 D=1.000000000 finite-mode estimates: 1.001837987 1.000458195 1.000114468 1.000028612 1.000007153 1.000001788
+Bump exponent: minimum 1/2 (exact broken-line arithmetic)
+dyadic lag count 4 corrected budget 2.000000
+dyadic lag count 8 corrected budget 3.000000
+dyadic lag count 12 corrected budget 3.500000
+dyadic lag count 16 corrected budget 3.750000
+Angular order 8 matched density derivatives through 7 focus time 1/4096
+Angular order 16 matched density derivatives through 15 focus time 1/65536
+Angular order 32 matched density derivatives through 31 focus time 1/1048576
+Angular order 64 matched density derivatives through 63 focus time 1/16777216
+Half-unit readout margin verified at all four angular orders
