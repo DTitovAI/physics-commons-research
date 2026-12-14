@@ -1,0 +1,13 @@
+{
+  "tool": "Lean 4 with Mathlib",
+  "command": "lake env lean Wall.lean",
+  "started_utc": "2026-12-14T10:15:04.816591+00:00",
+  "finished_utc": "2026-12-14T10:15:09.021799+00:00",
+  "lean_version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "sha256": "6e177b54cde20e2f1a766cdaf79a305edfdf1a9b3ca728d74b76913c50bf2746",
+  "exit_code": 0,
+  "stdout": "'WallAudit.prim_dz' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WallAudit.prim_db' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WallAudit.primitiveFactor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WallAudit.advectivePrimitive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WallAudit.beta_dz' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WallAudit.cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WallAudit.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WallAudit.kBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WallAudit.residual' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WallAudit.closeBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WallAudit.cubicBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WallAudit.strictRatio' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "stderr": "",
+  "scope": "Supplementary lemmas; this is not a registered benchmark submission."
+}

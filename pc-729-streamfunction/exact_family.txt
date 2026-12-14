@@ -1,0 +1,5 @@
+Cases 36
+Grid 256 128 heat range 1.00579462 .. 1.20102096
+Max errors energy 2.22e-16, signed balance 3.64e-11, active term 0.100326
+Grid 512 256 heat range 1.00579462 .. 1.20102096
+Max errors energy 2.22e-16, signed balance 3.64e-11, active term 0.100326

@@ -1,0 +1,3 @@
+Thin layers 40 minimum width 2^-20
+Largest relative errors. Laplacian 2.4e-15, primitive 1e-14
+Moving weight term / I ranges from 0.023690 to 0.732805
