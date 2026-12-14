@@ -1,0 +1,3 @@
+Exact Fourier covariance checks 294
+Isotropic first moment 1/2, anchored flux 3/64
+Sign reversal, constant shifts, anisotropic and limiting moments verified.

@@ -1,0 +1,13 @@
+{
+  "tool": "Lean 4 with Mathlib",
+  "command": "lake env lean Tangent.lean",
+  "started_utc": "2026-12-14T10:15:04.322110+00:00",
+  "finished_utc": "2026-12-14T10:15:08.077035+00:00",
+  "lean_version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "sha256": "1d426ddb4188eb85aaa66b0b01636db180c67e8e978b6746ca4b600df5ff1890",
+  "exit_code": 0,
+  "stdout": "'TangentAudit.twoBases' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TangentAudit.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TangentAudit.doubling' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TangentAudit.columns' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TangentAudit.nonzeroFlux' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TangentAudit.angleMajorant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TangentAudit.momentDecreases' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "stderr": "",
+  "scope": "Supplementary lemmas; this is not a registered benchmark submission."
+}
