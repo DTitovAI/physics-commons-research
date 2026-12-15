@@ -1,0 +1,12 @@
+# Technical development
+
+15 December 2026 · UTC
+
+1. Reviewed the previously submitted cyclic, syndrome and tree results. Explored a relaxation with split weight enumerators, character constraints and parity inequalities. The relaxation did not give a proof for arbitrary blocks.
+2. Switched to a full stabilizer Choi state and all of its characters. At noise one third the input displacement averages are rational. The ratio of two overlaps reduces the test to one integer inequality. A ternary transform plus a nine-term average tests all origins without recomputing a polynomial for every output.
+3. Used a downloaded enumerator table during this exploration. The initial tests through ten Choi sites gave no violation. The [source note](sources.md) describes why the exploratory calculation is ineligible for a source-restricted run. No records from that table are included here.
+4. Developed an independent coverage proof. Extend from a parent by one vertex up to sign. Local symmetries of the parent alone were inefficient. Changing which vertex is deleted, using shears, and lifting the resulting maps reduced the workload. Verify every proposed identification directly on the label space. Minimality of the cover is unnecessary.
+5. Generated and verified 182,323,050 extension indices at size ten. On the resulting 2,803,404 connected representatives at that size, the minimum integer slack was 124,416. Smaller levels and their counts are in [cover.txt](cover.txt) and [checks.txt](checks.txt). The smallest uniform strict gap over connected sizes three to ten follows after normalization. Repeated the complete calculation from an empty temporary directory, with byte comparisons and 325 separate state-vector tests.
+6. Replaced the exploratory input format with a dense ternary triangle and required valid rows. Calibrated the Golay comparison separately from the published polynomials. See [reproduction steps](README.md).
+
+[actions.jsonl](actions.jsonl) is a redacted, normalized technical selection based on public comparisons, saved exploratory drafts, recorded outputs, final sources and tests. Times refer to recorded events or UTC modification times of saved files. Retrospective notes are dated when recorded. Private identifiers and machine-specific paths are removed. This is not a complete raw export. Earlier prototypes document development and are unnecessary for reproduction.
