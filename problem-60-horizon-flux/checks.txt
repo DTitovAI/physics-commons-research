@@ -1,0 +1,4 @@
+Kottler horizon, lapse and flux checks: 90
+Local shear and mixed-gradient checks: 90
+Omitting the mixed term fails in 90 tests
+Mixed term at r=2, y=1: 7/1296

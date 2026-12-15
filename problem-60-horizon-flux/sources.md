@@ -1,0 +1,12 @@
+# Sources and limits of the comparison
+
+* OpenPhysics-Bench (OpenRSI Foundation, 2026), [Problem 60](https://openrsi.foundation/openrsi-physics/#task-frontier-sads-uniqueness) and [verification package](https://huggingface.co/datasets/OpenPhysics-Bench/frontier-sads-uniqueness). The goal is global identification preserving the metric and the normalized lapse at arbitrary admissible surface gravity.
+* [1] B. Harvie and Y.-K. Wang, [On the geometry and uniqueness of asymptotically locally hyperbolic static vacuum black holes](https://arxiv.org/abs/2509.18026v2), Definition 1.1 and [Theorem 1.5](https://arxiv.org/pdf/2509.18026#page=4). For one connected horizon and round spherical infinity the area interval is equivalent to $\kappa\ge(1+3r_0^2)/(2r_0)$, with rigidity on its boundary. This is prior work. The present proposal gives an exact curvature-variance and shear decomposition with a signed topology term, plus a quantitative bound under an exterior condition.
+* [2] D. DeTurck and J. Kazdan, [Some regularity theorems in Riemannian geometry](https://www.numdam.org/item/10.24033/asens.1405.pdf#page=11), Theorem 5.2. Interior Einstein analyticity is used on the four-dimensional Riemannian warped product. The quotient argument is included.
+* P. T. Chruściel and W. Simon, [Towards the classification of static vacuum spacetimes with negative cosmological constant](https://arxiv.org/abs/gr-qc/0004032), for the classification and mass comparison context. We do not use a positive-mass comparison principle or assume a Penrose inequality.
+
+Standard inputs include the second variation for a free-endpoint minimizing segment, Poincaré–Lefschetz duality, the Bochner and Gauss identities, Sard's theorem, coarea, Gauss–Bonnet and ordinary local analyticity of geodesics in analytic metrics. The proof gives the endpoint cancellations, critical-set argument and extension of rigidity.
+
+## Provenance
+
+The problem sets a scientific source cutoff of 2026-11-06. Preliminary search results included a later static-vacuum listing under 2611.31474. A further filtered comparison still returned late listings, including 2612.13691 and 2611.31019 on positive cosmological constant. These are incidental search exposures. No post-cutoff argument or result is used. Administrative pages and issue titles identify the task and check for overlap only. This is a written submission outside a scored run. Novelty and mathematical validity require independent assessment.
