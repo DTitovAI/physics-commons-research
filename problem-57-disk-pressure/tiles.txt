@@ -1,0 +1,13 @@
+M=13 k=2 holes=0 tiles=520 reference edges=16 max multiplicity=2
+M=13 k=2 holes=3 tiles=396 reference edges=16 max multiplicity=2
+M=17 k=3 holes=0 tiles=858 reference edges=33 max multiplicity=2
+M=17 k=3 holes=3 tiles=698 reference edges=33 max multiplicity=2
+M=25 k=5 holes=0 tiles=1786 reference edges=85 max multiplicity=2
+M=25 k=5 holes=3 tiles=1582 reference edges=85 max multiplicity=2
+M=33 k=7 holes=0 tiles=3050 reference edges=161 max multiplicity=2
+M=33 k=7 holes=3 tiles=2856 reference edges=161 max multiplicity=2
+k=2 volume = 2 sqrt(3), s2 = 0.310613331, bracket [-2.2965752, 2.3500172] (rounded)
+k=10 width=2.393367205
+k=100 width=0.433941284
+k=1000 width=0.062001837
+k=10000 width=0.008044951

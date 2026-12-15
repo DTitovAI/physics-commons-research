@@ -1,0 +1,8 @@
+triangular     N=100 good=100 D=-0.000000000 jumps=0.000000000
+perturbed      N=100 good=100 D=0.000173205 jumps=0.000115672
+vacancies      N=98 good=86 D=1.732224013 jumps=20.784732675
+dense defects  N=99 good=0 D=7.932792699 jumps=0.000000000
+square ties    N=100 good=0 D=13.397459622 jumps=0.000000000
+side=5 known mesh fit L2=0.000010156
+side=17 known mesh fit L2=0.000118231
+side=41 known mesh fit L2=0.000685514
