@@ -1,0 +1,12 @@
+q=1 menus=15x13 blocks=1102 OK
+q=0.2 menus=15x13 blocks=1538 OK
+q=0.199999 menus=15x13 blocks=2446 OK
+q=0.0277778 menus=21x19 blocks=7530 OK
+q=0.027777 menus=21x19 blocks=7670 OK
+q=0.008 menus=30x28 blocks=8874 OK
+q=0.0025 menus=36x34 blocks=11036 OK
+q=0.001 menus=36x34 blocks=12714 OK
+q=1e-05 menus=36x34 blocks=13202 OK
+q=1e-09 menus=36x34 blocks=12453 OK
+All 64071 cells of 7119 tables checked, 78565 blocks before flag expansion.
+Maximum scaled error < 3e-11.

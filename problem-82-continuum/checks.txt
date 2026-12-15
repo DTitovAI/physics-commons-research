@@ -1,0 +1,20 @@
+same-sign floor 19/100 > 0
+large single 479/6400 > 0
+large mass 17599/160000 > 0
+template length 291/802000 > 0
+column drain 59/401000 > 0
+residual lower 439/80200 > 0
+available top-up 3/2000 > 0
+orientation length 1/2000 > 0
+outer charge 3/2000 > 0
+outer erasure 1952/10025 > 0
+first (extra 0.015) coefficient 0 787/7017500 > 0
+first (extra 0.015) coefficient 1 4382761/1403500 > 0
+first (extra 0.015) coefficient 2 78797/80200 > 0
+later coefficient 0 12238798/1754375 > 0
+later coefficient 1 2047622/350875 > 0
+later coefficient 2 215539/240600 > 0
+layer count 24/25 > 0
+inner mass 457/10000 > 0
+outer mass 1253069/5670000 > 0
+39 Eberhard examples. Radius in degrees (display only): 5.724810452
