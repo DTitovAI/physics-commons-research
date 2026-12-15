@@ -1,0 +1,6 @@
+K^4 < 0.02346, K^2 < 0.154 and J < 0.642.
+Eight Bessel sign tests and the spectral and projection brackets pass.
+Trace comparison certifies thresholds 10.60 and 19.95. Energy decay for R <= 4.61.
+Rotation test at R = 5.30. Necessary squared dipole coefficient < 0.700.
+Exact upper endpoint: 500661456305600/715437079134947
+Squared dipole coefficient > 0.720. Contradiction.

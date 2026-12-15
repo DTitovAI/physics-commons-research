@@ -1,0 +1,5 @@
+D = 1 dimension = 21 right sides = 4
+Singular 4-row Gram. Nonzero entries 2/175 and minimum squared budget 8/7
+D = 3 dimension = 94 right sides = 5
+Mixed block 928/363825 8/1575 2/175
+All pressure, divergence, gradient-energy and exact row identities pass.
