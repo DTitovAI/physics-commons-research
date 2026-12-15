@@ -1,0 +1,36 @@
+$ python3 lower.py
+532 96 35 11 134726.913048
+743 128 27 11 264825.138949
+752 128 36 12 271348.482535
+812 132 28 12 316876.691639
+912 144 37 13 400641.575395
+972 128 40 13 455633.980954
+1382 170 32 13 926550.209579
+2000 200 42 13 1950535.871749
+2832 240 41 14 3926764.777034
+4352 285 46 14 9311174.158104
+
+$ python3 barrier.py
+upper cap, rounded up to 1e-6: 455635618269 / 1000000
+mass 971, positive slacks through 10000 and analytic tail verified
+
+$ python3 local.py
+orbit test: 12 possible images, unique nearest neighbour
+gradient < 1e-10, R4 < 40000, distance > 0.1
+center [455651.0809350883594519153 +/- 2.68e-20]
+row residual incl. rounding < 0.02, coercivity > 5
+
+$ python3 upper.py
+532 134735.497303 gap < 64 ppm
+743 264840.243766 gap < 58 ppm
+752 271361.424907 gap < 48 ppm
+812 316890.902571 gap < 45 ppm
+912 400657.754984 gap < 41 ppm
+972 455651.080936 gap < 38 ppm
+1382 926576.536579 gap < 29 ppm
+2000 1950577.693023 gap < 22 ppm
+2832 3926841.982290 gap < 20 ppm
+4352 9311305.941767 gap < 15 ppm
+
+$ python3 geometry.py
+short pairs 0, annulus pair equivalent 90886236790779/31250000000 > 2908
