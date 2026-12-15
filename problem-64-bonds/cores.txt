@@ -1,0 +1,10 @@
+4 sites 0 labelled candidates 0 surviving types
+core 02 04 13 14 24 34
+translated coefficients [55080, 144396, 162756, 102876, 39812, 9636, 1420, 116, 4]
+5 sites 2 labelled candidates 1 surviving types
+core 02 04 14 15 25 34 35 45
+translated coefficients [379080, 1149876, 1528632, 1168344, 565416, 179520, 37352, 4904, 368, 12]
+6 sites 28 labelled candidates 1 surviving types
+core 04 05 14 16 24 25 35 36 46 56
+translated coefficients [703080, 2803356, 4850388, 4821168, 3059200, 1297736, 373240, 71920, 8888, 636, 20]
+7 sites 492 labelled candidates 1 surviving types

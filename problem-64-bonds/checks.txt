@@ -1,0 +1,11 @@
+shared vertex, doubled bridge: 8/675
+disjoint supports, three-edge replacement path: 4/405
+four increasing-degree checks passed
+sites, dimension, pairs, through k+2, extra bundles: 4 3 3486 42492 25764
+first strict order minus k: [(0, 3243), (1, 204), (2, 36), (4, 3)]
+shared vertex, doubled bridge: 16/6125
+disjoint supports, three-edge replacement path: 8/4375
+four increasing-degree checks passed
+sites, dimension, pairs, through k+2, extra bundles: 4 5 3486 42492 25764
+first strict order minus k: [(0, 3243), (1, 204), (2, 36), (4, 3)]
+PASS. No thermal truncation used. This tests finite coefficients only.

@@ -1,0 +1,6 @@
+4 sites, 15 labelled graphs
+4 representatives, 25 loop-count pairs, strict
+5 sites, 158 labelled graphs
+7 representatives, 60 loop-count pairs, strict
+6 sites, 3355 labelled graphs
+24 representatives, 264 loop-count pairs, strict

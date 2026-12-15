@@ -1,0 +1,13 @@
+{
+  "tool": "Lean 4 with Mathlib",
+  "command": "lake env lean Scalars.lean",
+  "started_utc": "2026-12-15T05:44:56.673003+00:00",
+  "finished_utc": "2026-12-15T05:45:09.942491+00:00",
+  "lean_version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "sha256": "a29e6764fa36cdd146bc8463d719eefdb141a6b81132771cb9f6bfb4c6efd509",
+  "exit_code": 0,
+  "stdout": "'Rotor.alternating' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rotor.doubled' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rotor.strictTail' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rotor.crossTransfer_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rotor.transferSameEdge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rotor.doubleTriangleMean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rotor.twoCuts' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rotor.doubledBase' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "stderr": "",
+  "scope": "Supplementary lemmas; this is not a registered benchmark submission."
+}

@@ -1,0 +1,10 @@
+four sites, n = 3 coefficients through k+3 90836
+five sites, n = 3 marks (0, 1) (0, 1) minimal OO, OE, EO, EE [1, 16, 16, 1]
+five sites, n = 3 marks (0, 1) (1, 2) minimal OO, OE, EO, EE [5, 43, 43, 59]
+five sites, n = 3 marks (0, 1) (2, 3) minimal OO, OE, EO, EE [6, 60, 60, 111]
+six sites, n = 3 36 transfer comparisons passed
+four sites, n = 5 coefficients through k+3 90836
+five sites, n = 5 marks (0, 1) (0, 1) minimal OO, OE, EO, EE [1, 16, 16, 1]
+five sites, n = 5 marks (0, 1) (1, 2) minimal OO, OE, EO, EE [5, 43, 43, 59]
+five sites, n = 5 marks (0, 1) (2, 3) minimal OO, OE, EO, EE [6, 60, 60, 111]
+six sites, n = 5 36 transfer comparisons passed

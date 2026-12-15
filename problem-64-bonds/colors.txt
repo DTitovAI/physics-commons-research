@@ -1,0 +1,15 @@
+dimension 3 edges ((0, 1), (1, 2), (2, 3), (0, 3)) coefficient 16/6075
+dimension 3 edges ((0, 2), (1, 2), (1, 3), (0, 3)) coefficient 8/30375
+dimension 3 edges ((0, 2), (0, 2), (1, 3), (1, 3)) coefficient 16/10125
+dimension 3 edges ((0, 1), (0, 1), (2, 3), (2, 3)) coefficient 0
+early zeros, six-site circuit and triple bundle passed
+dimension 4 edges ((0, 1), (1, 2), (2, 3), (0, 3)) coefficient 1/1024
+dimension 4 edges ((0, 2), (1, 2), (1, 3), (0, 3)) coefficient 1/9216
+dimension 4 edges ((0, 2), (0, 2), (1, 3), (1, 3)) coefficient 1/2304
+dimension 4 edges ((0, 1), (0, 1), (2, 3), (2, 3)) coefficient 0
+early zeros, six-site circuit and triple bundle passed
+dimension 5 edges ((0, 1), (1, 2), (2, 3), (0, 3)) coefficient 64/153125
+dimension 5 edges ((0, 2), (1, 2), (1, 3), (0, 3)) coefficient 48/1071875
+dimension 5 edges ((0, 2), (0, 2), (1, 3), (1, 3)) coefficient 32/214375
+dimension 5 edges ((0, 1), (0, 1), (2, 3), (2, 3)) coefficient 0
+early zeros, six-site circuit and triple bundle passed

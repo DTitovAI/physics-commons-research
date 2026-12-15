@@ -1,0 +1,7 @@
+4 sites 0 labelled 0 classes 0 survive
+5 sites 2 labelled 1 classes 1 survive
+checked 16 exact values
+6 sites 28 labelled 5 classes 1 survive
+checked 19 exact values
+7 sites 492 labelled 18 classes 1 survive
+checked 22 exact values
