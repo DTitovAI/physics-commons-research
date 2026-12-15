@@ -1,0 +1,9 @@
+K 6 supports 0 pair-only rows 0 star-assisted rows 0 inactive columns 0
+support digest e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+K 7 supports 0 pair-only rows 0 star-assisted rows 0 inactive columns 0
+support digest e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+K 8 supports 628 pair-only rows 17 star-assisted rows 23 inactive columns 806
+support digest 87f33d3feccd155e5f606ead6f875d155b11c3d7ad324d81e890aab1583b8be7
+K 9 supports 71926 pair-only rows 116 star-assisted rows 1177 inactive columns 56957
+support digest 0461dc9b1246221dd813abfb758b42ab5f5a103c10f3f64c781e913442e2bd69
+All 1333 integer separators passed.

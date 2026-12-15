@@ -1,0 +1,13 @@
+# Development record for Problem 88
+
+This is a selection of technical operations for the current revision, recorded in UTC. [actions.jsonl](actions.jsonl) includes comparison records, search edits and executable sources, commands, intermediate diagnostics, calculation summaries, output hashes, proof edits and checks. Entries describing earlier operations use the time of the note. Some local file references have been normalized. This is not a full export or a transcript of the earlier December research. [replay.py](replay.py) reconstructs the distributed files from edits in memory.
+
+1. Compared prior work on valence, extra cuts and parity with my earlier computations. A geometrically correct surface can still miss facet rank by one. The goal became an obstruction independent of coefficient optimization. The previous technique treated one inactive term.
+2. Reused my open-corner search and replaced custom root restrictions by a complete list of covered squares and trivalent seeds for all-hexagon maps. Split the face counts at seven. Allowed independent potential right providers for each local demand. This relaxes a constraint used in the previous search.
+3. A pure pair row often failed. Added four-leaf star rows with the required sign. In an early sample one nine-terminal support failed reconstruction from the chosen floating dual. The primal problem was already infeasible, so I retried with different objectives and required exact integer signs after rationalization.
+4. Removed the distinct-terminal and simple-edge filters before the definitive run. Generated all masks again and used only tested permutations to consolidate them. Split the largest computation into 12 parts at nine edges. Two local passes, including a clean build with five workers, gave the same counts and digests. The check visits every optional right column. An intentionally zeroed row failed as required.
+5. Compared with my previous local eight-party archive after verification. Under exhaustive permutations within the signature classes the present 1,293 nine-terminal representatives reduce to 1,277. Of the 1,303 older representatives, 28 violate coverage. The two additional types here have repeated membership words. This comparison explains the different historical counts. Neither those figures nor that archive are required by the proof.
+6. Rechecked the deletion argument and derived the consequence for the remaining sizes by grouping terminals. No facet search for the unrestricted remaining sizes is claimed.
+
+The clean command is given in [README.md](README.md). The [saved check](checks.txt) verifies the combinatorics and signs, subject to the completeness argument for the enumeration. It is a local result rather than an independent assessment.
+

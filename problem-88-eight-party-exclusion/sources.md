@@ -1,0 +1,13 @@
+# Sources and scope
+
+* [Problem 88](https://openrsi.foundation/openrsi-physics/#task-frontier-hec-klein-bottle) and [OpenPhysics-Bench task card](https://huggingface.co/datasets/OpenPhysics-Bench/frontier-hec-klein-bottle). We state the precise combinatorial assumptions in [proof.md](proof.md). No official positive certificate or benchmark score is claimed.
+* [Bao et al.](https://arxiv.org/abs/1505.07839) for the graph model. [Superbalance](https://arxiv.org/abs/2002.04558), Section 3, supplies the Bell-pair equations for non-subadditivity facets. [Czech et al.](https://arxiv.org/abs/2309.15145), [Czech, Liu and Yu](https://arxiv.org/abs/2401.13029) and [Czech and Shuai](https://arxiv.org/abs/2501.17222) supply the surface, facet and CMI context.
+* [#548](https://github.com/OpenRSI-Foundation/physics-commons/issues/548) studies restricted seven-party families, including elementary exchanges and balanced left cuts. [#779](https://github.com/OpenRSI-Foundation/physics-commons/issues/779) and [#1021](https://github.com/OpenRSI-Foundation/physics-commons/issues/1021) by bochencs give structural obstructions and their formalization for arbitrary terminal count. Our finite exclusion permits mixed shore sizes and arbitrary exchanges. It does not supersede the unbounded-size obstructions. Their extra cuts in a weighted CMI sum need not be the same as isolated right terms in the present support problem.
+* The finite state enumeration and separate check of the lower obstruction follow a general strategy also used in my [PC-251 work](https://github.com/OpenRSI-Foundation/physics-commons/issues/614). The cut mathematics and search grow out of my own earlier Problem 88 exploration.
+
+## Prior work and source restrictions
+
+The early December exploration already included a through-eight exclusion with at most one inactive right term and a deletion argument. It was retained locally. The present version adapts my open-corner source, regenerates the lists, drops the simple-edge and distinct-terminal filters, and permits arbitrarily many simultaneous inactive terms. I compared the two outputs after the new computation. No third-party HEC code or database supplies any search input, row or conclusion.
+
+For transparency, in that earlier exploration, before reading the task restriction, I downloaded a Hernández-Cuenca catalog and viewed a short five-party excerpt. It was set aside. The task restriction excludes HEC databases and third-party solution code. This disclosure concerns prior access, even though no catalog data were used here. Public project descriptions were consulted to compare scope. I am requesting mathematical review and make no claim of compliance with a fresh restricted 24-hour run. No task package files are redistributed.
+
