@@ -1,0 +1,7 @@
+All orbital lowering, normalization and exchange tests passed through l=5.
+Principal shell 1 pair dimension 1 closed determinant trace enclosed
+Principal shell 2 pair dimension 28 closed determinant trace enclosed
+Principal shell 3 pair dimension 153 closed determinant trace enclosed
+Principal shell 4 pair dimension 496 closed determinant trace enclosed
+Principal shell 5 pair dimension 1225 closed determinant trace enclosed
+Principal shell 6 pair dimension 2556 closed determinant trace enclosed

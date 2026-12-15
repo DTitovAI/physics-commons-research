@@ -1,0 +1,8 @@
+shell 1 variables 2 occupations 3 least margin >= 624999/1000000 at 1
+shell 2 variables 9 occupations 9 least margin >= 138663/1000000 at 1
+shell 3 variables 31 occupations 19 least margin >= 46968/1000000 at 7
+shell 4 variables 88 occupations 33 least margin >= 22000/1000000 at 12
+shell 5 variables 215 occupations 51 least margin >= 11965/1000000 at 14
+shell 6 variables 467 occupations 73 least margin >= 6718/1000000 at 23
+All open-shell signed first-order differences through N=181 exceed 1/200.
+Z >= 10^13 suffices with the elementary full-space remainder.

@@ -1,0 +1,13 @@
+{
+  "tool": "Lean 4 with Mathlib",
+  "command": "lake env lean Energy.lean",
+  "started_utc": "2026-12-15T08:21:52.124508+00:00",
+  "finished_utc": "2026-12-15T08:21:55.933691+00:00",
+  "lean_version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "sha256": "6d742ae5c43fb44da7379661c84c7587d0cecd9cd8e446d7219f2345daac44f0",
+  "exit_code": 0,
+  "stdout": "'Shells.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Shells.interior' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Shells.closure' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "stderr": "",
+  "scope": "Supplementary lemmas; this is not a registered benchmark submission."
+}
