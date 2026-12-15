@@ -1,0 +1,54 @@
+python3 -B generate.py rebuilt
+split1 256 126
+split2 128 126
+split3 256 126
+split4 512 126
+split5 512 126
+
+python3 -B inflate.py
+boxes 27 edges 41600
+7 size profiles 4
+9 size profiles 20
+11 size profiles 24
+13 size profiles 26
+15 size profiles 26
+17 size profiles 26
+19 size profiles 26
+21 size profiles 26
+23 size profiles 26
+25 size profiles 26
+27 size profiles 26
+29 size profiles 26
+finite box conditions and tail profile test passed
+
+python3 -B triple.py
+finite map 250 states 1025 edges 11 prescribed rows
+N 7 selected distinct signatures 1
+N 9 selected distinct signatures 2
+N 11 selected distinct signatures 5
+N 13 selected distinct signatures 8
+N 15 selected distinct signatures 13
+N 17 selected distinct signatures 18
+N 19 selected distinct signatures 25
+N 21 selected distinct signatures 32
+N 23 selected distinct signatures 41
+N 25 selected distinct signatures 50
+N 27 selected distinct signatures 61
+N 29 selected distinct signatures 72
+N 99 selected distinct signatures 1105
+
+python3 -B audit.py
+mutated table rejected
+split1 text and construction match, edges 1024 binary rank 126
+split2 text and construction match, edges 448 binary rank 126
+split3 text and construction match, edges 1024 binary rank 126
+split4 text and construction match, edges 2304 binary rank 126
+split5 text and construction match, edges 2304 binary rank 126
+
+All 11 generated files match the submission byte for byte.
+
+python3 -B search/replay.py
+more passed necessary checks 5
+extend 1
+all 27 one-path certificates recovered
+three-path certificate recovered
