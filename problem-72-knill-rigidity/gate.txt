@@ -1,0 +1,6 @@
+Exact identity bypasses, active column Gram, P and one-photon equations
+Independent detector extraction, 40 coefficients as Laurent identities
+Loss witness, all 18 complex coordinate directions, Hermitian blocks
+Schur complement numerator (1-y)(37-24y)/144, uniform bound 1/12
+Sharp tangent at theta=0, rank 2, log amplitude derivative -1/6
+Fixed-block operator, eigenvalues 1, 1, 1/3
