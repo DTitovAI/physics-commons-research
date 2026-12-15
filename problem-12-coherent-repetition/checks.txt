@@ -1,0 +1,4 @@
+BB84 corner minima, floored in millionths: [47451, 20571, 57600]
+two-Pauli corner minima, floored in millionths: [36193, 20254, 87314]
+BB84 q = 5635083/50000000 environment minus receiver affinity > 5208 * 10^-18 n = 10000000000000000
+two-Pauli q = 5703887/50000000 environment minus receiver affinity > 11254 * 10^-18 n = 10000000000000000

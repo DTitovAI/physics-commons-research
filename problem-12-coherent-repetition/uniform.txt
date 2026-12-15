@@ -1,0 +1,2 @@
+BB84 uniform comparison minima floored in millionths: [61719, 279, 36864, 20480]
+two-Pauli uniform comparison minima floored in millionths: [88455, 1081, 61503, 12913]
