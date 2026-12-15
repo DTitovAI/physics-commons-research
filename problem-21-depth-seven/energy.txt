@@ -1,0 +1,2 @@
+D 256 norm^2 137439453007 +/- 103827 numerator -40531807813632 +/- 94417784 units 2^-37
+energy interval (millionths) -294907554 -294905734

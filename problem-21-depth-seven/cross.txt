@@ -1,0 +1,10 @@
+size 1 translations 1 graphs 1
+size 2 translations 3 graphs 1
+size 3 translations 11 graphs 2
+size 4 translations 44 graphs 4
+direct complex product tests passed
+D 1 norm^2 137438953472 +/- 432 numerator -16630113370112 +/- 395037 units 2^-37
+energy interval (millionths) -121000004 -120999996
+D 2 norm^2 137460303976 +/- 936 numerator -29691425658624 +/- 824403 units 2^-37
+energy interval (millionths) -216000008 -215999992
+stripe and singlet energies enclosed

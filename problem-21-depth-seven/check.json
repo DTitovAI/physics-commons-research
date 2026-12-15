@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L2", "score": 20.0347, "energy": -294.9066438158174, "max_bond_dim": 256, "records_version": "37f7a6c788c3", "message": "valid; E = -294.9066438158 (Pauli units, -0.76599128 per bond), max bond dimension 256, 0 Clifford gates; 4.0 s; using built-in records", "n_gates": 0, "max_channels": 38, "flops": 582089535488.0}
