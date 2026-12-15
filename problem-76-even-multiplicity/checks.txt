@@ -1,0 +1,47 @@
+python3 -B generate.py rebuilt
+6 64 62
+8 256 254
+10 1024 1022
+12 4096 4094
+14 16384 16382
+
+python3 -B uniform.py
+6 inputs 64 edges 192 OK
+8 inputs 256 edges 1024 OK
+10 inputs 1024 edges 5120 OK
+12 inputs 4096 edges 24576 OK
+14 inputs 16384 edges 114688 OK
+16 inputs 65536 edges 524288 OK
+18 inputs 262144 edges 2359296 OK
+
+python3 -B triple.py
+finite map 500 states 2300 edges 12 prescribed rows
+N 8 selected distinct signatures 1
+N 10 selected distinct signatures 2
+N 12 selected distinct signatures 5
+N 14 selected distinct signatures 8
+N 16 selected distinct signatures 13
+N 18 selected distinct signatures 18
+N 20 selected distinct signatures 25
+N 22 selected distinct signatures 32
+N 24 selected distinct signatures 41
+N 26 selected distinct signatures 50
+N 28 selected distinct signatures 61
+N 30 selected distinct signatures 72
+N 100 selected distinct signatures 1105
+
+python3 -B audit.py
+mutated table rejected
+6 formula matches, edges 192 binary rank 62
+8 formula matches, edges 1024 binary rank 254
+10 formula matches, edges 5120 binary rank 1022
+12 formula matches, edges 24576 binary rank 4094
+14 formula matches, edges 114688 binary rank 16382
+
+All 11 generated files match the submission byte for byte.
+
+python3 -B search/replay.py
+more passed necessary checks 5
+one-path table recovered
+trial 18 Counter({9: 7, 8: 6, 10: 5})
+three-path certificate recovered
