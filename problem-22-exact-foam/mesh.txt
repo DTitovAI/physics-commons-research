@@ -1,0 +1,3 @@
+956 oriented triangles, 480 vertices, volume 2.
+Closed edge cycles, vertex links and translated face pairs verified.
+5.34299600 < full area / volume^(2/3) < 5.34299602.

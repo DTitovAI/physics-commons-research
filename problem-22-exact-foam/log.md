@@ -1,0 +1,11 @@
+# Development record · 15 December 2026 UTC
+
+The [technical record](actions.jsonl) is a redacted selection of research comparisons, derivation notes, file operations and tests. Times on notes and recorded results are their recording times. It is not a complete raw session export. [Replay](replay.py) reconstructs the text edits and compares outputs. The two generated JSON witnesses are pinned by SHA-256 and size. Their generation commands are in [README.md](README.md). Local paths and identifiers are omitted.
+
+1. Compare the public task and literature. Try a displacement and a compensating volume transfer. The linear area gain beats a quadratic cost on unbalanced edges.
+2. The edge-only idea fails on rhombic dodecahedra. Integrate normals on the spherical link and use an opened nonedge of the dual with a dyadic cutoff. For the octahedral junction optimize a separate square-radius profile and sample it at geometrically spaced radii. With 20 intervals the exact 956-triangle example gives 5.34299600 to 5.34299602. The official verifier returned L0, score 0.
+3. After checking the input requirements, generate an eight-site periodic Voronoi diagram. Long unconstrained movements during coarse minimization nearly collapse triangles. Early refinement and repeated projection onto the seven independent volume constraints instead reach about 5.288372 before rounding.
+4. Use the integer transfer form of the tree idea. Select six vertices per edge, reduce the integer basis and check each identity. The maximum correction per coordinate is six units at scale $2^{27}$ in both witnesses.
+5. Run the unmodified local checker with built-in records fd48f8e64ef1. Checker SHA-256 is 039045fa0435e5f8d2e76fbb10480928cfccb030a590cf5b3d7ef4d3f1608e07. Repeat the build in a separate directory, compare both inputs byte for byte and repeat the checks. Both yielded L2 and 30 points. Verify volumes and area bounds independently by integer arithmetic. The project form, discussion titles and current catalogue were compared again.
+
+The mathematical review requested concerns the finite descent, the repair argument and the restricted junction optimum. The score records a reproduction within tolerance only.

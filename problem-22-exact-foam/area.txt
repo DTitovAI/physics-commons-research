@@ -1,0 +1,6 @@
+compact 9712c7fc4eb092013d7f4de350013c157f8853d2417e797649a5314eb7de0ae7
+2032 periodic vertices, 8832 triangles. All eight volumes exact.
+Area strictly between 528847128554056 and 528847128554057 in units of 1e-14.
+submission 2aeb632081aae2b8c96274602faf062de9a6fb4e732d202f49f8f0e92a970dd5
+8472 periodic vertices, 35328 triangles. All eight volumes exact.
+Area strictly between 528837188342948 and 528837188342949 in units of 1e-14.
