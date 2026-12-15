@@ -1,0 +1,3 @@
+D bracket 69290770636958636365133268794825 69290770636958636365133268794829 over 100000000000000000000000000000000
+{'analytic zeros': 8, 'certified': 440, 'depth': 21, 'infeasible': 535, 'nodes': 1948, 'positive coefficients': 15392}
+Four-mass certificate passed.

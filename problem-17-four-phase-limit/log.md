@@ -1,0 +1,12 @@
+# Development record for Problem 17
+
+The [technical selection](actions.jsonl) uses UTC recording times. It contains project comparisons, search and proof-development calculations with outputs, selected intermediate failures, file edits and verification. Some experiments were rerun to capture their inputs and outputs. A timestamp on such an entry dates the repeat. The selection is not a full session export. Local path details in diagnostic text are redacted. [replay.py](replay.py) processes the file operations in memory without executing embedded commands.
+
+* Started from the gap between the finite record and the split construction. A direct comparison gives no new certified finite witness. Switched to the inverse question of what degree fraction can coexist with collapse to a square.
+* Tried fixed neighboring degrees and a single common test. Varying degrees and unbalanced masses defeated those estimates. Centering the two endpoint offsets allows Cauchy–Schwarz on the missing pairs. Mixing the two soft rotations permits distinct multipliers on the two adjacent links.
+* Computed a useful four-mass region, explored candidate dual rows numerically and checked a quartic on successively subdivided tetrahedra. Two early runs failed the strict sign check for a supposedly infeasible region. I switched to a uniform quartic check and used a stricter margin when choosing a violated constraint. The retained data use the exact algebraic row and a multiple of the cut inequality near that edge. Symbolic substitution checked the double root. The final proof supplies the identities.
+* On review the internal sines precluded a direct absolute first-moment estimate of order $h^2$. Replaced that step with an $L^2$ bound of order $h$, followed by pairing with an offset. The certificate was unaffected.
+* Revisited the case of rare distant phases. Eliminating one exceptional node yields a fourth-order expression in its four neighbor counts. A pair of concave bounds held on all retained leaves. Extended the verifier and chose a dyadic cutoff to keep interactions between exceptional nodes negligible.
+* The circulation identity then allowed four arbitrary limiting phases. The additional cycle condition concerns possible improvements with more than four limiting phases.
+* Ran the integer interval verifier and a negative control that mislabeled a complete simplex. The wrong label failed. The analytical steps, especially the limiting estimates, remain subject to review. No official graph check was requested for this theorem.
+
