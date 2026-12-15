@@ -1,0 +1,10 @@
+Reciprocal weight and upward correction certified
+balanced upper bound 1.254990602
+dipole-free upper bound 1.2538487676
+degree 4 effective squared frequency > 13
+degree 5 effective squared frequency > 20
+Four and above: coefficient below 1.254366 dual norm squared at most 0.9819158878504672
+Trial grid 8192 D 19.13470115967886 upper E (decimal display) 5.228346042650612 lower ratio (decimal display) 1.2552594230474299
+Median criterion, upper coefficient 1.2492076857306769
+Moment constants and scalar obstruction certified
+Cap comparison at radial cost fraction 1/140 1.2529552854062602
