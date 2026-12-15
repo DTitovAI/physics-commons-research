@@ -1,0 +1,9 @@
+# Sources and comparison
+
+- [OpenPhysics-Bench, OpenRSI Foundation, Problem 90](https://huggingface.co/datasets/OpenPhysics-Bench/frontier-lieb-thirring-3d) and [the public problem](https://openrsi.foundation/openrsi-physics/#task-frontier-lieb-thirring-3d). The general kinetic inequality for all finite orthonormal families or a certified counterexample remains open in this work.
+- [Frank, Helffer and Nicoleau, arXiv:2610.34181v1](https://arxiv.org/html/2610.34181v1) study optimal Riesz exponents for the central Coulomb Hamiltonian. The specialization to a vanishing barrier at exponent one is not a novelty claim.
+- [Laptev and Weidl, arXiv:math-ph/9903007](https://arxiv.org/abs/math-ph/9903007) supplies the sharp line inequality at exponent two used in (4). The periodic comparison and the conversion from an angular shift to a finite-shell remainder are proved here.
+- [NIST DLMF 13.2](https://dlmf.nist.gov/13.2) and [13.7](https://dlmf.nist.gov/13.7) give the standard Kummer equation and large-argument asymptotics. The separated energy levels themselves are not claimed as a discovery.
+- [Read and Schulz, arXiv:2609.10478v2](https://arxiv.org/html/2609.10478v2) give context on the unrestricted constant. The present restricted theorem makes no claim to improve an unrestricted numerical multiplier.
+
+The research cutoff for the frozen task is 2026-11-26. A current-status search returned a later summary by A. Uyar dated December 12, including a general bound and a method outline, before I checked the full restrictions. A related current catalogue entry for PC-579 also appeared in the comparison. Neither is an input to this argument. No existing solution files or external proof code were used. This is a request for independent mathematical review in Physics Commons, without a frozen-run claim.

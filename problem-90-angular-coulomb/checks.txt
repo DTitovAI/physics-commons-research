@@ -1,0 +1,4 @@
+All 128 intervals give D(s)>1/100 for 0<=s<=1.
+Smallest certified lower endpoint rounded down to millionths: 14332 / 1000000
+Interval index: 127
+Coulomb degeneracies agree at 4 thresholds, including two shell edges.

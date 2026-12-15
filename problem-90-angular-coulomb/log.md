@@ -1,0 +1,10 @@
+# Work record • 2026-12-15 UTC
+
+1. Compared the public first-moment problem to the known central Coulomb estimates and the sharp higher-moment line inequality. Chose the family with an arbitrary nonnegative azimuthal profile divided by squared distance to the axis. The angular separation leaves one spectral parameter s. The other two actions give a sum with multiplicity m against a triangular integral.
+2. A twist of the angular circle and the periodic sharp estimate produced the argument sqrt(s²+alpha²). Replacing alpha² by its average 1/12 too early failed a cumulative test at s=0 by about 0.33465 after 5000 shells. Kept the full shift distribution.
+3. Minimized the normalized continuous sum plus the shell count over the energy threshold. The cut moved to sqrt(M(M+1)). The Laplace transform of the finite weighted geometric series admits an exponential tangent bound because the second derivative changes from zero to positive.
+4. The unweighted difference of the two Laplace kernels changes sign once. Preserving this sign under the increasing finite-shell multiplier gives a positive remainder. For s at least one an elementary Jensen estimate suffices. On the unit interval a tail truncation at 16 was too coarse. A truncation at 64 and eight twist bins gave a lower bound above 0.0143.
+5. The command python3 -IB check.py proved the rational inequalities on all 128 subintervals and checked four free Coulomb degeneracy sums. The command python -IB samples.py used NumPy for four separate cosine-profile diagnostics with Fourier cutoffs 48 and 72. These numbers are illustrative only.
+6. The command lake env lean Twist.lean checked scalar steps in the tangent, small-argument, large-mode and remainder estimates. Independent review is needed for the spectral argument. No official score is claimed.
+
+The entries in actions.jsonl are a selected normalized UTC record of the research, searches, quantitative tests, edits and checks. Times refer to recording or checking the corresponding steps. The file replay reconstructs the recorded material versions in memory.
