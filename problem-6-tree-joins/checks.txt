@@ -1,0 +1,20 @@
+frames 1120 vertices 665240 orbits 1080 10080 80640 573440
+base 4 extra states 5 transitions 630 representatives 168 covers 165 saturated covers 11 transfers to extra states [13, 0, 12, 3, 0]
+three-to-two covers 756 pair columns 940
+exception maps to state 4
+exception maps to state 3
+exception maps to state 6
+block 0 vectors 3079 branches 15120
+block 1 vectors 1080 branches 2646
+block 2 vectors 523 branches 8820
+new projections 126, fresh one-site steps 126, two-site branches 26460
+direct five-qubit projections 26460 largest Pauli discrepancy < 1e-11
+17 1 [31430, 73497, 91601, 91602, 91598, 108992, 119613, 108861, 46334, 91203, 47902, 46243, 52547, 36797, 103005, 32224, 17150] [17, 136, 680, 65, 19, 17, 5, 2, 0]
+Aut(0)=162 Aut(1)=24 Aut(2)=24 Aut(3)=24 Aut(4)=6 Aut(5)=2 Aut(6)=4 
+state pairs 28 frames 1071052 tests 2159240832 ties 0 gains 0 outside 0
+Pauli products 4096, input and reduction checks 882 each, independent Bell frames 28 pairs 56448 main exact tests 2159240832
+I {0: 1, 4: 15}
+X {5: 6, 3: -10}
+Y {5: 6, 3: -10}
+Z {5: 6, 3: -10}
+all six-distinct nonzero kernel sets excluded
