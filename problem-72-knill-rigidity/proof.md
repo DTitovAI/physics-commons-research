@@ -34,7 +34,15 @@ This use of missing output directions adapts the method of [our earlier three-he
 Suppose some $w$ has both parts nonzero. Then $d\ne0$, and the supports of $c,e$ equal those of $\alpha,\beta$, respectively. By rank in (2), one part has singleton support. Exchange qubits if needed and write $\operatorname{supp}\alpha=\{i\}$. For the other index $i'$,
 $e_j S_{a_{i'}}=g s_{i'j}\beta_j a_{i'}$. Both $\beta_j$ cannot be nonzero since the two ratios $s_{i'j}/s_{ij}$ differ in sign. Thus both parts have singleton support. Adding a generic scalar multiple of any other annihilator preserves all nonzero coordinates of either row. The annihilator therefore lies in one fixed coordinate pair, and since its dimension is at least two, it equals that coordinate pair.
 
-Relabel these two rails $a_0,b_0$. Sign changes on data columns put the unique minus at $(1,1)$, since the product of the four signs is negative. The two corresponding rows of $T$ are diagonal, with entries $u,v$ respectively. This follows by applying the support conclusion to all generic combinations of the two coordinate rows. Applying (2) to them gives
+Relabel these two rails $a_0,b_0$. Sign changes on data columns put the unique minus at $(1,1)$, since the product of the four signs is negative. For each $w=a_0^t,b_0^t$ we have $c_1=e_1=0$ by linearity, since this holds for generic combinations of those rows. We must still rule out an interchange of the two bypasses, as observed in [review #1135](https://github.com/OpenRSI-Foundation/physics-commons/issues/1135). Write the remaining coefficients as $c_0(w),e_0(w)$. At input $(a_1,b_0)$ the first identity of (2) gives
+$$
+ e_0(b_0^t) S_{a_1}=g a_1,\qquad e_0(a_0^t) S_{a_1}=0 .
+$$
+Thus $S_{a_1}\ne0$, $e_0(b_0^t)\ne0$ and $e_0(a_0^t)=0$. At $(a_0,b_1)$ the same identity gives
+$$
+ c_0(a_0^t) S_{b_1}=g b_1,\qquad c_0(b_0^t) S_{b_1}=0 .
+$$
+Hence $c_0(a_0^t)\ne0$ and $c_0(b_0^t)=0$. The two bypass rows of $T$ are diagonal with entries $u=c_0(a_0^t)$ and $v=e_0(b_0^t)$. Apply the second identity of (2) to $w=a_0^t+b_0^t$ at $(a_0,b_0)$ and the first identity to the individual rows to get
 $$
  g=d u v,\qquad S=d\,\operatorname{diag}(u,u,v,v),\qquad |u|,|v|\le1 . \tag{3}
 $$

@@ -1,0 +1,4 @@
+Equation (12): helper Gram and trace coefficient identities verified
+Reversed trace comparison witnessed and AM-GM identity verified
+Interior: permanent cap 3/2, squared separation 5/12
+Boundary d^2 = 2/27: coefficient factors as (1/3-x)(2/3-x)/(2/27)

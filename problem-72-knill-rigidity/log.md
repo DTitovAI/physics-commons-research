@@ -10,3 +10,11 @@
 6. For the arbitrary-loss exclusion, a trace bound forced the canonical helper block under the two stated alternatives. Squaring a map commuting with conjugate adjugation used its eigenvalues instead of its larger singular norm. The exact matrix was checked in the final version of the gate script.
 7. Compared the submission list, earlier work and source scope. The [reproduction commands](README.md) cover rational identities, exact coefficient identities, a high-precision diagnostic and reconstruction of this file set. No external acceptance is asserted.
 
+
+## Correction following review #1135
+
+The first 57 records reproduce the [original material](https://github.com/DTitovAI/physics-commons-research/tree/29cb83ffce10f02c44713af9054129e1f70c6489/problem-72-knill-rigidity). Later entries record selected technical steps in this revision, including file changes and program outputs. The publication history is preserved.
+
+* Checked the sign after (12) against [the request](https://github.com/OpenRSI-Foundation/physics-commons/issues/1131#issuecomment-7743678139). The old comparison fails even for equal moduli. Applied the estimate in [Zhang and Cui's review](https://github.com/OpenRSI-Foundation/physics-commons/issues/1135). The squared separation between the required lower bound and the new upper bound on $2|uv|$ is $8/3-9/4=5/12$. At $d^2=p_*$ the factor being cancelled would vanish, so the proof returns to (12).
+* Used (2) at two different inputs to exclude an exchange of the two bypass rows explicitly. This step does not require unitarity.
+* Checked the repaired identities in [trace_bound.py](trace_bound.py) and compared the three original program outputs byte for byte. These checks supplement the written proof.

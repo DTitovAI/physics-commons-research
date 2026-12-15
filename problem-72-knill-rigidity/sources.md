@@ -8,3 +8,7 @@
 
 The task's frozen source date is 24 November 2026. The status of D23, community comparisons and our December methods are later context. This work deliberately uses the methods of those later community contributions. It is offered as a follow-up for open mathematical review, without a claim of eligibility under the frozen source rule. No score, new benchmark record or first proof of optimality is claimed. The official Lean target concerns the universal bound or a counterexample, rather than the classification or local loss coefficient. No official check was run for the written follow-up. No gated task or solution files are included.
 
+
+## Sources for the correction
+
+[The maintainer's request](https://github.com/OpenRSI-Foundation/physics-commons/issues/1131#issuecomment-7743678139) identified the reversed trace estimate. [Xinglang Zhang and Zhiqing Cui, review #1135](https://github.com/OpenRSI-Foundation/physics-commons/issues/1135), supplied the AM–GM repair, the sufficient permanent bound of $3/2$ and the suggestion to check both bypass rows directly in (2). These contributions postdate the original benchmark cutoff. This revision addresses the same written claims in [#1131](https://github.com/OpenRSI-Foundation/physics-commons/issues/1131).

@@ -22,15 +22,34 @@ $$
  B\left((I+KD)(I+KD)^\dagger-KK^\dagger\right) B^\dagger
  =\frac{3d^2-x(1-x)}{d^2}BB^\dagger . \tag{12}
 $$
-Here $(I+KD)(I+KD)^\dagger=(3+x^2/d^2)I$. The left trace is at most $1-|uv|^2\le1-p_*/d^2$, since $(1-|u|^2)(1-|v|^2)\ge0$. As $x(1-x)\le 2/9$, if $d^2>p_*$ this would imply $\|B\|_F^2\le1/3$.
+Here $(I+KD)(I+KD)^\dagger=(3+x^2/d^2)I$. Write $t=|uv|$ and $r=\sqrt{2/3}$. Equation (3) and $d\le x\le1/3$ give
+$1\ge t\ge\sqrt{p_*}/d\ge r$. In the original proof the trace comparison was reversed. In fact
+$$
+ \operatorname{tr}(I-UU^\dagger)-(1-t^2)=(1-|u|^2)(1-|v|^2)\ge0.
+$$
+Following [Zhang and Cui, review of this step](https://github.com/OpenRSI-Foundation/physics-commons/issues/1135), use $|u|^2+|v|^2\ge 2t$ to obtain
+$$
+ \operatorname{tr}(I-UU^\dagger)\le 2(1-t)
+ =\frac{2(1-t^2)}{1+t}\le \frac{2(1-p_*/d^2)}{1+r}.
+$$
+First suppose $d^2>p_*$. Since $x(1-x)\le 2/9=3p_*$, the coefficient of $BB^\dagger$ in (12) is at least $3(1-p_*/d^2)>0$. Taking traces and cancelling the positive factor gives
+$$
+ \|B\|_F^2\le \frac{2}{3(1+r)}.
+$$
 
-Such a small block is impossible. From (4), multiplying by $B,B^t$ and taking entry $(1,2)$,
+From (4), multiplying by $B,B^t$ and taking entry $(1,2)$,
 $$
  2|uv|\le |\operatorname{per}(BKN)|+
    |\operatorname{per}N|\,|\operatorname{per}B|/d
  \le\frac{\|B\|_F^2}{2}\left(\frac{x}{d^2}+\frac1d\right).
 $$
-We used $|\operatorname{per}T|\le\|T\|_F^2/2$ for two-by-two matrices and $\|N\|_{\rm op}\le1$. With the proposed small block the right side is at most $(9/2+\sqrt{27/2})/6<3/2$, whereas $2|uv|\ge 2\sqrt{p_*}/x\ge2\sqrt{2/3}>3/2$. Thus $d^2=p_*$, $|u|=|v|=1$. By (12) and invertibility of $B$ one must have $x=1/3$. We show below that losses elsewhere are now impossible.
+Here $|\operatorname{per}T|\le\|T\|_F^2/2$ for any two-by-two matrix. Since $\|N\|_{\rm op}\le1$ and $KK^\dagger=(x/d^2)I$, we have $|\operatorname{per}N|\le1$ and $\|BKN\|_F^2\le (x/d^2)\|B\|_F^2$. As $x/d^2\le (1/3)/p_*=9/2$ and $1/d\le\sqrt{27/2}=(9/2)r$, we obtain
+$$
+ 2r\le 2t\le\frac{9/2+\sqrt{27/2}}{3(1+r)}=\frac32<2r.
+$$
+The last strict comparison follows from $9/4<8/3$. This excludes $d^2>p_*$.
+
+It remains to consider $d^2=p_*$. Now $t=1$, so $|u|=|v|=1$. The left side of (12) is zero. As $BB^\dagger$ is positive definite, $2/9-x(1-x)\le0$. But $2/9-x(1-x)=(1/3-x)(2/3-x)$ is nonnegative on the allowed interval and vanishes only at $x=1/3$. We show below that losses elsewhere are now impossible.
 
 ### The second condition
 
