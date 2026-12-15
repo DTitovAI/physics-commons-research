@@ -1,0 +1,11 @@
+# Technical development
+
+15 December 2026 · UTC
+
+1. Compared the project catalogue and issue threads with the separated case. A minimal missing piece has two private vertices joined by a link and two opposite terminal paths. An arbitrary number of such pieces cannot be checked by enumerating small graphs.
+2. Expanded two stars with the link absent and contracted, then took logarithmic partition coordinates to make parallel composition additive. The early moment expressions lost a correction from the two-pair partitions. Keeping the sum and the difference of the two crossed coefficients separately restored the identity.
+3. Bounded the mixed term by a square and distributed its loss among pieces. The linked-piece polynomial is biquadratic on a square. A symmetric four-by-four matrix, followed by minimization under the sum-one constraint, leaves a quadratic in the excess total cross mass.
+4. A coefficient test in the original variables failed. Splitting by relative spoke order and then at the zero of a boundary square led to three substitutions. Retaining just the negative-coefficient part of the linear term gave three positive discriminant certificates, with 196,672, 943,431 and 2,311,091 terms.
+5. Checked the identity directly in the partition algebra. Corrected an extra power of the denominator needed for the rank-two contribution to the rank-three expression and fixed a numeric type conversion in the example checker. The replay in [README.md](README.md) gives 216 strictly negative and 832 zero cases. Repeated the polynomial and example checks and compared output files. Added the underlying stability and equality arguments to the manuscript.
+
+[actions.jsonl](actions.jsonl) is a redacted, normalized technical selection. It combines timestamped public comparisons, saved experimental source snapshots and calculations, final file contents and verification output. Saved file timestamps are UTC modification times. Retrospective annotations use their recording time. Machine-specific paths and private identifiers are removed. It is not a complete session export. [replay.py](replay.py) checks the recorded final file contents. Earlier attempts are retained as evidence of development only.

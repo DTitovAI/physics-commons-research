@@ -1,0 +1,20 @@
+leading minor 1 30 terms, minimum nonzero coefficient 1
+leading minor 2 107 terms, minimum nonzero coefficient 1
+leading minor 3 309 terms, minimum nonzero coefficient 1
+leading minor 4 1271 terms, minimum nonzero coefficient 1
+L 488 terms, minimum nonzero coefficient 1
+Q 460 terms, minimum nonzero coefficient 1
+X 102 terms, minimum nonzero coefficient 1
+Y 102 terms, minimum nonzero coefficient 1
+chart 0 negative terms of the linear coefficient 3797
+constant 37137 terms, minimum nonzero coefficient 1
+quadratic 1254 terms, minimum nonzero coefficient 1
+4FL - N^2 196672 terms, minimum nonzero coefficient 4
+chart 1 negative terms of the linear coefficient 5522
+constant 175172 terms, minimum nonzero coefficient 1
+quadratic 4912 terms, minimum nonzero coefficient 1
+4FL - N^2 943431 terms, minimum nonzero coefficient 4
+chart 2 negative terms of the linear coefficient 422
+constant 425719 terms, minimum nonzero coefficient 1
+quadratic 9512 terms, minimum nonzero coefficient 1
+4FL - N^2 2311091 terms, minimum nonzero coefficient 4

@@ -1,0 +1,4 @@
+14 formal log coordinates, cleared global identity OK
+separated network, all correction terms OK
+32 edge subsets, log entries and biquadratic matrix OK
+1048 exact graph checks, 216 strict, 832 zero
