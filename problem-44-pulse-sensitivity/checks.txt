@@ -1,0 +1,32 @@
+T = 14.315, phase interval [0, pi], certified subintervals 107
+smallest certified margin, rounded down 704618 x 10^-10
+PASS. No admissible pulse with duration <= 14.315.
+area <= 12 state norm error <= 1e-5 forces sensitivity > 0.5 intervals 41 min margin [0.16613850 +/- 4.87e-9]
+area <= 13 state norm error <= 1e-5 forces sensitivity > 0.25 intervals 50 min margin [0.0064884044 +/- 2.77e-11]
+area <= 13.5 state norm error <= 1e-5 forces sensitivity > 0.13 intervals 56 min margin [0.0096360230 +/- 4.66e-11]
+area <= 13.5 state norm error <= 0.001 forces sensitivity > 0.1 intervals 57 min margin [0.010389870 +/- 8.41e-11]
+area <= 13.5 state norm error <= 0.005 forces sensitivity > 0.075 intervals 142 min margin [1.3920242e-6 +/- 3.33e-14]
+area <= 13.5 state norm error <= 0.01 forces sensitivity > 0.02 intervals 59 min margin [0.0043201369 +/- 9.74e-12]
+area <= 14 state norm error <= 0.001 forces sensitivity > 0.01 intervals 91 min margin [0.00029768753 +/- 4.72e-12]
+area <= 14.2 state norm error <= 1e-5 forces sensitivity > 0.001 intervals 60 min margin [0.00088821388 +/- 4.31e-12]
+area <= 14.28 state norm error <= 1e-5 forces sensitivity > 0.0001 intervals 62 min margin [0.0051511778 +/- 2.35e-11]
+area 14.315 sensitivity 1e-8 state 1e-5 explicit pairs 512 subintervals 107 minimum [0.001034075040 +/- 1.43e-13]
+area 12 sensitivity 0.5 state 1e-5 explicit pairs 512 subintervals 41 minimum [0.1664602803 +/- 1.83e-11]
+area 13 sensitivity 0.25 state 1e-5 explicit pairs 512 subintervals 50 minimum [0.006768291602 +/- 3.41e-13]
+area 13.5 sensitivity 0.13 state 1e-5 explicit pairs 512 subintervals 56 minimum [0.009914305706 +/- 5.97e-14]
+area 13.5 sensitivity 0.1 state 0.001 explicit pairs 512 subintervals 57 minimum [0.01076579196 +/- 3.74e-12]
+area 13.5 sensitivity 0.075 state 0.005 explicit pairs 512 subintervals 142 minimum [3.881187210e-6 +/- 1.87e-16]
+area 13.5 sensitivity 0.02 state 0.01 explicit pairs 512 subintervals 59 minimum [0.004617168707 +/- 3.55e-14]
+area 14 sensitivity 0.01 state 0.001 explicit pairs 512 subintervals 91 minimum [0.0003103661812 +/- 4.46e-14]
+area 14.2 sensitivity 0.001 state 1e-5 explicit pairs 512 subintervals 60 minimum [0.0008535955292 +/- 4.49e-14]
+area 14.28 sensitivity 0.0001 state 1e-5 explicit pairs 512 subintervals 62 minimum [0.005195418280 +/- 6.29e-14]
+PASS with single moment and Cauchy remainder
+duration 699158506795909/48828125000000
+state error squared [1.57092490368e-31 +/- 1.83e-43] [1.87864387484e-29 +/- 3.33e-41]
+derivative squared [1.67176539981e-26 +/- 4.53e-38] [2.25908096012e-26 +/- 3.28e-38]
+infidelity [3.88271000540e-30 +/- 3.85e-42]
+PASS
+worst two-interval merge [-1240.153209 +/- 1.14e-7]
+invalid time extension [-0.1887349500 +/- 1.65e-11]
+unsupported sensitivity extension [-13.91636593 +/- 3.93e-10]
+PASS. All three unsupported extensions were detected.
