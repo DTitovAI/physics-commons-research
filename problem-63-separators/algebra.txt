@@ -1,0 +1,4 @@
+rank 1 ordered interpolation inputs 9 OK
+rank 2 ordered interpolation inputs 81 OK
+rank 3 ordered interpolation inputs 729 OK
+All four insertions verified by separate affinity in (p,u) and (q,v) per factor.

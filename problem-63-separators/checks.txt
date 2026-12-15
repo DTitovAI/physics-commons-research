@@ -1,0 +1,4 @@
+All 4096 supports on a cyclic two-sided piece and two direct links, strict: 1824
+128 two-piece tests with arbitrary terminal edges and two cross links, strict: 113
+16 three-star tests with all four direct links, strict: 16
+Direct Rayleigh differences equal squared normalization times the moment expression.
