@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L2", "score": 30, "message": "16 successful four-photon detection patterns; recomputed success probability 1/128 (using built-in frozen records)", "records_version": "04824242b0fe", "check_seconds": 0.118, "ghz_heralds": 16, "success_probability": "1/128"}

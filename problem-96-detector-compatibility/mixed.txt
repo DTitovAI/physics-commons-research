@@ -1,0 +1,2 @@
+dense derivative rank 56 mixed pairs excluded by the two-slot test 6144
+numerator at 44 percent 15592/15625 at 44.1 percent 40215720001/40000000000

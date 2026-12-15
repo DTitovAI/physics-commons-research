@@ -1,0 +1,5 @@
+ring, shift 0 {'leakage': 306, 'zero': 8, 'GHZ': 16} four-photon sector 35/128 success 1/128
+ring, shift 1 {'leakage': 306, 'zero': 8, 'GHZ': 16} four-photon sector 35/128 success 1/128
+dense herald {170: 24, 85: (-24+0j)} probability 9/131072
+mixed single-derivative test, admissible rows among 6560 by support {4: 48, 8: 128}
+pure single-derivative test, admissible rows among 6560 by support {8: 128}
