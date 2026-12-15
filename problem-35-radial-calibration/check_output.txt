@@ -1,0 +1,4 @@
+[    0.0s] N=2: parsed, marginal (tiling) check OK, 1 pieces, 20000 density segments, 19999 pair-intervals
+[    3.7s] N=2: E_ee enclosed with 19999 cells over 19999 elementary intervals x 1 pairs
+[    3.7s] N=2: certified ratio >= 1.2565571879612358 (enclosure width 6.35581983222558e-13)
+{"valid": true, "level": "A", "milestone": "L3", "score": 3.4369, "message": "certified ratios: N=2: 1.2565571879612358; missing cells (score 0): N3, N4, N10, N60; using built-in records (records file not present)", "records_version": "5a39e0d829d5", "cells": {"2": {"ratio_certified": 1.2565571879612358, "ratio_upper": 1.2565571879618715, "D": 8.01864027868899, "E_ee": 2.1893861615496837, "int_rho43": 4.639067901553925, "enclosures": {"D": ["8.01864027868899", "8.01864027868899"], "E_ee": ["2.1893861615482098", "2.189386161551158"], "I": ["4.639067901553925", "4.639067901553925"]}}}}
