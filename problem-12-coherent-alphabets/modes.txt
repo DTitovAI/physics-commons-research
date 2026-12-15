@@ -1,0 +1,1 @@
+720 exact modal type tests passed (alphabet sizes 1 to 4).

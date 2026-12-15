@@ -1,0 +1,3 @@
+Transverse: 180 families with 3 to 6 rays, 540 resolvent tests.
+Physical: 180 cases, two Pauli laws, receiver sectors and environment estimates.
+Conditional: 180 ensembles, 5760 masks, including collisions and unequal weights.

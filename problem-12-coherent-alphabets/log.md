@@ -1,0 +1,13 @@
+# Development record · Problem 12 follow-up
+
+15 December 2026, UTC. The public task asks for positive coherent information at higher Pauli noise. This follow-up tests a restriction on the designs that could attain it.
+
+1. Compared the previous two-ray theorem with the catalogue and issues 55, 532 and 629. Identified the gap between a classical label and arbitrary coherence on a larger alphabet.
+2. Expanded the conditional entropy tangent. Four indices first occur for the larger alphabet. Their coefficient is a determinant of a reference Gram submatrix. Ptolemy's inequality separates two types of products, only one of which is immediately bounded by weighted environment overlaps.
+3. Used support projections on the environment to handle the other term. Taking a commutator with the direct sum of reference projectors made it possible to change the receiver resolvent while retaining the pair weights. This produced (4) in the main proof. The approach gives the unrestricted logical-state result for BB84.
+4. The rank-three channel has intersecting range planes. Projecting fixed receiver pairs onto singlets selects a sector where the range tags separate. The remaining sector is controlled by the cost of predicting reference rays from the environment. The general and binary-basis measurements give the two different hypotheses of Theorem C. A general composite-discrimination shortcut was avoided.
+5. Specialized to binary words and replaced the tilt estimate by a binomial mode. Tested a greedy packing and then an explicit evaluation code. For a changing symmetric alphabet a mode of the four-outcome multinomial gives the sharper angle estimate (12).
+6. Checked the matrix expansion, entropy inequality, two receiver sectors and conditional Gram estimates in small random families with a fixed seed. The first run needed a floating-point array for the symmetric basis. Re-ran after the correction. Verified the finite examples and type estimates with integer arithmetic, and re-ran the algebra and small-matrix checks of the previous result.
+7. Rechecked the public project entries. No higher positive witness is inferred from these converses. The general rank-three measurement inequality (11) still requires proof outside the classes given.
+
+[actions.jsonl](actions.jsonl) is a normalized selection of time-stamped technical records with private details removed. Notes are dated when recorded. File edits carry checksums and test entries contain the reported outputs of those runs. The record covers the development and checks of this extension and is not a raw full session export. [replay.py](replay.py) verifies each recorded edit and reconstructs the final files in memory without executing recorded commands.
