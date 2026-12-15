@@ -1,0 +1,3 @@
+prime 1000003 nonzero 22 by 22 determinant 97533
+prime 1000033 nonzero 22 by 22 determinant 107977
+prime 1000037 nonzero 22 by 22 determinant 2364

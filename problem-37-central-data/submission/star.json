@@ -1,0 +1,8 @@
+{
+  "terms": [
+    {"powers": [0, 0, 0], "coefficient": "0.3364"},
+    {"powers": [0, 0, 1], "coefficient": "-0.17094"},
+    {"powers": [0, 1, 1], "coefficient": "0.346"},
+    {"powers": [1, 1, 1], "coefficient": "0.13842"}
+  ]
+}
