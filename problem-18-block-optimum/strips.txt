@@ -1,0 +1,13 @@
+axial table [0, 0, 444001, 553845, 690865, 719866, 787375, 808253, 851700, 866186, 895587]
+axial: 2 5 2 max product numerator 518207057956 over 1000000000000
+axial: 3 10 7 max product numerator 528019412995312500 over 1000000000000000000
+axial: 4 16 69 max product numerator 526194844862552100000000 over 1000000000000000000000000
+axial: 5 16 0 max product numerator 0 over 1000000000000000000000000000000
+parallel matching 534971 over 1000000
+diagonal graphs 28919
+budget 2 8 12
+strip (2, 2) {'strips': 8, 'occupied': 8, 'interface': 8, 'both diagonals': 4, 'steps:4': 2, 'steps:3': 1, 'steps:13': 1}
+budget 3 16 24
+strip (3, 3) {'strips': 2952, 'occupied': 2952, 'interface': 2952, 'both diagonals': 45, 'steps:3': 18, 'steps:2': 27}
+budget 5 26 33
+strip (3, 2) {'strips': 4878, 'occupied': 4873, 'interface': 321, 'both diagonals': 112, 'steps:3': 1, 'steps:1': 44, 'steps:2': 67}

@@ -1,0 +1,7 @@
+Axial upper numerators [444000, 553845, 690864, 719866, 787375, 808253, 851700, 866186, 895587]
+Period 2 surviving occupancy 2
+Period 3 surviving occupancy 7
+Period 4 surviving occupancy 69
+Period 5 surviving occupancy 0
+Component types 649 occupied bins 49
+Necessary interface edge counts [12, 24, 33]
