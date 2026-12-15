@@ -1,0 +1,5 @@
+partial size, orbit count: 2 5
+partial size, orbit count: 3 10
+partial size, orbit count: 4 29
+partial size, orbit count: 5 37
+Independent orbit and uniform-cube tests passed for 37 witnesses.

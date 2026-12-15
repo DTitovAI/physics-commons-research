@@ -1,0 +1,9 @@
+# Development record · Problem 78
+
+14–15 December 2026 UTC. [Technical selection](actions.jsonl) includes public reads, normalized search notes, selected solver source excerpts, draft edits and checks. Times of summary records denote when the records were made. The [proof](proof.md) and current certificates supersede the exploratory exports.
+
+1. Compared the 512 equality proof and Chen's later 516 result. Tested distance-three pairs and rectangle profiles with four-site moments. Weighted profiles can behave differently from counts. A route assuming a complete companion fibre was set aside because propagation alone need not saturate every column.
+2. Retained only the five matchings of a minimum-size triple fibre. In a bipartite component the edge cap forces the two parts of size four. Used full suffix letters and just the number of fixed triple matches, yielding 2,100 linear tests. Searched for a separating linear combination with nonnegative values away from the selected fibre, allowing any alternating weights in the fibre.
+3. One initial rational export failed the first exact test on pattern 0,0,7,9,23. An intermediate array checked during the search differed from the saved coefficients. Replaced that witness with a scaled integer vector and constant offset. Both checks now read the actual serialized file. A second optional search regenerated all 37 with fresh scalings. Solver status alone proves nothing.
+4. Projecting the nonintegral weights alone gives integral marginals through order four. The first nonintegral projection gives a branching lower bound. Small pair excess would confine this mass to binary or ternary boxes. The final three overlapping slices need mass 14 in one binary box of capacity 64/5.
+5. Reran the external array exclusion separately and retained the original source link, digest and output. The recorded test diagnostics mark replacement of machine-specific paths. No official benchmark score is inferred.

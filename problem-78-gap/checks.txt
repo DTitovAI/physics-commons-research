@@ -1,0 +1,11 @@
+Three fixed sites, five binary tests: 16/5
+Point and two-word caps: 7/5 8/5 46/25
+Box, fixed sites, remaining tests, alphabet, cap: 0 8 2 64/5
+Box, fixed sites, remaining tests, alphabet, cap: 0 6 2 96/5
+Box, fixed sites, remaining tests, alphabet, cap: 1 7 2 8
+Box, fixed sites, remaining tests, alphabet, cap: 2 6 2 4
+Box, fixed sites, remaining tests, alphabet, cap: 2 6 3 10
+Normalized shapes, witnesses, uncovered: 2294 37 0
+Pointwise nonnegativity checks: 113664
+Strict endpoint checks: 74 smallest integer slack: 2
+PASS. Written deductions, including the excess argument, are separate.
