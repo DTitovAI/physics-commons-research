@@ -1,0 +1,5 @@
+rank 1 bounded exponent 6/11 range-free exponent 6/11
+rank 2 bounded exponent 12/19 range-free exponent 30/47
+rank 3 bounded exponent 78/119 range-free exponent 126/191
+rank 4 bounded exponent 120/181 range-free exponent 510/767
+exponent and geometric allocation tests through m=40, uniform wall margins passed

@@ -1,0 +1,13 @@
+modes 1 amplitude 100 J floored in millionths: 1182936
+modes 1 amplitude 1000 J floored in millionths: 2470483
+modes 1 amplitude 10000 J floored in millionths: 2581815
+modes 2 amplitude 100 J floored in millionths: 1086138
+modes 2 amplitude 1000 J floored in millionths: 2350961
+modes 2 amplitude 10000 J floored in millionths: 2583471
+modes 3 amplitude 100 J floored in millionths: 1041757
+modes 3 amplitude 1000 J floored in millionths: 2158256
+modes 3 amplitude 10000 J floored in millionths: 2580968
+modes 4 amplitude 100 J floored in millionths: 1022790
+modes 4 amplitude 1000 J floored in millionths: 1941057
+modes 4 amplitude 10000 J floored in millionths: 2576101
+12 exact relaxation tests. The highest doubled harmonic violates the full PDE in each test.

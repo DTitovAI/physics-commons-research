@@ -1,0 +1,9 @@
+rank 1 power exponent 6/11
+rank 2 power exponent 30/47
+rank 3 power exponent 126/191
+rank 4 power exponent 510/767
+D, C, a^5, band coefficient^11: 3/5 47/17920 3807/917504 5242060546875/58637510183229587456
+Pe 1000000 Nu >= 72858413/200000 k <= 42 excluded. Tangent minimum floored in millionths: 1007292
+Pe 1000000 Nu >= 72858413/200000 k >= 150 excluded. Tangent minimum floored in millionths: 1006714
+Pe 10000000 Nu >= 1368294503/1000000 k <= 121 excluded. Tangent minimum floored in millionths: 1002425
+Pe 10000000 Nu >= 1368294503/1000000 k >= 313 excluded. Tangent minimum floored in millionths: 1003399
