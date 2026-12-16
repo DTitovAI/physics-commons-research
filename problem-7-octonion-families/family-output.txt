@@ -1,0 +1,5 @@
+extended square matrix size 95
+preconditioner norm below 2623
+independent invariant pairs [(2, 6), (0, 1), (0, 3)]
+invariant values at center, scaled by 10^9 and rounded down [617672452, 166757426, 159119495]
+defect and perturbation both below 1/4

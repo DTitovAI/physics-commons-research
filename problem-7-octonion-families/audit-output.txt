@@ -1,0 +1,4 @@
+all 64 signed products agree
+independent evaluation and all 95 derivative columns agree
+10 determinant checks agree
+perturbed center rejected

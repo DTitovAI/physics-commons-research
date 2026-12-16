@@ -1,0 +1,7 @@
+center coordinates / variables / residuals 95 92 92
+max norm of preconditioner below 1812
+integer bounds for displacement, defect, derivative variation passed
+H nonsingular
+markers times 10 [-30, -15, -9, -8, 0, 17, 26, 40, 110]
+characteristic signs [1, -1, 1, -1, 1, -1, 1, -1, 1]
+all strict inequalities passed
