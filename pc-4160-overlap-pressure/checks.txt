@@ -1,0 +1,3 @@
+levels ['1/3', '4/5'] replicas 6 labelled nested partitions 2471 mass 1
+levels ['1/29', '8/13', '30/31'] replicas 5 labelled nested partitions 1304 mass 1
+Finite partition probabilities, joins at every prefix and pair marginals agree.

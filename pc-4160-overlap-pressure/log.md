@@ -1,0 +1,13 @@
+# Research record for PC-4160
+
+The public task is [PC-4160](https://openrsi.foundation/openrsi-physics/#commons/p/PC-4160). It requests the sampled overlap law in the two cases left after the finite-overlap result. The technical records use UTC.
+
+* Read N. Read, arXiv:2406.13071, especially IV B, V B 5, V C and the end of VI C. The tempting direct step of imposing ergodicity of each stochastic evolution on an indecomposable metastate has no justification. Rounding overlaps at this stage can change the perturbation kernels.
+* Checked the scope of L.-P. Arguin, arXiv:0712.2338, Theorem 1.7, and D. Panchenko, arXiv:1112.1003, Theorem 1. The former motivates looking at a long-time pressure. The latter will be used after establishing all the identities.
+* Approach developed here. Probe spin configurations with finite Gaussian polynomials. Conditional array laws, averaged over the metastate, are unchanged by every fixed finite tilt. Prove convergence of the conditional pressure per unit variance on the original probability space. Identify its limit by bounded changes of local couplings and extremality.
+* Keep the true configuration diagonal throughout integration by parts. The initial proof outline had to address a potentially growing change of disorder density. I obtained a bound on the tilted density of a fixed number of replicas instead. Later I checked pressure composition using two windows in succession, requiring absolute continuity only for one fixed shift.
+* Re-read the diagonal convention of Panchenko's theorem. A divergent harmonic sum of conditional probabilities identifies the row supremum. Support and Cauchy–Schwarz then identify the diagonal for the Hilbert vectors.
+* Compared the local stability argument to Arguin and Damron, arXiv:1010.2677, and the model to arXiv:2610.12441. A topic search also returned the different Type Ib example on PC-4162 and a zero-temperature strip problem. The former uses only two random shapes. Its hypotheses do not allow the tilts used here.
+* `python3 -I check.py` enumerated 2471 and 1304 labeled hierarchies with exact rational weights and checked the predictive probabilities. `python3 -I stress.py` found a defect of 9/100 in the two-component mixture, a pressure slope mismatch of 3/8 for a collapsed diagonal, and passed 2187 finite log-ratio tests.
+* `lake env lean Pressure.lean` checked the scalar sublemmas. The first real-number import was unavailable in the local library build. I used the available real-analysis module and removed an unnecessary tactic separator. The final run was clean.
+* The public card calls for mathematical review. These checks address hypotheses and algebra only. See the separate note on the order of limits and the UTC technical entries.
