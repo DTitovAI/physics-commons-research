@@ -1,0 +1,2 @@
+stack False n 108 rank modulo 1009 276 columns 327 isotropic coefficient 216
+stack True n 209 rank modulo 1009 630 columns 630 isotropic coefficient 31104

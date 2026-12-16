@@ -1,0 +1,9 @@
+period 6 spheres 209 positive edges 1218 unused contacts 6 per direction 7776
+period 8 spheres 468 positive edges 2628 unused contacts 12 per direction 18432
+period 10 spheres 865 positive edges 4686 unused contacts 18 per direction 36000
+m 3 N 209 fraction of fcc 209/216 density 0.7164834368
+m 16 N 21204 fraction of fcc 5301/8192 density 0.4791610200
+m 512 N 542357524 fraction of fcc 135589381/268435456 density 0.3740239562
+m 1024 N 4316950548 fraction of fcc 1079237637/2147483648 density 0.3721352732
+m 10000 N 4002099640020 fraction of fcc 200104982001/400000000000 density 0.3704345877
+limit 0.3702402448

@@ -1,0 +1,3 @@
+masks 4096, occupied {6: 16, 7: 96, 8: 207, 9: 188, 10: 66, 11: 12, 12: 1}
+nonempty necessary hole masks {4: 6, 6: 16, 7: 12, 8: 33, 9: 52, 10: 42, 11: 12, 12: 1}
+propagation, forced caps, capacities and equality cases passed
