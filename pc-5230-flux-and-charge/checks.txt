@@ -1,0 +1,10 @@
+trace moments exact for L=4..13, every nontrivial N
+L, sector size, mobile band size, permutation cycles, largest frozen multiplicity 9 126 9 [9] 46
+L, sector size, mobile band size, permutation cycles, largest frozen multiplicity 10 210 10 [5, 5] 75
+L, sector size, mobile band size, permutation cycles, largest frozen multiplicity 11 462 11 [11] 130
+L, sector size, mobile band size, permutation cycles, largest frozen multiplicity 12 792 12 [6, 6] 226
+L, sector size, mobile band size, permutation cycles, largest frozen multiplicity 13 1716 13 [13] 381
+L, sector size, mobile band size, permutation cycles, largest frozen multiplicity 14 3003 14 [7, 7] 672
+L, sector size, mobile band size, permutation cycles, largest frozen multiplicity 15 6435 15 [15] 1141
+L, sector size, mobile band size, permutation cycles, largest frozen multiplicity 16 11440 16 [8, 8] 2008
+balanced occupation tests 116 numerical, absolute tolerance 1e-7
