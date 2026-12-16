@@ -1,0 +1,23 @@
+cell and mixed transfer from raw spin matrices: exact
+cells 2 row rank 6 commuting dimension 11 after scalar 10
+cells 3 row rank 10 commuting dimension 33 after scalar 32
+cells 4 row rank 14 commuting dimension 67 after scalar 66
+cells 5 row rank 18 commuting dimension 113 after scalar 112
+cells 6 row rank 22 commuting dimension 171 after scalar 170
+real constraint ranks 28 29 33
+imaginary constraint ranks 32 32 39
+two cells: additional obstruction 1 row obstructions 10
+exceptional real primitive passes, imaginary and row controls fail
+local equation, require physical primitive False : 71 71
+local equation, require physical primitive True : 71 71
+spin range 2 physical rows 3 ordinary-row defect modulo scalar 0
+range two with extra scalar on at most one leg: 1
+spin range 3 physical rows 6 ordinary-row defect modulo scalar 4
+spin range 4 physical rows 8 ordinary-row defect modulo scalar 8
+spin range 5 physical rows 10 ordinary-row defect modulo scalar 14
+spin range 6 physical rows 12 ordinary-row defect modulo scalar 22
+spin range 7 physical rows 14 ordinary-row defect modulo scalar 30
+spin range 8 physical rows 16 ordinary-row defect modulo scalar 40
+spin range 9 physical rows 18 ordinary-row defect modulo scalar 52
+spin range 10 physical rows 20 ordinary-row defect modulo scalar 66
+spin range 11 physical rows 22 ordinary-row defect modulo scalar 80
