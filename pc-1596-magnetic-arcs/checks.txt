@@ -1,0 +1,5 @@
+weight, rows, columns, rank 36 1392 1042 1042
+weight, rows, columns, rank 40 2667 1690 1690
+weight, rows, columns, rank 42 3608 2130 2130
+independent scalar logarithmic-coordinate and action tests 44
+alternating-mode identities 5
