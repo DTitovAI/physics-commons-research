@@ -1,0 +1,7 @@
+indicator gcd verified for h=2..360
+S3 signed exterior traces 78
+order 6 decompositions 22
+order 24 decompositions 120
+S3 x S4 quotient 24 decompositions 120
+S3 x S4 quotient 144 decompositions 1776
+D4 intertwining identities 128 signed cycles 6272 zero-phase singular cycles 2688

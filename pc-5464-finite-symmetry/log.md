@@ -1,0 +1,10 @@
+# Development and checks
+
+Dates and timed actions in [trace.jsonl](trace.jsonl) use UTC. The file selects technical actions including search metadata, derivation milestones, local file versions and test outputs. Milestone times record the notes. Test times record completion. This is a selection, not an uninterrupted transcript.
+
+* Read the public card, the linked literature and the abelian review. Distinguished the winding of a multiplicity block from the winding of its full isotypic component. Prior work on flux windings and prime-wise splitting motivated checking both a global invariant and an integral local realization.
+* The global character vanishes on a union of bad-prime sets. A restriction to ordinary complex class functions does not ensure an integral lift. Exterior-power characters at power maps produce indicator multiples with controlled denominators. This gives a genuine integral decomposition without rational stabilization.
+* Checked the possibility of noncommuting reflection maps. Only two local factors enter each return, so a single rotation of a finite list of return spectra suffices. Bounded regrouping supplies idle copies within a full active alphabet, including unequal block lengths.
+* The fixed-count upper bound works at zero physical flux by an auxiliary isotypic twist. Applying that argument to unrestricted interactions would assume a reducing block that need not exist.
+
+[Reproduction](check.py) checks the scalar indicator gcd for orders 2 through 360, all 78 signed subset traces for two regular copies of the three-letter symmetric group, and 2,038 decomposition tests using the two symmetric groups, their product and a projection. At square symmetry the test uses the natural signed two-dimensional representation against two trivial copies. The controlled inverse group action supplies a local intertwiner at single occupancy. With one or two such reflectors, among 6,272 signed cycles the uncorrected phase produces 2,688 singular cycles and the corrected phase none. This finite test uses just those controlled intertwiners. The proof handles arbitrary unitary intertwiners and other fillings.
