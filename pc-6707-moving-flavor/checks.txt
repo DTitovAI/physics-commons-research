@@ -1,0 +1,5 @@
+I1/I0 and I2/I0 235/256 23/32
+peak-age-zero quadratic coefficients / (epsilon I0^3) -1996299/506530000 -29954493/3748322000
+360 direction/time/box/spacing tests of the moving mean field passed, turnover 3/37
+underresolved control rejected
+five directions, mixed signs: global and internal sums 0, crossing term -1427776/17850625
