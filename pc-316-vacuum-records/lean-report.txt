@@ -1,0 +1,12 @@
+{
+  "version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "Locality.lean"
+  ],
+  "exit": 0,
+  "excerpt": "'Locality.doubleJordan' depends on axioms: [propext]\n'Locality.recoverLeft' depends on axioms: [propext]\n'Locality.oddPart' depends on axioms: [propext]\n'Locality.split' depends on axioms: [propext]\n'Locality.sharpInverse' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Locality.scalarBudget' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "sha256_source": "32ae1dc8ca3178a35d92f8d89adef16a307f6366093916be5e9922ff2f4ec586"
+}

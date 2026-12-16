@@ -1,0 +1,5 @@
+Three omitted-test examples: coherence difference 1/4, changed exterior I/2, vacuum leakage 1/2
+Phase flip equality and stochastic readout checked at 50 probabilities
+Binary divergence and inverted leakage bound at equality: 1225 ordered pairs
+Record gap and optimal leakage at equality: 707 instruments, including perfect readouts
+All finite tests passed
