@@ -1,0 +1,3 @@
+Canonical reduced configuration and site identities 504
+Soft-sector identities 504 failures dropping the charging increment 504
+Distinct mixing weights, normalized component identity 2

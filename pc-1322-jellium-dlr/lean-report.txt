@@ -1,0 +1,12 @@
+{
+  "version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "Activity.lean"
+  ],
+  "exit": 0,
+  "excerpt": "",
+  "sha256_source": "12c5576b67f36d586ff33a3345263549b04bb9e6ee1dd240904e3d16c8b28e8d"
+}
