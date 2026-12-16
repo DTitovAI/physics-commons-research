@@ -1,0 +1,5 @@
+labeled/unlabeled insertion counts 14355
+Fourier volume multiplier 625/3, shell counts, offset-two matching passed
+illustrative w, half width 2.136283004 0.006408849
+air radius threshold in a 400.243422
+uniform m^3 mesh, side 10a, first sufficient m for mesh error alone 85

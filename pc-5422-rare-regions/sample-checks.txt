@@ -1,0 +1,32 @@
+matched opposite edge multiset True repeated oriented edges 0
+integer determinant sum 71428543764596342237977662643947700224 binary scale 34359738368 signed volume 293474.925483115
+absolute origin translation discrepancy 0
+amorphous_r=3mm.stl 309122 span 100.0000 100.0000 100.0000
+signed volume 293474.925 box fraction 0.2934749 relative vector area 1.05e-17
+axis 0 end areas 2942.9162 2443.6422
+axis 1 end areas 2708.3269 2435.8452
+axis 2 end areas 2418.1403 2651.3784
+matched opposite edge multiset True repeated oriented edges 0
+integer determinant sum 21329814938730437575748385278787584 binary scale 2147483648 signed volume 358960.151909622
+absolute origin translation discrepancy 1.16e-10
+diamond_1-11_r=3mm.stl 329080 span 100.0000 100.0000 100.0000
+signed volume 358960.152 box fraction 0.3589602 relative vector area 9.83e-17
+axis 0 end areas 3943.3744 3935.0454
+axis 1 end areas 1590.5072 6382.9697
+axis 2 end areas 3416.8096 4193.4691
+matched opposite edge multiset True repeated oriented edges 0
+integer determinant sum 328070877842116443215032360239104 binary scale 536870912 signed volume 353351.392831056
+absolute origin translation discrepancy 5.82e-11
+diamond_100_r=3mm.stl 311644 span 100.0000 100.0000 100.0000
+signed volume 353351.393 box fraction 0.3533514 relative vector area 2.51e-16
+axis 0 end areas 3709.2360 3718.9866
+axis 1 end areas 3709.1980 3718.9850
+axis 2 end areas 3709.2076 3719.0083
+matched opposite edge multiset True repeated oriented edges 0
+integer determinant sum 678899185464106204195312295475956154368 binary scale 68719476736 signed volume 348669.938801447
+absolute origin translation discrepancy 0
+stealthy_hyperuniform_r=3mm.stl 372484 span 100.0000 100.0000 100.0000
+signed volume 348669.939 box fraction 0.3486699 relative vector area 1.64e-17
+axis 0 end areas 2909.5150 3010.7950
+axis 1 end areas 3078.4288 3121.5105
+axis 2 end areas 3043.4002 2924.6646
