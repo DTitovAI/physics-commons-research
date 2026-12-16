@@ -1,0 +1,5 @@
+pure CSS [23,1,7], fine and coarse unique low columns 50164
+single-site transitions checked through input weight 2 161943
+nearest-word margin verified for all classical offsets through 3
+Steane sectors 64 enabled corrections 105
+Steane sectors 128 enabled corrections 241

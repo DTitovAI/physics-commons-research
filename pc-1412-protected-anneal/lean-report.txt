@@ -1,0 +1,12 @@
+{
+  "version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "Threshold.lean"
+  ],
+  "exit": 0,
+  "excerpt": "'CoolingBound.dissipator' depends on axioms: [propext]\n'CoolingBound.lowColumns' depends on axioms: [propext]\n'CoolingBound.twoSided' depends on axioms: [propext]\n'CoolingBound.radius' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CoolingBound.reset' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "sha256_source": "5880a7a53b6e1a04e1ca29be1c279e95560df724fb91fc7fe03967d601ba40a2"
+}
