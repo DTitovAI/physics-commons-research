@@ -1,0 +1,6 @@
+S strictly in (0.49052302308830, 0.49052302308831)
+eta strictly in (0.98104604617660, 0.98104604617662)
+gamma approx 0.643809577278
+settings 5184 4500 certified gap > 2161429/2976750000
+perturbed unnormalized gap > 613519/2976750000
+diagnostic grid counts [76800, 76800, 76800] quadrupole -5.6e-06 score 0.4905579
