@@ -1,0 +1,6 @@
+complex 2 support 2 max l1 3.143322 words 60 max mismatch if transpose omitted 1.320943
+complex 3 support 3 max l1 6.497161 words 378 max mismatch if transpose omitted 1.484440
+Clifford 2 support 2 max l1 1.000000 words 4 max mismatch if transpose omitted 0.000000
+two phases 4 support 2 max l1 1.990105 words 20 max mismatch if transpose omitted 1.400219
+conjugating just one phase, losses for two common orientations [0.393444, 0.73523]
+rank-one Choi projectors and replacement-branch overlap verified
