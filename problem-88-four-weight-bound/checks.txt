@@ -1,0 +1,23 @@
+K hex seeds prefixes visits orientable nonorientable
+6 0 4 6 65 1 0
+6 1 7 0 5 0 0
+7 0 8 13 107 1 0
+7 1 14 0 19 0 0
+8 0 28 61 3233 6 0
+8 1 25 4 84 0 0
+9 0 42 146 6455 9 0
+9 1 41 24 289 0 0
+10 0 96 576 525264 28 0
+10 1 64 91 924 0 0
+11 0 134 1215 1200199 58 0
+11 1 95 273 2976 0 0
+12 0 257 3928 56699719 153 0
+12 1 136 697 8842 0 0
+Visits: 58448181
+Control: nonorientable, passes quartet hits, fails replacement.
+Control with reversed orientation claim: rejected.
+Geometry and quartet checks: 256 records
+Sorted edge record digest: eb976cd770005755c7f59e1026b3f627a4f88eefabd257a11625eedcc7936875
+Orientable by K: [1, 1, 6, 9, 28, 58, 153]
+Nonorientable: 0
+Exact agreement with the saved edge records.
