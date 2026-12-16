@@ -1,0 +1,22 @@
+certificate.py
+aperture SHA256 91d801d83c192a6fdbe1b930fc9bd19e3d0338800e39f2a4d1a72745a85e4ad8
+rectangles 46656 area 26873120 positive intervals 202 211
+Gauss, interpolation errors < 0.000004, 0.000001
+slab 1
+slab 5
+slab 9
+slab 13
+slab 17
+leaves 663 maximum depth 20 flat denominator bound True power > 1111/200
+leaves 1105 maximum depth 31 flat denominator bound False power > 278003/50000
+point.py
+sha256 91d801d83c192a6fdbe1b930fc9bd19e3d0338800e39f2a4d1a72745a85e4ad8
+360000 Hz, power [5.56010190711 +/- 5.02e-12]
+second.py
+amplitude error < 0.0001
+alternate slab 1
+alternate slab 5
+alternate slab 9
+alternate slab 13
+leaves 956 maximum depth 25 flat denominator bound False power > 555999/100000
+second check: true power > 5.5594
