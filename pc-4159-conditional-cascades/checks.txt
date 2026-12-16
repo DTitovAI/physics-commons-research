@@ -1,0 +1,3 @@
+Variance expansions 360 refinement and conditional thermal means 40
+Defects from squaring before the average 40
+Labelled hierarchy prefixes through five indices 434
