@@ -1,0 +1,4 @@
+ordered ramps 19
+free A 4 incident B 9 {'deep': 1, 'fillings': 867, 'inversions': 18024, 'with_holes': 274}
+free A 4 incident B 11 {'fillings': 3366, 'inversions': 86616, 'several': 40, 'with_holes': 1124}
+Finite diagnostics passed. No finite test establishes the limiting theorem.

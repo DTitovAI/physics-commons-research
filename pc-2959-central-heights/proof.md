@@ -1,0 +1,77 @@
+# Central phases for path homomorphisms on the integer lattice
+
+Denis Titov · Independent researcher
+
+## Statement
+
+A height is an integer in an interval $I=[a,b]\cap\mathbb Z$. Neighbours differ by exactly one. A Gibbs distribution is uniform on fillings of each finite set conditional on its exterior. Fix the global parity sector, so heights on one sublattice are even. The following is a proposed proof for [PC-2959](https://openrsi.foundation/openrsi-physics/#commons/p/PC-2959). The pattern prediction is in Peled and Spinka, [`11.1.1](https://arxiv.org/pdf/2010.03177). In particular we address infinite volume at fixed large dimension.
+
+**Theorem.** For all sufficiently large $d$ the following hold.
+
+* In $[-m,m]$, $m\ge2$, there is a unique Gibbs law in the sector. It has pattern centre 0.
+* In $[1-m,m]$, $m\ge 3$, the least and greatest Gibbs laws in the sector are distinct, with centres 0 and 1 respectively. Every periodic Gibbs law in the sector is a mixture of these two.
+* For each of the indicated laws the probability of missing the singleton on its sublattice or the neighbouring pair on the other is at most $C\exp(-c d^{3/4})$ at any specified site, for absolute constants. For each fixed interval no other centre can support uniformly ordered Gibbs families, even without periodicity.
+
+Translating the heights back to $[1,q]$ and allowing both parity sectors gives the two or four phases in the question. All the displayed pure laws are extremal Gibbs laws and have maximal entropy density. For even length we do not classify arbitrary nonperiodic Gibbs laws.
+
+The proof uses three parts. A one-endpoint comparison between slabs lets us bound even the largest law in an odd slab by the smallest law in its upper even neighbour. A shift with height reflection and a sparse record of exceptional sites control defects in an even slab. Finally the same coding rules exclude an infinite interface of positive density. The auxiliary files [cuts.md](cuts.md) and [interface.md](interface.md) are parts of the proof.
+
+## 1. Preliminaries
+
+Fix the parity on the entire lattice. Write $l_I(x),u_I(x)$ for the lowest and highest allowed heights of that parity. Both are admissible configurations. Minima and maxima of admissible functions are admissible, by the parity constraint and the 1-Lipschitz form of the edge rule. In finite boxes the uniform laws are monotone in ordered admissible boundary data. Indeed the one-site conditional law is uniform on a step-two interval with both endpoints nondecreasing in the neighbours. The common-quantile updates couple ordered data. The finite chain is irreducible. To reach the pointwise minimum of two fillings from either, lower a highest site still above the minimum by two. A higher neighbour would itself still be above the minimum, by Lipschitzness. Thus this update is legal. Reversing such moves proves the assertion.
+
+Taking increasing boxes with bottom or top exterior gives monotone limits $\mu_I^-,\mu_I^+$, respectively, bounding every Gibbs law by conditioning. They are invariant under parity-preserving translations. They are extremal since any Gibbs decomposition of either one has all constituents bounded on the same side by that law, forcing equality on increasing cylinders.
+
+For precision, let $N_I(n)$ count free height configurations on an $n$-cube in the chosen sector. The per-site logarithm has a limit $p_I$ independent of the translated sector. This follows by tiling with even cubes of fixed side and bounding the leftover entropy by its volume times $\log|I|$. Reflection through the middle of an even cube exchanges parities, and odd sides can be sandwiched by even sides using extension. To see extension, take the minimum of distance cones from the given values and the top configuration. This works on any prescribed set with pairwise 1-Lipschitz bounds and the prescribed parity. In particular one can fill an inner cube arbitrarily when separated from a fixed admissible exterior by a collar of width $|I|+2$. Consequently the logarithm of the number of fillings of an $n$-cube for any exterior is $p_I n^d+o(n^d)$ uniformly. Every Gibbs law has this entropy density by conditional uniformity. The arguments apply to pairs with the sum of the two entropies.
+
+We will also use the converse for a periodic joint law of two height fields supported on their product constraint. If its entropy density is the sum of the free limits then it is Gibbs for uniform product fillings. Here is a direct argument. For a finite cube $D$ and a finite exterior window $F$ containing its outer boundary, the entropy deficit
+$$
+\mathbb E\log N(D\mid \partial D)-H(X_D\mid X_F)
+$$
+is nonnegative, with $N$ counting allowed joint fillings. Tile a positive density of disjoint translates of $D\cup F$ along periods, inside a large box. Condition on everything outside the translated interiors. Subadditivity bounds their old conditional entropy by the sum of the window-conditional entropies. Replacing them by independent uniform fillings gains at least the sum of the deficits, impossible for any positive deficit by the free count. Thus every deficit vanishes. Exhausting the exterior proves the claim.
+
+## 2. A strict movement of only one wall suffices
+
+Suppose $I=[a,b]$ and $J=[a',b']$ have at least four levels, $a\le a'$, $b\le b'$, and at least one inequality is strict. In the same parity sector,
+$$
+                        \mu_I^+\ \preceq\ \mu_J^- .                 \tag{1}
+$$
+We include a proof because the comparison across opposite infinite-volume boundary conditions is essential. Related entropic-repulsion questions for convex gradient interactions are treated by Mihailescu and Peled [here](https://arxiv.org/abs/2609.07578). Our comparison uses the staggered parity and nearest-neighbour hard constraint directly.
+
+Assume $b<b'$, reflecting and interchanging the fields if only the lower endpoints differ. Take independent $f,g$ of laws $\mu_I^+,\mu_J^-$. On every infinite nearest-neighbour component of $f>g$ interchange the fields. Values on that set lie in both intervals. Adjacent nonzero differences cannot have opposite signs, so both fields stay legal and the connected components of inequality are unchanged. The image law is periodic and still maximizes joint entropy. Indeed, given the image in a cube, all components of inequality missing the inner boundary of the cube are unchanged. For each component in the cube meeting its boundary, one bit suffices to invert the operation within it. By `1 the image law is Gibbs.
+
+Under such a joint Gibbs law every infinite component of $f<g$ contains a site where $g=b'$ almost surely. Here are details to handle dependence of the component on the heights. Fix a root and an oriented coordinate. Reveal the half-space up to coordinate $k$. If the root has a strict path in this half-space to the last plane, select a reachable point $v$ on it by a fixed enumeration. On the forward normal ray for $1\le t\le T$ prescribe
+$$
+ f(v+te)=\max(l_I(v+te),f(v)-t),\qquad
+ g(v+te)=\min(u_J(v+te),g(v)+t),
+$$
+where $T>2(|I|+|J|)$. The two values remain strictly ordered. For example the two ramps separate, either clipped extreme is strictly separated from the other ramp by the starting gap and the unit step rule, and the clipped extremes are strictly separated by the interval lengths and ordering. One of the last two values of $g$ is $b'$. These prescriptions are compatible with the whole revealed half-space, since the distance back to any revealed point is $t$ plus its distance to $v$. They are also compatible with arbitrary current data outside a fixed-radius neighbourhood of the ray in the unrevealed half-space. Use radius $T+|I|+|J|$ and the cone extension of `1. Conditional uniformity gives a positive success probability bounded below independently of the past and of $k,v$. The prescribed event is observed by plane $k+T$. Successive planes spaced $T+1$ apart now give a geometric upper bound on consecutive reachable trials all failing. An infinite component from the root is unbounded in some oriented coordinate and reaches each of its forward planes through the corresponding half-space. This proves the claim by a countable union.
+
+An infinite positive component of the original pair would give an infinite negative component of the image with $g\le b$ throughout. This is impossible. All positive components of the original pair are therefore finite. To obtain (1), within a cube swap every component of inequality contained in its interior for which the two values lie in both intervals everywhere. This is an involution preserving the finite conditional law, since the selected components and eligibility are unchanged. Couple the original first field with the **new second** after these swaps. Wherever a swap occurs these two agree. Elsewhere they are ordered except on original positive components reaching the boundary. Their probability at a fixed site goes to zero by finiteness. A subsequential coupling proves (1).
+
+## 3. The two tails at an even sublattice
+
+Let $I=[1-m,m]$ and write $A$ for the even-height sublattice, $B$ for the other. Call $A_+=\{x\in A:h(x)\ge2\}$ and $B_-=\{y\in B:h(y)\le-1\}$ the two occupied sets. Use distance-two adjacency within either sublattice. The two sets are never neighbours.
+
+Call a zero-boundary experiment the law with finitely many free $A$ sites, all their incident $B$ sites free, and all other $A$ sites pinned to zero. Unused $B$ sites may be set to $-1$. We use domains in which pinned $A$ sites are connected to infinity through pinned $A$ and unused $B$ sites. Boxes of free $A$ sites have this property by taking outward coordinate rays. The [cut estimate](cuts.md) gives uniformly over these domains
+
+1. at a fixed $A$ site, $\Pr(A_+)\le\epsilon_d=C\exp(-cd^{3/4})$,
+2. in the union of the two positive sets of **independent** such experiments, the probability of a distance-two path from a fixed site out to distance $R$ is bounded by $b_d(R)\to0$ for fixed sufficiently large $d$.
+
+The first law $\mu_I^-$ is stochastically below any limit of expanding zero-boundary boxes. For its opposite tail reflect the heights without a translation, obtaining $-\mu_I^-$ on $-I=[-m,m-1]$. By (1) even the greatest law on $-I$ is below the least on $I$. Here and below the reflected law is the pushforward under pointwise negation. Thus both signs of the deviations from zero on $A$ under the least law are bounded by the positive tail of the experiments. This proves concentration on $A$, and also on $B$ since one adjacent zero suffices. The translated reflection $h(x)\mapsto1-h(x+e_1)$ takes the least law to the greatest one, interchanges the two sublattices in the pattern and proves concentration at centre 1.
+
+For $I_0=[-m,m]$, every Gibbs law is above all laws on $-I$ and below all laws on $I$ by (1), where for $m=2$ the same cut estimate applies with four heights. The same two tail bounds apply. For independent copies from any two laws on $I_0$, a path of strict positive disagreement must pass alternately through $A$ sites where the first field is positive or the second negative, and intermediate $B$ sites. On $A$ this is a distance-two path in the union of the corresponding two defect sets. By independent stochastic comparisons with two limits of zero-boundary experiments, the second bound rules out an infinite path. Use it for each fixed radius before taking the radius to infinity. Swapping all interior components of disagreement as at the end of `2 gives stochastic ordering in either direction. Hence uniqueness.
+
+## 4. Identification of the even phases
+
+A Gibbs law with no infinite $A_+$ component is the least law. To see this, in a large box explore the $A$ distance-two graph from outside, revealing the exterior, then all interior neighbours of the exterior, and continuing from each newly revealed positive site. Stop along branches where the revealed value is nonpositive. The unexplored $A$ domain, with probability tending to one, contains any given central box. Otherwise a positive path from a fixed neighbourhood would reach arbitrarily far. The pinned sites form a wired exterior of the kind in `3. In fact each newly revealed site shares a $B$ vertex with the site from which it was examined. All the $A$ neighbours of that $B$ vertex were examined or are exterior, so that vertex is unused. Exterior sites themselves have outward rays.
+
+Conditional on the revealed $A$ data, the remaining $A$ sites and their incident $B$ sites have the uniform filling law. This follows by the Gibbs property for each possible explored domain, since the exploration only used revealed sites. The adjacent pinned $A$ values are nonpositive. Finite-volume monotonicity bounds the field there from above by the zero-boundary experiment on that very domain. Compare an independent second sample from the least law. Its negative tail on $A$ is dominated as in `3. For a fixed path radius $R$, first let the exploration box grow so the path event fits in the unexplored domain with probability tending to one. The uniform two-experiment estimate bounds a strict positive disagreement path by $b_d(R)$, with a harmless shift of the starting point or radius. Letting $R$ grow and swapping finite components gives domination by the least law, proving equality. Reflected translation gives the analogous characterization of the greatest law by absence of infinite $B_-$ components.
+
+The [interface argument](interface.md) shows that a periodic Gibbs law cannot have both kinds of infinite component simultaneously. Existence of either type is a tail event since changing finitely many sites preserves existence of an infinite component in a locally finite graph. Conditioning on absence of an infinite $A_+$ component, or on its presence and hence absence of an infinite $B_-$ component, preserves the Gibbs property. This proves the claimed mixture.
+
+## 5. Uniform ordering and exclusion
+
+On a sublattice assigned a pair of neighbours of the central singleton, the two heights have probabilities $1/2+O(\epsilon_d)$ each. Indeed, except with probability at most $4d\epsilon_d$ (hence with the same exponential form after reducing $c$), every neighbour has the central height, and the conditional law is fair. For the even interval the two extreme laws are thus distinct. The mean over the two sublattices of their expectations tends to 0 and 1 respectively. Every Gibbs law is sandwiched between them pointwise in stochastic order, without any stationarity hypothesis. For the odd interval the two-sublattice average tends to 0. For any proposed uniform ordering at an interior height $i$, the expectation on the singleton sublattice tends to $i$ uniformly. At any opposite site all neighbours equal $i$ need not follow from an unspecified $o(1)$ error as $d$ varies. Instead use the following direct test.
+
+For an excluded lower centre $i\le-1$, its required singleton occurs on a sublattice where the least law puts probability bounded away from one on heights $\le i$, by the preceding singleton and fair-pair estimates. This contradicts stochastic domination. For an excluded upper centre use the greatest law and heights $\ge i$. In the odd case apply both tests with the unique law. Global parity is itself determined by the exterior, so an extremal law belongs to one sector and an incorrectly oriented singleton is impossible there. This completes the proof.
