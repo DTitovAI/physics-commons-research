@@ -1,0 +1,10 @@
+L 2 rank 2 two signs OK, logical X row verified
+L 4 rank 14 two signs OK, logical X row verified
+Paulis of weights 1 to 3 checked 16248
+minimum-weight histogram [(0, 1), (1, 48), (2, 912), (3, 6168), (4, 8799), (5, 456)]
+nonzero compressed one-site blocks with both weights <= 1 192
+half-distance ambiguity detected, max distance at two defects 2
+L 6 rank 34 two signs OK, logical X row verified
+L 8 rank 62 two signs OK, logical X row verified
+L 10 rank 98 two signs OK, logical X row verified
+L 12 rank 142 two signs OK, logical X row verified

@@ -1,0 +1,12 @@
+{
+  "version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "Layer.lean"
+  ],
+  "exit": 0,
+  "excerpt": "'Layer.localized' depends on axioms: [propext]\n'Layer.noVacuumBlock' depends on axioms: [propext]\n'Layer.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Layer.weight' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Layer.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "sha256_source": "568b8f99c89314d5704c1ff824a09f40e2eb4fb8949286cbab551bdcc37b2d1a"
+}
