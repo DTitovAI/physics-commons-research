@@ -1,0 +1,4 @@
+Ordered pairs 4096 directed flip records 12288
+Exact peak ratio 1048576 bound 1048576 half exponent fails True
+TV pair identities 96 two-block entropy checks 80
+Exterior control: one-site error 0, joint TV 1/4
