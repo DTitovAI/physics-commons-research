@@ -1,0 +1,8 @@
+$ python3 -B check.py
+slices 2540, max scaled variation plus supremum 548.7592155
+charge-cut control 2.0048410 versus 98.0000000
+two signs of the twist and adjoint pair checked on 6 dimer examples
+R=16 unit multiplier l1=2.8284271 l2=0.7071068
+R=128 unit multiplier l1=8.0000000 l2=0.7071068
+R=1024 unit multiplier l1=22.6274170 l2=0.7071068
+PASS
