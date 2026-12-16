@@ -1,0 +1,11 @@
+orders (2, 4, 4) tables 512 two-coordinate pivot 64 remainder larger than radical 179
+orders (2, 4, 8) tables 1024 two-coordinate pivot 0 remainder larger than radical 619
+orders (3, 3, 9) tables 2187 two-coordinate pivot 162 remainder larger than radical 542
+orders (2, 2, 2, 2) tables 1024 two-coordinate pivot 273 remainder larger than radical 0
+nearest-neighbor interval 4 lengths 1 through 24 verified
+nearest-neighbor interval 9 lengths 1 through 24 verified
+block 2 residue mismatches 192 of 256
+block 3 residue mismatches 0 of 4096
+nonfree test p 2 first-order classes 4
+nonfree test p 3 first-order classes 9
+Finite algebra checks passed.
