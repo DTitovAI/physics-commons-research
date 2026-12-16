@@ -1,0 +1,9 @@
+root records 7701, nodes 7701 235633 23883304 70041225, last-layer tests 70038261, closed records 8962664
+seconds 7.1775
+Rank of X checks restricted to X minimum supports (orbits) [(24, 161)]
+X shell 28590 orbits 161 cosets 399
+Coset sizes [(5, 12), (10, 36), (25, 144), (30, 27), (40, 144), (500, 36)]
+Edges 38655910020 syndromes 25285157400 ambiguous patterns 61962447120
+ML 26528785860 uniform minimum-pattern tie 9455187535251074/323323
+Symmetric depolarization coefficient 17685857240/177147
+All checks passed.

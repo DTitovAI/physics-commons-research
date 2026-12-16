@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L1", "score": -24, "message": "valid nontrivial X logical of weight 24 => d <= 24; certified ? <= d <= 24"}

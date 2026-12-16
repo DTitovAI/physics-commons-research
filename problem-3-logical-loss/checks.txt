@@ -1,0 +1,20 @@
+root records 275059, nodes 275059 7101596 140213366 273259568, last-layer tests 273259568, closed records 15796822
+weight 0 closed 1 logical 0
+weight 6 closed 180 logical 0
+weight 10 closed 1080 logical 0
+weight 12 closed 15390 logical 0
+weight 14 closed 9720 logical 0
+weight 16 closed 182340 logical 0
+weight 18 closed 940380 logical 0
+weight 20 closed 2166120 logical 0
+weight 22 closed 15968340 logical 0
+weight 24 closed 59694795 logical 28590
+seconds 51.5379
+Rank of X checks restricted to X minimum supports (orbits) [(24, 161)]
+X shell 28590 orbits 161 cosets 399
+Coset sizes [(5, 12), (10, 36), (25, 144), (30, 27), (40, 144), (500, 36)]
+Edges 38655910020 syndromes 25285157400 ambiguous patterns 61962447120
+ML 26528785860 uniform minimum-pattern tie 9455187535251074/323323
+Symmetric depolarization coefficient 17685857240/177147
+All checks passed.
+

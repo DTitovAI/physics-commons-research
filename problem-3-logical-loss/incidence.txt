@@ -1,0 +1,3 @@
+Checked shell 28590 peak DP states 8607 types 63
+Ambiguous syndromes 25285157400 ML 26528785860 random minimum 9455187535251074/323323
+Reduction in leading coefficient (percent) 9.284013684187432
