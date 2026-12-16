@@ -1,0 +1,9 @@
+Real-space cut integral 1.000000000000, Chern integral 1.000000000000
+lambda*p=0 roots=1 local degrees=[1] total=1
+lambda*p=0.5 roots=1 local degrees=[1] total=1
+lambda*p=1 roots=1 local degrees=[1] total=1
+lambda*p=1.0001 roots=3 local degrees=[1, -1, 1] total=1
+lambda*p=4 roots=3 local degrees=[1, -1, 1] total=1
+lambda*p=256 roots=3 local degrees=[1, -1, 1] total=1
+lambda*p=1e+06 roots=3 local degrees=[1, -1, 1] total=1
+Rectangular shift windows passed for m=1,...,6

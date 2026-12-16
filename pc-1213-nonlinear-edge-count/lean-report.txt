@@ -1,0 +1,12 @@
+{
+  "version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "Crossings.lean"
+  ],
+  "exit": 0,
+  "excerpt": "'Crossings.pumpFactor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Crossings.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Crossings.outerSlope' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Crossings.dimerLower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Crossings.tailAbsorb' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "sha256_source": "caa2aee1a1cdb30d081ad6bc4b296961a2b3353fe66040f3df1e05917defa5a7"
+}
