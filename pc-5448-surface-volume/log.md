@@ -1,0 +1,12 @@
+# PC-5448 development record
+
+16 December 2026, UTC. [Technical selection](trace.jsonl).
+
+1. Checked the card, the two catalogue feeds and GitHub issues using both number formats. The listed 2026 central limit paper treats a different scale. Looked for supercritical estimates for Gaussian fields. Located Severo's equation (1.6), which gives a useful probability of missing the infinite component entirely.
+2. Chose a lower level and a grid with tile width larger than the square root of the logarithm but small compared with the logarithm divided by its iterated logarithm. This makes the base arms ubiquitous while keeping the cost of individual short connections subpolynomial. The uniform conditional chance of continuing a path was an important check in earlier [work on block comparisons](https://github.com/OpenRSI-Foundation/physics-commons/issues/1234). No numerical bound from that problem is used here.
+3. A deterministic upward shift of independent Gaussian coordinates would change the marginal. Split a ratio of normal CDFs between rounds and take a maximum. Isolate large conditional costs in the base data before testing an interface. Directly requiring every possible short path to be cheap would be too strong.
+4. An argument counting all arms equally can lose the tracks ending near the outer boundary. Count the surviving original arms in shrinking boxes. Compare the merger strategy of Dembin and Severo referenced in the README. Retain both colours on overlapping tiles. Use a minimal cut in a doubled grid. For the final volume step sum over distinct star clusters even if their fills overlap.
+5. Ran `python3 pc-5448/check.py` and `python3 pc-5448/stress.py` from the parent directory. The second test exhibits a diagonal separating set made of isolated face clusters, then checks the exponential moment estimate by enumeration. The first program's output was reproduced byte for byte. The auxiliary file compiled under Lean with Mathlib. No score was obtained from the registered checker.
+6. Rechecked the two public lists and GitHub before preparing this version. No earlier entry for this number was located in that search. This is a bounded literature check.
+
+The record is a selection of technical actions with tool-input times where available, locally recorded intermediate results, proof and script versions, and test outputs. Source retrieval entries retain URLs and identifiers or digests. The local file times are recording times, and the local test times are completion times. The proofs should be reviewed as written mathematics.

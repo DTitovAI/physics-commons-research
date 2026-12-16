@@ -1,0 +1,6 @@
+normal marginal and thinning inequality 1932 tests, error below 1e-13
+unsplit-CDF negative control detected
+tile array (3, 3) assignments 19683 both with positive span 18847
+tile array (2, 2, 2) assignments 6561 both with positive span 6209
+tile array (2, 4) assignments 6561 both with positive span 6129
+4x4 binary arrays 65536 with enclosed sites 8976
