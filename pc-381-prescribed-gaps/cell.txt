@@ -1,0 +1,5 @@
+n=32 TE=1 TM=3 overlap in M*frequency^2 (225.678, 239.598)
+n=32 TE=3 TM=8 overlap in M*frequency^2 (553.205, 561.538)
+n=48 TE=1 TM=3 overlap in M*frequency^2 (227.019, 241.315)
+n=48 TE=3 TM=8 overlap in M*frequency^2 (555.791, 569.437)
+Collision and non-overlap controls passed.

@@ -1,0 +1,8 @@
+Finite graph diagnostic only, exact rational congruences.
+target, polarization, D lower = N upper negative count
+1 TE 2
+1 TM 6
+12/5 TE 5
+12/5 TM 6
+All four marker intervals contain graph TE spectrum.
+Free star satellite monotonicity on six templates passed.
