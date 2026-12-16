@@ -1,0 +1,11 @@
+k 1 upper 18.16842 degree 8 positive Bernstein intervals 1 positive pivots 1
+k 3 upper 46.125 degree 8 positive Bernstein intervals 1 positive pivots 3
+k 9 upper 132.30 degree 21 positive Bernstein intervals 5 positive pivots 9
+k 10 upper 142.6719 degree 34 positive Bernstein intervals 2 positive pivots 10
+k 13 upper 188.46 degree 20 positive Bernstein intervals 1 positive pivots 13
+k 15 upper 209.605 degree 34 positive Bernstein intervals 3 positive pivots 15
+9 upper 1323/10 class lower 138 gap 57/10
+13 upper 9423/50 class lower 193 gap 227/50
+15 upper 41921/200 class lower 219 gap 1879/200
+16 upper 11388671/50000 class lower 232 gap 211329/50000
+20 upper 1426719/5000 class lower 573/2 gap 5781/5000

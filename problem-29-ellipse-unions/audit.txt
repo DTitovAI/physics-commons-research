@@ -1,0 +1,1 @@
+Machin bounds, monomial derivatives to n=38, all four block forms through n=9, and disk trial sectors passed

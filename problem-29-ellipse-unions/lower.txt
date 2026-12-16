@@ -1,0 +1,21 @@
+third level, away from disk 8 7
+k 1 single 18 intervals 18 9 union 18
+k 2 single 38 intervals 16 17 union 36
+k 3 single 46 intervals 11 7 union 46
+k 4 single 65 intervals 13 10 union 64
+k 5 single 80 intervals 12 13 union 80
+k 6 single 94 intervals 13 11 union 92
+k 7 single 112 intervals 14 14 union 110
+k 8 single 124 intervals 24 16 union 124
+k 9 single 139 intervals 12 16 union 138
+k 10 single 152 intervals 13 13 union 152
+k 11 single 165 intervals 18 15 union 165
+k 12 single 175 intervals 17 12 union 175
+k 13 single 195 intervals 13 17 union 193
+k 14 single 209 intervals 22 18 union 209
+k 15 single 219 intervals 19 14 union 219
+k 16 single 232 intervals 17 15 union 232
+k 17 single 481/2 intervals 25 12 union 481/2
+k 18 single 266 intervals 22 19 union 517/2
+k 19 single 274 intervals 18 16 union 274
+k 20 single 291 intervals 20 21 union 573/2
