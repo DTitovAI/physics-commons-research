@@ -1,0 +1,29 @@
+$ python3 -B check.py
+last 4 ratios 9/8 4/3 3/2
+last 5 ratios 6/5 4/3 3/2 8/5 9/5
+n=2 d=1 |W1|=64 b=3 residue tests=30
+n=2 d=2 |W1|=256 b=5 residue tests=60
+n=2 d=3 |W1|=1024 b=7 residue tests=90
+n=2 shear adjoint tests=64
+n=3 d=1 |W1|=729 b=4 residue tests=45
+n=3 d=2 |W1|=6561 b=7 residue tests=90
+n=3 d=3 |W1|=59049 b=10 residue tests=135
+n=3 shear adjoint tests=729
+n=4 d=1 |W1|=4096 b=5 residue tests=60
+n=4 d=2 |W1|=65536 b=9 residue tests=120
+n=4 d=3 |W1|=1048576 b=13 residue tests=180
+n=4 shear adjoint tests=4096
+n=6 d=1 |W1|=46656 b=7 residue tests=90
+n=6 d=2 |W1|=1679616 b=13 residue tests=180
+n=6 d=3 |W1|=60466176 b=19 residue tests=270
+n=6 shear adjoint tests=46656
+PASS
+
+$ python3 -B cyclic.py
+4 2 32 local checks passed
+6 2 108 local checks passed
+6 3 72 local checks passed
+8 4 128 local checks passed
+12 3 576 local checks passed
+12 6 288 local checks passed
+3 3 9 local checks passed
