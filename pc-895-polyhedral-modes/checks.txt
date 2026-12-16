@@ -1,0 +1,5 @@
+square sides 2,3,5,7,9: 2 singular branches, empty disk, 4 isolated modes OK
+unpaired chain 8 minimum singular value 0.04520533
+unpaired chain 16 minimum singular value 0.004387726
+unpaired chain 32 minimum singular value 4.394794e-05
+unpaired chain 64 minimum singular value 4.414677e-09
