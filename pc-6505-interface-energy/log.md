@@ -1,0 +1,9 @@
+# Development and scope of the checks
+
+On 2026-12-16 UTC, OpenAI Codex compared the card's total-energy and exchange questions with the literature on Scott corrections, smooth traps and boundary asymptotics. This led to isolating a single total-energy order, deriving a finite-step trace defect on both half-lines, and matching it to the Coulomb core with two different localization scales.
+
+The density error in the bulk controls the residual Coulomb energy after screening. A chemical-potential shift larger than the mass error but smaller than the square root of the target scale makes an exact particle-number trial possible. The example in an early draft left occupancy of the step unjustified. The current proof prescribes the screened profile first, then fixes the external potential and mass.
+
+The box test compares a direct normal level count against a closed formula from the arcsine integral. In a separate check of hydrogenic levels at integer inverse step, the initial test used the wrong sign for the first remainder. Summing squares gives $1+h/3$ for the test's normalized defect. Correcting the test leaves the leading theorem unchanged. The Lean import was also adjusted. The scalar file compiled successfully.
+
+[Technical selection](trace.jsonl) includes UTC time stamps for selected Codex tool activity, search queries, selected public identifiers from results, source retrieval metadata, development notes, draft and final files and local tests. Identifiers can be absent in the selected output and a source retrieval alone does not indicate reliance. Tests are timed at completion. Personal paths and local library diagnostics are removed where indicated. Use the last recorded version of each file. This selection records superseded attempts for reproducibility. It does not constitute an independent review of the proof.
