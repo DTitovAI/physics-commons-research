@@ -1,0 +1,12 @@
+{
+  "version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "Width.lean"
+  ],
+  "exit": 0,
+  "excerpt": "'CriticalWidth.shell' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CriticalWidth.gridTail' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CriticalWidth.probabilityReduction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CriticalWidth.conditioning' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "sha256_source": "617a90ba968ef97a32320a5f65a41732f938356335f31a4a9e45d1648da09706"
+}

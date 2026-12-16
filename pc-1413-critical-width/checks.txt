@@ -1,0 +1,2 @@
+cycle -> triangle, all records: 131072 root amplitudes: 1048576
+exact total mass: 1 nontrivial corrections: 114688
