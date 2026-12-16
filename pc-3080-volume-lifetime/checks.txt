@@ -1,0 +1,3 @@
+3x3 torus, symmetric and spin-flip invariant, columns 512
+number-changing entries 2304 nonconstant columns saturating 3/4 0
+earliest one-flip entries of (8H0/J)^r [-4, 16, -64, 256]

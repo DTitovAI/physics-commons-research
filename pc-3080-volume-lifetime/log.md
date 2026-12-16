@@ -1,0 +1,9 @@
+# Technical verification notes
+
+* The reference test uses the two-phase basis, $q=1/2,u=1/8$. [check.py](check.py) builds integer columns on a periodic $3\times3$ lattice, including the number-changing transitions, checks the column and symmetry bounds, and follows shortest propagation in a larger torus. The proof of propagation at arbitrary distance is in [models.md](models.md).
+* [stress.py](stress.py) uses a $3\times2$ periodic multigraph, counting the length-two direction twice. It solves the projected nonlinear cluster equations at hull cutoffs 1, 2 and 3 with complex perturbations, checks the residual vector and tests five values of the auxiliary path parameter per cutoff. The higher-order estimates are analytical. Decreasing residuals in this example are not an estimate of the lifetime exponent.
+* Replacing the residual by its Hermitian part alone fails the orthogonal-column check. The finite test instead repairs that column in the global state. Locality of the repair requires the argument in [dynamics.md](dynamics.md).
+* [Lean report](lean-report.txt) records the cross-term identity, idempotence under the one-site creation relations, paired row estimate and scalar gap implication. The noncommutative identity uses abstract ring variables for the operators and their adjoints.
+* [Technical selection](trace.jsonl) includes recorded search inputs with selected public results, source metadata, method notes, file versions, test commands and outputs. It was assembled from a task-local technical record. Entries use UTC recording times and mark personal-path redactions. Some file versions are intermediate. [Manifest](SHA256SUMS) hashes the final files except itself.
+
+Open review points include uniformity of the rooted inverse, the boundary charge for each nonlinear input, the auxiliary gap and local spectral-flow bounds, and priority relative to existing quantum metastability results. There is no official checker result.

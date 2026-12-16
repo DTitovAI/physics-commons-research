@@ -1,0 +1,12 @@
+{
+  "version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "Gap.lean"
+  ],
+  "exit": 0,
+  "excerpt": "'DropletGap.cross' depends on axioms: [propext]\n'DropletGap.idem' depends on axioms: [propext]\n'DropletGap.paired' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DropletGap.gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "sha256_source": "6fa1a6096d2fe27a8eca8451acbc010441d4962bcd0ce9049f3db48d3def872a"
+}
