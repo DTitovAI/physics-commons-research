@@ -1,0 +1,6 @@
+grid 3 [2] [] configurations 512 records 243 failures without extra pins 0
+grid 3 [1] [2] configurations 512 records 330 failures without extra pins 0
+grid 4 [2] [3] configurations 65536 records 24780 failures without extra pins 1260
+FK beta 0.35 states 4096 pairings 3 smallest crossed contribution 0.0047956
+FK beta 0.5 states 4096 pairings 3 smallest crossed contribution 0.0095849
+Finite checks passed. These do not test a continuum limit.
