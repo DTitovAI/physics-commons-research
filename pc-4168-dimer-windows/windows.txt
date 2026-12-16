@@ -1,0 +1,44 @@
+3x3 depth 1 nodes 131 empty 0 masks 98 classes 99 max 2 new_vs_depth_minus_two 0
+3x3 depth 2 nodes 1159 empty 1 masks 126 classes 127 max 2 new_vs_depth_minus_two 0
+3x3 depth 3 nodes 1173 empty 0 masks 126 classes 126 max 1 new_vs_depth_minus_two 28
+3x3 depth 4 nodes 1172 empty 1 masks 126 classes 126 max 1 new_vs_depth_minus_two 0
+CERTIFIED 3 3 4
+3x4 depth 1 nodes 823 empty 1 masks 550 classes 557 max 2 new_vs_depth_minus_two 0
+3x4 depth 2 nodes 17948 empty 1 masks 922 classes 934 max 2 new_vs_depth_minus_two 0
+3x4 depth 3 nodes 19779 empty 1 masks 924 classes 924 max 1 new_vs_depth_minus_two 374
+3x4 depth 4 nodes 19757 empty 1 masks 924 classes 924 max 1 new_vs_depth_minus_two 2
+3x4 depth 5 nodes 19757 empty 1 masks 924 classes 924 max 1 new_vs_depth_minus_two 0
+CERTIFIED 3 4 5
+3x5 depth 1 nodes 5096 empty 0 masks 3054 classes 3106 max 2 new_vs_depth_minus_two 0
+3x5 depth 2 nodes 261329 empty 1 masks 6391 classes 6529 max 2 new_vs_depth_minus_two 0
+3x5 depth 3 nodes 300811 empty 0 masks 6435 classes 6435 max 1 new_vs_depth_minus_two 3381
+3x5 depth 4 nodes 300137 empty 1 masks 6435 classes 6435 max 1 new_vs_depth_minus_two 44
+3x5 depth 5 nodes 300137 empty 0 masks 6435 classes 6435 max 1 new_vs_depth_minus_two 0
+CERTIFIED 3 5 5
+4x4 depth 1 nodes 10012 empty 1 masks 5700 classes 5811 max 2 new_vs_depth_minus_two 0
+4x4 depth 2 nodes 726258 empty 1 masks 12690 classes 13144 max 2 new_vs_depth_minus_two 0
+4x4 depth 3 nodes 830562 empty 1 masks 12870 classes 12870 max 1 new_vs_depth_minus_two 7170
+4x4 depth 4 nodes 828612 empty 1 masks 12870 classes 12870 max 1 new_vs_depth_minus_two 180
+4x4 depth 5 nodes 828612 empty 1 masks 12870 classes 12870 max 1 new_vs_depth_minus_two 0
+CERTIFIED 4 4 5
+3x6 depth 1 nodes 31687 empty 1 masks 17014 classes 17371 max 4 new_vs_depth_minus_two 0
+3x6 depth 2 nodes 3970423 empty 1 masks 47312 classes 48664 max 4 new_vs_depth_minus_two 0
+3x6 depth 3 nodes 5145094 empty 1 masks 48618 classes 48620 max 2 new_vs_depth_minus_two 31604
+3x6 depth 4 nodes 5137203 empty 1 masks 48620 classes 48620 max 1 new_vs_depth_minus_two 1308
+3x6 depth 5 nodes 5137199 empty 1 masks 48620 classes 48620 max 1 new_vs_depth_minus_two 2
+3x6 depth 6 nodes 5137199 empty 1 masks 48620 classes 48620 max 1 new_vs_depth_minus_two 0
+CERTIFIED 3 6 6
+4x5 depth 1 nodes 120465 empty 1 masks 58830 classes 60386 max 3 new_vs_depth_minus_two 0
+4x5 depth 2 nodes 29226534 empty 1 masks 180362 classes 191596 max 4 new_vs_depth_minus_two 0
+4x5 depth 3 nodes 35904353 empty 1 masks 184754 classes 184754 max 1 new_vs_depth_minus_two 125924
+4x5 depth 4 nodes 35732245 empty 1 masks 184756 classes 184756 max 1 new_vs_depth_minus_two 4394
+4x5 depth 5 nodes 35732247 empty 1 masks 184756 classes 184756 max 1 new_vs_depth_minus_two 2
+4x5 depth 6 nodes 35732247 empty 1 masks 184756 classes 184756 max 1 new_vs_depth_minus_two 0
+CERTIFIED 4 5 6
+3x7 depth 1 nodes 196785 empty 0 masks 94682 classes 97061 max 4 new_vs_depth_minus_two 0
+3x7 depth 2 nodes 58881349 empty 1 masks 337048 classes 349404 max 4 new_vs_depth_minus_two 0
+3x7 depth 3 nodes 81804242 empty 0 masks 352654 classes 352691 max 2 new_vs_depth_minus_two 257972
+3x7 depth 4 nodes 81687089 empty 1 masks 352716 classes 352716 max 1 new_vs_depth_minus_two 15668
+3x7 depth 5 nodes 81686988 empty 0 masks 352716 classes 352716 max 1 new_vs_depth_minus_two 62
+3x7 depth 6 nodes 81686988 empty 1 masks 352716 classes 352716 max 1 new_vs_depth_minus_two 0
+CERTIFIED 3 7 6

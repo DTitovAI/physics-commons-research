@@ -1,0 +1,13 @@
+CERTIFIED 3 3 4 recomputed
+CERTIFIED 3 4 5 recomputed
+CERTIFIED 3 5 5 recomputed
+CERTIFIED 4 4 5 recomputed
+CERTIFIED 3 6 6 record only, use --full to rerun
+CERTIFIED 4 5 6 record only, use --full to rerun
+CERTIFIED 3 7 6 record only, use --full to rerun
+whole 3x3 1 all exits (131, 98, 99)
+whole 3x3 2 all exits (2303, 126, 127)
+whole 3x3 3 all exits (63957, 126, 126)
+negative control, 3x3x2 square-only components 3
+whole 3x3 2 closed (229, 1, 1)
+whole 3x3 4 closed (117805, 1, 1)
