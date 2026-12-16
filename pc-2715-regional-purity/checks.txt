@@ -1,0 +1,8 @@
+swap control: bath-site normalized purity 17/16 -> 2, total unchanged
+regional tests 180 max absolute derivative 0.098435 and 24 weighted endpoint tests
+two-scale record words 7776
+cooling 400 error 0.0046051
+cooling 625 error 0.0051548
+cooling 1600 error 0.0057497
+625 exact two-bank sign tests
+2940 exact exponent checks including the upper gamma endpoint
