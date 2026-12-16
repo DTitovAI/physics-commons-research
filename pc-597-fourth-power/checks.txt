@@ -1,0 +1,9 @@
+one-cube test n = 1 amplitudes 4 positive deficits 2
+one-cube test n = 2 amplitudes 16 positive deficits 11
+one-cube test n = 3 amplitudes 256 positive deficits 175
+K = 1 N = 16 ordered terms per occupation 16 centering residual below 1e-54, pair omission detected
+K = 2 N = 32 ordered terms per occupation 81 centering residual below 1e-54, pair omission detected
+K = 3 N = 48 ordered terms per occupation 256 centering residual below 1e-54, pair omission detected
+K = 4 N = 64 ordered terms per occupation 625 centering residual below 1e-54, pair omission detected
+100 scale tests passed
+residual shell reserve 1/8
