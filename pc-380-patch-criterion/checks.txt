@@ -1,0 +1,12 @@
+Width example, squared relative bound: 1 to 32/35
+s=0 G=0.0000000
+s=0.01 G=0.0000333
+s=0.1 G=0.0033267
+s=0.5 G=0.0790038
+s=1 G=0.2500000
+s=2 G=0.3160153
+s=10 G=0.3326657
+s=100 G=0.3333267
+Inverse-radius checks: 99
+Stack endpoint errors, 64 to 1024 periods: 0.0336595 0.0169388 0.0084976 0.0042559 0.0021298
+Outside-gap scalar identity passed.
