@@ -1,0 +1,7 @@
+a 1.00 r 0.125 Fourier 0.000226606967 real images 0.000226606967
+a 0.95 r 0.125 Fourier 0.000133937709 real images 0.000133937708
+a 1.05 r 0.125 Fourier 0.000351604282 real images 0.000351604281
+a 1.00 r 0.200 Fourier 0.001485091420 real images 0.001485091416
+Harmonic disk factors 5
+Leading commutator sign tests 101
+Wrong-sign lower entry would cancel at s^2=1/2
