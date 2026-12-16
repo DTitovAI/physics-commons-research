@@ -1,0 +1,10 @@
+counter monotone lengths verified for K=2..31
+tape K,m 2 1 Gram entries 16 positive pivots 4
+tape K,m 3 1 Gram entries 64 positive pivots 8
+tape K,m 2 2 Gram entries 256 positive pivots 16
+tape K,m 4 1 Gram entries 256 positive pivots 16
+Hilbert inverse verified for matrix sizes 1..16
+Hermitian interpolation recovered directed action, orders 2..16
+time records 9573 splices tested 12738 omitted-flag control rejected True
+prefix derivative m,d 6 2 max abs error 1.39e-17
+prefix derivative m,d 5 3 max abs error 2.78e-17
