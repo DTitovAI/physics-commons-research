@@ -1,0 +1,2 @@
+{"valid": true, "level": "A", "milestone": "L2", "score": 30, "message": "4 certified heralds; matches 1/4 exactly; recomputed probability = 1/4 (using built-in frozen records)", "records_version": "7fdde3f139ac", "check_seconds": 0.001}
+
