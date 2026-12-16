@@ -1,0 +1,14 @@
+prime 23, fixed rank 0 tested 2046, passed 0
+prime 23, fixed rank 1 tested 2046, passed 0
+orbit representative (1, 54, 29, 581) 124012
+weight-five logical operator XYXIIIIZIIIIIIIIIIIIIIX
+weight-five logical count modulo phase 1155
+stabilizer weights [(0, 1), (11, 1), (12, 36), (13, 308), (14, 572), (15, 737), (16, 1243), (17, 1496), (18, 1320), (19, 1243), (20, 880), (21, 308), (22, 44), (23, 3)]
+orbit representative (1, 150, 43, 360) 124012
+weight-five logical operator XXXIIYIIZIIIIIIIIIIIIII
+weight-five logical count modulo phase 1199
+stabilizer weights [(0, 1), (11, 1), (12, 58), (13, 286), (14, 484), (15, 825), (16, 1375), (17, 1364), (18, 1232), (19, 1331), (20, 902), (21, 286), (22, 44), (23, 3)]
+orbit representative (1, 38, 163, 115) 121416
+weight-five logical operator XZYIIIIIIIIYIIIIIIIIIYI
+weight-five logical count modulo phase 1155
+stabilizer weights [(0, 1), (12, 68), (13, 198), (14, 682), (15, 748), (16, 1243), (17, 1364), (18, 1364), (19, 1408), (20, 704), (21, 374), (22, 34), (23, 4)]

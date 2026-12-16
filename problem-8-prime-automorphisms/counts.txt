@@ -1,0 +1,15 @@
+p=11  000000 tested=3035892 passed=0
+p=11  100000 tested=3035892 passed=0
+p=11  101000 tested=3035892 passed=0
+p=11  102000 tested=3035892 passed=0
+p=11  121200 tested=3035892 passed=0
+p=11  120012 tested=3035892 passed=0
+p=11  121012 tested=3035892 passed=0
+p=11  124012 tested=3035892 passed=240 classes=2
+  representative 1 54 29 581
+  representative 1 150 43 360
+p=11  121416 tested=3035892 passed=80 classes=1
+  representative 1 38 163 115
+p=13  000000 tested=82495980 passed=0
+p=13  100000 tested=82495980 passed=0
+p=13  101000 tested=82495980 passed=0

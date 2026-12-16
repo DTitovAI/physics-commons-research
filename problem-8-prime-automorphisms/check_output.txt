@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L3", "score": 37.0, "message": "3 codes verified; 1 open cells reached; improves the record at [[23,10,5]] (record 4); distance gain 1", "raw_score": 1.05, "gain": 1, "cells_reached": 1, "gain_table": 1, "record_version": "rule1126", "cells": {"23,10": 5}}
