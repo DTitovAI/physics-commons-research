@@ -130,7 +130,24 @@ $$
 
 by substitution at the lower endpoint. The minus bound $1+80d^2$ also suffices.
 
-Return to physical units. The allocated mass is at most $\eta^2(1+20nd^2)$, using $n$ off-diagonal blocks on each side. Each input already clicks on mass at least $\eta^2$ by the double clicks. Add two one-sided blocks of mass $\eta(1-\eta)$ each. Fill each setting's two remaining single budgets within its block, erasing otherwise. The total mass is at most $1-(1-\eta)^2+20\eta^2nd^2\le1$ in both ranges. Erase jointly on the remaining mass. All singles and double clicks are exact, hence so are the four single-click cells and the joint erasure.
+To count the total mass, keep the two top-ups for **every** pair. Let $m_A,m_B$ be the nonzero menu sizes and let $M_0$ be the sum of the two common block masses in the current units. Their joint deficit is
+
+$$
+ S=1+q^2-M_0
+ =1+q^2-\frac{(q-d^2)^2+(1-qd^2)^2}{(1+d^2)^2}
+ =\frac{2d^2(1+q)^2}{(1+d^2)^2}.
+$$
+
+For a fixed input pair the four ideal double-click numerators sum to $1+q^2$ by normalization. Subtracting the two common contributions leaves exactly $S$ for the two private top-ups and both off-diagonal entries **together**. The cost of each off-diagonal block is a maximum bounded by the sum of its nonnegative entries. These groups partition the off-diagonal entries, one group for each plus input on each side. Thus the mass of the constructed blocks is at most $M_0+m_A m_B S$ in these units. Using $(1+q)^2\le2(1+q^2)$, their physical mass $W$ satisfies
+
+$$
+ W\le \eta^2\left(1+\frac{(m_A m_B-1)S}{1+q^2}\right)
+ \le \eta^2(1+R),\qquad R=\frac{4(n^2-1)d^2}{(1+d^2)^2}.
+$$
+
+For $q=1$ with both menus consisting of $n$ zero slopes, both inequalities are equalities. The previous estimate omitted the quadratic multiplicity of the top-ups.
+
+Each input already clicks on mass at least $\eta^2$ by summing over the two signs on each arm against any fixed input on the other arm. By the single-input bounds above, both remaining sign budgets are nonnegative, with sum at most $\eta(1-\eta)$. Add two one-sided blocks of that mass each. On its own block each arm fills the two remaining budgets for each setting and erases otherwise. The other arm always erases. The resulting mass is at most $1-(1-\eta)^2+\eta^2 R$. In Theorem 1, $R<4/81<1/4=((1-\eta)/\eta)^2$. In Theorem 2, $R<4\cdot63\cdot(3/100)^2=567/2500<(103/200)^2=((1-\eta)/\eta)^2$. Hence the mass is below one at the two stated efficiencies. Erase jointly on the remaining mass. All singles and double clicks are exact, hence so are the four single-click cells and the joint erasure.
 
 ## Sharpness
 

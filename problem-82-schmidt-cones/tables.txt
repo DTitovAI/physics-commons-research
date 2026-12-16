@@ -1,11 +1,20 @@
-q 1 inputs 8 8 rows 145 checked cells 576
-q 1/10 inputs 8 8 rows 145 checked cells 576
-q 1/12 inputs 8 8 rows 50 checked cells 576
-q 1/144 inputs 8 8 rows 50 checked cells 576
-q 1/300 inputs 8 8 rows 70 checked cells 576
-q 1/5184 inputs 8 8 rows 77 checked cells 576
-q 1/1000000 inputs 8 8 rows 82 checked cells 576
-q 1/5184 inputs 2 2 rows 14 checked cells 36
-q 1/5184 inputs 11 7 rows 99 checked cells 693
-q 1/5184 inputs 2 2 rows 23 checked cells 36
-All exact cells: 4797
+eta 2/3 q 1 inputs 8 8 rows 145 checked cells 576
+eta 2/3 q 1/10 inputs 8 8 rows 145 checked cells 576
+eta 2/3 q 1/12 inputs 8 8 rows 50 checked cells 576
+eta 2/3 q 1/144 inputs 8 8 rows 50 checked cells 576
+eta 2/3 q 1/300 inputs 8 8 rows 70 checked cells 576
+eta 2/3 q 1/5184 inputs 8 8 rows 77 checked cells 576
+eta 2/3 q 1/1000000 inputs 8 8 rows 82 checked cells 576
+eta 2/3 q 1/5184 inputs 2 2 rows 14 checked cells 36
+eta 2/3 q 1/5184 inputs 11 7 rows 99 checked cells 693
+eta 2/3 q 1/5184 inputs 2 2 rows 23 checked cells 36
+eta 2/3 q 1 inputs 8 8 rows 133 checked cells 576
+Theorem 1: 5373
+eta 200/303 q 1 inputs 8 8 rows 133 checked cells 576
+eta 200/303 q 95001/1000000 inputs 8 8 rows 141 checked cells 576
+eta 200/303 q 1/10 inputs 8 8 rows 141 checked cells 576
+eta 200/303 q 1/2 inputs 8 8 rows 141 checked cells 576
+eta 200/303 q 1 inputs 8 8 rows 141 checked cells 576
+eta 200/303 q 1/8 inputs 3 5 rows 41 checked cells 135
+Theorem 2 larger q: 3015
+All exact cells: 8388

@@ -1,3 +1,5 @@
+eta 2/3 q=1 zero slopes n 8 old 334/729 actual 112762372/241958025 uniform mass incl. single blocks <= 664/729
 Variable menu size, exact 2/3: constants verified for all n >= 8.
+eta 200/303 q=1 zero slopes n 8 old 45760/91809 actual 4914403240000/9197433056529 uniform mass incl. single blocks <= 90272/91809
 Eight inputs at d = 3/100: sufficient efficiency 200/303 exceeds 33/50.
 Column slack using 22/7 exceeds 0.002: True

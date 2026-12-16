@@ -4,8 +4,6 @@ from itertools import product
 if not __debug__:raise ValueError("assertions required")
 zero=F(0)
 one=F(1)
-eta=F(2,3)
-s=1-eta
 P,N,E=(one,zero,zero),(zero,one,zero),(zero,zero,one)
 def mix(p,a,b):
     assert 0<=p<=1
@@ -21,11 +19,15 @@ def amp(x,y,q,a,b):
     v,w=bra(x,a),bra(y,b)
     t,u=mul(v[0],w[0]),mul(v[1],w[1])
     return norm((t[0]+q*u[0],t[1]+q*u[1]))/((1+norm(x))*(1+norm(y)))
-def test(q,z,w):
+def test(q,z,w,second=False):
+    eta=F(200,303) if second else F(2,3)
+    s=1-eta
+    assert 0<q<=1 and z and w
     axes=[z,w]
     size=list(map(len,axes))
     n=max(8,*size)
-    d=one/(9*n)
+    if second:assert n==8 and q>F(19,200)
+    d=F(3,100) if second else one/(9*n)
     assert all(norm(x)<=d*d for x in z+w)
     ranges=[range(k) for k in size]
     pairs=list(product(*ranges))
@@ -47,7 +49,7 @@ def test(q,z,w):
         if t:blocks.append((t,[f,g][k],[g,f][k]))
     def paid(k,i,a):
         return sum(h*row[1+k][i][a] for row in blocks for h in [row[0]])
-    if 16*n*q*q<=1:
+    if not second and 16*n*q*q<=1:
         c=unit*q*q
         ell=1-F(23,50*n)
         def G(i,j,k=0):
@@ -135,6 +137,15 @@ def test(q,z,w):
                 nums=[clicks[i,j,0,1] if not k else clicks[j,i,1,0] for j in ranges[1-k]]
                 h=max(nums)
                 if h:add(h,[P if t==i else E for t in ranges[k]],[mix(x/h,N,E) for x in nums],k)
+        W=sum(h for h,_,_ in blocks)
+        S=2*d*d*(1+q)**2/(1+d*d)**2
+        M0=((q-d*d)**2+(1-q*d*d)**2)/(1+d*d)**2
+        assert S+M0==1+q*q
+        R=4*(n*n-1)*d*d/(1+d*d)**2
+        assert W<=unit*(M0+len(pairs)*S)<=eta**2*(1+R)
+        assert W+2*eta*s<1
+        if q==1 and all(norm(x)==0 for x in z+w) and size==[n,n]:
+            assert W==eta**2*(1+R)>eta**2*(1+20*n*d*d)
         for k in range(2):
             line=[]
             for i in ranges[k]:
@@ -143,11 +154,14 @@ def test(q,z,w):
                 line.append((x,y,1-x-y))
             add(eta*s,line,[E]*size[1-k],k)
         add(1-sum(u for u,_,_ in blocks),[E]*len(A),[E]*len(B))
+        assert sum(h for h,_,_ in blocks)==1
+        for h,f,g in blocks:
+            assert h>=0 and all(min(row)>=0 and sum(row)==1 for row in f+g)
         cells={(i,j,a,b):sum(h*f[i][a]*g[j][b] for h,f,g in blocks)
                 for i,j in pairs for a,b in product(range(3),repeat=2)}
     for key,x in cells.items():
         assert x==target(*key),(key,x,target(*key))
-    print("q",q,"inputs",*size,"rows",len(blocks),"checked cells",len(cells))
+    print("eta",eta,"q",q,"inputs",*size,"rows",len(blocks),"checked cells",len(cells))
     return len(cells)
 
 def menu(q,n,k):
@@ -164,4 +178,17 @@ q=F(1,5184)
 total+=test(q,[(zero,zero),(F(1,72),zero)],[(zero,zero),(-F(1,72),zero)])
 total+=test(q,menu(q,11,3),menu(q,11,5)[:7])
 total+=test(q,menu(q,8,0)[1:3],menu(q,8,3)[1:3])
-print("All exact cells:",total)
+assert total==4797
+zs=[(zero,zero)]*8
+total+=test(one,zs,zs)
+print("Theorem 1:",total)
+wide=test(one,zs,zs,True)
+r=F(3,100)
+boundary=[(r,zero),(-r,zero),(zero,r),(zero,-r),(F(3,5)*r,F(4,5)*r),
+          (-F(5,13)*r,F(12,13)*r),(r/3,-r/2),(zero,zero)]
+for q in (F(95001,10**6),F(1,10),F(1,2),one):
+    wide+=test(q,boundary,boundary[1:]+boundary[:1],True)
+wide+=test(F(1,8),boundary[:3],boundary[2:7],True)
+assert wide==5*8*8*9+3*5*9
+print("Theorem 2 larger q:",wide)
+print("All exact cells:",total+wide)

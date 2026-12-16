@@ -1,6 +1,6 @@
-q 0.095 finite blocks 40 max double-plus error in scaled units 6.7e-16
+q 0.095 finite blocks 40 max double-plus error in scaled units 4.4e-16
 q 0.03 finite blocks 40 max double-plus error in scaled units 4.4e-16
-q 0.009 finite blocks 48 max double-plus error in scaled units 6.7e-16
+q 0.009 finite blocks 48 max double-plus error in scaled units 4.4e-16
 q 0.004 finite blocks 53 max double-plus error in scaled units 2.2e-16
-q 0.0009 finite blocks 51 max double-plus error in scaled units 4.4e-16
+q 0.0009 finite blocks 51 max double-plus error in scaled units 2.2e-16
 q 1e-05 finite blocks 51 max double-plus error in scaled units 4.4e-16
