@@ -1,0 +1,10 @@
+P derivative identity, maximum error 2.44e-14
+covariance slack min 6.549224e-05, max absolute q 0.3070595
+tangential split, physical L2 remainder 0.65865281
+weak identity 0.01571573157, direct vs projected error 2.43e-17
+weak identity 0.04181031423, direct vs projected error 0
+weak identity -0.008646232219, direct vs projected error 5.2e-18
+discrepancy if the moving-label defect is dropped 2.236359e-05
+completion error 0
+discrepancy on reversing shift in the discriminant 0.001056904
+PASS
