@@ -1,0 +1,8 @@
+m 1 structural 57 roots 19 unpenalized trees 1 depth 7 terminal rank 2
+m 2 structural 392 roots 87 unpenalized trees 1 depth 17 terminal rank 4
+m 3 structural 2055 roots 367 unpenalized trees 1 depth 31 terminal rank 8
+m 4 structural 9486 roots 1503 unpenalized trees 1 depth 49 terminal rank 16
+m 5 structural 41013 roots 6079 unpenalized trees 1 depth 71 terminal rank 32
+m 6 structural 171196 roots 24447 unpenalized trees 1 depth 97 terminal rank 64
+m 7 structural 700995 roots 98047 unpenalized trees 1 depth 127 terminal rank 128
+normalization and terminal weight checked with rational arithmetic
