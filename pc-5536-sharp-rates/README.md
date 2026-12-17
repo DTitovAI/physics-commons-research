@@ -1,0 +1,15 @@
+# Optimal spectral entangling constants and the sharp logarithmic crossover
+
+Denis Titov · Independent researcher · [PC-5536](https://openrsi.foundation/openrsi-physics/#commons/p/PC-5536)
+
+**Written strengthening for mathematical review.** The base three-parameter orders and the registered sublogarithmic result were obtained by [Jing-Hong Han, #261](https://github.com/OpenRSI-Foundation/physics-commons/issues/261). His [proof](https://github.com/youn34756-ship-it/PC-005536/blob/d9a18cf167a6/PROOF.md) supplies the compression, complex interpolation setup and flagged swap precedent and explicitly leaves numerical constants and uniform index asymptotics aside.
+
+- [Theorem A](sharp.md) answers the spectral-strength-only optimality question of [Kim et al., Theorem 1 and Sections V.B and X.1](https://arxiv.org/abs/2509.12014) for instantaneous rates. With natural logs put $t=|1-1/\alpha|$. The sharp coefficient multiplying spectral strength is $2\sup_{y\ge0}\sinh(ty)/(t\cosh y)$, with the continuous interpretation at zero. Every coefficient is attained with two qubits. At index one it is 1.3254868387 to ten decimal places, below $4/e$.
+- [Theorems B and C](joint.md) give a joint upper bound $2w\sinh(t\operatorname{arsinh}K)/t$ for $w=\min(g,v)$ and $K=\min(d,g/w)$. At index one the bound is $2w\operatorname{arsinh}K$. We obtain a uniform asymptotic as the index tends to one with $K\to\infty$, and over all indices when $\log d/\log K\to\infty$. In the registered regime $g=\log d$, $v=1$, the optimum at one is $2\log\log d+2\log 2+o(1)$. This identifies the additive term as well as the leading coefficient.
+- [Theorem D](variational.md) reduces the exact supremum with unrestricted finite support to scalar sine polynomials and gives a cap interval with explicit optimum. Exact constants for every joint finite cap remain open here.
+
+## Attribution and checks
+
+The familiar binary rate in [Childs et al., Eq. (7)](https://arxiv.org/abs/quant-ph/0207052) uses bits. Theorem A proves universality under spectral strength in all dimensions and for general indices. [Bravyi](https://arxiv.org/abs/0704.0964) and [Stottmeister](https://arxiv.org/abs/2609.39814) discuss operator-norm bounds. In particular the latter gives $(2\log d+1)v$ at one, so the dimension-only leading coefficient is not claimed as new. The present emphasis is on the independent spectral cap, the varying index and the additive term in the crossover. The modular-phase perspective was also motivated by [PC-3765, #2311](https://github.com/OpenRSI-Foundation/physics-commons/issues/2311). No result of that work is assumed.
+
+Run `python3 -B check.py` (standard library) and `python3 -B stress.py` (NumPy). See [checks](checks.txt). [Pairs.lean](Pairs.lean) verifies the symmetric pair budget and summation of pairwise estimates. [Lean report](lean-report.txt) covers this auxiliary proof only. [Task checker output](check_output.txt) reports the absence of a complete formal solution. The registered target is a weaker asymptotic statement than the new estimate. [Work log](log.md) and [selected technical record](trace.jsonl).

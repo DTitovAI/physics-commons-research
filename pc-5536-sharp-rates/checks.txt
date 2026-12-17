@@ -1,0 +1,11 @@
+alpha  0.60000  y 1.44363548  sharp 1.50000000
+alpha  0.66667  y 1.31695790  sharp 1.41421356
+alpha  0.75000  y 1.24716442  sharp 1.36250008
+alpha  1.00000  y 1.19967864  sharp 1.32548684
+alpha  1.50000  y 1.24716442  sharp 1.36250008
+alpha  2.00000  y 1.31695790  sharp 1.41421356
+alpha  4.00000  y 1.54721930  sharp 1.56262370
+alpha  6.00000  y 1.70675665  sharp 1.64657408
+new and previous at one 1.3254868387 1.4715177647, binary in bits 1.9122732890
+24 path derivatives including logarithms of level multiplicities
+42 ladder checks, omitting the reverse edge violates the row budget
