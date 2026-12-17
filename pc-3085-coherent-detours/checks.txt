@@ -1,0 +1,7 @@
+4094 routes with forced last cap
+filling 1/2 speed 2/5 variance 40
+filling 1/5 speed 2/11 variance 880
+filling 1/50 speed 2/101 variance 989800
+filling 1/500 speed 2/1001 variance 998998000
+active spin hopping tests 256
+all four internal sign choices checked
