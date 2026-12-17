@@ -1,0 +1,2 @@
+full 256-dimensional state, cuts x temperatures: 28
+all 4096 words, sector pairs: 441 trace comparisons: 1323
