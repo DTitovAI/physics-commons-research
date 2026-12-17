@@ -1,0 +1,4 @@
+obstacle checks: core and 13 complete segments
+rational upper bound: 8481824354866683749371/500000000000000000000
+perimeter in (16.963648,16.963649), gain > 0.006914
+axial interface per directed contact: 32/625
