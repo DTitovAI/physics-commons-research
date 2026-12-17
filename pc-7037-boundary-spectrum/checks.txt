@@ -1,0 +1,6 @@
+L 3 words 64 two smallest numerators 2 14560
+L 4 words 256 two smallest numerators 270400 270400
+L 5 words 1024 two smallest numerators 2 7571200
+L 6 words 4096 two smallest numerators 140608000 140608000
+L 7 words 16384 two smallest numerators 2 3937024000
+Exact mixed ratio: 96 tests passed, both parities of L and of the run
