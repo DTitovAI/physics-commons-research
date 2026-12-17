@@ -1,0 +1,11 @@
+# Research log for PC-5710
+
+Start from the difference between frequencies of a generator and frequencies visible in a local measurement. Seek a pair with identical eigenvalues, including all symmetries used by the comparison.
+
+* First construction. Use a directed population chain to move a one-site character into a neighboring one with continuously adjustable amplitude. A real binary process would leave the question of complex spacings unclear. Switch to qutrits and directed cyclic jumps. Choose nonconstant bounded clock rates to split the population eigenvalues.
+* Full-generator test. Diagonal populations alone leave open whether the coherence spectrum changes. Include both neighbors in the update measurement so that all Hamiltonian phases on common sites act in diagonal blocks of a triangular filtration. Check this independently on all matrix units for two and three sites.
+* Time-scale test. Compute the end correlation of a stationary chain through the first meeting of two backward paths. Waiting times on a common site must be compared before advancing the earlier path. Summing the rate profile along both paths produces a power of the remaining distance. Vary the uniform drive and the copying probability separately to isolate the effective damping. The complementary-error-function case tests normalization.
+* Verification. Ran `python3 -B check.py` with NumPy. The direct stationary solve agrees with the clock-pair equation. A separate random-path test distinguishes the correct formula from one with the final phase deleted. Tested the two damping mechanisms separately, the common crossover and global rescaling. See [output](checks.txt). Ran `lake env lean Bounds.lean` on the auxiliary scalar inequalities. See [report](lean-report.txt).
+* Scope check. The counterexample excludes a universal inference from spacings. A quantitative theorem for a random-matrix universality class would require additional hypotheses on the coupling of probes to the modes. See [review.md](review.md).
+
+The [technical record](trace.jsonl) contains selected UTC search inputs with matching source identifiers, article retrieval metadata, development checkpoints, file versions, tests and outputs. Intermediate drafts are superseded by the files in the project root. See [proof.md](proof.md) for the final argument.
