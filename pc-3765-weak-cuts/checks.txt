@@ -1,0 +1,2 @@
+20 cuts on 3-7 spins: leading vector, prefix step and curvature pass
+60 phase tests: marginal energy and conditional information pass
