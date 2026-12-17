@@ -1,0 +1,5 @@
+Written proof reconstructed, SHA256 fe51e36e4a29f751cbc0d61f9e754ab3f2464e784fc2ae9da6b6bfd7b5bc259f
+check.py session excerpt matches 2818 characters
+Bounds.lean session excerpt matches 1116 characters
+review.md session excerpt matches 4125 characters
+Checks agree (ignoring final blank lines on rerun)

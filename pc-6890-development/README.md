@@ -1,0 +1,10 @@
+# PC-6890 • Development record for [#2507](https://github.com/OpenRSI-Foundation/physics-commons/issues/2507)
+
+The [original materials](https://github.com/DTitovAI/physics-commons-research/tree/72ac10a95635fc5f08cf38cb0bad3555a4f13e16/pc-6890-odd-current) are unchanged. The following files provide two views of the same development work by OpenAI Codex.
+
+* [Session excerpts](trace/codex.jsonl) exported from the recorded Codex tool calls and their returned results. The 23 selected calls include the two literature queries, initial log and technical notes, three consecutive proof writes, Lean and Python steps, further source checks and review. Times are the original start and output record times in UTC. Arguments can reference session helpers. They are evidence of the operations, not a standalone script. Blank output on a successful write is normal.
+* [Technical events](trace/events.jsonl) copies the 27 previously linked project records, including the actual file versions and outputs. The first, second and third proof writes correspond to entries 13, 14 and 15 (counting from one). Entries 16–18 give the precise Lean source and report. These are overlapping records. Some project notes and literature searches are summaries.
+
+This is a task-specific, redacted selection. Personal and machine identifiers are removed. For multi-purpose calls only relevant argument and output fragments are included. Source readbacks are abbreviated to identifiers or snippets. The paired Lean command ran two checks. The export retains the successful status for this task and the independent file hash in the project report. The other task produced a diagnostic in that combined output.
+
+Run `python3 -IB verify.py` in this directory. It reads both records, verifies the content hashes, reconstructs proof.md byte for byte, checks extracts for the auxiliary files and runs the embedded numerical check in a temporary directory. The numerical output agrees up to trailing newlines. See [verification](verification.txt). This checks the correspondence of the records. The analytical result still requires review.
