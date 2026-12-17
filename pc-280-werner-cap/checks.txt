@@ -1,0 +1,4 @@
+Exact closed boxes: 215 ordinary, sector, credited: 1 92 122
+v0, first, second (lower bounds in units of 10^-10): 6888000000 6167456950 5751923676
+v0, first, second (lower bounds in units of 10^-10): 6870000000 6157480921 5745927868
+v0, first, second (lower bounds in units of 10^-10): 6366197723 5869948684 5570095875
