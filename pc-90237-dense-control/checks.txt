@@ -1,0 +1,19 @@
+two readouts, no hidden node -776728092
+117 exact determinant samples, positive differences and ordinary shifted coefficients through 87, zero through 116 thereafter
+constant 978346874699589907049668968287584238475026274733720569383065819257367361220771840
+leading 2256275202048000000000000000000000000000000000000000
+direct polynomial brackets agree in all 240 entries mod 1000003 p 1
+direct polynomial brackets agree in all 240 entries mod 1000003 p 2
+direct polynomial brackets agree in all 240 entries mod 1000003 p 6
+direct polynomial brackets agree in all 240 entries mod 1000003 p 29
+physical 2 depth 3 rank 4 mass upper 4 positive
+physical 3 depth 5 rank 8 mass upper 8 positive
+physical 4 depth 6 rank 13 mass upper 13 positive
+physical 5 depth 7 rank 19 mass upper 19 positive
+physical 6 depth 7 rank 26 mass upper 26 positive
+physical 5 depth 7 rank 8 mass upper 19 symmetric
+subgraphs 3 1 masks each at identity and coupled block mobility
+subgraphs 4 2 masks each at identity and coupled block mobility
+subgraphs 5 8 masks each at identity and coupled block mobility
+subgraphs 6 6 masks each at identity and coupled block mobility
+

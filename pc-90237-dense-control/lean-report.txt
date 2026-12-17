@@ -1,0 +1,12 @@
+{
+  "version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "Splitting.lean"
+  ],
+  "exit": 0,
+  "excerpt": "",
+  "sha256_source": "0f3578ab0cd6983f506d03eb896e1751bf2416c00ff5a0ee33959f8667105c13"
+}
