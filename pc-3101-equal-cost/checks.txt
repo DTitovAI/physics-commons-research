@@ -1,0 +1,7 @@
+1 unequal 0.234719545 matched equal 0.258802951
+12 unequal 4.58181441 matched equal 0.693134892
+60 unequal 22.9179607 matched equal 0.693147181
+full 256-dimensional state, cuts x temperatures: 28
+all 4096 words, sector pairs: 441 trace comparisons: 1323
+n^2 times toy valid-sector coupled gap, n=2,3,4: 0.136367 0.142047 0.144132
+endpoint and pinning tests: 6 sizes. Unguarded transition reaches 0,*.
