@@ -1,0 +1,5 @@
+identity (4) exact, 20 negative and 40 positive reduced words
+weight cycles and scalar error budgets verified with rational arithmetic
+cyclic ratio 1.067871840  original M 0.05676711  top-ray M 0.20213912
+21 banded complex Gram tests including zero scores, noncommuting blocks and terminal truncation passed
+
