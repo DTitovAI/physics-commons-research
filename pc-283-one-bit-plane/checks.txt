@@ -1,0 +1,3 @@
+VERIFIED. Eight sectors, 32 subintervals per sector.
+c in [0,13/50], theta in [0,pi/2], density allowance 1/100.
+{'certified': 80, 'empty': 20713, 'isolated': 268, 'nodes': 142562, 'tangent': 49768}
