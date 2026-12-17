@@ -1,0 +1,11 @@
+sum frequency 9.618802154   nearest reverse-order separation 0.005019944
+two nonzero density coefficients -0.003499907 -0.007130787
+lag 0.100   combination mode / predicted leading term  0.874948 +0.443278i
+lag 0.030   combination mode / predicted leading term  0.988400 +0.139975i
+lag 0.010   combination mode / predicted leading term  0.998708 +0.046868i
+lag 0.003   combination mode / predicted leading term  0.999884 +0.014067i
+bridge 0.000   extreme minor 0.0000249571
+bridge 0.002   extreme minor 0.0000249570
+bridge 0.018   extreme minor 0.0000249525
+spectral, sign, phase and minor checks passed
+
