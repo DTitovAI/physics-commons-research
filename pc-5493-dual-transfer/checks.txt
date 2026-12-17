@@ -1,0 +1,11 @@
+endpoint ratio, W, resolvent deficit at 1
+2 0.8 0.444444444
+4 0.470588235 0.32
+16 0.124513619 0.110726644
+64 0.0312423725 0.030295858
+256 0.00781238079 0.00775182062
+1024 0.00195312314 0.00194931588
+4096 0.000488281221 0.000488042919
+largest sampled normalized ratio for equal high indices: 0.499430812
+PASS: positive budgets, leakage identity, six orderings, scale decay.
+These tests do not generate stationary SQG solutions with vanishing leakage.
