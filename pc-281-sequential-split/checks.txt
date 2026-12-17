@@ -1,0 +1,7 @@
+closed intervals and maximum depth 932 16
+1 1/2 lower bound in units of 10^-10 5000000000
+2 273/746 lower bound in units of 10^-10 3659517426
+3 74529/218258 lower bound in units of 10^-10 3414720193
+4 20346417/60650234 lower bound in units of 10^-10 3354713685
+5 5554571841/16635317282 lower bound in units of 10^-10 3339023684
+6 1516398112593/4547121266186 lower bound in units of 10^-10 3334853028
