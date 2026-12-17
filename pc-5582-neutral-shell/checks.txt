@@ -1,0 +1,2 @@
+finite CAR identities: 42 max error < 1e-11
+wrong-sign control: max discrepancy 2.0000
