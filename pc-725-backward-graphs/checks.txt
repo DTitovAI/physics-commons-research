@@ -1,0 +1,7 @@
+exact rational tests of (5), square saturation and tail estimates: 400 passed
+12 Fourier fields, two cancellations and backward quotient derivative: passed
+tail 0.5 limiting logarithmic slope 1.0
+tail 0.666667 limiting logarithmic slope 0.5
+tail 0.8 limiting logarithmic slope 0.25
+small fixed log-energy shift separates bands at a limiting square-root law: passed
+
