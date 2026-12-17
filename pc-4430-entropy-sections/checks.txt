@@ -1,0 +1,7 @@
+15 basis pairings and Shannon checks passed
+35 projective segments, inverses and negative-X interior witnesses verified
+cyclic lift 5 colors, 320 equiprobable samples, identities passed
+cyclic lift 7 colors, 1792 equiprobable samples, identities passed
+cyclic lift 9 colors, 9216 equiprobable samples, identities passed
+variable degree lift, 96 samples, identities passed
+negative control, extra color in intersection changes X by 1.0 bits
