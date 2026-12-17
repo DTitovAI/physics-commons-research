@@ -1,0 +1,6 @@
+angular, seventh-site and clipping inequalities passed
+k 2 tiles 238 reference edges 16 max multiplicity 2
+k 3 tiles 480 reference edges 33 max multiplicity 2
+k 5 tiles 1216 reference edges 85 max multiplicity 2
+one-free-site projected area 3
+tilted optimum, scale budgets and periodic first-order price 2
