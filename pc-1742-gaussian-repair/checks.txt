@@ -1,0 +1,5 @@
+qutrit coefficients and rank-three cutoff OK, d=4 visibility 10132057/31624560
+rank-three bound exceeds the rank-two expression at d=4,...,128 individually
+d = 1024 L = 33/10 u = 21/20 proves d*v_d > 31/20
+d = 1000000 L = 38/5 u = 33/100 proves d*v_d > 113/20
+elementary exponential comparisons passed
