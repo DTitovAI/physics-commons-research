@@ -1,0 +1,11 @@
+budget per unit volume, dJ/dt 0.0023981719, discrepancy 1.52e-11
+W,mean,shear,motion,diffusion,relaxation 0.00083906 -0.00044329 -0.00031827 0.01041646 0.00105013 0.00704568
+discrepancy if reference transport is dropped 0.00905472
+signed relaxation in a separate pair -0.05634064
+mode k, error/k, normal correction/k^2, mixed pairing/k
+0.30000 5.3396617 25.214293 3.307531
+0.15000 5.3771135 25.615656 3.3003119
+0.07500 5.3865183 25.716886 3.2983583
+0.03750 5.3888721 25.742248 3.2978605
+predicted mixed limit 3.2976937
+PASS
