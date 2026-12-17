@@ -1,0 +1,9 @@
+equal reference mean 1/2 tilted means 7/10 3/4
+sites 6 flip quotient False orthogonal coordinates 64
+sites 6 flip quotient True orthogonal coordinates 32
+anchors 2 one-cell projection 0 full variance 1
+anchors 3 one-cell projection 0 full variance 2
+anchors 4 one-cell projection 0 full variance 3
+anchors 5 one-cell projection 0 full variance 4
+anchors 6 one-cell projection 0 full variance 5
+anchors 7 one-cell projection 0 full variance 6
