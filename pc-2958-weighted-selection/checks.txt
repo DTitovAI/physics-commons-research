@@ -1,0 +1,6 @@
+strip -1 2 pins [0] fields 566 components 1043 outside at reflection 53 shift outputs 3922
+strip -1 2 pins [0, 2, 8, 10] fields 343 components 1008 outside at reflection 0 shift outputs 3344
+strip -2 3 pins [0] fields 935 components 1401 outside at reflection 1 shift outputs 4734
+strip -2 3 pins [0, 2, 8, 10] fields 434 components 1144 outside at reflection 0 shift outputs 3664
+strip -3 4 pins [0] fields 989 components 1406 outside at reflection 0 shift outputs 4744
+strip -3 4 pins [0, 2, 8, 10] fields 434 components 1144 outside at reflection 0 shift outputs 3664

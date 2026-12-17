@@ -1,0 +1,10 @@
+{
+  "version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "command": [
+    "lean",
+    "Height.lean"
+  ],
+  "exit": 0,
+  "excerpt": "'Height.strip_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Height.extra_flip' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Height.pinned_edge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Height.swap_edge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Height.negative_contact' depends on axioms: [propext, Quot.sound]\n'Height.last_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "sha256_source": "115f9ec1e506b8da0df402da0a3014a22c306d7a4ba7dcf39ab22a3a286191f2"
+}
