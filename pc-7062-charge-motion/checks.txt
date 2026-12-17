@@ -1,0 +1,14 @@
+Local projector, exclusion, ratio, gap inequality and noncommutation passed.
+Torus 4 star/plaquette masks, endpoint flips and binary ranks passed.
+Torus 5 star/plaquette masks, endpoint flips and binary ranks passed.
+Torus 8 star/plaquette masks, endpoint flips and binary ranks passed.
+Open syndrome patch 2 x 2 kernel dimensions, rows and connected: 4 2
+Open syndrome patch 2 x 3 kernel dimensions, rows and connected: 4 2
+Open syndrome patch 2 x 4 kernel dimensions, rows and connected: 4 2
+Exact string amplitude and diamond bounds: 36 cases.
+Rows at buffer 6, r=1, detection lower bound 0.004150517
+Rows at buffer 6, r=100, detection lower bound 0.562934316
+Rows at buffer 6, r=1000, detection lower bound 0.999754975
+Rows at buffer 6, r=10000, detection lower bound 1.000000000
+The patch calculation uses one species. Uniform estimates are analytical.
+
