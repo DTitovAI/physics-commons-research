@@ -1,0 +1,3 @@
+parity repairs, by size of D [1312, 1218, 550, 0]
+flag eigenvalues over 64 Pauli labels verified, 7/(3+3 sqrt(8)) < 1
+three overlapping frames, acceptance 1/3 exact target recovered
