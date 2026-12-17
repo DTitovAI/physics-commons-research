@@ -1,0 +1,5 @@
+skew, product, curl, primitive: 16 fields, active stresses 16
+omitted ordered pairs with two high inputs 2368
+rotating finite histories and spectral-atom law 108
+steady examples: 20 stationary residual and power checks passed
+
