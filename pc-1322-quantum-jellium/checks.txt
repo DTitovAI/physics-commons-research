@@ -1,0 +1,5 @@
+3 cells, 8 flag patterns, coefficients 77/40 41/40 -1/5 higher all zero
+4 cells, 16 flag patterns, coefficients 119/40 2449/1320 -2/3 higher all zero
+6 cells, 64 flag patterns, coefficients 19981/3400 553757/261800 -16/25 higher all zero
+8 cells, 256 flag patterns, coefficients 623839/71400 62444807/18064200 -674/525 higher all zero
+10 cells, 1024 flag patterns, coefficients 758129/61880 14707618481/4086122040 -145/126 higher all zero
