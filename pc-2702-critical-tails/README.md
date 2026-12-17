@@ -1,0 +1,22 @@
+# PC-2702 · Preservation of the area law by a gapped path
+
+Denis Titov · Independent researcher
+
+**Partial result for mathematical review.** The [main note](proof.md) and [interaction estimate](shells.md) give a sufficient displacement-tail criterion including logarithmically weakened inverse power $2D$, with an entropy-rate estimate for all regions. The infimum and the existence of a violating path in the remaining window of [PC-2702](https://openrsi.foundation/openrsi-physics/#commons/p/PC-2702) are open here.
+
+## What was already available
+
+1. [Gong, Foss-Feig, Brandão and Gorshkov](https://arxiv.org/abs/1702.05368), in particular their ground-state argument around Eq. (10), provide the comparison scale $2D+2$. The small incremental entangling input is due to [Van Acoleyen, Mariën and Verstraete](https://arxiv.org/abs/1304.5931), also [Mariën et al., Theorem 3](https://arxiv.org/abs/1411.0680).
+2. The strict inequality $\alpha>2D$ is already accessible. In [Teufel, arXiv:2611.03441](https://arxiv.org/abs/2611.03441), use Theorem 2.6, Corollary 6.1 including (108), and the spin-system extension in Remark 6.6. Choose $D<a<\alpha-D$. The input interaction norm (2) there is finite uniformly by shell counting and two-body support. Apply the filter with all moments to get the output norm (1) there with diameter exponent $a$ and support exponent one. To see the arbitrary-cut implication directly, a crossing support containing $x\in V$ reaches an interior boundary site within max distance at most its diameter, following coordinates to any exterior member. Thus the incident sum at $x$ from crossing supports is bounded by $C(1+\operatorname{dist}_\infty(x,\partial V))^{-a}$, including the support-size factor. Sum over $x$ by bounding this weight by the sum of the same kernels centered on boundary sites. Summability uses $a>D$. Together with small incremental entangling this suffices. Empty boundaries give zero. For finite boxes one can extend the interaction by zero and restrict the resulting operators by normalized partial trace if needed.
+3. The strict-power implication also follows from Theorem 1 in my earlier [PC-2703 submission](https://github.com/OpenRSI-Foundation/physics-commons/issues/2310), [pinned proof](https://github.com/DTitovAI/physics-commons-research/blob/e11a7bc24ebeed393063e785fd1eb9d73cc369b9/pc-2703-local-flow/proof.md), via summing the displacement kernel against its first moment. The present proof includes a fresh derivation of the required bound and does not assume acceptance of that submission.
+4. In one dimension [Kuwahara and Saito](https://arxiv.org/abs/1908.11547) give the power-law result above two without an interpolating path. The [PC-2702 challenge](https://github.com/OpenRSI-Foundation/physics-commons/issues/2256) points to Bo Chen's [PC-3764 result](https://github.com/OpenRSI-Foundation/physics-commons/issues/999), [pinned manuscript](https://github.com/bochencs/pc3764-1d-area-law-power-law/blob/cbae0d9d78b3c2ccb46f1f986e77faaa2f574e94/main.tex), giving a one-dimensional interval entropy bound for $\alpha>3/2$. Subadditivity handles unions of intervals. No improved one-dimensional pure-power threshold is claimed here.
+
+## Proposed additional contribution
+
+At the logarithmically weakened power in (1) of the main note, the full isotropic envelope has a divergent incident diameter moment for every $a>D$. The cited strict-power arguments leave this case out. We use an order growing with length scale and retain the cost of its extra Taylor term, overlap trees, large filter moments and variable cell residues. The resulting criterion also applies to anisotropic displacement sets. It is an upper guarantee, with no claim of optimality for the logarithms.
+
+## Verification
+
+Run `python3 check.py` for exact algebra and cut counting, then `python3 stress.py` for finite matrix, filter and scale controls. Tested with Python 3.12 and NumPy 2.3.5. See [expected output](checks.txt) and [technical notes](log.md). In a matching Mathlib project run `lake env lean Balance.lean` with [the auxiliary file](Balance.lean) available there. [Lean output](lean-report.txt) covers finite scalar lemmas only.
+
+The separate formal task requests an example **violating** the area law. [Local task verifier output](check_output.txt) from the [OpenPhysics-Bench task package](https://huggingface.co/datasets/OpenPhysics-Bench/physics-commons-tasks) records missing `Solution.lean`. No formal milestone is claimed. Independent mathematical and literature review is requested.

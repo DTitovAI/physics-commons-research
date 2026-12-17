@@ -1,0 +1,3 @@
+Exact noncommuting polynomial: orders 1 to 10, fixed and raised jets
+Order increments: 900 dyadic transitions
+Exact arbitrary-region/displacement comparisons: 20416
