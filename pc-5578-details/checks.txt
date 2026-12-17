@@ -1,0 +1,14 @@
+discarded volume, fourth-gradient worst exponent -19/2 -44/3
+density exponent 0 terminal margin powers, first and second squared 3/2 9/2
+density exponent 3 terminal margin powers, first and second squared 1/4 9/4
+terminal laws requiring canonical replacement 28
+count law 30 outcomes, fixed total 24 marginals exact
+complementary code union bound sample below 2^-100
+restoration coefficient exact, all finite checks passed
+neutral scaled cross terms [0.051548, 0.051483, 0.051466, 0.051462, 0.051461]
+signed pairs tested 3000 scaled upper sample 0.04826
+wrong-sign control growth 16.0
+determinants 100 minimum substitutions 5
+Projection martingale, including a three-move coordinate: 8 paths
+Exact occupations and rejection cost: 1698 rejections out of 12870
+Terminal, mesh and direct-energy exponents checked
