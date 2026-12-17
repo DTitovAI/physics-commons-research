@@ -1,0 +1,9 @@
+Free c1, c3, c5: 1 11/9 449/225
+Signed cubic equilibrium ratio upper bound: 12913/12769 1.011277312
+Exact Hamiltonian derivative points: 391. Wrong-sign mismatches: 352
+Exponential-tail polynomials verified through odd order 19.
+Illustration B=0, coarse=1.22222222, fine=1.22222222
+Illustration B=2, coarse=1.05276772, fine=1.05276730
+Illustration B=6, coarse=1.01389331, fine=1.01389326
+Only the iterated limit is illustrated. No simulation of the driven process.
+

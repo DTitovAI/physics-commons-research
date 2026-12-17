@@ -1,0 +1,20 @@
+# Scope, prior work and attempts to falsify the proof
+
+## What is being tested
+
+[PC-6890](https://openrsi.foundation/openrsi-physics/#commons/p/PC-6890) asks a universal question over odd powers, weights, potentials and parameters. The source is [Fischer, Chun and Seifert, Sec. IV.A, (31)–(32)](https://arxiv.org/abs/1912.01469). One violation suffices. The current measured in the first example is exactly one cubic multiplied by a smooth weight. The displacement term arises in its analysis, never as an extra term in the measured integrand. The second example removes even the position dependence. Friction and temperature are positive. There is no velocity-dependent external force.
+
+[Seifert, Sec. III.B.1](https://arxiv.org/abs/2512.07772) discusses the conventional one-dimensional question. [Dechant, Sec. VIII.D](https://arxiv.org/abs/2202.10696) studies displacement in a periodic potential and a different bound. [Vu, Vo, Bao and Saito](https://arxiv.org/abs/2608.20013) explain in the discussion of exponential violation that their example combines many odd velocity powers. These distinctions matter. A result below $11/9$ need not violate a bound by one.
+
+[Hairer and Pavliotis on homogenization](https://arxiv.org/abs/math-ph/0403003) and [their weak-friction displacement formula, Theorem 1.1 and (2.8)](https://arxiv.org/abs/0707.2352) motivate checking the two rotating branches. Our proof derives the equilibrium limit for the full covariance matrix used here. At fixed friction we apply the drift and minorization theorem of [Hairer and Mattingly](https://arxiv.org/abs/0810.2777). We make no priority claim for the variational technique or the displacement case. Searches for the conjecture, its violations and weak friction did not locate a prior fixed-power counterexample under these hypotheses. This is a targeted comparison, subject to independent review.
+
+## Internal challenges
+
+* **A drive of zero is inadmissible.** The proof uses a derivative of a stationary mean. Section 1 controls the change in invariant law and the covariance tail, with the force derivative taken only on finite time intervals. As a cross-check, for the unit free linear current $j=f/\gamma$ and $D=1/\gamma$. This fixes the factor of two in the reversed-path calculation.
+* **Incorrect sign in the Hamiltonian part.** Direct differentiation in Cartesian coordinates produces $F_x=2\sin^2 x-2H\cos x+\cos(2x)$ and $F_v=-2v\sin x$. The drift contribution $+\sin x\,F_v$ cancels the extra $2v\sin^2 x$. Reversing only this sign fails at 352 of 391 rational test points.
+* **Could the correlation go to zero?** At fixed friction the invariant test is supported above the barrier and has strictly positive pairing. The norm comparison gives $p\ge0.904$ at the chosen friction. In the constant-weight proof (6) has a positive mixed integral. The drive may need to be very small, but each example needs just an open interval of positive drives.
+* **Possible lost mode at the threshold.** The odd invariant is zero below the barrier. A discontinuous independent constant on a rotating branch would have a jump on almost every velocity slice. It cannot belong to the vertical Sobolev space. Compactly supported derivative tests have zero unweighted integral, yet are dense for the exponentially decaying derivative weight, as proved in Section 4.
+* **Independent limiting checks.** With $B=0$, the measure for $X$ is Gamma with shape $1/2$ and rate one. Equation (8) for the cubic then gives $1+(1/2)/(3/2)^2=11/9$, agreeing with the Hermite calculation. Direct quadrature for $B=2$ gives about $1.05277$. This is a check on the limit only. The bound $10/9$ and the finite-parameter existence argument do not rely on numerical integration.
+* **Forgetting which limit is taken.** Nothing here gives a counterexample for an arbitrary coupled path $(\gamma,f)\to(0,0)$, a numerical threshold on $f$, or a universal lower bound of one. The explicit-friction argument in Sections 1–3 stands even without the weak-friction formula.
+
+The checks were performed during development. They are neither external review nor full formalization.
