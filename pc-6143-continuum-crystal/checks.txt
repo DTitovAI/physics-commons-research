@@ -1,0 +1,8 @@
+compatible mark sets on 20 ticks 320
+ring 3 anchored zero-tail configurations 61 classical zeros 1
+ring 4 anchored zero-tail configurations 369 classical zeros 1
+ring 5 anchored zero-tail configurations 2101 classical zeros 1
+ring 6 anchored zero-tail configurations 11529 classical zeros 1
+finite bridge, kappa 0.07 wall response 0.48459117, free 0.5
+finite bridge, kappa 0.25 wall response 0.36003720, free 0.5
+finite bridge, kappa 1.0 wall response 0.19545136, free 0.5
