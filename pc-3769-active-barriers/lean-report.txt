@@ -1,0 +1,10 @@
+{
+  "version": "Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "command": [
+    "lean",
+    "Block.lean"
+  ],
+  "exit": 0,
+  "excerpt": "'Block.odd_pairs' does not depend on any axioms\n'Block.only_exit' does not depend on any axioms\n'Block.cancellation' depends on axioms: [propext]\n",
+  "sha256_source": "0d51a8ab4fa810fcea35c9f31ae134ae7f265aaa1654858f7bcbac4b0b2cf6d6"
+}
