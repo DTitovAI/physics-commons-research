@@ -1,0 +1,6 @@
+restricted matrix at scale 9^8 [[256, 0, 0], [0, 65536, 0], [0, 0, 256]]
+branch probability 22016/43046721
+phase mixture 1/258 128/129 1/258
+individual fidelities 5/18 7/9 5/18
+output fidelity 599/774
+loss 1/258

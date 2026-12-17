@@ -1,0 +1,68 @@
+2 extend 1 representatives 1 comparisons 0 linear 0 seconds 0.000455375
+3 extend 4 representatives 1 comparisons 3 linear 3 seconds 0.000198209
+4 extend 13 representatives 3 comparisons 10 linear 10 seconds 0.000188208
+5 extend 120 representatives 5 comparisons 115 linear 136 seconds 0.000593375
+6 extend 605 representatives 21 comparisons 585 linear 758 seconds 0.0038035
+7 extend 7644 representatives 73 comparisons 9051 linear 275390 seconds 0.547495
+8 extend 79789 representatives 659 comparisons 102231 linear 268324 seconds 0.874006
+9 extend 2161520 representatives 17589 comparisons 4115883 linear 17273020 seconds 80.9929
+g2.txt: OK
+g3.txt: OK
+g4.txt: OK
+g5.txt: OK
+g6.txt: OK
+g7.txt: OK
+g8.txt: OK
+g9.txt: OK
+n=1 representatives=1 orbit_sum=4 expected=4 all=4
+n=2 representatives=1 orbit_sum=24 expected=24 all=40
+n=3 representatives=1 orbit_sum=768 expected=768 all=1120
+n=4 representatives=3 orbit_sum=75264 expected=75264 all=91840
+n=5 representatives=5 orbit_sum=20545536 expected=20545536 all=22408960
+n=6 representatives=21 orbit_sum=15808266240 expected=15808266240 all=16358540800
+n=7 representatives=73 orbit_sum=35329356595200 expected=35329356595200 all=35792487270400
+n=8 representatives=659 orbit_sum=233720473630801920 expected=233720473630801920 all=234870301468364800
+n=9 representatives=17589 orbit_sum=4614720466903703224320 expected=4614720466903703224320 all=4623187014103292723200
+n=1 computational entries checked=9
+n=2 computational entries checked=81
+n=3 computational entries checked=729
+n=4 computational entries checked=19683
+n=5 computational entries checked=84
+n=6 computational entries checked=84
+n=7 computational entries checked=84
+n=8 computational entries checked=84
+n=9 computational entries checked=84
+graphs=17589 strict=223197630 inclusive=226761456 zero_center=2338 after_reversal=113381897
+connected n=1 graphs=1 transforms=1 tests=2 min_gap=0 zero=1 negative=0 cap=750 retained=1
+connected n=2 graphs=1 transforms=4 tests=20 min_gap=31680 zero=0 negative=0 cap=686 retained=1
+connected n=3 graphs=1 transforms=13 tests=182 min_gap=147456 zero=0 negative=0 cap=750 retained=3
+connected n=4 graphs=3 transforms=120 tests=4920 min_gap=816480 zero=0 negative=0 cap=834 retained=10
+connected n=5 graphs=5 transforms=605 tests=73810 min_gap=8110080 zero=0 negative=0 cap=893 retained=19
+connected n=6 graphs=21 transforms=7644 tests=2790060 min_gap=37748736 zero=0 negative=0 cap=955 retained=28
+connected n=7 graphs=73 transforms=79789 tests=87289166 min_gap=318504960 zero=0 negative=0 cap=972 retained=130
+connected n=8 graphs=659 transforms=2161520 tests=7091947120 min_gap=2076180480 zero=0 negative=0 cap=989 retained=1052
+partitions with >=3 active components checked=67
+pair 1+1 tests=2 min_gap=4032 zero=0 negative=0
+pair 1+2 tests=2 min_gap=187920 zero=0 negative=0
+pair 1+3 tests=6 min_gap=1306368 zero=0 negative=0
+pair 1+4 tests=20 min_gap=8211456 zero=0 negative=0
+pair 1+5 tests=38 min_gap=80621568 zero=0 negative=0
+pair 1+6 tests=56 min_gap=513589248 zero=0 negative=0
+pair 1+7 tests=260 min_gap=2102132736 zero=0 negative=0
+pair 1+8 tests=2104 min_gap=18919194624 zero=0 negative=0
+pair 2+2 tests=2 min_gap=3762432 zero=0 negative=0
+pair 2+3 tests=6 min_gap=37069200 zero=0 negative=0
+pair 2+4 tests=20 min_gap=233902080 zero=0 negative=0
+pair 2+5 tests=38 min_gap=2281478400 zero=0 negative=0
+pair 2+6 tests=56 min_gap=18165547008 zero=0 negative=0
+pair 2+7 tests=260 min_gap=98545434624 zero=0 negative=0
+pair 3+3 tests=18 min_gap=317463552 zero=0 negative=0
+pair 3+4 tests=60 min_gap=1798578432 zero=0 negative=0
+pair 3+5 tests=114 min_gap=16340631552 zero=0 negative=0
+pair 3+6 tests=168 min_gap=159552110592 zero=0 negative=0
+pair 4+4 tests=200 min_gap=13042778112 zero=0 negative=0
+pair 4+5 tests=380 min_gap=125894725632 zero=0 negative=0
+all pairs tests=3810 min_gap=4032 zero=0 negative=0
+connected n=9 graphs=17589 transforms=1547539 tests=113381897 min_gap=30953963520 zero=0 negative=0 nonuniform=2178 raw=226761456
+verification complete
+All regenerated checks agree.

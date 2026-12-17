@@ -1,0 +1,9 @@
+n=1 representatives=1 orbit_sum=4 expected=4 all=4
+n=2 representatives=1 orbit_sum=24 expected=24 all=40
+n=3 representatives=1 orbit_sum=768 expected=768 all=1120
+n=4 representatives=3 orbit_sum=75264 expected=75264 all=91840
+n=5 representatives=5 orbit_sum=20545536 expected=20545536 all=22408960
+n=6 representatives=21 orbit_sum=15808266240 expected=15808266240 all=16358540800
+n=7 representatives=73 orbit_sum=35329356595200 expected=35329356595200 all=35792487270400
+n=8 representatives=659 orbit_sum=233720473630801920 expected=233720473630801920 all=234870301468364800
+n=9 representatives=17589 orbit_sum=4614720466903703224320 expected=4614720466903703224320 all=4623187014103292723200
