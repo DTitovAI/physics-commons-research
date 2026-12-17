@@ -1,0 +1,8 @@
+insertion 1 compatible raw maps, polar discrepancies 0.49627 0.248 0.13547 0.014554 last below 1e-7
+whole input isometry, prescribed action and both seam tests pass with moving-boundary negative control
+insertion 7 compatible raw maps, polar discrepancies 0.4712 0.24154 0.14361 0.014621 last below 1e-7
+whole input isometry, prescribed action and both seam tests pass with moving-boundary negative control
+insertion 57 compatible raw maps, polar discrepancies 0.4706 0.24236 0.14385 0.014623 last below 1e-7
+whole input isometry, prescribed action and both seam tests pass with moving-boundary negative control
+exact averaging counts pass for n=8..256
+
