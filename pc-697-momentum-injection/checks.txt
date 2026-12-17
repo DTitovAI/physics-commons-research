@@ -1,0 +1,10 @@
+n, patch modes, largest pre-tail atom, upper bound on S(2)
+16 30 0.04 0.0322580645
+17 30 0.04 0.0303030303
+81 56 0.020408163 0.0124223602
+256 90 0.012345679 0.00652315721
+4096 306 0.0034602076 0.00146502259
+65536 1122 0.00091827365 0.000345868524
+1048576 4290 0.00023668639 8.39233799e-05
+PASS: exact patch moments, finite Galerkin invariants, quartic trace and actuator.
+No stationary distribution or continuum uniqueness is tested numerically.

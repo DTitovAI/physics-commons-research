@@ -1,0 +1,17 @@
+# Internal adversarial review
+
+**Target.** The [public question](https://openrsi.foundation/openrsi-physics/#commons/p/PC-697) asks for uniform direct-range shell bounds and permits as-yet unspecified relative-rate assumptions. The precise statement tested is part 5 of Conjecture 1 of [Bedrossian](https://arxiv.org/abs/2306.03251v2), direct side, with volume-averaged shell mass, Assumption 1, uniqueness, strong driving and the four explicit smallness tests in the proof. A counterexample to this combination does not rule out the existence of further restrictions yielding the spectrum.
+
+| Possible failure | Check and outcome |
+|---|---|
+| Failure on one direction only | Equation (5) bounds a sum of nonnegative terms over the whole dyadic annulus. Any fixed shell above the proposed threshold is eventually inside every diverging range. |
+| Isolated plane-wave dynamics | The main input occupies a growing square, the largest single weight vanishes, and every nonzero mode sees two independent real Brownian motions. The normalized angular width still shrinks. |
+| Noise actually forces the mean | Every profile has zero mean. At a carrier the term $v^2\overline{d}$ in $DF(v)$ connects $2q$ to zero. Replacing this actuator by $3q$ gives zero at first order and breaks this proof. |
+| Cost of shifting the noise diverges | The initial gain from $H^{15/2}$ to $H^8$ costs $t^{-1/4}$. Near the meeting time the rest control costs $O((T-t)^{11/4})$. Both are square integrable. The actuator contains $m'$ only. No time derivative of the random reference path occurs. No uniform inverse covariance is assumed. |
+| Local coupling without global accessibility | Decay in the deterministic equation and control along $e_q$ put a common ball in the support of every stationary law. The non-singularity argument is applied at one common time in that ball. Section 6 also covers rough $L^2$ initial states. |
+| Complex sign or noise-factor error | With real independent drivers the two Hessian evaluations sum to four times the squared moduli product. The prefactor $1/2$ yields two. We use the positive quartic energy specified on the card. In the convention with linear term $i\Delta$, its conservative cube is $-i\sigma |u|^2u$. A literal same-sign choice for $\Delta$ and the cube in the displayed $-i\,du$ equation (1.1) of the cited preprint would give a different equation. All balances were derived from (1) in this submission. |
+| Box constants hidden in the limit | The two uniform energy-moment bounds are before Sobolev embedding. Each squared $L^4$ norm costs at most one factor of $n$. The worst explicit smallness bound is $O(n^{-9})$. |
+| A lower bound fails only due to logarithm notation | For fixed $K$ the upper bound tends to zero like a negative power of $n$. All parameters are powers of $n$. No allowance for an arbitrary parameter-dependent prefactor is tested. |
+| The momentum argument is taken too far | A positive finite-band dissipation fraction alone allows order-one unnormalized mass on other shells. The first theorem uses the separate small absolute bound from the shifted energy. |
+
+The deterministic checks in [check.py](check.py) and [Algebra.lean](Algebra.lean) cover finite identities. In particular, the Galerkin invariant tests check the projected cube with complex coefficients and kinetic signs. Changing the cubic sign alone destroys the positive-quartic cancellation. The stochastic estimates, strong solution construction, coupling and limiting arguments are written mathematics and need independent review.
