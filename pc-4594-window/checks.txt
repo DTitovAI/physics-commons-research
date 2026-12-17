@@ -1,0 +1,11 @@
+p 0.001880728337607744 0.001881473071229674
+w 0.108969628166069 0.1089887059862326
+Y 0.22456930955046034 0.22459891142915828
+V 0.054694407321039126 0.054705742822733876
+finite window: 0.5 P < Pi < 10 P, reduced scalar test admits 4 P at k=1.2
+linear: w,V,Y 0.09633654762316973 0.19326088094496116 0.41824208729856444
+necessary k threshold 4.01220275613199 4.01220275613199
+linear: nu Pi > 0.00009 conditional on k=8, m<=0.001
+laminar shear: no transverse excess, full work equals relaxation
+19 closed bins cover [1/2,10]. All gaps > 1/500 by rational arithmetic.
+least certified gap (display only) 0.0020713689070111603 left endpoint 11/2
