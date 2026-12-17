@@ -1,0 +1,8 @@
+y=3/5, T=0.7153082199, signed amplitude=-0.025186909066
+y=7/10, T=0.6908235051, signed amplitude=1.90468110572e-12
+y=4/5, T=0.6611953453, signed amplitude=0.0204915912786
+N=12 means, negative control: 0.6500899 0.6800651 0.6592823
+Detailed balance, exact slow eigenpair and all other rates above 3/4 passed.
+Six orders and one zero-amplitude test passed with an identical killed block.
+Positive rescaling to a common exchange rate checked by exact squares.
+
