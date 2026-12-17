@@ -1,0 +1,14 @@
+python3 check.py
+curvature(left) [-4.7554477519589E-14, -4.7554477519588E-14]
+curvature(right) [8.0547631247748E-14, 8.0547631247749E-14]
+beta [0.19678637462503, 0.19678637462533]
+group speed [0.88695482991878, 0.88695482992341]
+third derivative [0.25513200258541, 0.25513200263078]
+fourth derivative [-0.11999427736202, -0.11999427717992]
+mu prime [0.14316933478186, 0.14316933479277]
+i times ++ amplitude [0.59043144789412, 0.59043144790722]
+All interval tests passed.
+
+python3 identity.py
+Laurent identity and finite-depth dispersion comparison passed.
+

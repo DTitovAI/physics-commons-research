@@ -1,0 +1,1 @@
+The proposed partial result concerns the exact second iterate of the finite-depth equations. The global theorem in the Lean target remains open. No proof of that target is submitted. The auxiliary algebra and proofs are in the parent directory.
