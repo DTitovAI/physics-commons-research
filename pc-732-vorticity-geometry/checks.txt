@@ -1,0 +1,5 @@
+28 off-center and degenerate caps, log-integral error < 3e-8
+24 perturbed-set and cross comparisons against a prescribed half-plane: passed
+cross and smooth angular harmonic in the bulk of a logarithmic annulus: passed
+four parallel profiles over five log units, direct and boundary forms agree to 2e-6
+
