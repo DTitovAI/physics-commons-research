@@ -1,0 +1,4 @@
+20 child-to-parent stencils, all divergences and directional bounds exact
+Counts moved between two boxes with identical exterior: [1, 3, 7, 13, 33]
+cyclic row bijection 5120 labels
+geometry, summation constants and no-wrap bound passed
