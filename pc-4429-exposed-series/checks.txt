@@ -1,0 +1,10 @@
+15 basis pairings and Shannon checks passed
+k 256 calibration, catalogue distance and disjoint bands OK
+k 257 calibration, catalogue distance and disjoint bands OK
+k 2048 calibration, catalogue distance and disjoint bands OK
+k 274877906944 calibration, catalogue distance and disjoint bands OK
+series term 1 0 -32/9 32/9 0 0 32/9 -32/9 0 0 0 0 0 0 0 0
+series term 2 -1/18464 32/5193 -1015/166176 0 1/18464 -32/5193 1015/166176 0 0 0 0 0 0 0 0
+series term 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+series term 4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+the four-term partial sum fails a later rational law as expected
