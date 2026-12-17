@@ -1,0 +1,10 @@
+finite cubic moment and energy coefficient 1/4 1/16
+8 -1 scaled difference -0.057787907
+8 1 scaled difference 0.065631981
+32 -1 scaled difference -0.06147361
+32 1 scaled difference 0.063427235
+128 -1 scaled difference -0.062252756
+128 1 scaled difference 0.062741045
+512 -1 scaled difference -0.062438771
+512 1 scaled difference 0.062560842
+eight strict interval signs certified
