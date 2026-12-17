@@ -1,0 +1,5 @@
+5 126 in units of 1e-14: 345294851137276 345294851137286 possible minimizers (zero-based) [(0, 1, 6, 7, 8)]
+6 84 in units of 1e-14: 603249762623378 603249762623393 possible minimizers (zero-based) [(0, 3, 4, 6, 7, 8), (1, 2, 4, 6, 7, 8)]
+7 36 in units of 1e-14: 859665330423803 859665330423824 possible minimizers (zero-based) [(2, 3, 4, 5, 6, 7, 8)]
+bounds for 2 C6 - C5 - C7 769671842823/50000000000000 1539343685707/100000000000000
+Asymptotic sign only. No finite separation threshold is inferred here.
