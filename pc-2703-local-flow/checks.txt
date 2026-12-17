@@ -1,0 +1,3 @@
+3 spins, two signed times: centered field, both Duhamel identities pass
+order-two jet against ordered nested commutators: pass
+ground-projector derivative sign: pass
