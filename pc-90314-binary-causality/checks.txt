@@ -1,0 +1,5 @@
+t=3/5, even block determinant of 4W = 7/25, witness = -2/5
+White noise ratio sufficient for Eq. (9): 3/20, below 1/5 < sqrt(2)-1
+900 normalizations and transport plans with common first marginals
+57600 rectangles and mismatch identities, including null events
+Noncausal control violates the baseline cut and game bound: 0.853553391
