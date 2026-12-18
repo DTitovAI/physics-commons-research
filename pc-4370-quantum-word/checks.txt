@@ -1,0 +1,15 @@
+k 4 r 0 p 1/16 eta 0 visibility squared before thinning 1 tests 512 OK
+k 4 r 1/4 p 5/16 eta 1/5 visibility squared before thinning 169/250 tests 512 OK
+k 4 r 3/10 p 5/16 eta 1/5 visibility squared before thinning 961/1450 tests 512 OK
+k 4 r 1/2 p 1 eta 1/2 visibility squared before thinning 1/2 tests 512 OK
+k 5 r 1/4 p 3/16 eta 1/6 visibility squared before thinning 32/45 tests 1600 OK
+total variation distance constants OK
+entropy grid and 66049 Cauchy cases OK
+v=sqrt(10)/4, exact limiting rate displayed numerically 0.1887218755
+k 16 ball rate 0.2939069062 local copies through 1
+k 32 ball rate 0.2549485559 local copies through 5
+k 64 ball rate 0.2290405925 local copies through 85
+k 128 ball rate 0.2126139171 local copies through 21845
+k 256 ball rate 0.2025739116 local copies through 1431655765
+k 512 ball rate 0.1966121159 local copies through 6148914691236517205
+k 1024 ball rate 0.1931521135 local copies through 113427455640312821154458202477256070485
