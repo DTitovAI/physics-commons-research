@@ -1,0 +1,7 @@
+Odd-ring blocks including boundary signs OK for N = 9, 13, 17
+Full centered cubic moment bound OK for N = 6, 8
+Integer forward differences and maximal root multiplicities OK through range 12
+Continuum coefficients from boundary resolvent OK including threshold case
+Dispersion leading term OK through range 6 at a = 0.001 for both end signs
+Changing the last inner coupling defeats cancellation for ranges 2 through 6
+Coherent packets pass the endpoint test at N = 201, T = 151, ranges 1 to 4
