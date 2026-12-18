@@ -1,0 +1,7 @@
+Uniform finite bounds L=4096, N>=65536
+hot late <= 0.000000815641 cool early <= 0.008789073676
+no-neighbor hot passage <= 0.000000119210
+Finite N=256 L=12, hot late and cooler early bounds at t=32 0.019932918498 0.803904309703
+Comparison only: beta 1 N 256 L 12 runs 48 counts by (24,32,72,180,512) [48, 48, 48, 48, 48] sample median rounded 5.72 per-law coupling error <= 0.001941715198
+Comparison only: beta 2 N 256 L 12 runs 48 counts by (24,32,72,180,512) [0, 4, 39, 39, 39] sample median rounded 42.01 per-law coupling error <= 0.010658532992
+PASS. Simulation counts are descriptive, not rigorous CDF bounds.
