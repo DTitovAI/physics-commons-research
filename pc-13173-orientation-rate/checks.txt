@@ -1,0 +1,16 @@
+side 2 distinct symmetric self-complementary ideals 1
+side 4 distinct symmetric self-complementary ideals 2
+side 6 distinct symmetric self-complementary ideals 7
+side 8 distinct symmetric self-complementary ideals 42
+side 10 distinct symmetric self-complementary ideals 429
+deletion 2 residuals 1 insertions 2 two forced patterns 0 0
+deletion 3 residuals 2 insertions 7 two forced patterns 2 2
+deletion 4 residuals 7 insertions 42 two forced patterns 24 22
+deletion 5 residuals 42 insertions 429 two forced patterns 359 323
+deletion 6 residuals 429 insertions 7436 two forced patterns 8099 7257
+radius polynomial through n=40 verified
+S 0.35 costs 0.0654528 0.0233041 0.0019121 edge ratio 1.0000455
+S 0.7 costs 0.247785 0.0950452 0.0088908 edge ratio 1.0000114
+S 0.9 costs 0.350747 0.1269105 0.0122181 edge ratio 1.0000081
+S 1.0 costs 0.4001126 0.1382299 0.0111222 edge ratio 1.0000078
+Asymptotic rates are proved analytically. Numerical checks only for calculus.
