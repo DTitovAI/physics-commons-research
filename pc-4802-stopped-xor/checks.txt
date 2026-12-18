@@ -1,0 +1,6 @@
+n=3: 35395/100000 < bias < 51558/100000
+n=4: 31380/100000 < bias < 43765/100000
+n=8: 23296/100000 < bias < 29518/100000
+n=16: 17758/100000 < bias < 20674/100000
+Stopped Walsh tree: paths, energy, cost, primal gain (sums) 128 1152 384 3456
+PASS. No finite test establishes the stochastic or asymptotic theorems.
