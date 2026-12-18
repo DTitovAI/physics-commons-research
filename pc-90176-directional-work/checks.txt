@@ -1,0 +1,8 @@
+r range 0 2/5 Bernstein minima 89/2376 575653/594000000
+r range 2/5 3/4 Bernstein minima 329/15488 31483431/574914560000
+Directional matrix tested. Omitting perpendicular work fails the certificate.
+Surface signs and transverse factor checked including negative lambda.
+Two sides of the circular average and rim checked.
+Disk ratio from direct chord integration 0.25
+Nonuniform chord and line inequality checked.
+Auxiliary checks only. Continuum existence requires proof review.
