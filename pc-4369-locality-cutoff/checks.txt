@@ -1,0 +1,9 @@
+n 1 p 3/8 baseline True leaf moments 45 OK
+n 1 p 1/3 baseline False leaf moments 45 OK
+n 2 p 17/64 baseline True leaf moments 675 OK
+n 2 p 1/6 baseline False leaf moments 675 OK
+n 3 p 97/384 baseline True leaf moments 10125 OK
+n 3 p 1/9 baseline False leaf moments 10125 OK
+two-copy Hall cuts at p=1/2 4096 OK
+k=3 feedback, 256 cuts and free masks on 27 paths OK
+48 exact cost tests and frozen-mask negative control OK
