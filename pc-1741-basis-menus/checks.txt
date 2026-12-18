@@ -1,0 +1,7 @@
+Four qutrit bases: 12 projectors, 81 selections, 9 singular, exact menu visibility 1/4
+Relabeling control: support 3 with all maps, 0 with permutations only
+Fourier construction: distinct nodes on every nonzero displacement for d=3..40
+All five Fourier modes, qutrit lower loss (16m)^(-1/3), volume pi^3/12
+N=11, m=147197952: construction certifies visibility > 9/10 using pi < 22/7
+Rounding: 729 diagonal witnesses (9 flat), N=4300 error bound < 0.01 in d=3
+Density brackets: rescaling checked, qutrit test ratio < 1.01, flat normal retained
