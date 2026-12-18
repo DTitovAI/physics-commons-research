@@ -1,0 +1,16 @@
+last call 1 1/3 histories 18 min joint 0.013358071, guaranteed 4.7683716e-07
+last call 1 1 histories 18 min joint 0.01025641, guaranteed 4.7683716e-07
+last call 1 3 histories 18 min joint 0.0033416876, guaranteed 3.7252903e-09
+last call 2 1/3 histories 18 min joint 0.00036622037, guaranteed 6.3650077e-08
+last call 2 1 histories 18 min joint 0.00040766762, guaranteed 3.7252903e-09
+last call 2 3 histories 18 min joint 0.00018899126, guaranteed 2.910383e-11
+last call 3 1/3 histories 18 min joint 4.4731697e-05, guaranteed 3.7252903e-09
+last call 3 1 histories 18 min joint 5.0540476e-05, guaranteed 2.1803254e-10
+last call 3 3 histories 18 min joint 3.1263304e-05, guaranteed 1.7033792e-12
+last calls 162 joint bounds 324
+FIFO = physical, d 1 L 4 input laws 10 output sets 6 matching [(0, 1), (2, 3)]
+wake neighbor disagreement 19/28 subset bounds 15
+free neighbor disagreement 197/296 subset bounds 15
+FIFO = physical, d 2 L 3 input laws 45 output sets 36 matching [(0, 6), (1, 7), (2, 8)]
+wake neighbor disagreement 88/225 subset bounds 511
+free neighbor disagreement 1040/2673 subset bounds 511
