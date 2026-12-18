@@ -1,0 +1,14 @@
+equilibrium reconstruction distance 2.5549e-12, residual 2.495e-12
+off-equilibrium residual 4.342e-12, two-path discrepancy 4.0139e-11
+response minimum 0.11612027, lower bound 0.01181443
+U, excess entropy, cost [-0.979938408, 0.004313567, -1.121443351]
+uncorrected interaction residual 0.205441
+correction distances mixed 0.5514956, pure 0.6332656
+nearly pure residual 1.0613e-10, distance to pure extension 0.0318501
+N 1, trace distance 0.30252245, penalized minus limiting cost 0.869663673
+N 2, trace distance 0.26140055, penalized minus limiting cost 0.491858647
+N 3, trace distance 0.22075540, penalized minus limiting cost 0.406140882
+N 4, trace distance 0.19955940, penalized minus limiting cost 0.359393314
+v/h 2.33, energy residual 1.53e-17, entropy gap 0.00059067297, lower bound 0.00056986037
+v/h 5.23, energy residual 4.2e-16, entropy gap 0.00059760365, lower bound 0.00058328737
+PASS: finite checks only
