@@ -1,0 +1,15 @@
+36 exact velocity pairs, example 27/25 -3/100 -2/25 3/100
+direct spin traces matching determinant 48 with asymmetric propagation
+d 3 edge signal at t=128,2048,32768 and limiting quadrature 0.22868 0.23606 0.23727 0.23737
+d 5 edge signal at t=128,2048,32768 and limiting quadrature 0.37868 0.39925 0.40579 0.40883
+two tilt identities, opposite shift rejected
+circuit control sectors 430 all first-hit distributions exact
+stage 12 Var(T)/(x log x) 0.049768
+stage 30 Var(T)/(x log x) 0.044699
+stage 80 Var(T)/(x log x) 0.042359
+stage 160 Var(T)/(x log x) 0.041498
+asymptotic coefficient 0.037995
+q 0.01 (truncated A - leading term)/q^2 0.19457 tail/q^2 below 4e-05
+q 0.001 (truncated A - leading term)/q^2 0.1943 tail/q^2 below 0.00031
+q 0.0001 (truncated A - leading term)/q^2 0.19158 tail/q^2 below 0.00305
+OK
