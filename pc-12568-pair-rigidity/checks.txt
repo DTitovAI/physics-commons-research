@@ -1,0 +1,7 @@
+column normalizer c 20.385203092437; Abel max relative residual 8.99e-15
+r, g(r) rounded (incl. underflow) [(0.04, 0.0), (0.16, 0.0), (0.4, 0.0), (0.62, 0.0176644442), (0.8, 0.7976181361), (1.0, 1.6047789006), (1.4, 0.940634671), (2.0, 1.017681875), (3.0, 0.9842233155), (7.0, 1.000025764)]
+Hankel cutoff 12; tail |h| 6.41e-08; max absolute residual 3.08e-07
+Hankel cutoff 18; tail |h| 9.8e-11; max absolute residual 8.09e-10
+gap amplitudes linear 1.8762e-06, nonlinear 9.79204e-16; step 8.67e-19
+linear six-coordinate block least eigenvalue 0.06134452
+PASS: illustrative finite checks only
