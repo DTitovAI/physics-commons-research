@@ -1,0 +1,7 @@
+six exact inner tests passed, including a multiple critical point
+outer sign cell x>t, |x|<1: -1 positive-word count 1
+outer sign cell x>t, |x|<1: 0 positive-word count 1
+outer sign cell x>t, |x|<1: 1 positive-word count 0
+outer sign cell x>t, |x|<1: 2 positive-word count 0
+9-letter GF(128) prefix recovery passed at all levels
+9-dimensional rational Cayley inversion and multiplicity-eight calibration passed
