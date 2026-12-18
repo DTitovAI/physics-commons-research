@@ -1,0 +1,7 @@
+4-site distinct usable pairs checked 46720 singular repairs checked 2752
+5-site attainable outputs checked 5120 including double-zero edge pivots 512
+single versus two-stage eliminations 898
+invertibility probabilities 1 1/2 1/2 7/16 7/16 217/512
+5 by 5 invertible completions of each 2 by 2 corner [1344, 1792, 1792, 1792, 1792, 1792, 1792, 1792]
+affine Gram frequencies (min,max), ordinary and alternating restrictions [(31744, 35840), (32256, 36352)]
+large-t exponent slack check passed for t = 1000000
