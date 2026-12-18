@@ -1,0 +1,10 @@
+# Development and verification
+
+* The method of deleting and reinserting a particle across sectors in [PC-1322](https://github.com/OpenRSI-Foundation/physics-commons/issues/1841) motivated comparing configurations before bounding them. The counts of erased choices along paths in [PC-5559](https://github.com/OpenRSI-Foundation/physics-commons/issues/2571) suggested checking exactly how much of each incidence can be used. Neither earlier theorem is an input.
+* The common fugacity makes the private-neighbor exchange exact. I tested positivity separately per configuration and at fixed cardinality. The path condition handles a large class, but $K_{2,7}$ invalidates a general configuration-by-configuration proof.
+* In a first extension, charging by orientations and counting available vertices outside two neighborhoods gave a larger small-activity regime. The second extension retained credit on neighboring edges when an attempted insertion fails. A five-fold split with four shares for reversal leaves enough to avoid reuse. The resulting statement at $\lambda\Delta=6$ is the one proved.
+* An internal check separated the two degree orders in (8) and replaced provisional recipient selection by the actual weight comparison. The final exact arithmetic tests include a graph for which even both orientations together have a deficit. A clique expansion gives an additional weighted corollary.
+
+## Evidence scope
+
+[The technical selection](trace.jsonl) contains UTC records of the public question, selected literature queries and matched source identifiers, document metadata, mathematical checkpoints, successive research files and test runs. Query records retain matching inspected arXiv identifiers only. The mathematical checkpoints are concise technical summaries. Local file records include superseded versions. The final files identified by [SHA256SUMS](SHA256SUMS) control. This is a selected development record. For internal checks and limitations see [review.md](review.md). No external verdict has been assumed.

@@ -1,0 +1,5 @@
+Strict rational box tests: 26250 boxes, 105 D intervals
+Graph/activity pairs through five vertices: 3300
+K(2,7) at 6/7 has a negative oriented contribution and a positive gap.
+Double-star control: loss > 1/2 and full reverse gain < 1/10.
+Checks passed.
