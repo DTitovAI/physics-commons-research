@@ -1,0 +1,5 @@
+Switch trace identities: 96  polymer constants and removal ratios OK
+L=2: 96 plaquettes, check ranks 45,45, 6 logical qubits, 80 dressing parities OK
+L=3: 486 plaquettes, check ranks 240,240, 6 logical qubits, 80 dressing parities OK
+Single pair classical saturation 0.75, Bell pass 1.00; 32 separated tests: classical pass <= 0.000100452
+At L=32768, log10(L xi_L) = -190.28
