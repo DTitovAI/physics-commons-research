@@ -1,0 +1,16 @@
+controller 3 all 64 locked 14 exit edge 1 mass 21/4 max forward load 21/2
+controller 4 all 256 locked 30 exit edge 1 mass 69/8 max forward load 69/4
+controller 5 all 1024 locked 62 exit edge 1 mass 219/16 max forward load 219/8
+controller 6 all 4096 locked 126 exit edge 1 mass 681/32 max forward load 681/16
+controller 7 all 16384 locked 254 exit edge 1 mass 2091/64 max forward load 2091/32
+torus 3 translated loops 12 max violated checks 2
+torus 4 translated loops 16 max violated checks 2
+torus 6 translated loops 24 max violated checks 2
+torus 9 translated loops 36 max violated checks 2
+exit time 3 decorated zero start 21.673197 boundary 21/2
+exit time 3 compact zero start 9.000000 boundary 4
+exit time 4 decorated zero start 41.478197 boundary 69/4
+exit time 4 compact zero start 14.000000 boundary 5
+exit time 5 decorated zero start 72.949760 boundary 219/8
+exit time 5 compact zero start 20.000000 boundary 6
+counting and one-qubit transition checks passed
