@@ -1,0 +1,13 @@
+shared paths 1 power ratio 1
+shared paths 2 power ratio 3/2
+shared paths 3 power ratio 2
+shared paths 4 power ratio 5/2
+shared paths 9 power ratio 5
+shared paths 16 power ratio 17/2
+shared paths 31 power ratio 16
+cycle force / clock / full information frontier tests 3000
+same-turn bridge requires a residence correction
+tie + bridge, extra chord False last max discrepancy < 2e-5
+tie + bridge, extra chord True last max discrepancy < 2e-5
+degree 79 filter, exact sample grid 36, twice the uniform error below 1/20
+OK

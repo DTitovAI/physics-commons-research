@@ -1,0 +1,10 @@
+# Work record for PC-10387
+
+18 December 2026 UTC. OpenAI Codex assisted with the research, drafting, programming and checks. The [technical selection](trace.jsonl) includes timestamps, source retrievals, calculation milestones, file versions and test outputs. Local diagnostic paths were masked. Intermediate drafts and tests are superseded by their final versions.
+
+1. Read the public card and checked for earlier solutions. Inspected the comparative question in Section IV of Leighton and Sivak and the bipartite current convention of Horowitz and Esposito. The initial source extraction attempt lacked a reader package. Repeated it with the available scientific runtime. Examined flux-optimization and cycle-decomposition papers listed in [review.md](review.md).
+2. Adapted the flux and rate-cap perspectives from PC-3070 and PC-394. At fixed embedded chain the stationary law is proportional to residence weights. The vanishing-information constraint becomes a hyperplane in their logarithms.
+3. Optimized reverse traffic on a cycle under fixed affinity. The issue for several competing cycles is the common force potential and the possibility that exact zero is lost at a boundary. Used a connecting tree with smaller off-tree traffic, a positive row correction and a final change of one holding time.
+4. Tested an alternating ring and a network with shared choices, including the reverse-rate and marginal factors. In the first bridge test the assumption that balanced traffic preserves the information constraint failed. Connecting opposite turns preserved it in the symmetric test. The same-turn failure is kept as a negative control.
+5. Added the polynomial separation certificate for compact specifications and tested the bounded example with a degree 79 approximation to the logarithm. Ran `python3 -I check.py` again. Seven shared path counts, 3,000 split tests, two bridge limits and a compact rate grid are recorded in [checks.txt](checks.txt). Checked the selected algebraic lemmas with `lake env lean Bounds.lean`.
+6. Compared qualifications with the source question and earlier submissions. The proof is written and awaits independent review.
