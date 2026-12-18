@@ -1,0 +1,7 @@
+exact Haar moment and thinning cases 209
+overlap stress: naive mass 20/19 corrected mass 18/19
+finite real-plane example: 5 effects, 3 live outcomes, 25 positive conditional operators
+partial transpose False precursor spectrum [('0', 6), ('1/18', 3), ('1/9', 6), ('1/6', 1)]
+partial transpose True precursor spectrum [('0', 5), ('1/18', 6), ('1/9', 3), ('1/6', 2)]
+Werner 7/10 live 49/50 cap 99/100 efficiency 99/25000000 joint success 38181/200000000000 CHSH squared 5551112/1338649
+positive margin stress cases 480
