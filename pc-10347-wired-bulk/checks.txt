@@ -1,0 +1,8 @@
+length 1 site 0 lone 1/2 retry 1/2 true 1/2 stationarity under each drive OK
+length 2 site 0 lone 8/15 retry 67/120 true 22/39 stationarity under each drive OK
+length 3 site 0 lone 15/28 retry 59/105 true 24/41 stationarity under each drive OK
+length 3 site 1 lone 4/7 retry 5/8 true 1547/2378 stationarity under each drive OK
+exact site and count identities tested 52
+two-dimensional L shape, sleep rate 1/5 all sites OK
+two-dimensional L shape, sleep rate 1 all sites OK
+two-dimensional L shape, sleep rate 7 all sites OK
