@@ -1,0 +1,4 @@
+32 initial velocities/viscosities: exact vorticity equation, tilt and determinant test agree
+21 radial monomials/cutoffs: original kernel matches potential integration
+3072 concentric exception patterns: extremal mass and cutoff truncation verified
+All checks passed.
