@@ -1,0 +1,9 @@
+total 16 laws 20349 passed 8343 reconstructed 8343
+total 32 laws 435897 passed 189609 reconstructed 0
+patch (1, 1, 1, 1, 1, 11) [(0, 156, 36), (2080, 36, 156)] (Fraction(1, 2), Fraction(1, 4), Fraction(1, 4), [Fraction(1, 1), Fraction(2, 3), Fraction(2, 3), Fraction(0, 1)])
+patch (12, 28, 28, 7, 30, 35) [(329840, 0, -9800), (453740, 176400, 176400)] (Fraction(2, 5), Fraction(5, 7), Fraction(5, 12), [Fraction(0, 1), Fraction(0, 1), Fraction(1, 1), Fraction(7, 25)])
+full-support correction 1/960000 1/640000 0 1/512000000 minimum atom 630839/4096000000
+output law in lexicographic order 263000439/4096000000 8430822683/12288000000 252185161/4096000000 775620517/12288000000 252183561/4096000000 775625317/12288000000 630839/4096000000 1931483/12288000000
+W with 1 percent uniform noise rejected, D0 -287413/2000000
+robust inequalities on 4096 binary deterministic table triples passed
+weak relaxation failure removed on 401 one-dimensional samples
