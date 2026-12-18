@@ -1,0 +1,8 @@
+n=1, 3 bases, 3 axes, 3 inputs: moments and injected faults OK
+n=2, 15 bases, 15 axes, 3 inputs: moments and injected faults OK
+n=3, 135 bases, 63 axes, 3 inputs: moments and injected faults OK
+Single Pauli swap OK. Last affinity-loss ratio at halved v: 16.00591
+Local blind spot and 9 equality cases OK
+History hull: sharp 0.3430317, mesh 0.3416000
+Illustration only (hypothetical capped score 0.96): V=2.02848886e-06, L=0.93579087, TV<=0.19855507
+Two identities, Y mean: reused frame bit 1, independent bit 0, every Pauli insertion history 0
