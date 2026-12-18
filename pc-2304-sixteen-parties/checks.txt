@@ -1,0 +1,12 @@
+15 basis coordinates x 99 lengths: exact agreement
+65535 coordinates: 15 images, port and row excesses vanish
+suffix checks, s=2 through 6: 260
+new-symbol coefficients in P,Q,R,D: (0, 0, -1, 1)
+k, Q/eps, D/eps, D/(P+Q), eps=2**(-k)
+4 0.9343323 2.0314699 2.1742477
+8 0.9957816 5.8689762 5.8938389
+12 0.9997359 9.8584369 9.8610415
+16 0.9999835 13.8577766 13.8580054
+20 0.999999 17.8577353 17.8577537
+24 0.9999999 21.8577327 21.8577342
+Finite checks only. The analytic and asymptotic arguments are in proof.md.
