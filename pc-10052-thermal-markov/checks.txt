@@ -1,0 +1,13 @@
+coefficient recursion error <= 6/19
+mixed spectral basis power tests 15
+N 3 exact zeros below 4 first coefficient 1/972
+N 3 beta=1/4 direct CMI 4e-06 mirror 2.0000000 positive frame checks 216
+N 4 exact zeros below 6 first coefficient 1/81920
+N 4 beta=1/4 direct CMI 2.96e-09 mirror 2.0000000 positive frame checks 1296
+N 5 exact zeros below 8 first coefficient 23/164062500
+N 5 beta=1/4 direct CMI 2.12e-12 mirror 2.0000000 positive frame checks skipped
+N 6 exact zeros below 10 first coefficient 1/564350976
+N 6 beta=1/4 direct CMI below absolute tolerance mirror 2.0000000 positive frame checks skipped
+N 7 exact zeros below 12 first coefficient 305/12789349373724
+N 7 beta=1/4 direct CMI below absolute tolerance mirror 2.0000000 positive frame checks skipped
+Floating checks only. Near zero, entropy subtraction loses relative accuracy.
