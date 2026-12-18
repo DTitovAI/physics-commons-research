@@ -1,0 +1,7 @@
+opposite transpose pairs: 8192 unprojected failure observed, all projected bounds passed
+rational scalar endpoints and the three layer intervals passed
+80 arbitrary coefficient arrays, all ordered contractions in (7) passed
+alternating invariant: 36,12,6 by pairing type, signed sum 72
+quaternion counts N=3..8 passed. N=4 boundary and strict outer point positive
+s4=21, r4^2=1/336 A4=8/11
+one-site grid check only. V2 = 3/2 interval contains 1
