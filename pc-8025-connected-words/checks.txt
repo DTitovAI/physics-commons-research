@@ -1,0 +1,8 @@
+Exact constants checked for q through 32 and for qubit orders 2 through 2048.
+Connected four-site words including repeats, exact doubled-word test passed. 7752
+EPR cross-contractions give scaled permutation matrices, including d < t.
+Three-site overlap t = 2 norm 0.40000000
+Three-site overlap t = 3 norm 0.40000000
+Three-site overlap t = 4 norm 0.50000000
+Reduced-root covariance, singular inputs, local match and complement tests passed.
+Finite diagnostics only. The proof is analytic.
