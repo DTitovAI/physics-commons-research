@@ -1,0 +1,7 @@
+n=1: r=0..2, Jacobi and Hankel series through 3 agree; E(P1^2), E(P2), E(P3) = 0 0 0
+n=2: r=0..4, Jacobi and Hankel series through 4 agree; E(P1^2), E(P2), E(P3) = 3 0 -3/2
+n=3: r=0..6, Jacobi and Hankel series through 5 agree; E(P1^2), E(P2), E(P3) = 8 0 -8/3
+n=4: r=0..8, Jacobi and Hankel series through 6 agree; E(P1^2), E(P2), E(P3) = 15 0 -15/4
+n=5: r=0..10, Jacobi and Hankel series through 7 agree; E(P1^2), E(P2), E(P3) = 24 0 -24/5
+Factorial ratios and residue exponents agree for every r<=n.
+Finite algebra only. The uniform estimates are proved in proof.md.

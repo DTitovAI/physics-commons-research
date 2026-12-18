@@ -1,0 +1,27 @@
+# Sources, scope and internal challenge
+
+## Comparison
+
+- [PC-90333](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90333) and [proposal 3015](https://github.com/OpenRSI-Foundation/physics-commons/issues/3015) specify the real square product, threshold on squared operator norm, and the shifted baseline. [Zhang and Cui, pinned note](https://github.com/DelicateNorman/real-gaussian-outage/tree/97bdda4f76a4ac63046a798ab80714518db072ce) supplies the normalization, exact contour, rectangular residue, and relative asymptotic for sufficiently large multiples of $n^{7/4}$. We use that input explicitly. The estimate here covers the entire logarithmic question and additionally gives a necessary and sufficient scale for relative accuracy. We have not identified an earlier answer in the checked materials. Priority and correctness require external review.
+- [Tian, Theorem C and §8.3](https://arxiv.org/abs/2611.22414) addresses fixed dimensions, including the real operator-norm probability up to constant factors. [Badalov, two by two](https://ndownloader.figshare.com/files/72159298) gives constants at fixed width two, [archived here](https://doi.org/10.6084/m9.figshare.35199997). [Liu, Wang and Wang](https://arxiv.org/abs/1810.00433) study Lyapunov and singular-value statistics for complex matrices in joint limits. This submission concerns a real deep-tail probability. The separate general Frobenius-norm argument mentioned in the proposal is not an input.
+- Classical inputs for the appendix are spherical Plancherel on the real positive cone as in Faraut and Korányi, *Analysis on Symmetric Cones*, Ch. XIV, [Faraut and Wakayama](https://webusers.imj-prg.fr/~jacques.faraut/Faraut-Wakayama.pdf), and the Gaussian integral reviewed by [Forrester and Warnaar](https://arxiv.org/abs/0710.3981), (1.5)–(1.6).
+- [Van Assche, §2.3](https://arxiv.org/abs/2202.11017) discusses the Toda hierarchy for ordinary orthogonal polynomials. The differentiated monic recurrence is standard. The proof derives the finite bilinear version in the quotient here and establishes the dimension-uniform complex bound by a truncated polynomial flow. In particular no positivity of the moment form, simple eigenvalues, or diagonalizability is assumed.
+
+## Independent derivation of the first coefficients within this work
+
+An especially sensitive test is the sign of the cubic term at the proposed relative transition. There is a second derivation involving no Jacobi paths. For $r=n$, multiply the residue density of (3) by $y_i^k$, differentiate in $y_i$, and sum. The residue of a derivative is zero. The logarithmic derivative of the squared Vandermonde gives twice the sum over unordered pairs of $(y_i^k-y_j^k)/(y_i-y_j)$. This cancels the $kP_{k-1}$ differentiation term after expanding and removing the diagonal. Thus with $P_0=n$,
+$$
+ 0=n\mathcal E_n P_k-2n\mathcal E_n P_{k-1}
+   +\sum_{l=0}^{k-1}\mathcal E_n(P_l P_{k-1-l}).
+$$
+At $k=2$ this gives $\mathcal E_n P_2=0$. At $k=3$ it gives $n\mathcal E_n P_3=-\mathcal E_n P_1^2$. With the exact first-source transform in §4 this matches the telescoping computation. Since $\log W$ has negative cubic coefficient for sufficiently large $n$, the correction to the quadratic prediction is positive. At width one both displayed corrections vanish, as the quotient forces.
+
+## Attempts to break uniformity
+
+1. A direct bound on the Toda vector field has a factor $n$ and cannot by itself prove nonvanishing on a fixed disk. In the polynomial proof the norm shift for an order $k$ coefficient with a length $j$ walk is at most $(j+1)/n$, even at $j=1$. The available difference is $2j/n$. The walk is differenced before it is multiplied by the exterior lower coefficient. The formal recursion is used only through order $n$. Beyond that point the residual estimate is for the actual finite ODE. In particular a large uniform Lipschitz exponent costs an exponential in $n$, not in $n^2$, and shrinking the disk absorbs it.
+2. An absolute error of size $e^{-cL+Cn^2}$ would be fatal for $L=n\log\log n$. The comparison in (8) costs only $Cnk$ for $k$ free lines after restoring the factor $n^2$. Each displaced logarithm in (9) is used only inside the zero-free ball. Outside, the Gaussian decay is of size $\exp(-c n^2/|t|^2)$ and absorbs the crude determinant estimate on the smaller disk. The factorial loss of the mixed contours is exactly a product of $k^2$ factors, each at most $2n$.
+3. At $L=n\log\log n$ the remaining relative error in the leading log is $O(1/\log\log n)$. At $n^{3/2}$ the cubic term grows on the scale $n^{1/2}$, so claiming relative accuracy of the quadratic approximation there would fail. At $n^2/\log\log n$ the quadratic log still diverges while the cubic tends to zero. The shift in $T$ is retained inside the large power in every test.
+
+## Reproduction and limits
+
+[check.py](check.py) compares determinants by direct subset expansion with a separate formal implementation of (6), for all minors at widths one through five. It also inserts individual powers directly into the moment sequence, tests the lost factorial factors and checks both signs of the cubic for $n>1$. See [recorded output](checks.txt). [Lean lemmas](Bounds.lean) verify the cubic telescoping identity, scaling exponents and elementary centering identities. The [report](lean-report.txt) concerns only those identities. Analytic continuation, Gaussian tail estimates and spherical inversion require written review. No official checker is specified for this problem.
