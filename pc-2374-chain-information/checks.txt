@@ -1,0 +1,3 @@
+Exact square cancellation and overlapping-pyramid obstruction passed.
+Flag, mixture and missing-joint-term controls passed.
+Restricted channels with spectator passed. Interval at r=1/2 is [0.188721876, 1].

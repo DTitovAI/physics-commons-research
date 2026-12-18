@@ -1,0 +1,10 @@
+# Development and verification
+
+* The opening question was whether the information axioms themselves imply averaging on a classical choice of states. The useful transfer was the separation of conditional product branches and observable labels as in [PC-9835](https://github.com/OpenRSI-Foundation/physics-commons/issues/2586). A controlled permutation with product padding gives additivity for the erasure probability. This also supplies finite derivations of rational upper bounds.
+* I tested whether the classical cap extends to arbitrary composites. An interior product is sufficient. To avoid assuming that property in every theory, I included an independent separation argument and a bounded-schedule version for general presentations.
+* The first extension sought a concrete obstruction stronger than failure of one entropy. The ensemble law gives a linear functional on equal-barycenter relations. The second extension used homogeneous finite differences to compare two facets and handled the tied-maximum case before passing to the polar graph.
+* I then tested the opposite outcomes on full and restricted qubit operations. The noncommuting ensemble test first exposed two array-shape mistakes in the test code. The partial trace must return a matrix, and a classical joint table must enter as a diagonal density matrix. Both were corrected before the successful run. The restricted example checks a channel in the presence of an entangled spectator.
+
+## Evidence scope
+
+[The technical selection](trace.jsonl) contains UTC records of the public question, selected literature queries and matched source identifiers, document metadata, mathematical checkpoints, successive research files and test runs. Query records retain matching inspected arXiv identifiers only. The mathematical checkpoints are concise technical summaries. Local file records include superseded versions. The final files identified by [SHA256SUMS](SHA256SUMS) control. This is a selected development record. For internal checks and limitations see [review.md](review.md). No external verdict has been assumed.
