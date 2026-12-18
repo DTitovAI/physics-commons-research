@@ -1,0 +1,10 @@
+# Technical development log for PC-1524
+
+1. Fix the units and random inputs from the public question. In continuous time use one independent clock per site. Count backward paths and certify a local disagreement using only data in one box. Separated successful tests exclude full coalescence.
+2. Test the possibility that the one-site disagreement probability decays exponentially. An approach requiring exponential decay at all late times would miss isolated times. At each candidate time use a second torus of side proportional to that time. Select a growing pure region with subexponential cost there.
+3. A fair initial law need not bound an equilibrium law. A single extra update, however, increases its density by at most a factor of two. Compare both inputs to a third independent input under the remaining shared updates. Subdivide the extra interval to prove (8). This controls both the change in law and time correlations on the auxiliary torus.
+4. The small change in law bounds the entropy drop over a unit interval. Use the square root of the density at a time of small dissipation. The arithmetic and geometric symmetrizations of a two-time law differ by a cost bounded by a Dirichlet form. Spectral Jensen gives a uniform variance estimate, and site projections recover local equilibrium.
+5. Average over a growing pure core. Apply the ferromagnetic mixture theorem and a finite-volume criterion to include equality at the critical point. Finish by a signed bond comparison. Test separately the finite-size and Poisson conversions.
+6. Run the finite-state checks and the scalar lemmas. The aligned ring makes the symmetrization correction visible. The heat-bath and infinite-volume arguments remain written mathematics.
+
+[The selected UTC record](trace.jsonl) contains the public question, search terms and matching identifiers, source metadata, technical checkpoints, file versions and test results. The [proof](proof.md) and [tests](check.py) here supersede earlier versions in that record. See [source comparison](review.md) for the scope of the checks.

@@ -1,0 +1,6 @@
+spins 4 beta 0.00 time 1.7: e=0.31828591 insertion=0.36536705 bridge error=0.00000000
+spins 4 beta 0.68 time 2.1: e=0.51371806 insertion=0.65956587 bridge error=0.00008771
+spins 4 beta 0.68 time 1.3: e=0.63882069 insertion=0.88194471 bridge error=0.10756020
+spins 6 beta 0.37 time 3.1: e=0.41133961 insertion=0.56182353 bridge error=0.00086020
+Signed boundary expansions matched: 256
+Coupon-collector normalizations OK
