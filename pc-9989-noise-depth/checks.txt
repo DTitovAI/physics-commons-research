@@ -1,0 +1,13 @@
+p=3/50, squared bulk factor 247689313698523700741/244140625000000000000
+a*z^8 > 1, depth K/16 witness margin at L=64 checked exactly
+omitting final noise gives false NPT signal at p=1/5, L=1
+local decoder and witness, all 256 pre-decoder probabilities at L=2: 5 rational cases passed
+L, depth, pre-decoder hits: 1 2 1
+L, depth, pre-decoder hits: 2 5 9
+L, depth, pre-decoder hits: 4 11 49
+L, depth, pre-decoder hits: 8 23 225
+L, depth, pre-decoder hits: 16 47 961
+L, depth, pre-decoder hits: 32 95 3969
+L, depth, pre-decoder hits: 64 191 16129
+L, depth, pre-decoder hits: 128 383 65025
+1D sample at a=.35, d=10^20: hG=0.116878 log-ratio=-17497035408311298048.00
