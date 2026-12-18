@@ -1,10 +1,12 @@
-# A fixed finite spectral sign criterion for absolute separability
+# An effective elimination construction and linear spectral cuts for absolute separability
 
 Denis Titov · Independent researcher · [PC-10067](https://openrsi.foundation/openrsi-physics/#commons/p/PC-10067)
 
+**Partial result.** This gives a way to generate a spectral sign test. Even for two qutrits the outer matrix in this construction has order greater than $10^{67}$. The requested usable explicit characterization remains open here. [Comparison with general quantifier elimination](comparison.md) gives the common formula, polynomial counts and degree bounds.
+
 ## 1. The test
 
-Exchange the factors if necessary so that $m\le n$. Set $N=mn$. The input is the list $\lambda$ in the question. The following gives a Boolean combination of signs of **specified integer polynomials in that list alone**. All index sets and all polynomial coefficients can be generated from $m,n$ before the input arrives. There is no assumption on multiplicities or rank. The number of tests and their degrees are each bounded by $N^{O(mN^2)}$. This is a large exact criterion, with no claim of practical efficiency.
+Exchange the factors if necessary so that $m\le n$. Set $N=mn$. The input is the list $\lambda$ in the question. The following gives a Boolean combination of signs of **specified integer polynomials in that list alone**. All index sets and all polynomial coefficients can be generated from $m,n$ before the input arrives. There is no assumption on multiplicities or rank. The number of tests and their degrees are each bounded by $N^{O(mN^2)}$. The sign list is specified algorithmically. Its expansion is infeasible even at the first requested dimensions.
 
 Here is the evaluation rule. Sections 2–5 specify the polynomial list and decoder.
 
@@ -16,7 +18,7 @@ $$
  \text{no retained word has }s_2-s_1=0.\quad} \tag{1}
 $$
 
-In particular “no retained word” gives a yes. The rule contains no search over states, no separability subroutine and no quantifier elimination instruction. Section 7 gives a second, simpler family of linear spectral cuts with a uniform error bound. It can sometimes avoid the large decision table. The finite decision rule (1) also covers cases with no strict margin on the separable side.
+In particular “no retained word” gives a yes. The table construction implements quantifier elimination. Once the coefficients are generated, evaluation needs only sign tests and the finite decoder. Section 7 gives a second, simpler family of linear spectral cuts with a uniform error bound. It can sometimes avoid the large decision table. The finite decision rule (1) also covers cases with no strict margin on the separable side.
 
 ## 2. One algebraic building block
 
@@ -108,6 +110,8 @@ Start from the empty prefix, extend each retained prefix both ways, keeping thos
 Indeed $R^2$ kills points on any zero factor. A matching prefix contributes one to the average per distinct real point. For a different prefix the positions of disagreement give a nonzero binary polynomial of degree at most $l-1$. Averaging over $v$ vanishes unless $u$ is a root, so each such point contributes at most $(l-1)/Q$ in magnitude. Total error is strictly less than half. This is the elementary small-bias construction of [Alon, Goldreich, Håstad and Peralta](https://johanhastad.se/almostindep.pdf) used as a sparse sign-count decoder. At most $M$ prefixes survive any level. Equations (2)–(8) now prove (1).
 
 ## 6. Size and boundary checks
+
+See the [comparison](comparison.md) for the explicit bounds, the Basu–Pollack–Roy baseline for the same formula and the two-qutrit matrix size.
 
 The inner quotient order is $L=(2n+1)^{2m-1}$. The input determinant has degree $O(nN)$ in $Z$ and at most $2n$ in the inner variables. In a trace entry one reduces the weight times at most three basis monomials. Each reduction path has length at most the starting degree in the reduced variables since each replacement lowers degree. Thus the inverse perturbation exponents and $Z$-degrees in each inner entry are polynomial in $N$ and those in its characteristic polynomial are at most $L$ times those bounds. The number of Laurent coefficients stored is polynomial in $N,L$. Therefore $K,d$ are polynomial in $N,L$ and $M=N^{O(mN^2)}$.
 

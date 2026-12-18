@@ -1,0 +1,6 @@
+m = n = 3
+N, r, p, D, L, Bi = 9 80 5 114 16807 102
+K upper bound = 57628413043
+M lower bound for this construction = 40536215597144386832065866109016673800875222251012083746192454448001
+Checked mask rounding inequalities on four sample sizes.
+No full table or general elimination run.
