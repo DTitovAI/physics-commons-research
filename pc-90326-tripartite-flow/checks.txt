@@ -1,0 +1,14 @@
+Orbit 2 distinct 20 positive top with three active indices [(1, (0, 0, 1, 1, 1), (1, 1, 1))]
+Orbit 3 distinct 45 positive top with three active indices []
+Orbit 4 distinct 72 positive top with three active indices []
+Orbit 5 distinct 10 positive top with three active indices []
+Orbit 6 distinct 60 positive top with three active indices []
+Orbit 7 distinct 60 positive top with three active indices []
+Orbit 8 distinct 90 positive top with three active indices []
+All six star expansions checked by subset inversion.
+MMI overlap K_1,1, interval reconstruction, terms 6
+MMI overlap K_1,3, interval reconstruction, terms 12
+MMI overlap K_2,2, interval reconstruction, terms 12
+MMI overlap K_3,3, interval reconstruction, terms 18
+Artificial K_3,3 with nine unit capacities fails demand 12 as expected. No validity claim.
+Majority probe forced on all inputs. Reversed weight hierarchy rejected.
