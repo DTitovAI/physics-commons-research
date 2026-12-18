@@ -1,0 +1,6 @@
+All 32768 four-set families on six positions, maximum by rank: [(0, 3), (2, 7), (4, 15)]
+Branch tests: 300 including occupied-word lifts: 1533
+Upper protocol word/memory checks: 1301136
+Unit compressed norm witnesses: 53516
+Even generating polynomial checks: 16
+Single-edge memory drift and joint charge: 0.0001482212 0.0000380598

@@ -1,0 +1,8 @@
+# Development record
+
+The [selected technical record](trace.jsonl) contains UTC checkpoints, grouped queries, article metadata, scientific notes, source versions and local test results. Topic filtering began before this record. Paths are omitted from exported diagnostics where applicable. Exploratory calculations are summarised at checkpoints. The final adjacent files replace intermediate versions.
+
+1. Compare the two Tao–Shen bounds and the two-copy upper method. At the specified dimension the one-sided receiving rank is too large. Try a joint input/output lift of the memory. Multiplying by the square root of a nonuniform reference changes Hermiticity of the native test. An exploratory weak measurement construction also warns against removing the native term by direct projection. The main result does not rely on this exploration.
+2. Diagonalise the relative memory operator in a purification of the base. This gives a symmetric charge on a paired register and a separate noncommutation cost. Derive the entropy estimate and stress-test a proposal to erase that cost.
+3. For a different route to a sharp result, ask which Pauli signals survive on each refined outcome. Count normalizer elements by binary rank after lifting through occupied words. Apply the deletion graph and test the cost at both endpoints of the memory range. Match the lower bound by covering mode groups, retaining one marginal at a time and recovering signs by commuting measurements.
+4. Attempt to extend to all instruments. The vacuum and two-particle code shows why counting visible words fails. A real rotation with a hidden sign shows why even the alternative joint-state estimate needs care. Both limitations are included in the proof. Independent verification requested.
