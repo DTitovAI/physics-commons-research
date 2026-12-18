@@ -1,0 +1,5 @@
+Fock probe: transpose, Weyl derivative, loss transform OK. Omitted quadratic term error 0.062265
+Coordinate pulses meet the low-energy lower estimate at all 6 times.
+Joint Riccati and Gramian forms agree at 6 times. Reversing the matrix order fails.
+Unobserved expansion: squared normalized term 1.315302, minimum grid TV to moment-matched normal 0.010268
+QND normalization check passed.
