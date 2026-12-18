@@ -1,0 +1,5 @@
+Terminal field lies in the specified interval
+Peierls upper bound using exp(4)>50 = 5157/69031250
+epsilon -1 equal weights 2116273888/4171125 broken gap 2043/58618164062500000 tilt and inverse OK
+epsilon 1 equal weights 19046464992/37491125 broken gap 6121/175854492187500000 tilt and inverse OK
+4 columns x 4 endpoint choices x 512 internal configurations OK
