@@ -1,0 +1,10 @@
+k=2, m=100000000, 6 masses, exact factorial moments OK, H/(2 sqrt(C/m^r))=0.8660254
+k=3, m=100000000, 11 masses, exact factorial moments OK, H/(2 sqrt(C/m^r))=0.8660254
+k=4, m=100000000, 14 masses, exact factorial moments OK, H/(2 sqrt(C/m^r))=0.8660254
+k=5, m=100000000, 17 masses, exact factorial moments OK, H/(2 sqrt(C/m^r))=0.8660254
+k=6, m=100000000, 18 masses, exact factorial moments OK, H/(2 sqrt(C/m^r))=0.8660254
+k=7, m=100000000, 23 masses, exact factorial moments OK, H/(2 sqrt(C/m^r))=0.8660254
+300 finite pairwise primal-dual checks OK, H(10,2,1/4)=0.469731578
+Exact line support costs checked: 6000
+36 flag experiments and 21 approximate-marginal tests OK
+Graph supports checked on all four-site graphs: 28800
