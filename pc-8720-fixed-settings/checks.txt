@@ -1,0 +1,13 @@
+mask size checks 2704 exact profile decompositions 12884
+full deterministic word tables incl erasures 90788
+at exactly 3/4 four local cells can tie (all four losing positions)
+per active bit-pair failure below 1/100000000
+settings 2 2 critical 2/3 eta 2003/3000 word bits 512 normalized violation larger than 333831/500000000
+settings 2 5 critical 5/9 eta 5009/9000 word bits 1536 normalized violation larger than 278273/500000000
+settings 3 3 critical 1/2 eta 501/1000 word bits 2048 normalized violation larger than 5009897/10000000000
+settings 4 7 critical 1/3 eta 1003/3000 word bits 3072 normalized violation larger than 104477/312500000
+settings 8 8 critical 2/9 eta 2009/9000 word bits 4608 normalized violation larger than 89287/400000000
+settings 10 13 critical 7/43 eta 7043/43000 word bits 8192 normalized violation larger than 818931/5000000000
+even-cycle parity exhaustively through 14, analytic gap check through 64
+cycle profile replay through 32 vertices, enumerated masks 87376
+graphs x masks 32768 with live cycle 952
