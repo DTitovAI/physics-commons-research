@@ -1,0 +1,17 @@
+signed tensor masses through 80, parity, Poisson maximum and excess acceptance control passed
+classicality-preserving rate lower 0.1396547365
+taps 1 25-round yield 0.2500000000
+taps 2 25-round yield 0.2857142857
+taps 3 25-round yield 0.3000000000
+taps 8 25-round yield 0.3200000000
+taps 30 25-round yield 0.3296703297
+taps 100 25-round yield 0.3322259136
+alpha 0.2  prior lower 0.000399574  recycled 0.000114444  upper 0.250399574
+alpha 0.5  prior lower 0.014996288  recycled 0.004687694  upper 0.264996288
+alpha 1.0  prior lower 0.145006415  recycled 0.088748936  upper 0.395006415
+alpha 1.5  prior lower 0.239133770  recycled 0.257153199  upper 0.489133770
+alpha 2.0  prior lower 0.249664762  recycled 0.320875814  upper 0.499664762
+alpha 3.0  prior lower 0.249999985  recycled 0.333251048  upper 0.499999985
+alpha 5.0  prior lower 0.250000000  recycled 0.333333333  upper 0.500000000
+Both parities checked by coherent Gram matrices, including conditional fidelities.
+These tests do not certify asymptotic optimality.
