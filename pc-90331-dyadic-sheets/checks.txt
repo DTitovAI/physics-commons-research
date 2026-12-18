@@ -1,0 +1,27 @@
+order n 2 histogram 1 5 10 10 5 1 loss 7 exponent 25
+order n 3 histogram 1 16 64 64 16 1 loss 18 exponent 144
+order n 4 histogram 1 33 222 222 33 1 loss 35 exponent 477
+order n 5 histogram 1 56 568 568 56 1 loss 58 exponent 1192
+order n 8 histogram 1 161 3934 3934 161 1 loss 163 exponent 8029
+order n 16 histogram 1 705 64830 64830 705 1 loss 707 exponent 130365
+order n 24 histogram 1 1633 330142 330142 1633 1 loss 1635 exponent 661917
+binary case 0 n 2 r, observed penalty, guarantee 0 0 0
+binary case 0 n 4 r, observed penalty, guarantee 0 0 0
+binary case 0 n 8 r, observed penalty, guarantee 0 0 0
+binary case 1 n 2 r, observed penalty, guarantee 0 0 0
+binary case 1 n 4 r, observed penalty, guarantee 0 0 0
+binary case 1 n 8 r, observed penalty, guarantee 0 0 0
+binary case 2 n 2 r, observed penalty, guarantee 2 0 0
+binary case 2 n 4 r, observed penalty, guarantee 2 10 10
+binary case 2 n 8 r, observed penalty, guarantee 2 155 120
+binary case 3 n 2 r, observed penalty, guarantee 0 0 0
+binary case 3 n 4 r, observed penalty, guarantee 0 0 0
+binary case 3 n 8 r, observed penalty, guarantee 0 0 0
+additional n=4 tests by (s,r) [((3, 0), 1), ((3, 2), 7), ((4, 2), 1), ((4, 3), 6), ((4, 4), 1), ((5, 4), 7), ((5, 5), 1)]
+odd p=17 n 2 characters nullity 7 cap 7
+odd p=17 n 4 characters nullity 17 cap 23
+odd p=17 n 8 characters nullity 41 cap 79
+odd p=17 n 16 characters nullity 233 cap 287
+outer n 2 prefix sets 16 minimum certified cost 14
+outer n 3 prefix sets 512 minimum certified cost 36
+outer n 4 prefix sets 65536 minimum certified cost 70

@@ -1,0 +1,9 @@
+# Development and checks
+
+* Inspected the public problem and the pinned derivation and order files by Zhang and Cui. The previous general estimate lost $6n^2-16n+15$ in the exponent. The size-eight finite order lost 188.
+* Split the network into sheets with three internal edge colors. A path order is inexpensive on corner sheets, a row scan handles the seams, and a color scan suffices in the interior. Counted the two directional losses separately.
+* In the additive case, the scalar substitution cannot be used unchanged in a noncommutative matrix algebra. Group high degrees into polynomials on the three axes, subtract two descendants and divide by their common vanishing factor. This avoids exchanging factors. Propagate a triple comparison through the coefficients that determine the roots. Verify sufficiency for commuting slopes by the cubic map over their algebra. Treat odd fields and characteristic filtrations separately.
+* Ran `python3 -B pc-90331/check.py` from the parent folder. The size-eight unrestricted order gives 8029, and direct translation ranks give zero extra penalty for commuting samples and 155 bits for the specified rank-two noncommuting example. Checked 24 additional binary pairs at index four and scalar odd-characteristic examples through 16.
+* A free row over four symbols certifies that a seam cannot be cheaper at a dyadic index. The cost lower bound extends to every outer order by a capped projection potential. Extended the script and reran it, checking every outer prefix for sides 2, 3 and 4, including parallel edges. Minimum outer costs were 14, 36 and 70. Ran `lake env lean Bounds.lean` with Mathlib to check the recovery identity and scalar implications.
+
+[Technical record](trace.jsonl) is a selection of UTC source retrieval metadata, technical checkpoints, versions, commands and test outputs. Some searches and exploratory work are summarized. The final proof and checks in this folder supersede interim files.
