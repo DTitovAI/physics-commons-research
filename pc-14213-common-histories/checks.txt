@@ -1,0 +1,24 @@
+all copies touched, m 2 full 1/2 diagonal 1/4 gap 1/4
+all copies touched, m 3 full 1/2 diagonal 1/6 gap 1/3
+all copies touched, m 5 full 1/2 diagonal 1/10 gap 2/5
+all copies touched, m 17 full 1/2 diagonal 1/34 gap 8/17
+all copies touched, m 127 full 1/2 diagonal 1/254 gap 63/127
+binary, error 0 max gap 0 all 16 subsets
+binary, error 1/9802 max gap 99/9802 all 16 subsets
+binary, error 9/25 max gap 12/25 all 16 subsets
+binary, error 1/2 max gap 1/2 all 16 subsets
+binary, error 16/25 max gap 12/25 all 16 subsets
+binary, error 1 max gap 0 all 16 subsets
+100 complex mixed two-time inputs passed
+many labels, m 2 e 0.25000000 gap 0.21650635
+many labels, m 4 e 0.12948730 gap 0.32475953
+many labels, m 16 e 0.03321319 gap 0.40594941
+many labels, m 64 e 0.00835588 gap 0.42624688
+many labels, m 256 e 0.00209226 gap 0.43132125
+switching, control 0 D 0 distance 0 Gram error 0 coarse max 0
+switching, control 1e-06 D 0.003224745 distance 0.001224745 Gram error 1e-06 coarse max 5e-07
+switching, control 0.01 D 0.3224745 distance 0.1224745 Gram error 0.01 coarse max 0.005
+m=4 exact lift, 24 sectors, individual error 3/4, maximum absolute gap 3/2
+512 exact dual minor tests passed
+dual block spectra agree at every type for m=2 through 15
+all checks passed
