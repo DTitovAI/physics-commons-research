@@ -11,3 +11,7 @@
 * Ran lake env lean Bounds.lean with Mathlib on the elementary level-set, sign-count and power-bound steps. The full Hermite and weak-sign arguments require mathematical review. The internal adversarial checks are in review.md.
 
 The accompanying UTC selection contains technical file writes with contents at the time, selected searches, source identifiers, article metadata, research milestones, test commands and results. Searches retain matched inspected source links only. Earlier snapshots are superseded by the standalone files. Diagnostic paths, where present, are marked as removed.
+
+## Revision of scope
+
+The [review request](https://github.com/OpenRSI-Foundation/physics-commons/issues/2817#issuecomment-7837408626) prompted a change to a partial result. The previous candidate-completeness language is withdrawn. The two contributions are the deterministic six-letter bound and an effective but impractical elimination procedure. The requested explicit boundary description remains open. The original technical record is retained as a history of that version. Earlier descriptions of scope are superseded by the revised README and proof. The equations, examples and verification code are unchanged. The Python replay matched checks.txt byte for byte and the auxiliary Lean file checked again.

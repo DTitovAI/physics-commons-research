@@ -1,12 +1,14 @@
-# A finite weak-polynomial test for the entire binary triangle
+# Deterministic six-letter supports and an effective elimination procedure for the binary triangle
 
 Denis Titov · Independent researcher · [Physics Commons PC-11107](https://openrsi.foundation/openrsi-physics/#commons/p/PC-11107)
 
-## 1. The answer and how to read it
+## 1. Scope of the partial result
+
+**Partial result.** The explicit closed-form boundary characterization requested in PC-11107 remains open. Section 2 shows that six values per independent source suffice even when all response tables are deterministic. This leaves at most 15 continuous parameters per fixed table triple. Sections 3 and 4 give an effective but impractical quantifier-elimination construction. The determinant coefficients and sign-word filter in (1)–(9) specify how to generate a test. We have not extracted the boundary polynomials of the full seven-dimensional set.
 
 There are three independent sources $\alpha,\beta,\gamma$ and binary outputs $A,B,C$. A party sees the two sources other than the corresponding Greek letter. A stochastic response can use private randomness. The input to the test is just $p=(p_{abc})\in\mathbb R^8$, in lexicographic order on the two signs.
 
-**Theorem.** Equations (1)–(9) below specify a finite family of integer polynomials in $p$. The test is
+**Algorithmic statement.** The following finite elimination procedure generates a membership test using integer polynomials in $p$. In schematic form it is
 $$
 \boxed{\displaystyle
  \bigvee_{T\in\{0,1\}^{108}}\ 
@@ -41,7 +43,7 @@ $$
 $$
 where the sum runs once over each block. Set $F=F_p=L+\sum_{abc}(Y_{abc}-p_{abc})^2$. This is coercive, nonnegative and of degree at most 12 in $x$. The chart $K_T=Y(\{L=0\})$ is compact and lies in the probability simplex. It has 15 continuous input parameters. Exactly its points give minimum zero. All uses of auxiliary variables below are for coefficient definitions or proofs.
 
-## 3. Explicit sign polynomials per chart
+## 3. Generating the sign tests for a chart
 
 Here is a common finite matrix formula. For $G(x)$ of degree at most $d$ in $n$ variables and a symbol $v_0$, take the monomials $x^e$, $0\le e_i<d$ in lexicographic order. Define $M_i=M_i(G,d,v_0)$ as follows. In column $e$ start with $x_i x^e$ and use
 $$
@@ -75,7 +77,7 @@ For clarity, the trace-form rule here counts **distinct** real common zeros, eve
 
 If $p\in K_T$, minimize $F+z^2\sum_i x_i^{14}/14$ on real space. Comparison with one zero of $F$ gives $F=O(z^2)<z$ at the minimizer for all sufficiently small positive $z$. It satisfies precisely the relations used above. If $p\notin K_T$, the attained minimum of $F$ is strictly positive, excluding such solutions. Thus $p\in K_T$ exactly when the actual sign word is outside $\mathcal B_T$. The variable $z$ has disappeared from the sign test.
 
-## 4. Closed inequalities, with explicit constants
+## 4. Converting the algorithmic test to weak inequalities
 
 It would be unsafe to weaken the strict signs of all passing words. Even an unrealized sign word such as $(+,+)$ for $(r,-r)$ has a nonempty weak relaxation. Here the closed conversion is done separately **on each compact chart**. It also handles sign patterns that are never realized.
 
@@ -95,12 +97,12 @@ $$
  H&=2+\|C\|_1,\qquad D=\max(2,\deg_t C).
  \end{aligned}                                               \tag{8}
 $$
-Here $\deg_X$ is total degree in $X$ with polynomial coefficients in $t$. Use Laurent coefficients in $v_0$ for the norm. These are explicit **integer constants** for each $T,\sigma$. No data-dependent degree choice is involved. If desired, every degree in (8) may be replaced by an upper bound, keeping $d$ odd and strictly greater than $\deg_X G_t$. The determinant in (8) has order $d^{19}$. The polynomials promised in (1) have indices $J_\sigma=I\cup\{*\}$ and are
+Here $\deg_X$ is total degree in $X$ with polynomial coefficients in $t$. Use Laurent coefficients in $v_0$ for the norm. These are explicit **integer constants** for each $T,\sigma$. No data-dependent degree choice is involved. If desired, every degree in (8) may be replaced by an upper bound, keeping $d$ odd and strictly greater than $\deg_X G_t$. The determinant in (8) has order $d^{19}$. The polynomials generated for (1) have indices $J_\sigma=I\cup\{*\}$ and are
 $$
  \boxed{ f_{T,\sigma,i}=-g_i\quad(i\in I),\qquad
  f_{T,\sigma,*}=2H(4HK)^D Z-R^D. }                           \tag{9}
 $$
-Thus (1) uses only weak signs of explicit polynomials in the probabilities.
+Thus the generated test uses only weak polynomial inequalities in the probabilities.
 
 ### Separation estimate
 
@@ -126,9 +128,9 @@ Now choose $s_0=\sqrt{R(p)-t}$. The slack is real and $G_t(x_0,s_0)=Z(p)$. Hence
 
 ### Both directions and size
 
-A point in $K_T$ passes every clause for $T$, by either a nonpositive $g_i$ or the estimate just proved. Conversely, for a point outside $K_T$, use its actual word $\sigma$. It belongs to $\mathcal B_T$ by §3, and all $g_i$ are positive with $Z=0$. Thus all alternatives (9) in this clause fail. This includes the empty-product convention. Taking the union over tables proves the theorem. Substitution of the inverse binary moment transform and clearing positive denominators yields the correlator version.
+A point in $K_T$ passes every clause for $T$, by either a nonpositive $g_i$ or the estimate just proved. Conversely, for a point outside $K_T$, use its actual word $\sigma$. It belongs to $\mathcal B_T$ by §3, and all $g_i$ are positive with $Z=0$. Thus all alternatives (9) in this clause fail. This includes the empty-product convention. Taking the union over tables proves the algorithmic statement. Substitution of the inverse binary moment transform and clearing positive denominators yields the correlator version.
 
-The cost is substantial. Even the first determinant has order $13^{18}=112455406951957393129$. There are at most $2^{108}$ table charts before symmetries and the weak-sign conversion is larger still. For the first determinant the independent coordinate sign flips preserve $F$ and the critical ideal. A trace entry between different exponent parities vanishes by changing the sign of one coordinate. One may multiply the characteristic polynomials of the parity blocks, each of order at most $7^{18}$. None of these sizes is claimed efficient. The contribution is the explicit finite family including its closed conversion, together with the deterministic support reduction. The accompanying calculations exercise smaller instances and degenerate cases.
+The cost is substantial. Even the first determinant has order $13^{18}=112455406951957393129$. There are at most $2^{108}$ table charts before symmetries and the weak-sign conversion is larger still. For the first determinant the independent coordinate sign flips preserve $F$ and the critical ideal. A trace entry between different exponent parities vanishes by changing the sign of one coordinate. One may multiply the characteristic polynomials of the parity blocks, each of order at most $7^{18}$. None of these sizes is claimed efficient. In addition, the sign-word loop has $3^{|P|}$ candidate words per table and (8) uses a determinant of order $d^{19}$ for a discarded word. The procedure is impractical. An explicit description of the actual boundary remains open. The accompanying calculations exercise smaller instances and degenerate cases.
 
 ## 5. An exact small support move
 
