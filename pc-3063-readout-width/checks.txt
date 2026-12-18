@@ -1,0 +1,13 @@
+Largest nonzero gap count in sample 6 first at L 29
+Uniform-sector check L,N,k = 80 20 37 guaranteed gap >= 4/11
+Uniform-sector check L,N,k = 200 20 91 guaranteed gap >= 4/11
+Uniform-sector check L,N,k = 800 20 361 guaranteed gap >= 4/11
+Uniform-sector check L,N,k = 400 40 91 guaranteed gap >= 4/11
+Uniform-sector check L,N,k = 1000 200 46 guaranteed gap >= 4/11
+Bell projector and contact gauge tests, 640 directed word moves
+One-body dephasing at lengths 2 through 12, all sites OK
+L 6 N 4 distinct energies 13 placement/input checks 60 minimum gap 8/49 unclipped simple bound -4/7
+L 9 N 8 distinct energies 9 placement/input checks 63 minimum gap 6/5 unclipped simple bound 4/5
+L 10 N 8 distinct energies 41 placement/input checks 360 minimum gap 1053/1331 unclipped simple bound 4/11
+m 100 minimum good blocks 9 of 25
+Movable-window occupancy and degenerate coherence OK
