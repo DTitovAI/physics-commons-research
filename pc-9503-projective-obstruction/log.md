@@ -1,0 +1,14 @@
+# PC-9503 · Development log
+
+Dated entries use UTC. See the selected technical record for individual operations.
+
+## 2026-12-18
+
+- Read the card on projections of finite affine matrix inequalities. Goal is a single finite obstruction for complex projective measurements with arbitrary ranks and a spare label. Stop if an exact affine slice projects onto a known nonrepresentable body or if the slice has extra projective components that cannot be excluded.
+- Compared the simulability and hierarchy papers with the non-lift results of Scheiderer and Fawzi. Target the degree-four monomial body in four real variables. Work with the hidden projective tuples before taking their convex hull.
+- Assign six labels to isometric copies of a ten-dimensional space. Couple one central copy to each of the other five by a scalar identity inner product. Use a maximal trace sum to identify five complementary subspaces with a common subspace. The ten remaining overlaps encode quadratic tests on every pair of vectors of that subspace. The final unrestricted label completes the measurement.
+- For a symmetric four-by-four complex matrix X and t its trace, impose Re(X* X) = conjugate(t) X on a single vector, with Re implemented by symmetrization of the matrix entries. Trace forces any nonzero t-normalized solution to be a real rank-one projector. Check the zero-trace exception and complex linear subspaces explicitly.
+- First pass. Checked the mixed-state slice twice, by support and by a nonnegative random deficit. The map to quartic monomials is surjective on the prescribed hull, and the affine chart includes limits from the hyperplane at infinity. This already excludes finite exactness at one uniform level.
+- First extension. Seek actual inputs at prescribed finite levels. Stop when the marginal and swap identities can be checked before taking moments. A positive functional on degree-four polynomials evaluated on squares of quadratics can assign a negative value to the Choi–Lam test. Extend it to a full finite order with a convex exponent on the multi-index and verify diagonal dominance after scaling.
+- Second extension. The normalization of a projective tuple introduces a denominator. Clear it before taking tensors and use the additional power of the common denominator needed to express positivity as a polynomial square. Scale three variables so the weighted marginal stays negative. Stop with explicit formulas also at the conjectured level.
+- Recomputed the low blocks by exact pivots and by completing squares. Verified the unscaled-test failure, the low-level marginal sign, exponent inequalities and geometry. See [review](review.md) for failure modes and scope. The main external input for the nonrepresentation step is Scheiderer's theorem. The explicit per-level construction is separate.
