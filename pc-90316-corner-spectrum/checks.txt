@@ -1,0 +1,10 @@
+801 rational grid losses. At 5/2 the nearest-edge shortcut undercounts.
+two-family Bessel upper, shift 8.5 1.186734817
+two-family Bessel upper, shift 64.5 1.020216520
+two-family Bessel upper, shift 512.5 1.002491674
+two-family Bessel upper, shift 4096.5 1.000310925
+weak-limit negative control. Moving projection defect 0, compressed limit defect 1/4
+shared symmetric vector. Mean zero but absolute first variation 1.000000000
+adjoint residuals for kernel, wrong exponent, missing factor 2 4.17e-08 0.333 0.5
+288 finite spectra. Excess-rank bound approached from below.
+Checks passed. No finite-dimensional computation verifies the Fredholm argument.
