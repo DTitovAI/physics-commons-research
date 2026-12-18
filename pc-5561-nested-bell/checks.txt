@@ -1,0 +1,5 @@
+12 nonsignaling marginal tests. GYNI score 4/3
+Expanded score, nonzero cells 28 witness values -1/3 4/3
+Deterministic words 1024 tight 512
+Homogeneous ranks modulo two 243 242
+Single-copy separation above 1 1/3145728
