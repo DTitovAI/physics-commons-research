@@ -1,0 +1,12 @@
+Mansell prefix 0 trace 1.0000000 +0.0000000i E|Z|^2 1.0000000 stop mass 0.0000000
+Mansell prefix 1 trace 0.5000000 +0.0000000i E|Z|^2 0.5000000 stop mass 0.0000000
+Mansell prefix 2 trace 0.0000000 +0.0000000i E|Z|^2 0.0000000 stop mass 0.0000000
+Mansell prefix 3 trace 0.0000000 +0.0000000i E|Z|^2 0.0000000 stop mass 0.0000000
+switch 0 remaining mixing counts [0, 0, 3, 3]
+switch 1 remaining mixing counts [3, 3, 0, 0]
+three rounds trace 0.3747320 +0.0896384i E|Z|^2 0.1895997 stop mass 0.0000000
+cancelled pairs 1 trace 1.0000000 +0.0000000i E|Z|^2 4.0000000 stop mass 1.0000000
+cancelled pairs 2 trace 1.0000000 +0.0000000i E|Z|^2 16.0000000 stop mass 1.0000000
+cancelled pairs 3 trace 1.0000000 +0.0000000i E|Z|^2 64.0000000 stop mass 1.0000000
+one-wire sampling error 0.0135292
+35 dense comparisons and 105 stopped runs passed
