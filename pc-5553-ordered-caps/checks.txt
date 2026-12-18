@@ -1,0 +1,8 @@
+Exact fallback identity, floor constants, mass and marginal slack passed.
+Exhaustive comparator update, 7-bit comparisons, five-slot readout passed.
+Rational cap and coefficient checks passed on 1229 state-setting pairs.
+Triangle bound passed through m=95. At lambda=2^-46 it excludes k=2 under nesting.
+All four Born probabilities matched exactly on 12580 tests including poles and grid.
+Floating midpoint smoke tests passed. These tests do not replace the continuum proof.
+Density normalization smoke tests passed, including lambda=2^-46.
+At lambda=1/1024, parallel <=1176, adaptive <=962, 128/lambda^4 = 140737488355328

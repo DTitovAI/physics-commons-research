@@ -1,0 +1,11 @@
+# Technical development record
+
+The [selected record](trace.jsonl) gives UTC checkpoints, source retrieval metadata, drafts, test commands and results. It starts after initial topic screening. Some searches and exploratory calculations are summarized at checkpoints. Local paths are masked where present. Intermediate drafts include failed attempts. The [final proof](proof.md) supersedes them.
+
+1. Inspect the finite-list method and its state dependence. Seek a geometric subdivision with bounded rescaled density. The sector reserve idea from PC-283 helps handle the exact fallback probability. A cap conditioned on the input must come from a menu sampled independently of the input.
+2. Couple the proposals by fixing their height fractions. The sign vector for one slot is now an ordered sequence with at most one change. Express readout as a distributed integer comparison followed by selection from a constant number of shares.
+3. Test the reverse direction on an opposite meridian. A large list does not force an expensive nonlocal wiring. Instead use the zero at a product of radii equal to the Schmidt ratio. Combine a one-way simulation, collisions and the near-agreement on an entire triangular part of the test array. Recheck fairness at fixed local weight by the real chain and keep the local leakage term.
+4. Try to break the unrestricted inference. Seek a joint local kernel on the test domain with one box handling the nonpolar disagreement. Split the radial square at the zero and integrate an angular product separately. A change to marginal coordinates makes the upper square affordable up to the equator. The initial AND rule fails at a single pole. A shared disjoint switch fixes the polar probabilities.
+5. Test the algebra, binary readout, reserves, test array and all four probabilities. Correct the height selection at zero transverse component in the test. Add density integration at small scales. Recheck the distinction between all directions, nested responses and the continuous restricted menu.
+
+The remaining obstacle is to use one common law for all settings including arbitrary near-pole cross pairs at cost two, or to exclude every adaptive wiring. Extending a certificate on the finite triangular test cannot achieve this on its own.
