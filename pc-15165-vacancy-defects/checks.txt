@@ -1,0 +1,10 @@
+nonobtuse payment vertices 8
+degree-seven two-star obstruction passed
+reinsertion estimates passed
+short bond vertices 4
+clipped length vertices 10
+unclipped inequality fails on the long edge as expected
+oppositely directed disjoint ray pairs 9
+Fourier modes 6, boundary identity examples 100
+triangle shapes checked, needing a transfer, multiple long nonobtuse, obtuse with second long side 160000 17398 59645 15849
+hexagon projection and spectral inequalities 3000
