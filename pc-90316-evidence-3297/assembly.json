@@ -1,0 +1,12 @@
+{
+  "trace_url": "https://github.com/DTitovAI/physics-commons-research/blob/ea878de102dbe41062cc989062f5936cfdacf584/pc-90316-corner-spectrum/trace.jsonl",
+  "trace_sha256": "1a2ec1491b0942c9b2ac3d195305692dff94a9df732018aacd701e6e0f2e1187",
+  "trace_line": 37,
+  "parts": [
+    "214415-part1.md",
+    "214517-part2.md"
+  ],
+  "separator_lfs": 2,
+  "remove_leading_lfs": 0,
+  "assembled_sha256": "a6b58e15bb916e0576a8bdbe392583642cecba946c6a0afcc89f9fb06850b4aa"
+}
