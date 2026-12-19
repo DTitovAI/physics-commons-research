@@ -1,0 +1,7 @@
+16 chain settings, largest normalized derivative 0.9035049
+beta 0.5 crossover 6.593816619
+beta 1.0 crossover 3.724191778
+beta 4.0 crossover 2.148685709
+beta 12.0 crossover 2.017061952
+static spectator verified by enumerating open chains
+PASS
