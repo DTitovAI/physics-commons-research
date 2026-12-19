@@ -1,0 +1,5 @@
+time 0.01 dH -1.434514004 max-refresh-difference 0.1880567 derivative-error 5.43e-10
+time 0.23 dH -0.657343130 max-refresh-difference 0.1684357 derivative-error 1.41e-10
+time 1.0 dH -0.097059038 max-refresh-difference 0.1769995 derivative-error 5.55e-12
+time 4.0 dH -0.001624257 max-refresh-difference 0.2194005 derivative-error 3.36e-12
+conditional sweep and block Gibbs checks passed
