@@ -1,0 +1,6 @@
+n 3 numerators (1, 2, 4, 3, 1, 5) denominator 128 K 11 tested 21945 {'positive': 21945} minimum numerator upper endpoint divided by truncated Z squared 4.826628273405012e-10 probes ((0, 4, 0, 0, 0, 0), (0, 0, 0, 0, 4, 0))
+n 3 numerators (3, 5, 1, 2, 7, 1) denominator 128 K 11 tested 21945 {'positive': 21945} minimum numerator upper endpoint divided by truncated Z squared 1.2828626545950088e-09 probes ((0, 4, 0, 0, 0, 0), (0, 0, 0, 0, 4, 0))
+n 5 numerators (1, 2, 4, 3, 1, 5) denominator 128 K 11 tested 21945 {'positive': 21945} minimum numerator upper endpoint divided by truncated Z squared 3.92185115711391e-11 probes ((0, 4, 0, 0, 0, 0), (0, 0, 0, 0, 4, 0))
+n 5 numerators (3, 5, 1, 2, 7, 1) denominator 128 K 11 tested 21945 {'positive': 21945} minimum numerator upper endpoint divided by truncated Z squared 1.2258928101639568e-10 probes ((0, 4, 0, 0, 0, 0), (0, 0, 0, 0, 4, 0))
+n 11 numerators (1, 2, 4, 3, 1, 5) denominator 128 K 11 tested 21945 {'positive': 21945} minimum numerator upper endpoint divided by truncated Z squared 4.0231468702302426e-13 probes ((0, 4, 0, 0, 0, 0), (0, 0, 0, 0, 4, 0))
+n 11 numerators (3, 5, 1, 2, 7, 1) denominator 128 K 11 tested 21945 {'positive': 21945} minimum numerator upper endpoint divided by truncated Z squared 1.2015583016713974e-12 probes ((0, 0, 4, 0, 0, 0), (0, 0, 0, 4, 0, 0))
