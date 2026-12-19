@@ -1,0 +1,14 @@
+D 0.035033334, transport derivative 0.052550001
+shear 0  real slope -0.005474460
+shear 2  real slope 0.012042207
+shear 4  real slope 0.029558874
+shear 8  real slope 0.064592208
+projected coefficient at X=.4  -0.0015620 -1.7128012i
+1/h 2000  -0.0030407 -1.7081489i  error 0.0048816
+1/h 4000  -0.0023040 -1.7104085i  error 0.0025051
+1/h 8000  -0.0019337 -1.7115883i  error 0.0012685
+gamma 0.0000000 +0.0555360i
+1/h 4000  corrected projection / h^2 at X=.15  0.0024806
+1/h 8000  corrected projection / h^2 at X=.15  0.0012409
+1/h 16000  corrected projection / h^2 at X=.15  0.0006206
+Finite checks only. No test here establishes the all-orders construction.
