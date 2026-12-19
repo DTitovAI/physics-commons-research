@@ -1,0 +1,21 @@
+Square diagonals, K^-3 coefficient: 1/4
+Column length 2 K^-4 coefficient: 1/576
+Column length 3 K^-4 coefficient: 1/1024
+Column length 4 K^-4 coefficient: 1/1600
+Column length 5 K^-4 coefficient: 1/2304
+Distinct pair comparisons with both orientations: 14370
+Stability tests at added weight 3/7: 2178
+Articulation graph, delays 0/1/2/infinite: 13179 1673 56 3047
+Independent quotient checks, zero/strict: 180 415
+Forest ratios, additive equal/strict and nonadditive rank: 289 2 3805
+K 20 triangle ratio / forest, K_2,4 scaled / predicted: 1.013933 1.040064
+K 60 triangle ratio / forest, K_2,4 scaled / predicted: 1.004625 1.012771
+K 180 triangle ratio / forest, K_2,4 scaled / predicted: 1.001542 1.004196
+Layers, delay 1 K 100 scaled / predicted: 1.005070
+Layers, delay 2 K 100 scaled / predicted: 1.007597
+Layers, delay 3 K 100 scaled / predicted: 1.013943
+Layers, delay 5 K 100 scaled / predicted: 1.026767
+Layers, delay 8 K 100 scaled / predicted: 1.046308
+K 20 scaled covariances / predictions: 1.026879 1.097346 1.102695 1.106057 1.108686
+K 60 scaled covariances / predictions: 1.008530 1.030178 1.031615 1.032425 1.032964
+K 180 scaled covariances / predictions: 1.002799 1.009832 1.010280 1.010524 1.010679
