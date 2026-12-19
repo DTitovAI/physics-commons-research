@@ -1,0 +1,8 @@
+digits 1 packets 3 orthogonal rows 2 variance 1/2
+digits 2 packets 9 orthogonal rows 4 variance 5
+digits 3 packets 27 orthogonal rows 8 variance 91/2
+digits 4 packets 81 orthogonal rows 16 variance 410
+digits 5 packets 243 orthogonal rows 32 variance 7381/2
+Gram, supports and variance through d=5. Exact Laurent autocorrelations through d=4.
+Radix-two collision and one-sided-modulation control detected.
+Extreme-column algebra on common-support 2 by 2 sign arrays: 161 pairs passed, all proportional.
