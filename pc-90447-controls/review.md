@@ -1,0 +1,13 @@
+# Scope and checks for PC-90447
+
+**Public basis.** The [problem by Qingyun Qian](https://github.com/OpenRSI-Foundation/physics-commons/issues/3552) asks for a maximum over finite controlled levels and a decision about uniform boundedness. We count the target qubits separately from the added control. Formula (8) is a finite evaluation with an explicit upper limit in the inputs and a matching witness for each triple. It is intended as an exact answer in this sense. In practice the general formula is far too expensive. Formula (11) is a concrete special case with an exhaustive computational upper bound.
+
+**Priority.** [Eriksson, v1](https://airr.science/papers/ARR-2026-4Z1A3S8MS68DYT0X/) was found in the literature check after the first derivation. That paper already states the boundedness transition, one-target formula and two-target lower example. Section 7.3 asks about the exact two-target ceiling and sharp scaling. We single out the two-target third-level ceiling and leave sharp asymptotics open. We use the earlier trace-power proof of [Wang and Zhang, Proposition A.3](https://arxiv.org/abs/2610.06402). Equations (6)–(10) use the bounded number of roots in each trace and a finite iteration on coefficient arrays. The two-qubit cover uses [Zeng, Chen and Chuang](https://arxiv.org/abs/0712.2084) and [Cui, Gottesman and Krishna](https://arxiv.org/abs/1608.06596). The Clifford case in Section 2 uses [Xu and Wang](https://arxiv.org/abs/2602.22201).
+
+**Internal challenge tests.**
+
+* Dropping global phase fails even on the identity, as the two monomial tests at levels 1 and 8 show. The phase normalization in Section 6 therefore first uses projective index and only then lifts to strict periodicity. A tie at height $m+2$ is protected by (1).
+* Finite order alone gives a spurious upper bound. Both the general descendant table and the spectral obstruction in (12) retain the finite-membership requirement. Among the two-qubit labels 2304 pass the projective period test at indices 2 or 3 but fail (12).
+* The full Pauli recursion includes products of flips on the control and on data. No generation argument at a non-group level is used. The first version with recursive exclusion and the second version with target-only obstruction gave the same partition after fixing the eighth-residue sign.
+* The cyclic shift lower bound in (3) needs an address difference. Setting the two branches equal kills it. The finite 2-group argument includes the diagonal phases and bit translations needed for all Paulis.
+* Only the general proof, the stated finite checks and an internal review are supplied. No independent expert or formal verification of the full theorem is claimed.

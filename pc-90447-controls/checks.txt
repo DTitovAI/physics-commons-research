@@ -1,0 +1,38 @@
+Wire permutations r=2..11, identities through first trivial shift and equal-branch controls: OK
+Single-qubit maximizers, full monomial Pauli recursion: 30
+Same projective identity, strict controlled levels 1 and 8: OK
+G(2,2) candidates, unitary roots, cumulative table sizes: 28561 96 [16, 96]
+All exact regressions passed.
+
+height 4 residue 0 Clifford index 8
+residue 0 done, cached pairs 24516
+height 5 residue 1 Clifford index 6
+residue 1 done, cached pairs 37584
+residue 2 done, cached pairs 49580
+residue 3 done, cached pairs 53656
+residue 4 done, cached pairs 56360
+residue 5 done, cached pairs 59552
+residue 6 done, cached pairs 62368
+residue 7 done, cached pairs 73272
+-1 means no projective period; height 0 means spectral exclusion
+r -1 count 79872
+r 0 count 16
+r 1 count 1872
+r 2 count 7712
+r 3 count 2688
+r 2 height 0 count 1152
+r 2 height 4 count 5024
+r 2 height 5 count 1536
+r 3 height 0 count 1152
+r 3 height 5 count 1536
+
+Qingyun Qian, proposal verifier on one example only:
+{
+  "n": 2,
+  "unitary_err": 2.2610626239330836e-16,
+  "pauli_periodicity_m": 2,
+  "level_U": 3,
+  "level_U_dag": 3,
+  "level_CU": 5,
+  "universal_lower_bound": 4
+}
