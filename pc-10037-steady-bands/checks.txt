@@ -1,0 +1,8 @@
+python3 -B check.py
+p=3/2: center residual exponent 7/6 and integral of r^(1-p) to sqrt(delta) = 2*delta**(1/4)
+beta=3/4: radial integral of the cubed singular coefficient on (0,1) = 2.
+Radial test: omega' tends to 0, sqrt(r)*domega/dpsi tends to -147/160.
+Center and regular cutoff derivative errors have positive power 1/4 after the spatial factor.
+Moment/power test 3 determinant 9/32768
+Moment/power test 4 determinant 288/9765625
+Resonance columns have determinant -A*C for A=int(phi^2)>0, C=int(phi)>0.
