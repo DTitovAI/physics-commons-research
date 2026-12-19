@@ -1,0 +1,11 @@
+N 15 D 0.31715  residual/(D sqrt(N)) 0.1223346
+N 31 D 0.31804  residual/(D sqrt(N)) 0.1224859
+N 63 D 0.31824  residual/(D sqrt(N)) 0.1225210
+N 127 D 0.31829  residual/(D sqrt(N)) 0.1225295
+N 255 D 0.31831  residual/(D sqrt(N)) 0.1225316
+N 3 L 1.609  ratio 11.4765  lower 0.2
+N 5 L 1.609  ratio 12.128  lower 0.2
+N 7 L 1.609  ratio 12.3371  lower 0.2
+N 9 L 1.609  ratio 12.4399  lower 0.2
+N 7 L 17.32  ratio 2.30944e+09  lower 3e-08
+cut expectation, exact bordered inverse, Jensen diagnostics, resolvent, both Fourier signs OK

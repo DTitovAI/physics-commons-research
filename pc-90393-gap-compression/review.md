@@ -1,0 +1,17 @@
+# Scope and internal review
+
+The [original problem](https://github.com/OpenRSI-Foundation/physics-commons/issues/3406) asks for a sequence with bounded mass ratio and imbalance at least 0.1. Its [supporting note](https://github.com/DelicateNorman/odd-coorbital-masses/blob/200a683af8b877bdf19eab27f9561a913fc2225e/proof.md) gives finite examples and a sign restriction. [Deng, Hampton and Wang](https://arxiv.org/abs/2203.00163) and [Xu](https://arxiv.org/abs/1505.05246) provide background. The proofs here use the specific kernel and parity of the problem.
+
+[Submission 3542](https://github.com/OpenRSI-Foundation/physics-commons/issues/3542) supplies the circular bordered Pfaffian method and a smoothness obstruction involving $N\sum(a_{i+1}-a_i)^2$. [Submission 3544](https://github.com/OpenRSI-Foundation/physics-commons/issues/3544) supplies the polygon multiplier, smooth-ring obstruction and a conjectured spectral gap. A fixed pair of opposite gap changes can have bounded $L$ and $N\sum(a_{i+1}-a_i)^2$ of order $N$. Conversely a smooth nonuniform dilation can have $L$ of order $N$. Our geometric assumption and those smoothness hypotheses cover different regimes.
+
+[Submission 3587](https://github.com/OpenRSI-Foundation/physics-commons/issues/3587) appeared during this work. Its [proof](https://github.com/bochencs/pc90393-odd-coorbital-ring-asymmetry-obstruction/blob/36bcf564c95f6c79e909e2aeb908c71117311364/PROOF.md) addresses exact positive equilibria for arbitrary spacings, claiming $R\gtrsim N\sqrt{\log N}$ for any nonzero imbalance. Its [stability calculation](https://github.com/bochencs/pc90393-odd-coorbital-ring-asymmetry-obstruction/blob/36bcf564c95f6c79e909e2aeb908c71117311364/STABILITY.md) motivated formulating the full-force variation and residual bounds in this submission. Neither assertion is assumed. Our results concern geometry even for signed inputs and give a sharp order of the residual on a restricted class. We do not claim another unrestricted solution or an improvement of the global mass-ratio bound.
+
+## Attempts to break the estimates
+
+* Repeated use of one arc could have spoiled a per-gap product estimate. The denominator argument averages the log ratio over the rotation-invariant regular law before summing monomial degrees. Exactly one cut gives a full list and just one endpoint factor.
+* Very small consecutive gaps make an unlogged sum of perturbations expensive. The proof uses the logarithm row by row first. The maximal-block estimate separates the count of bad rows from their logarithmic depth.
+* An entrywise bound would allow a growing factorial in the Pfaffian expansion. The separate bounded-variation and alternating components in [regular.md](regular.md) give an exponential in the minor order. The alternating limit would be singular for an even number of sites.
+* The sine term costs the first harmonic. A crude inverse norm alone would not absorb it. Bounded variation controls its Fourier coefficients even when sites are irregular.
+* A regular polygon violates the specified symmetry assumption. The pair of outward moves in [stability.md](stability.md) removes that degeneracy. The exact examples of the proposal are compatible with our asymptotic estimate, whose constants are not intended for small sizes.
+
+The local tests are finite diagnostics. The claims about all sizes and the upper example are analytical. No official checker or external review is claimed.
