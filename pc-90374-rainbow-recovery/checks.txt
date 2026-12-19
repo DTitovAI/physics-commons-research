@@ -1,0 +1,5 @@
+16 exact endpoint identities, all 16 missing-endpoint faults detected
+4 cutoffs: first-order and third-order tail estimates and commutation pass
+Residue test: 3 through 40 rejected, only equal small numerator/denominator survive
+3 allowed profiles, including both derivative endpoints: leading term passes
+All 3 missing-turn-normalization defects detected
