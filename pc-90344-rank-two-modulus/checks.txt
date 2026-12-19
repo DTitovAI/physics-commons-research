@@ -1,0 +1,12 @@
+5 degenerate controls passed
+1800 complex pairs passed. Largest sampled modulus ratio 0.625478.
+Wrong conjugation detected in 749 first endpoints.
+t z e/(t*z*z) d/(t*t) F/(t*z) modulus_ratio
+0.0625 0.0625 0.753067 3.148902 1.001025 0.5046184
+0.03125 0.00390625 0.7503748 3.01472 1.001926 0.6446107
+0.015625 0.001953125 0.7500932 3.003686 1.000482 0.6442461
+0.015625 0.0002441406 0.7500917 3.003666 1.000488 0.7429964
+0.0078125 6.103516e-05 0.7500229 3.000916 1.000122 0.7671662
+0.0078125 7.629395e-06 0.7500229 3.000916 1.000122 0.8185928
+4000 relative gap tests passed. Largest sampled relative ratio above cutoff 3.99307.
+Finite diagnostics only. No optimization over the continuum.
