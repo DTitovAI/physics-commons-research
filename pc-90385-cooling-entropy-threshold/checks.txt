@@ -1,0 +1,6 @@
+c 19/20 root between 3250084602 and 3250084603 in units of 1e-10
+c 99/100 root between 3574579933 and 3574579934 in units of 1e-10
+c 9999/10000 root between 3659388105 and 3659388106 in units of 1e-10
+c 1 root between 3660254037 and 3660254038 in units of 1e-10
+normal square, pair energy, change of cooling, flux sign: OK
+Identity diagnostics only. The two limiting arguments require proof review.
