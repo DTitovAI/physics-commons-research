@@ -1,0 +1,7 @@
+# Construction of the witnesses
+
+I worked from the two amplitudes of the single-qubit target. The symmetry of the three Pauli axes suggested pairing the qubits. In the plane spanned by two equal face states and two equal orthogonal partners I obtained three stabilizer rays. After column rescaling, the letters have coordinates (1,0), (0,1), (1,1) and the target has coordinates (1,t) with t = (1-i sqrt(3))/2.
+
+I first looked at small sets of ternary words including sets invariant under simultaneous translation. This missed the eventual construction. I then used projections killing one letter to classify small expansions. Two four-letter expansions with ten terms each have five common coefficients after the lower slice is multiplied by t. Merging them gives 15 terms. Translating this result by (2,1,1,1,1) gave six matches in the analogous lift, hence 24 terms. Repeating the translation search at seven and eight sites did not improve the exponent.
+
+In the accompanying materials, run python3 bounds.py to reproduce the exact census, python3 build.py for the intermediate ten-qubit table, python3 lift.py for the shift search and python3 verify.py last to regenerate both entries and test every amplitude. The optional initial search is in small.py. The explicit integer-pair identity, exact coefficients and scope of optimality are in proof.md. No published many-copy construction or external answer file was used. Only the active task package and general software were needed for the mathematics.
