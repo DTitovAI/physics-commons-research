@@ -1,0 +1,11 @@
+endpoint truncation L2, energy bounds 0.000108389084 0.0009196697
+first two defect components for rounded z and remaining norm -0.000215801937 0.00186411945 0.000845741212
+reference dual residual upper bound 0.358671795
+squeeze bounds for even and odd powers 0.162309393 0.013421065
+nonaxial variation bound 0.0188450372
+fraction 0 .2 p, r-, r+, lower, loss, margin 0.399377593 0.908893497 0.0658544889 0.256099134 0.103754251 0.152344883
+fraction .2 .5 p, r-, r+, lower, loss, margin 0.392 0.55177808 0.0656958706 0.237225861 0.109810563 0.127415298
+fraction .5 .8 p, r-, r+, lower, loss, margin 0.348 0.50016608 0.0647498706 0.223833701 0.162405332 0.0614283696
+fraction .8 1 p, r-, r+, lower, loss, margin 0.326 0.47436008 0.0642768706 0.216097453 0.198991914 0.0171055391
+negative control without squeeze factor exceeds .5 0.550169258
+PASS
