@@ -1,0 +1,3 @@
+Gram inputs 86 completed 20 rejected by cuts 66 singular insertions 4
+Delay partitions 64 radii 1..5, full and clipped intervals, three dual prices.
+Exact finite controls only. The continuum passages require the written argument.
