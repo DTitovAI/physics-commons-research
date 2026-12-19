@@ -1,0 +1,11 @@
+{
+  "trace_url": "https://github.com/DTitovAI/physics-commons-research/blob/36b44dc6c04b159abbe6dca8cb9a99eb79f6e30c/pc-10035-disk-trajectories/trace.jsonl",
+  "trace_sha256": "f900e0ee5313f317bfd2152b1367926d385315ad9138d646d02acbe33298cddf",
+  "trace_line": 8,
+  "parts": [
+    "020052-input.md"
+  ],
+  "separator_lfs": 0,
+  "remove_leading_lfs": 1,
+  "assembled_sha256": "4e2776ab7b8d2c36852e995db6c67e77cc19ed3a4e12110218db10556d9e43f5"
+}
