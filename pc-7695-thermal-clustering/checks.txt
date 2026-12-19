@@ -1,0 +1,6 @@
+midpoints 8 Gibbs trace error 0.00024999
+midpoints 16 Gibbs trace error 6.247e-05
+midpoints 32 Gibbs trace error 1.5616e-05
+covariance 0.013680424 omitted-mean error 0.025576
+two-site blocks trace defect 0.0176041 mutual information 0.02134385 nats
+relative order width after five steps 0.53865815
