@@ -1,0 +1,6 @@
+Exponents for r, w, r^2, wh, 1/K: 2 7/2 4 9/2 6
+Residual powers multiplying log factors: 1/2 1/2 2
+Frequency scale exponent: 1
+Hermitian sign-change tests: 729
+Independent midpoint variance identities checked for 1 through 10 coins
+The spectral exclusion and the stationary law require mathematical review.
