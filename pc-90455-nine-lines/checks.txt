@@ -1,0 +1,16 @@
+$ python3 -B certify.py
+||B||, ||I-BJ||, ||BF|| (diagnostics) 56814.12094830837 1.483436344045334e-11 6.830980723145424e-67
+min denominator and min inactive slack 0.0005311688271905418 0.0008404079521608843
+congruence defect 6.089752490593665e-12
+first 20 Gram inverse norm, defect 3681690.4484095154 3.127198685123139e-10
+PASS exact inequalities. See proof.md for the analytic estimates and theorem.
+
+$ python3 -B controls.py
+Direct axes: published bound passes; refined bound passes; 0.611964 and target fail for this witness.
+36 direct distances agree exactly; all 72 directional first and second derivative checks pass.
+
+$ python3 -B parallel.py
+Cone thresholds and small-cap test pass.
+split feet / normal exclusions 1 4
+one arc feet / normal exclusions 633 68
+PASS. Both interval covers close.
