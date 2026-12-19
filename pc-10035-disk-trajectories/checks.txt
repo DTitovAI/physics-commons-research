@@ -1,0 +1,10 @@
+python3 -B check.py
+Disk Jacobian, conformality, Hamiltonian multiplier and degree 4 verified.
+Imaginary-time Hamiltonian sign and mixed derivative verified.
+Test map: pullback and determinant/curl coefficient recurrences through order 4 verified.
+Rational interpolation from positive b to zero verified for degrees 4,8,12,16,20,24.
+python3 -B disk.py
+order 1 degrees (density, path) 3 4 rotation coefficient 1/7
+order 2 degrees (density, path) 7 8 rotation coefficient 1/28
+order 3 degrees (density, path) 11 12 rotation coefficient 1/168
+order 4 degrees (density, path) 15 16 rotation coefficient 1/1344
