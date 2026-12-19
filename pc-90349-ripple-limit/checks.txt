@@ -1,0 +1,6 @@
+Filtered matrix, moment and kernel checks passed for N = 33
+Filtered matrix, moment and kernel checks passed for N = 67
+Filtered matrix, moment and kernel checks passed for N = 101
+Lower-trim correction sign and magnitude passed
+Alternating gap and prescribed-parity rounding checks passed
+Explicit two-regime inequalities and gap-witness samples passed
