@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L2", "score": 30, "message": "exact circuit with success probability 2/27, matching the record (using built-in frozen records)", "records_version": "35ee9259bc91", "check_seconds": 0.018}
