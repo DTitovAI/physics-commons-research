@@ -1,0 +1,413 @@
+{
+  "rx180_T33.25_opt.json": {
+    "L_delta": 16.625,
+    "L_lam": 10.7805,
+    "N": 352,
+    "cells_evaluated": 322608,
+    "certified_pass_lb": 0.997,
+    "certified_stop_lb": 0.995,
+    "continuum_certified": true,
+    "duration_T": 33.25,
+    "end_err": 0.0,
+    "energy": 15.981021,
+    "hardware_ok": true,
+    "improved_reference_points": [
+      {
+        "E": 16.135333,
+        "T": 34.0,
+        "file": "rx180_T34_N160.json"
+      }
+    ],
+    "improves_frontier": true,
+    "max_amp": 0.9998,
+    "max_slew": 8.23794,
+    "min_sampled_pass_fidelity": 0.9970274,
+    "min_sampled_stop_fidelity": 0.9950258,
+    "passband_certified": true,
+    "stopband_certified": true,
+    "target": "rx180",
+    "worst_point": [
+      -0.00018,
+      1.14988
+    ],
+    "worst_stop_point": [
+      -3.10754,
+      1.14985
+    ]
+  },
+  "rx180_T34_opt.json": {
+    "L_delta": 17.0,
+    "L_lam": 10.8162,
+    "N": 160,
+    "cells_evaluated": 304480,
+    "certified_pass_lb": 0.9970001,
+    "certified_stop_lb": 0.995,
+    "continuum_certified": true,
+    "duration_T": 34.0,
+    "end_err": 0.0,
+    "energy": 15.862882,
+    "hardware_ok": true,
+    "improved_reference_points": [
+      {
+        "E": 16.135333,
+        "T": 34.0,
+        "file": "rx180_T34_N160.json"
+      }
+    ],
+    "improves_frontier": true,
+    "max_amp": 0.9998,
+    "max_slew": 2.521771,
+    "min_sampled_pass_fidelity": 0.997151,
+    "min_sampled_stop_fidelity": 0.9951159,
+    "passband_certified": true,
+    "stopband_certified": true,
+    "target": "rx180",
+    "worst_point": [
+      0.00072,
+      1.14953
+    ],
+    "worst_stop_point": [
+      -2.34339,
+      1.14971
+    ]
+  },
+  "rx180_T36_opt.json": {
+    "L_delta": 18.0,
+    "L_lam": 10.5968,
+    "N": 160,
+    "cells_evaluated": 321128,
+    "certified_pass_lb": 0.9970002,
+    "certified_stop_lb": 0.995,
+    "continuum_certified": true,
+    "duration_T": 36.0,
+    "end_err": 0.0,
+    "energy": 14.626734,
+    "hardware_ok": true,
+    "improved_reference_points": [
+      {
+        "E": 15.755871,
+        "T": 36.0,
+        "file": "rx180_T36_N160.json"
+      },
+      {
+        "E": 15.638937,
+        "T": 40.0,
+        "file": "rx180_T40_N160.json"
+      }
+    ],
+    "improves_frontier": true,
+    "max_amp": 0.9998,
+    "max_slew": 2.808407,
+    "min_sampled_pass_fidelity": 0.9971513,
+    "min_sampled_stop_fidelity": 0.9951309,
+    "passband_certified": true,
+    "stopband_certified": true,
+    "target": "rx180",
+    "worst_point": [
+      0.54964,
+      1.00773
+    ],
+    "worst_stop_point": [
+      -2.71077,
+      1.14971
+    ]
+  },
+  "rx180_T40_opt.json": {
+    "L_delta": 20.0,
+    "L_lam": 9.5963,
+    "N": 160,
+    "cells_evaluated": 366568,
+    "certified_pass_lb": 0.997,
+    "certified_stop_lb": 0.9950001,
+    "continuum_certified": true,
+    "duration_T": 40.0,
+    "end_err": 0.0,
+    "energy": 12.313739,
+    "hardware_ok": true,
+    "improved_reference_points": [
+      {
+        "E": 15.638937,
+        "T": 40.0,
+        "file": "rx180_T40_N160.json"
+      },
+      {
+        "E": 12.619626,
+        "T": 42.0,
+        "file": "rx180_T42_N160.json"
+      }
+    ],
+    "improves_frontier": true,
+    "max_amp": 0.9998,
+    "max_slew": 0.695305,
+    "min_sampled_pass_fidelity": 0.9970985,
+    "min_sampled_stop_fidelity": 0.9951001,
+    "passband_certified": true,
+    "stopband_certified": true,
+    "target": "rx180",
+    "worst_point": [
+      -0.25173,
+      0.85023
+    ],
+    "worst_stop_point": [
+      -2.00601,
+      1.14985
+    ]
+  },
+  "rx180_T42N512_opt.json": {
+    "L_delta": 21.0,
+    "L_lam": 9.5402,
+    "N": 512,
+    "cells_evaluated": 544200,
+    "certified_pass_lb": 0.997,
+    "certified_stop_lb": 0.995,
+    "continuum_certified": true,
+    "duration_T": 42.0,
+    "end_err": 0.0,
+    "energy": 11.979488,
+    "hardware_ok": true,
+    "improved_reference_points": [
+      {
+        "E": 12.619626,
+        "T": 42.0,
+        "file": "rx180_T42_N160.json"
+      }
+    ],
+    "improves_frontier": true,
+    "max_amp": 0.99998,
+    "max_slew": 2.98192,
+    "min_sampled_pass_fidelity": 0.9970045,
+    "min_sampled_stop_fidelity": 0.9950045,
+    "passband_certified": true,
+    "stopband_certified": true,
+    "target": "rx180",
+    "worst_point": [
+      0.43748,
+      1.031
+    ],
+    "worst_stop_point": [
+      -2.61066,
+      1.14996
+    ]
+  },
+  "rx180_T42_opt.json": {
+    "L_delta": 21.0,
+    "L_lam": 9.6953,
+    "N": 160,
+    "cells_evaluated": 405480,
+    "certified_pass_lb": 0.9970001,
+    "certified_stop_lb": 0.995,
+    "continuum_certified": true,
+    "duration_T": 42.0,
+    "end_err": 0.0,
+    "energy": 12.276872,
+    "hardware_ok": true,
+    "improved_reference_points": [
+      {
+        "E": 12.619626,
+        "T": 42.0,
+        "file": "rx180_T42_N160.json"
+      }
+    ],
+    "improves_frontier": true,
+    "max_amp": 0.9998,
+    "max_slew": 0.733216,
+    "min_sampled_pass_fidelity": 0.9971479,
+    "min_sampled_stop_fidelity": 0.9951169,
+    "passband_certified": true,
+    "stopband_certified": true,
+    "target": "rx180",
+    "worst_point": [
+      -0.43864,
+      1.03352
+    ],
+    "worst_stop_point": [
+      -2.14084,
+      1.14985
+    ]
+  },
+  "rx90_T29.375_opt.json": {
+    "L_delta": 14.6875,
+    "L_lam": 10.5606,
+    "N": 292,
+    "cells_evaluated": 368856,
+    "certified_pass_lb": 0.997,
+    "certified_stop_lb": 0.995,
+    "continuum_certified": true,
+    "duration_T": 29.375,
+    "end_err": 0.0,
+    "energy": 17.133017,
+    "hardware_ok": true,
+    "improved_reference_points": [
+      {
+        "E": 17.316782,
+        "T": 30.0,
+        "file": "rx90_T30_N128.json"
+      }
+    ],
+    "improves_frontier": true,
+    "max_amp": 0.999807,
+    "max_slew": 8.685084,
+    "min_sampled_pass_fidelity": 0.9970126,
+    "min_sampled_stop_fidelity": 0.9950093,
+    "passband_certified": true,
+    "stopband_certified": true,
+    "target": "rx90",
+    "worst_point": [
+      0.00018,
+      1.14988
+    ],
+    "worst_stop_point": [
+      -2.5059,
+      1.14993
+    ]
+  },
+  "rx90_T30_opt.json": {
+    "L_delta": 15.0,
+    "L_lam": 10.104,
+    "N": 128,
+    "cells_evaluated": 269616,
+    "certified_pass_lb": 0.997,
+    "certified_stop_lb": 0.995,
+    "continuum_certified": true,
+    "duration_T": 30.0,
+    "end_err": 0.0,
+    "energy": 15.704738,
+    "hardware_ok": true,
+    "improved_reference_points": [
+      {
+        "E": 17.316782,
+        "T": 30.0,
+        "file": "rx90_T30_N128.json"
+      },
+      {
+        "E": 15.88786,
+        "T": 31.0,
+        "file": "rx90_T31_N128.json"
+      }
+    ],
+    "improves_frontier": true,
+    "max_amp": 0.9998,
+    "max_slew": 3.6462,
+    "min_sampled_pass_fidelity": 0.9971595,
+    "min_sampled_stop_fidelity": 0.995127,
+    "passband_certified": true,
+    "stopband_certified": true,
+    "target": "rx90",
+    "worst_point": [
+      -0.00072,
+      1.14953
+    ],
+    "worst_stop_point": [
+      -1.80778,
+      1.14971
+    ]
+  },
+  "rx90_T31_opt.json": {
+    "L_delta": 15.5,
+    "L_lam": 10.0911,
+    "N": 128,
+    "cells_evaluated": 230280,
+    "certified_pass_lb": 0.9970003,
+    "certified_stop_lb": 0.995,
+    "continuum_certified": true,
+    "duration_T": 31.0,
+    "end_err": 0.0,
+    "energy": 15.412252,
+    "hardware_ok": true,
+    "improved_reference_points": [
+      {
+        "E": 15.88786,
+        "T": 31.0,
+        "file": "rx90_T31_N128.json"
+      }
+    ],
+    "improves_frontier": true,
+    "max_amp": 0.9998,
+    "max_slew": 2.639956,
+    "min_sampled_pass_fidelity": 0.9971603,
+    "min_sampled_stop_fidelity": 0.9951393,
+    "passband_certified": true,
+    "stopband_certified": true,
+    "target": "rx90",
+    "worst_point": [
+      0.07233,
+      1.14953
+    ],
+    "worst_stop_point": [
+      -2.37679,
+      1.14971
+    ]
+  },
+  "rx90_T38_opt.json": {
+    "L_delta": 19.0,
+    "L_lam": 10.8516,
+    "N": 160,
+    "cells_evaluated": 331488,
+    "certified_pass_lb": 0.997,
+    "certified_stop_lb": 0.995,
+    "continuum_certified": true,
+    "duration_T": 38.0,
+    "end_err": 0.0,
+    "energy": 14.659187,
+    "hardware_ok": true,
+    "improved_reference_points": [
+      {
+        "E": 15.178511,
+        "T": 38.0,
+        "file": "rx90_T38_N160.json"
+      }
+    ],
+    "improves_frontier": true,
+    "max_amp": 0.9998,
+    "max_slew": 3.592765,
+    "min_sampled_pass_fidelity": 0.9971562,
+    "min_sampled_stop_fidelity": 0.9951173,
+    "passband_certified": true,
+    "stopband_certified": true,
+    "target": "rx90",
+    "worst_point": [
+      -0.00036,
+      1.14977
+    ],
+    "worst_stop_point": [
+      -2.60563,
+      1.14971
+    ]
+  },
+  "rx90_T44_opt.json": {
+    "L_delta": 22.0,
+    "L_lam": 10.5133,
+    "N": 160,
+    "cells_evaluated": 422696,
+    "certified_pass_lb": 0.997,
+    "certified_stop_lb": 0.995,
+    "continuum_certified": true,
+    "duration_T": 44.0,
+    "end_err": 0.0,
+    "energy": 12.850053,
+    "hardware_ok": true,
+    "improved_reference_points": [
+      {
+        "E": 13.282678,
+        "T": 44.0,
+        "file": "rx90_T44_N160.json"
+      }
+    ],
+    "improves_frontier": true,
+    "max_amp": 0.984937,
+    "max_slew": 2.854731,
+    "min_sampled_pass_fidelity": 0.9971433,
+    "min_sampled_stop_fidelity": 0.9951028,
+    "passband_certified": true,
+    "stopband_certified": true,
+    "target": "rx90",
+    "worst_point": [
+      0.41715,
+      1.14977
+    ],
+    "worst_stop_point": [
+      -2.12166,
+      1.14985
+    ]
+  }
+}

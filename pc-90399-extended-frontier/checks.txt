@@ -1,0 +1,12 @@
+rx180_T33.25_opt.json N 352 E 15.981021469 saving 0.154311531 nodes 4818 leaves 13 51 OK
+rx180_T34_opt.json N 160 E 15.862881581 saving 0.272451419 nodes 4818 leaves 5 35 OK
+rx180_T36_opt.json N 160 E 14.626733721 saving 1.129137279 nodes 4818 leaves 8 45 OK
+rx180_T40_opt.json N 160 E 12.313739482 saving 3.325197518 nodes 4818 leaves 8 44 OK
+rx180_T42N512_opt.json N 512 E 11.979488274 saving 0.640137726 nodes 4818 leaves 33 120 OK
+rx180_T42_opt.json N 160 E 12.276872354 saving 0.342753646 nodes 4818 leaves 7 52 OK
+rx90_T29.375_opt.json N 292 E 17.133016651 saving 0.183765349 nodes 4818 leaves 15 62 OK
+rx90_T30_opt.json N 128 E 15.704738104 saving 1.612043896 nodes 4818 leaves 6 45 OK
+rx90_T31_opt.json N 128 E 15.412252049 saving 0.475607951 nodes 4818 leaves 7 37 OK
+rx90_T38_opt.json N 160 E 14.659187323 saving 0.519323677 nodes 4818 leaves 9 58 OK
+rx90_T44_opt.json N 160 E 12.85005278 saving 0.43262522 nodes 4818 leaves 12 82 OK
+Passed 11 files. Thresholds for matched / additional pulses: 0.99704 / 0.997002 and 0.99504 / 0.995002.
