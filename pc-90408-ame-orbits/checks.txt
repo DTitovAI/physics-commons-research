@@ -1,0 +1,14 @@
+Field 2 first row 010011 cuts 20 phase counts [19, 45]
+Field 3 first row 001110 cuts 20 phase counts [49, 120, 560]
+Field 3 first row 0110011 cuts 35 phase counts [57, 210, 1920]
+Field 3 first row 0022220 cuts 35 phase counts [57, 210, 1920]
+Ten qutrits, 252 cuts passed
+Six parties of size six, linearized, local and transverse 931 211 720
+Permutation tests 0110011 0110011 projective and signed (42, 42)
+Permutation tests 0110011 0022220 projective and signed (0, 0)
+Permutation tests 0022220 0110011 projective and signed (0, 0)
+Permutation tests 0022220 0022220 projective and signed (42, 42)
+Labeled stabilizer classes at (7,3) 240
+Seven parties, size 4 subgroup and incidences (4, 41)
+Seven parties, size 5 subgroup and incidences (5, 8)
+Binary and odd layers, all 35 triples and 7 shifts passed
