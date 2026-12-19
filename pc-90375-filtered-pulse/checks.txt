@@ -1,0 +1,10 @@
+sigma 4.6649744644931
+N 4 scaled endpoint 1.93588888 largest sampled shifted Fourier ratio 1.35076839
+N 9 scaled endpoint 1.97114707 largest sampled shifted Fourier ratio 1.31821471
+N 16 scaled endpoint 1.98370885 largest sampled shifted Fourier ratio 1.4741824
+N 32 scaled endpoint 1.99183605 largest sampled shifted Fourier ratio 1.58761151
+Reflection, recurrence, exterior samples, shift order and direct quadrature passed
+n 8 scaled trace 0.187090557
+n 24 scaled trace 0.180001289
+n 64 scaled trace 0.177964207
+n 160 scaled trace 0.177248696
