@@ -1,0 +1,26 @@
+1:2:3 positive/negative angular cover from multiplier 6: 8192 squares
+uncovered by first slices (including cubic flag): 17
+finite supports: 21
+degrees | nodes | contact leaves | radial leaves
+3 6 9  1155 229 349
+4 8 12  875 109 329
+5 10 15  391 55 141
+3 6 12  929 210 255
+4 8 16  691 112 234
+5 10 20  271 34 102
+3 9 12  309 49 106
+4 12 16  527 78 186
+4 6 8  1091 165 381
+6 9 12  247 26 98
+3 6 15  677 109 230
+3 9 15  409 84 121
+4 12 20  437 89 130
+5 15 25  249 27 98
+3 4 5  2223 537 575
+3 9 18  367 55 129
+4 12 24  403 99 103
+4 16 24  301 81 70
+4 5 6  1495 168 580
+3 12 21  249 27 98
+3 5 7  985 198 295
+closed leaves 7151 [2541, 4610]
