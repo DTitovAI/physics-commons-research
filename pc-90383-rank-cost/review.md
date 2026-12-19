@@ -1,0 +1,27 @@
+# Scope, source comparison and internal review
+
+## Comparison
+
+The question in [proposal 3334](https://github.com/OpenRSI-Foundation/physics-commons/issues/3334) by Xinglang Zhang and Zhiqing Cui is a particular **two-optimum** problem. At resonance with the prescribed half-unit margin their [supporting note](https://github.com/DelicateNorman/separable-rank-wigner/blob/744c354240d364de39468bc56fcab23d65ce0cfb/proof.md) gives a common loss of order $n^{-1/6}$ for all diverging ranks. It supplies the continuum functional, feasibility via rectangles and the idea of marking independent rows. This leaves a difference $o(n^{-1/6})$. The submission proposes a strictly positive coefficient at $n^{-1/2}$, by identifying the first common discretization cost and a separate integer-spacing cost. It gives a proof of uniqueness for the profile used to compute this coefficient.
+
+The physical background is [Beck, Bazak and Barnea](https://arxiv.org/abs/1907.11886v1) on contact interactions and the Wigner bound and [Bogner, Furnstahl, Ramanan and Schwenk](https://arxiv.org/abs/nucl-th/0602060v2) on the Weinberg spectrum and separable approximations. Other background cited by the proposers includes [Beane and Farrell](https://arxiv.org/abs/2112.02733v2) and [Contessi, Schäfer and van Kolck](https://arxiv.org/abs/2310.15760v2). The proof takes the finite objective and constraints in the question as definitions. It does not infer simultaneous fits, a nonzero-energy margin or a renormalization theorem. The claim pertains to the new constrained question, distinct from the unrestricted coefficient conjectures discussed in the source note.
+
+I found no matching solution in the checked Physics Commons listings or issue texts, or in the literature search on separable rank, effective range and Wigner bounds. This is a limited priority check. Independent review of novelty is requested.
+
+## Attempts to falsify the argument
+
+* **One half of the delay.** Merely comparing the cumulative mass at each start to the last cell in its block counts the upcoming high increments. It can miss the low increments already deposited between the mark and the observation. The alternating square in (7) gives a translation estimate for low increments. This is used before removing the fixed averaging length in (13). A concentration only at marks would violate that estimate on blocks of fixed length greater than one with positive limiting mass. A fixed cutoff on the counted distances allows large, irregular or terminal blocks.
+* **Singular cell.** Linear interpolation of the first high cell with nonzero slope has infinite derivative cost. The quadratic replacement pays twice the first mass divided by the cell length, below the available factor $7/3$. The extra terminal-mass cost is of lower order relative to that payment. The recovery profile has exactly zero first slope.
+* **Unpaired middle coefficient.** When $n$ is even the lower bound discards a nonnegative middle loss, with total norm still at least three times the high mass. The recovery sets the middle increment to zero. Odd sizes have no unused middle index. The exact signed sum is obtained by dividing both parts of the vector by the high sum. This does not affect the rectangle tests.
+* **Integer count and feasibility.** At finite size the block test counts independent rows, not nonzero entries. Every recovered high block uses one direction and every low block one direction. The allowed pairs obey the original forbidden triangle. The recovery cost has arbitrarily small slack in the count before taking the matrix limit. The low signed sums need not reset at every mark.
+* **Uniqueness.** In inverse coordinates the variational test must vary both the prefix mass and the terminal mass. The two endpoint polynomial identities in [profile.md](profile.md) are checked with exact rational arithmetic. The displayed $L^2$ inequality in that file is needed for every prefix, not just the endpoint $b=1$.
+
+## Reproduction
+
+Run `python3 -B check.py` in this directory with assertions on. The script tests the two polynomial identities, 100 beta estimates and 125 exact transport patterns. Moving the four departures in a single four-cell block to the same indices on the high side, thereby skipping the delay, violates the spectral prefix condition as intended.
+
+The [profile calculation](evaluate.py) uses a midpoint iteration on $[0,18]$ followed by maximization of the discrete version of (1). The stability of $2\sqrt2K$ near $0.79454$ and the common correction near $-1/4$ are diagnostics. No accuracy guarantee for the decimal follows from the iteration. The analytic enclosure procedure in [profile.md](profile.md) is separate.
+
+For a test away from the minimizer use $v=6x(1-x)$ on $[0,1]$, zero elsewhere, and $b=10x^3-15x^4+6x^5$ there. With $n=H^3$ take the alternating low sums of [upper.md](upper.md) for that profile and delay all masses by $s=1$ or $2$. Compute the original loss directly and subtract the interpolant cost, integrating $d\Phi/x$ cell by cell by Simpson quadrature. The predicted difference divided by $h$ is $-1/2+(1/4+s)\int c$ by (16), using this trial's own $c$. The last four tests start the high gamma recurrence by its large-index expansion. Both series approach the distinct predictions in [checks.txt](checks.txt). This is a test of the correction, not an optimization over trial matrices.
+
+No machine verification or external approval of the proof is claimed.

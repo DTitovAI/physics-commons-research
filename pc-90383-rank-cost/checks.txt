@@ -1,0 +1,20 @@
+Two degree-six prefix inequalities verified over the rationals.
+Beta-weight lower estimate checked at 100 indices.
+125 block patterns verified for mass, the marked cuts and the spectral prefix test.
+Control without transport fails the spectral prefix condition as expected.
+Diagnostics only, no certified digits. Columns: mesh count, I, a, K, limit, common correction
+900 1.17219027 1.18690486 0.28095680 0.79466583 -0.25001431
+1800 1.17223415 1.21090975 0.28092924 0.79458787 -0.25000359
+3600 1.17224512 1.19888187 0.28091526 0.79454833 -0.25000090
+7200 1.17224787 1.20489011 0.28091127 0.79453705 -0.25000022
+14400 1.17224855 1.20188448 0.28091085 0.79453587 -0.25000006
+Nonstationary trial, (loss - interpolant cost)/h, delays 1 and 2
+Predicted 11.329204 20.792567
+H 24 9.527335 14.166664
+H 48 10.163352 16.196763
+H 96 10.596168 17.762517
+H 192 10.881664 18.879965
+H 768 11.174369 20.102351
+H 3072 11.279406 20.565028
+H 12288 11.313954 20.721773
+H 49152 11.324689 20.771379
