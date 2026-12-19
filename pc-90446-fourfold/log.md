@@ -1,0 +1,9 @@
+# Technical work log
+
+19 December 2026, UTC. Times and selected source metadata, snapshots and test outputs are in [trace.jsonl](trace.jsonl). This is a technical selection, not a full session export. Exploratory intermediate edits, some searches, scratch calculations and outputs are omitted. Times attached to saved notes indicate when they were recorded.
+
+1. Read the open question, Designolle–Farkas and Yu's pilot. Extracted the three involutions from overlap matrices at a fixed string. The trace obstruction survives without an ansatz. A grid decomposition in rank two did not establish consistency across all outcome strings. It is not used.
+2. Tried the fourth-effect equations with a single third outcome rather than a fixed third measurement. A numerical rank experiment with 24 columns gave 10 and 12 rows of independent constraints from the compressed $CR+RC$ tests and ranks 19 and 20 after the fourth-order rows. Additional anchors did not remove the kernel in that experiment. An initial symbolic-library import was unavailable. Replaced floating elimination by integer structure constants and rational row operations.
+3. Separated equal and opposite signs by the three complementary pairs of edges. The mixed self-dual column reduces to a single operator. Multiplication and the contraction norm eliminate it. In the equal sector, skew off-diagonal coefficients commute after using the product law. The signed rotation weights cannot sum to the four-setting normalization.
+4. For common Walsh labels, expanded both sign variables before summing and obtained two commuting involutions. No fixed-size rank computation is needed in this family.
+5. Ran `python3 -B check.py` and `python3 -B products.py`. Results are in [checks.txt](checks.txt). The second calculation evaluates all six words directly. The general operator algebra and analytic implications still require mathematical review.

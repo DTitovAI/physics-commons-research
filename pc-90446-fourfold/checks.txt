@@ -1,0 +1,12 @@
+$ python3 -B check.py
+sector 1 rank 19 nullity 5
+sector -1 rank 20 nullity 4
+PASS. Spin multiplication and the completeness contradiction are proved in proof.md.
+
+$ python3 -B products.py
+sector 1 rank 19 nullity 5
+sector -1 rank 20 nullity 4
+PASS. Spin multiplication and the completeness contradiction are proved in proof.md.
+All 24 columns agree by direct matrix products, sector 1
+All 24 columns agree by direct matrix products, sector -1
+PASS: reversed orientation and sample Walsh actions
