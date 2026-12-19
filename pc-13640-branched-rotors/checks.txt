@@ -1,0 +1,8 @@
+Direct spherical pairings versus label contractions: 251 exact matches
+Pair and square tests: 144 positive, smallest certified numerator > 1388746964 / 10^14
+interlaced certified numerator > 19721042397 / 10^14
+passive branches certified numerator > 1035288475624 / 10^14
+shared factors outside theorem certified numerator > 345974592262 / 10^14
+marked descendant outside theorem certified numerator > 171358439838 / 10^14
+Taylor error bound below 10^-12: True
+Marked transition decreases from (0,1) to (1,1) at J=1/4.

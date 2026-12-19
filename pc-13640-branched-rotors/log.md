@@ -1,0 +1,8 @@
+# Development record
+
+The [technical record](trace.jsonl) contains selected UTC events on 2026-12-19, including retrieval metadata, technical drafts, code and exact test output. This is a partial record. Some searches, exploratory calculations and editing steps are omitted. The final files supersede earlier versions.
+
+* 17:49–17:53 UTC. Compared the public question, noninteracting theorem, finite-graph challenge and version 5 of the bond-energy study. Distinguished individual-edge derivatives from derivatives of arbitrary order. Used the nonnegative input vector of a power insertion against a point mass at the lowest harmonic label.
+* 17:58–17:59 UTC. An insertion on a chord gives a two-label ratio which can decrease. Instead integrate the unmarked side of the chord first. Derived the two-point covariance formula for a product of branch sequences. Checked preservation of decreasing adjacent ratios by the exponential step at a contact, including the killed endpoint. Used the one-step neighbor bounds on both sides of an adjacent pair to compare the second powers.
+* 18:00–18:01 UTC. Wrote the face-tree proof. Ran **python3 -B check.py** with Python 3.12 using rational arithmetic. All 251 moment comparisons agreed. All 144 distinct-edge tests with exponents one and two on a branching hexagon gave a positive certified lower bound. The simultaneous Taylor remainder for each numerator was below 10^-12. See [test output](checks.txt).
+* 18:03 UTC onward. Added the block and passive network extensions. Documented two failures of possible generalizations. Positive checks of individual cases outside the theorem do not give a general extrapolation.
