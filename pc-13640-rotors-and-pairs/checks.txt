@@ -1,0 +1,11 @@
+K 15 O(4) square, two-column / prediction: 0.9991662121044933 1.122258727764177
+K 45 O(4) square, two-column / prediction: 0.9999210848616971 1.0371956854436992
+K 135 O(4) square, two-column / prediction: 0.9999916559734638 1.0120496495813642
+K 240 O(4) square, two-column / prediction: 0.999997387802709 1.0067365121357026
+K 10 rank deficit ratio / prediction 1.1023378188276927
+K 40 rank deficit ratio / prediction 1.0242343075640674
+K 160 rank deficit ratio / prediction 1.0060047716237313
+K 480 rank deficit ratio / prediction 1.0019981644895815
+label cutoff 1 rational covariance (decimal display) 0.00046028373751508386
+label cutoff 3 rational covariance (decimal display) 0.0013186426078833468
+label cutoff 6 rational covariance (decimal display) 0.0014815563136930214
