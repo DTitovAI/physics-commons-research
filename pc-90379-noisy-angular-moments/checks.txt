@@ -1,0 +1,5 @@
+0.43574412649 < s < 0.43574412652
+1.07456289995 < Z < 1.07456289996
+10.17919 < k lambda_star/s < 10.17920
+width = 1/100000, all endpoint tests use rational arithmetic
+exterior Laurent identity passed at 3 arguments, dropping the negative powers failed at all 3
