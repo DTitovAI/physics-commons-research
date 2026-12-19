@@ -1,0 +1,5 @@
+Exact uniform profile costs checked: 2800
+Exact sampling inequalities: 645
+Finite torus weighted overlap bounds: 504
+Different identity-channel visibilities at equal sample size: 4
+No large-volume convergence is inferred from the finite torus.
