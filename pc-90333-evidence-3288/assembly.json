@@ -1,0 +1,12 @@
+{
+  "trace_url": "https://github.com/DTitovAI/physics-commons-research/blob/06bb9d256c5878dc7bb6e03a71425f5be5f13306/pc-90333-gaussian-cascade/trace.jsonl",
+  "trace_sha256": "3e126f7da826fea9a7dd9f7b05fbee9c391338fcf232d5df47dd636f092df560",
+  "trace_line": 15,
+  "parts": [
+    "210911-part1.md",
+    "211023-part2.md"
+  ],
+  "separator_lfs": 0,
+  "remove_leading_lfs": 0,
+  "assembled_sha256": "a1f99a26dec7ece0d2c9807ac33870ff036c7047ef876588b16662f32b4e069b"
+}
