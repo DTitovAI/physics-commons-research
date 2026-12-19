@@ -1,0 +1,11 @@
+Bessel checks 1120
+mode  2, maximum scaled corrected/split value -0.96859051
+mode  3, maximum scaled corrected/split value -1.2498042
+control at x=1e-7, base 4.0018389, corrected -1.2498042
+mode  4, maximum scaled corrected/split value -2.2223464
+mode  7, maximum scaled corrected/split value -5.1391425
+mode 13, maximum scaled corrected/split value -10.972418
+curvature max 2.636, x 60, phase trial Q/D -0.93621391, mismatch < 5e-9
+curvature max 39.000, x 60, phase trial Q/D -0.72619252, mismatch < 5e-9
+curvature max 399.000, x 60, phase trial Q/D -0.66613902, mismatch < 5e-9
+PASS on sampled tests only
