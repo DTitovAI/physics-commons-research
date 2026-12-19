@@ -1,0 +1,8 @@
+narrow tilt, margins and tails certified
+broad normalized positive second moment lower bound [0.03415720833333333333333333333333333333333 +/- 5.75e-42]
+absolute tail mass and second moment upper bounds [0.028340588367200122534089161699233155514325 +/- 5.94e-43] [0.012155469620368225788972526151779165855111 +/- 3.27e-43]
+broad sign comparisons certified
+Finite estimates only. The interpolation identities and the physical limit require the proofs.
+Independent evaluations of (4) and (6): 84 comparisons, all within 1e-10
+Translated current and periodized line kernel: 6 comparisons within 1e-7
+Exact support-edit comparisons 16129
