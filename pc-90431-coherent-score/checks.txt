@@ -1,0 +1,4 @@
+Coherent sphere integral and squared error bound, complex Hermitian cases: 22
+Symmetric purification compression identity: 4 sizes
+Diagonal loss example, all 361 splits up to 19+19: passed
+These are diagnostic checks, not a validation of the asymptotic theorem.
