@@ -1,0 +1,7 @@
+65 angles including both endpoints, all 40 outputs in each test
+unitary derivative rank 29 throughout
+minimum 29th singular value 0.15397547
+maximum 30th singular value 3.2157374e-16
+minimum normal eigenvalue 0.083333333
+maximum exchange residual 1.4213748e-16
+minimum error if exchange term dropped 0.071910295

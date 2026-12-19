@@ -1,0 +1,6 @@
+error with omitted repeated-row factor 0.000551
+extra photons 1 coefficient -0.0830340250119 absolute discrepancy 1.02e-16
+error with omitted repeated-row factor 0.000212
+extra photons 2 coefficient -0.100606757097 absolute discrepancy 8.33e-17
+error with omitted repeated-row factor 5.79e-05
+extra photons 3 coefficient -0.0887330154502 absolute discrepancy 8.53e-17
