@@ -1,0 +1,29 @@
+Arc, shell, far-tail, qubit and trine constants passed with rational arithmetic.
+40 polynomial survival-integral checks passed.
+k p scaled_distance s largest sampled intersection ratio
+1 0.99992 0.05 0.999996000 0.954531
+1 0.99992 1.0 0.999919994 0.528281
+1 0.99992 3.0 0.999759981 0.063133
+2 0.999995 0.05 0.999999875 0.966589
+2 0.999995 1.0 0.999997500 0.624241
+2 0.999995 3.0 0.999992500 0.259392
+256 0.9995 0.05 0.999999902 0.976647
+256 0.9995 1.0 0.999998046 0.738871
+256 0.9995 3.0 0.999994138 0.456252
+262144 0.50001 0.05 0.999999809 0.977359
+262144 0.50001 1.0 0.999996185 0.740731
+262144 0.50001 3.0 0.999988556 0.460349
+Trine outside proven range. Constant-test sample 0.319650 > 0.25.
+This refutes the extended pair test only. No conclusion against joint measurability.
+Uncorrected live weight at one trine sample: 4/3 > 1.
+Analytic inequalities, not sampling, establish the theorem.
+Gaussian cut p 0.50010 max error h=1e-3 0.00012498 h=1e-9 1.25e-10
+Gaussian cut p 0.51000 max error h=1e-3 0.00012493 h=1e-9 1.2495e-10
+Gaussian cut p 0.65000 max error h=1e-3 0.00011376 h=1e-9 1.1375e-10
+Gaussian cut p 0.75000 max error h=1e-3 9.3781e-05 h=1e-9 9.375e-11
+Gaussian cut p 0.90000 max error h=1e-3 0.00015493 h=1e-9 1.55e-10
+Gaussian cut p 0.99000 max error h=1e-3 0.00023995 h=1e-9 2.4005e-10
+Gaussian cut p 0.99900 max error h=1e-3 0.00024907 h=1e-9 2.49e-10
+Replacing 2p-1 by p halves the limiting mass at p=3/4.
+Tetrahedron, 160000 paths, largest absolute matrix residual 0.0018298
+No claim of a formal proof from finite experiments.
