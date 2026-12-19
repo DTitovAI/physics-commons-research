@@ -1,0 +1,6 @@
+root, bag pressure, D(0) in test units 2.0427869427 0.1940819437 -1.98409989
+Bessel integral error and Laue error below 1e-12
+3D trace vs 5D radial transform at five transfers within 1e-10
+grid ratio 1.0521338297, unnormalized all-ones form -1544.53551653
+Coulomb diagonal obstruction checked algebraically at three mass ratios
+PASS
