@@ -1,0 +1,5 @@
+2001 endpoints, both squared density tests below 0.996, objective margin above 1e-5
+full design problem, constructive lower bound 0.67545
+restricted continuum optimization, upper bound 0.67627, enclosure width 0.00082
+unrestricted split upper bound 0.67814, remaining width 0.00269
+two extreme halves alone cannot certify an upper bound below 0.67804

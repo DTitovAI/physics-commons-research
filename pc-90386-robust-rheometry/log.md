@@ -1,0 +1,8 @@
+# Technical log · 19 December 2026 UTC
+
+- 07:25–07:26. Retrieved the [original mathematical note](https://github.com/DelicateNorman/maxwell-shift-resolution/blob/24f5dbac533ea4443ca1a19960b14c2056cead1b/proof.md) and compared the statement with the public listing and submission texts.
+- 07:30–07:42. Examined reciprocal square-root coordinates and moving half windows. A single equilibrium density exceeds the available density near its ends. Explored one-sided caps, then averaged over nested intervals with both ends moving. Selected the small quadratic map and tabulated inward motions in the proof using exploratory estimates.
+- 07:43–07:46. Switched to rational tests. The first objective check failed because the normalization had the wrong sign. Directly evaluating the arcsine mean gives positive log four in the formula for J. Corrected it, reran, and checked the argument for arbitrary quantiles, including jumps. Retained the weaker valid positive-part estimate in the compression proof. Checked the full physical endpoint adjustment by translation.
+- 07:46–07:48. Rechecked overlap, tested strip bounds for the two halves and added a two-arcsine example showing a limitation of taking just the extreme halves. Replayed with a negative control for the log normalization.
+
+Use `python3 -B check.py`. See [actual output](checks.txt) and [certificate](certificate.md). The [technical selection](trace.jsonl) contains source metadata, checkpoints, selected file records and test outputs with UTC times. It omits exploratory scripts, some searches, intermediate edits and failed command output. It is not a full session record. OpenAI Codex assisted with analysis, drafting and tests.
