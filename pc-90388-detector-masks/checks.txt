@@ -1,0 +1,13 @@
+dependent False columns 24 max nonzero difference / sum 1 2
+dependent True columns 36 max nonzero difference / sum 1 2
+N 4 M 64 circle fourth moment 7/4 seed square mean 2/65
+N 16 M 4096 circle fourth moment 31/16 seed square mean 2/4097
+N 64 M 262144 circle fourth moment 127/64 seed square mean 2/262145
+N 256 M 16777216 circle fourth moment 511/256 seed square mean 2/16777217
+level 1 twice increment 32 replacement 140
+level 2 twice increment 8 replacement 28
+level 3 twice increment 118 replacement 118
+settings 2 ideal upper error at 1000000 rounds 0.00282843
+settings 3 ideal upper error at 1000000 rounds 0.00278769
+settings 4 ideal upper error at 1000000 rounds 0.00273205
+Finite identities passed. The infinite-dimensional argument requires mathematical review.
