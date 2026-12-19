@@ -1,0 +1,10 @@
+degrees (3, 3, 3, 5, 5, 5) coefficients 13824 min 2390963939142659/5308416000000 max 165834088271129633/26542080000000
+All 64 corners verified, determinant bound survives detuning perturbations.
+Cleared secant formula verified on two exact laws including a triple center.
+Direct 24-center polynomial expansion verified for orders 2 through 9.
+Five polar identities and the signed-product identity verified in five independent entries.
+Printed low moments and midpoint substitutions verified.
+Constant pivots verified for L, B, H, R and J.
+Row minors degrees [3, 2, 3] gcd 1 in both charts over Q and mod 10007
+Final pair degrees [4, 3] gcd 1 in both charts over Q and mod 10007
+Control without order nine leaves a nonconstant homogeneous quartic in the last test.
