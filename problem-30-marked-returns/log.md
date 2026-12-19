@@ -1,0 +1,12 @@
+# Research log · problem 30
+
+Dates are UTC on December 19, 2026. Times are approximate milestones from the selected development record.
+
+- 21:14–21:19. Read the task constraints and build a Taylor search map. Locate saddle coordinates by return-map root finding. Use the reversing section to find a connection and rotate to a less curved portion. Refine shooting in extended precision. The search software is not used for proof.
+- 21:20–21:22. Test two near-saddle waiting locations and two chains. The checker accepts 7/125 and then 277/5000. Shrinking the energy stresses the projection of quadratic errors, especially where the expanding and contracting directions almost coincide.
+- 21:22–21:25. Replace the two waits by one, connecting the half trajectories near the second saddle. A join fails an inverse-image test. Account for the matching defect in the width computation. The 13/250 certificate passes. Shift the waiting box toward the two excursions. The .0515 trial with offsets 64 and 64 fails to produce widths. Scan offsets and solve with .0516, centered at half the independent offsets.
+- 21:26–21:29. Enclose the energy input as an interval in separate tests. Build reversed routes and interpolated connectors. Verify exactly that the two markers do not intersect any competing location, including the connectors. The connectors themselves need not be disjoint. Keep them outside the scoring file.
+- 21:29–21:31. Regenerate all three sets of rational data. Compare bytes and rerun interval tests and both official point-energy calls. The two primary checks give L3. Freeze scientific work before administrative comparison. A separate isolated Python run confirmed the primary verdict.
+- Internal cross-check. Count closed routes by direct departure time recurrence up to length 1800 using delays 11 and 13. This agrees with the equal-delay enumeration with 12 and 12. The erroneous choice 11 and 11 already differs at length 422. The comparison of symbols uses the isolated marker, not the sign of every point in the junction. The graph estimate from the benchmark does not itself check the inverse-equation degree argument.
+
+[Technical selection](trace.jsonl) includes intermediate code, failures described in notes, commands rendered with portable file paths, and outputs. Technical timestamps indicate when each item was saved, including collection of some earlier checks. This is a selection, with exploratory sweeps, intermediate versions and outputs omitted. The task files are not included.

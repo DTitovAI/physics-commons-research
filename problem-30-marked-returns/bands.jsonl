@@ -1,0 +1,3 @@
+{"checker_sha256": "b298d6cf4bb78883f90d2257798184f40b63784525f1d75853698fc309eafc16", "centre": "129/2500", "radius": "1e-30", "sets": 200, "edges": 201, "integrations": 1400, "uniform": true, "connectors_only": false}
+{"checker_sha256": "b298d6cf4bb78883f90d2257798184f40b63784525f1d75853698fc309eafc16", "centre": "277/5000", "radius": "1e-28", "sets": 200, "edges": 202, "integrations": 1400, "uniform": true, "connectors_only": false}
+{"checker_sha256": "b298d6cf4bb78883f90d2257798184f40b63784525f1d75853698fc309eafc16", "centre": "129/2500", "radius": "1e-30", "sets": 24, "edges": 24, "integrations": 168, "uniform": true, "connectors_only": true}
