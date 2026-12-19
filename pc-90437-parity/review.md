@@ -1,0 +1,11 @@
+# PC-90437 · Scope and attempts to falsify the bound
+
+[Qingyun Qian's problem](https://github.com/OpenRSI-Foundation/physics-commons/issues/3561) asks about the exact bound at von Neumann order. [Hirche and Reeb](https://arxiv.org/abs/1706.09752) supply the conjecture, duality and the chain identity used in Section 6. [Hirche, Guan and Tomamichel](https://arxiv.org/abs/2305.02589) discuss other entropy orders. [Henry's paper](https://doi.org/10.5281/zenodo.23925454) proves a structured sharp result. Our example in Section 1 lies outside its rank-one-block hypotheses. Conversely we do not establish the exact claim on every pair Henry covers by the norm condition alone.
+
+The proposed additions are the common-split identity and comparison, the dimension-independent constants in (1), and the sharper sufficient tests. A difference between two signs of the bias can destroy a claim made for one orientation. Equation (5) averages both orientations of each spectral pair, and (6) averages both bias signs. No tensor-product rule at each fixed split is assumed.
+
+The difficult cases include singular endpoint states and effects with nontrivial kernel. At interior biases the average-support restriction gives strict positivity, while at the endpoints the proof uses only positive semidefiniteness and a compression to the support of $P$. The weighted integral to the endpoints follows by monotone convergence. Tests also include rank-deficient matrices and exact erasure-channel equalities.
+
+The duality identity was checked on independently constructed dual states via positive square roots. The spectral quadrature checks use well-conditioned averages to limit numerical error. The scalar certificate requires only rational arithmetic. Floating point tests support the underlying formulas but cannot settle the open sharp inequality.
+
+The step which would be needed to remove the allowance is particularly delicate. Both local response functions decrease with the bias. Feeding the square roots of the desired biases into (6) can reduce the product even in a commuting example, as tested at the end of the program. This blocks a direct monotonicity argument. No external validation of the proposed proof is claimed.

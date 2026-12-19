@@ -1,0 +1,20 @@
+Exact rational certificate: log bounds, quadrature, 289 coefficients passed
+Least coefficient and first minimizing indices: 44751661/17708090400 11 16
+Weak-signal test (relative operator norm <= 4/5): passed
+49 erasure saturation tests passed
+Common split at zero, largest error 4.16e-17; least positive-bias slack 0.00041
+144 spectral tests, least observed ratio 1.00056275, largest duality error 1.81e-14
+Instances satisfying sharper test among 36 nonsingular checks: 36
+Control for the lost bias passed. These numerical checks are not a proof.
+
+Qingyun Qian, proposal verifier on one example only:
+{
+  "status": "SATISFIES_BOUND",
+  "d1": 2,
+  "d2": 2,
+  "s1": 0.808351523370072,
+  "s2": 0.808351523370072,
+  "H_Z_given_B1B2": 0.9531358706257138,
+  "erasure_upper_bound": 0.963270861405428,
+  "margin_upper_minus_H": 0.010134990779714137
+}
