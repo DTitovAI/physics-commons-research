@@ -1,0 +1,14 @@
+Q, K, ratio, least upper slack, same-stage lower slack 8 5000 16777216 44 8
+Q, K, ratio, least upper slack, same-stage lower slack 2 7000 16777216 5764 8
+Q, K, ratio, least upper slack, same-stage lower slack 3 8000 16777216 6144 8
+Q, K, ratio, least upper slack, same-stage lower slack 4 9000 16777216 6524 8
+Q, K, ratio, least upper slack, same-stage lower slack 6 11000 16777216 7284 8
+Q, K, ratio, least upper slack, same-stage lower slack 8 13000 16777216 8044 8
+Q, K, ratio, least upper slack, same-stage lower slack 9 14000 16777216 8424 8
+Q, K, ratio, least upper slack, same-stage lower slack 24 29000 16777216 14124 8
+Q, K, ratio, least upper slack, same-stage lower slack 100 105000 16777216 43004 8
+Q, K, ratio, least upper slack, same-stage lower slack 10000 10005000 1073741824 3805004 8
+basis dimension and determinants on/off curve 3 0 1
+basis dimension and determinants on/off curve 4 0 3800
+basis dimension and determinants on/off curve 6 0 -28800000
+These checks do not simulate the Euler evolution.

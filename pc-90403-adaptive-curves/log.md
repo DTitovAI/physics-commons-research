@@ -1,0 +1,9 @@
+# Development and tests · 19 December 2026 UTC
+
+I checked the proposal's fixed-point and net arguments. Refining the net alone loses the entire exponent in two dimensions. The next test was to use an elongated rectangle when a small value also has a small derivative singular value. Its area can be charged against the single-order probability estimate. Removing a boundary collar first makes the argument uniform. Local inversion then identifies the bad components, and polynomial approximation on fixed complex neighborhoods gives a count by simple intersections. I tested signed cancellation and exact bounds separately.
+
+A later comparison located issue 3668 and then issue 3673. The latter already has a stronger count. I retired the initial count as a proposed contribution. Earlier trace entries on that diagnostic refer to this superseded approach.
+
+The new direction was to allow the different order tests to move to separate labels and count failed orders along entire curves. The derivative estimates of issue 3673 made it possible to rescale all the blocks by position within the list of orders. The original slack runs out at nine in this calculation. Increasing the amplitude exponents and the ratio of stage sizes permitted an arbitrary fixed list length. For all polynomial coefficients simultaneously, an incidence determinant followed by gridding faces and critical points replaced a union over curves. [Limitations](review.md).
+
+The [UTC record](trace.jsonl) contains selected retrieval metadata, technical checkpoints, file records and test results. Some revisions are represented by metadata only. It omits some searches, explorations, edits and command output. It is a technical selection, not a complete session export. OpenAI Codex assisted with research, derivation, verification and drafting. Independent review is pending.
