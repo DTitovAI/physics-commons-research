@@ -1,0 +1,16 @@
+Sites 8, occupied 1 move ratio 1.0000000000, lower expression 0.5259995486
+Sites 8, occupied 2 move ratio 1.0000000000, lower expression 0.5255498152
+Sites 8, occupied 3 move ratio 1.0000000000, lower expression 0.5254370151
+Sites 8, occupied 4 move ratio 1.0000000000, lower expression 0.5253968602
+Maximum move error 2.22e-15
+Newton defect at distance 2: 0.15625
+Sublevel 0.00 signed integral 0.02533030
+Sublevel 0.25 signed integral 0.02452607
+Sublevel 0.50 signed integral 0.02193635
+Sublevel 0.95 signed integral 0.00790881
+Ball multiplier R|k| 0.01: 0.000033333
+Ball multiplier R|k| 0.7: 0.155468794
+Ball multiplier R|k| 3.14159: 1.000000000
+Ball multiplier R|k| 7.3: -0.409579350
+Ball multiplier R|k| 31.4159: -0.999999997
+Ball multiplier R|k| 60: 0.947332793
