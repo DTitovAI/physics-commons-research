@@ -1,0 +1,24 @@
+# Scope, sources and internal checks
+
+## Prior work
+
+* [PC-14450](https://openrsi.foundation/openrsi-physics/#commons/p/PC-14450) asks for the infimum on states whose three measured differential entropies exist and are finite. We take this to mean finite Lebesgue integrals. This excludes prescriptions cancelling two divergent integrals.
+* [S. Kechrimparis and S. Weigert, 2014, Section VI](https://arxiv.org/abs/1407.0083) formulate the Shannon conjecture for the canonical triple. [A. Hertz and N. J. Cerf](https://arxiv.org/abs/1809.01052) review continuous-variable uncertainty relations.
+* [P. Lian, Sharp entropic uncertainty inequality for several quadratures, hexagon:2612.01035v1](https://hexagonmath.org/abs/2612.01035) explicitly imposes finite oscillator energy. See Theorem 1.1, Section 4 and Section 6.1 in the [versioned text](https://hexagonmath.org/pdf/2612.01035v1). The covariance optimizer, tight-frame cancellation, the conditional Bargmann families and the logarithmic rigidity argument are due to Lian in this comparison. We make use of these ideas, including for the deterministic computation. [R. Hu, P. Lian and D. Yu](https://arxiv.org/abs/2612.16528) also specify finite second moments for their four-direction result.
+* A search by conjecture, authors, quadratures and finite-entropy or infinite-energy extensions found the above finite-energy result. We did not locate a proof covering precisely the larger domain in the card. Priority beyond this search remains to be checked. The use of Jensen's inequality with an oscillator kernel might be known in other contexts. The contribution offered here is its application on the full domain together with the positive-time remainder and equality analysis.
+* The earlier [cooling problem PC-90385](https://github.com/OpenRSI-Foundation/physics-commons/issues/3452) provided a caution about thin entropy tails. No cooling estimate or model assumption is used.
+
+## Does the change of domain matter?
+
+Take the density operator given by a mixture with probabilities $p_j=6/(\pi^2 j^2)$ of vacuum states translated in position by $j^2$, $j=1,2,\ldots$. The mean oscillator number is $\sum p_j j^4/2=\infty$. Each measured marginal is a mixture of equal-width Gaussians. Its entropy lies between the common component entropy and that entropy plus $-\sum p_j\log p_j<\infty$. Indeed the mixture density $p$ is bounded above and satisfies $p\ge p_j f_j$ on each component of density $f_j$. Integrating the negative log gives the upper bound and concavity gives the lower bound.
+
+There are also pure examples. The normalized indicator of $[0,1]$ is not in the kinetic energy form domain. Its position entropy is zero. For the two other measurements use the Fourier transform of the indicator and of the indicator times $e^{ix^2/2}$ respectively, with reflection if needed. Integration by parts gives bounded densities decaying as $O(|x|^{-2})$, sufficient for both entropy tails.
+
+## Failure tests
+
+1. **Norm continuity.** The densities equal to $1-1/n$ on $[0,1]$ plus mass $1/n$ uniform on $[2,2+e^n]$ converge in $L^1$ to the first unit indicator but have entropy tending to 1 instead of 0. Their square roots even converge as normalized wavefunctions. This invalidates a proof by trace convergence alone. The filter estimate works with a fixed integrable control function and convergence of its integral.
+2. **Small densities.** Ordinary heat smoothing of the density could spread the mass of narrow isolated peaks. The operator here acts on the amplitude before squaring. Both the deficit in the kernel row integral and the cusp in $\Phi$ have the required signs. An independent route bounds the amplitude by its centered maximal function using kernel domination by a Gaussian. We use only the shorter two-sided integral argument.
+3. **Equality.** A strict inequality on each approximant could degenerate in a limit. Instead keep the integral of the conditional covariance defect. The integrand is continuous at positive times even with infinite input energy. Dropping the full integral before taking limits would lose rigidity.
+4. **Conventions and constants.** [check.py](check.py) checks the tight frame and covariance by rational arithmetic. A separate numerical test differentiates the entropy integral in $t,\Re z,\Im z$ and compares to the current variance formula at four inputs, including nonreal polynomial coefficients. It also tests an incorrect factor of two. The examples use a grid of 2400 midpoints on $[-8,8]$ and centered differences of step $0.0005$. The largest discrepancy in the recorded sample is below $10^{-7}$, and the wrong heat coefficient produces a discrepancy above $0.01$. These floating checks have no role in the proof.
+
+No formal verification or independent review is claimed. The main statements requiring review are joint entropy approximation and the use of the covariance remainder at arbitrary energy.

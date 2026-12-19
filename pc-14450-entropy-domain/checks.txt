@@ -1,0 +1,10 @@
+frame and squeezed covariance identities passed
+three-entropy minimum 3.432856383113
+mixture 10   mean number 124.212   mixing entropy 1.236293
+mixture 100   mean number 103471.967   mixing entropy 1.570208
+mixture 1000   mean number 101534911.050   mixing entropy 1.628091
+t 0.65  Lh +0.00000000   -qV -0.00000000   qW 0.00000000   error 0
+t 0.70  Lh -0.52267678   -qV -0.52267671   qW 0.00730782   error 6.7e-08
+t 1.20  Lh -0.06229921   -qV -0.06229919   qW 0.04715189   error 1.43e-08
+t 0.90  Lh -0.21245257   -qV -0.21245252   qW 0.11250679   error 4.26e-08
+wrong half-strength heat term detected
