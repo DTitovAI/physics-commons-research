@@ -1,0 +1,28 @@
+radial bounds passed
+sector 0 grid bound 6231/200 interpolated 1778903/57600
+sector 1 grid bound 7901/200 interpolated 2259863/57600
+sector 2 grid bound 1017/20 interpolated 582667/11520
+unique real double point 0 281131119700263/50000000000000 64895053760967/25000000000000
+unique real double point 1 1198552186222163/100000000000000 905494441056401/100000000000000
+unique real double point 2 2005687854961989/100000000000000 1833738542780021/100000000000000
+unique real double point 0 594878125258001/25000000000000 835195936760019/50000000000000
+exhausted 0 complex 3 6 {'nodes': 6611, 'L12': 2463, 'L18': 4, 'rotated': 830, 'imag': 9}
+progress 0 0 10000
+progress 0 2 10000
+progress 0 1 10000
+exhausted 0 complex 1 6 {'nodes': 11287, 'L7': 292, 'L12': 2789, 'rotated': 2545, 'imag': 18}
+exhausted 0 complex 2 6 {'nodes': 12657, 'L12': 2828, 'rotated': 3486, 'imag': 15}
+exhausted 0 complex 4 6 {'nodes': 5293, 'L12': 2082, 'L18': 218, 'rotated': 338, 'imag': 9}
+exhausted 1 complex 1 3 {'nodes': 2575, 'L12': 1248, 'rotated': 26, 'imag': 14}
+exhausted 1 complex 2 3 {'nodes': 2277, 'L12': 1116, 'rotated': 13, 'imag': 10}
+exhausted 2 complex 0 1 {'nodes': 4803, 'L7': 587, 'imag': 52, 'L12': 1759, 'root': 4}
+exhausted 1 complex 0 3 {'nodes': 9339, 'L7': 1063, 'imag': 23, 'rotated': 1462, 'L12': 2122}
+exhausted 1 real 0 1 {'nodes': 437, 'L7': 97, 'rotated': 63, 'root': 2, 'L12': 57}
+exhausted 2 real 0 1 {'nodes': 497, 'L7': 121, 'L12': 123, 'root': 5}
+exhausted 0 real 0 1 {'nodes': 2467, 'L7': 137, 'rotated': 630, 'root': 6, 'L12': 461}
+exhausted 0 complex 5 6 {'nodes': 4859, 'L12': 1551, 'L18': 679, 'rotated': 195, 'imag': 5}
+progress 0 0 20000
+progress 0 0 30000
+progress 0 0 40000
+exhausted 0 complex 0 6 {'nodes': 46489, 'L7': 2040, 'imag': 28, 'rotated': 14810, 'L12': 6341, 'root': 26}
+PASS. All real and upper half-plane sector boxes exhausted.
