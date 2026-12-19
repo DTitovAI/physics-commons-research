@@ -1,0 +1,3 @@
+Exact: R derivatives -14, 150. Quadratic boundary remainder 1/2 -> 0
+Exact sample checks: leading boundary dissipation and bulk damping passed
+Numerical only: R_infty 0.82007413, H_infty 0.45764502, c_* 0.16164747
