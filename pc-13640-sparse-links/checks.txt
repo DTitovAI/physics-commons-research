@@ -1,0 +1,5 @@
+Exact coefficient checks through degree 12: 1300
+Restoring a fourth link, change of second coefficient: 1/8
+Conditional moment minor for two direct labels: -1/144
+Fourth order obstruction checked for 81 matrices
+Leading joint and endpoint identities through degree 8 checked on 256 matrices

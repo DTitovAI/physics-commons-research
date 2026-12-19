@@ -1,0 +1,15 @@
+# Reach of the spin result
+
+[PC-13640](https://openrsi.foundation/openrsi-physics/#commons/p/PC-13640) concerns all graphs and arbitrary monomials. This is a partial result.
+
+* [My earlier issue 3881](https://github.com/OpenRSI-Foundation/physics-commons/issues/3881) handles outerplanar cases with restrictions on the observables. [Tomar, Theorem 1.2](https://doi.org/10.5281/zenodo.24652409) covers ordinary bonds for certain geometries and for special pairs on arbitrary graphs in dimension four. In particular some single-link comparisons overlap. Here the observables can have arbitrary degree and overlapping support on the specified angles. A branching tree and a mixture of sparse and full rank-one links need not have a path as weak dual or even be outerplanar.
+* [Issue 3957](https://github.com/OpenRSI-Foundation/physics-commons/issues/3957) has an all-temperature result on trees of spin pairs with rank at most one on each link. The [older tree proof](https://github.com/DTitovAI/physics-commons-research/blob/f85a5cb3772f7ff418ec7b915fb08d539492b1a8/pc-13640-rotors-and-pairs/trees.md) is reused for the rank-one expansion. Its separate low-temperature argument and the three-component analysis from [issue 3924](https://github.com/OpenRSI-Foundation/physics-commons/issues/3924) are not assumptions here.
+* The new all-temperature statement admits arbitrary nonnegative triangular links after independent row and column swaps. For instance use a star with three such neighbors, all link matrices $((2,1),(0,3))$, and observe both the central internal angle and products containing intermediate cross angles and powers of the same central angle. The earlier rank-one theorem cannot be applied to these matrices. A fourth neighbor with matrix $((1,2),(2,4))$ is allowed on the same star. It contributes all four edges but has rank one.
+
+## Attempts to falsify the extension
+
+A naïve expansion on two parallel links can have a negative conditional minor. In particular [checks.txt](checks.txt) records $-1/144$. This does not give a covariance counterexample. The proof uses a single intermediate cosine on sparse links and checks association of magnitudes before mixing rank-one labels. Relabeling a spin for an edge could be problematic on a cycle. In a forest each integrated branch is rotationally invariant about its attaching angle, so the relabeling takes place within that branch. Powers on the intermediate angles are insertions in the joint law and are covered by the same sign argument.
+
+For the mixture obstruction the dense matrix must have nonzero determinant. At determinant zero it is already allowed. For a zero entry the squared determinant reaches the other endpoint $R^2$. A fixed mixing law cannot simply be assumed when comparing temperatures. The leading angular coefficient argument uses subsequences and uniform Taylor bounds to cover temperature-dependent laws with bounded rescaled entries. It does not settle the covariance sign for general dense links.
+
+No general answer, priority over all related special cases or independent certification is claimed.
