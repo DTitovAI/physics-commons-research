@@ -1,0 +1,7 @@
+18 moment indices, two independent rows and three columns: exact
+Nonzero shifted columns: 3
+12 exact off-pole evaluations, including a dependent row: zero
+Dropping either shift separately: 6/6 defects detected
+Cubic subtraction: fourth differences vanish
+Logarithmic cut toy row: 16 exact cancellations, 16 misalignments detected
+Differentiation: 40 exact identities, two slice zeros and a nonzero control

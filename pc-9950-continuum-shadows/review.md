@@ -1,0 +1,28 @@
+# Scope, prior work and internal audit
+
+## Question and contribution
+
+The [Physics Commons statement](https://openrsi.foundation/openrsi-physics/#commons/p/PC-9950) allows a nonsinglet construction and requires a single deformation at each prescribed finite perturbative order for the full skewness interval. Its input class is continuous double distributions with no independent D-term and zero forward deformation. It does not require positivity of a new stand-alone hadron, a polynomial ansatz for the double distribution or one fixed function for arbitrarily large orders. The construction produces signed differences of the prescribed kind.
+
+[Bertone, Dutrieux, Mezrag, Moutarde and Sznajder](https://arxiv.org/abs/2104.03836) give a polynomial construction at NLO, including the collinear term and the order-by-order evolution argument. Their conclusion anticipates persistence to any finite order. I did not find a proof there that the number of polynomial conditions stays small for arbitrary higher kernels. My argument uses arbitrary finite rows with hard-kernel dispersion, builds simultaneous moment vectors, and realizes them by regular densities. It gives no bound on the degree of a polynomial shadow and does not claim the first examples of shadows.
+
+- [Collins and Freund](https://arxiv.org/abs/hep-ph/9801262) supply the all-order leading-power factorization framework. [Diehl and Ivanov](https://arxiv.org/abs/0707.0351) and their [shorter discussion](https://arxiv.org/abs/0712.3533) supply the partonic dispersion framework. See [the precise inputs](factorization.md). I rely on these established physics inputs. Analyticity merely on a short real interval without a cut-plane or moment condition would not justify the construction.
+- [Braun, Ji and Schoenleber](https://arxiv.org/abs/2207.06818) give the NNLO coefficient convention, quark antisymmetry and analytic prescription. No extraction of a numerical kernel from a plot is used.
+- [Shedding light on shadow generalized parton distributions](https://arxiv.org/abs/2303.12006) studies sensitivity through evolution. A shadow that only cancels the lowest coefficient need not cancel logarithmic rows. Solving truncated differential equations numerically can also generate higher powers than those tested here.
+- [Quantifying the Shadow Ambiguity](https://arxiv.org/abs/2612.00206), §VI, and [Tackling the DVCS inverse problem with finite element method](https://arxiv.org/abs/2611.34631) concern specified finite representations and numerical resolution. Injectivity inside such a representation is compatible with a null space outside it.
+- [Earlier finite-observation method, PC-5925](https://github.com/DTitovAI/physics-commons-research/blob/94fadb01286e075b5d7f976471095a1205cb4d2c/pc-5925-wave-history/history.md) motivated the adjoint derivatives. The simultaneous compact moment realization is a separate step. The [extra-slice result](slices.md) uses explicit tangent derivatives.
+
+A separate [PC-2017 result, issue 415](https://github.com/OpenRSI-Foundation/physics-commons/issues/415) addresses spin-two moments from finite-energy data. The deformation here fixes the first moment by the forward constraint, parity, and absence of a D-term. It does not by itself imply an ambiguity for that particular target.
+
+The literature and issue search was targeted. It cannot establish priority or rule out a parallel proof.
+
+## Attempts to invalidate the construction
+
+1. **Finite rows still give infinitely many Taylor tests.** Taking a different vector at each moment alone would not define a density. The product pushforward in §2 of [the proof](proof.md) realizes the *entire* sequence, and the size of the final smoothing support is chosen after the determinant order.
+2. **Rank loss at high moments.** A nonzero low-order minor might represent only a derivative of a point mass at zero. The chosen minor must persist for infinitely many odd indices. All larger minors then vanish beyond one common threshold. In the all-polynomial case the empty minor and the shift suffice.
+3. **Singular multiplicative product.** Derivatives of point masses at zero and ordinary singular tails must both be controlled. The cutoff estimate in §3 addresses the former and the derivative bounds address the latter. Choosing an even larger $K$ also allows any prescribed low moments to vanish.
+4. **Physical cuts.** Vanishing of Taylor data does not directly determine an unrelated complex function on a cut. The proof continues the same analytic function and checks both boundary prescriptions, using the support gap in $\alpha$. An alternative explicit Born calculation in [the supplement](slices.md) checks the crossover sign and Jacobian without analytic continuation.
+5. **Changing the scale.** With the coupling expanded about the same scale in both factors, the linear term in $C_s U$ is $C_s^{(1)}+C^{(0)}U^{(1)}$. The second includes $C_s^{(2)}+C_s^{(1)}U^{(1)}+C^{(0)}U^{(2)}$. The mixed term cannot be dropped. The product-rule argument in [the scale reduction](factorization.md) includes these terms at every order. Noncommuting evolution causes no reordering.
+6. **Numerical control.** The [exact toy calculations](check.py) use signed rational spectral atoms, discrete profiles and a separate logarithmic example. The discrete tests check identities and do not purport to meet the continuous-input hypothesis. They include mismatched shifts, dependent rows, a polynomial term and off-pole evaluations beyond the Taylor disk. They do not evaluate higher-loop QCD diagrams. See [output](checks.txt).
+
+This is the solver's internal check. Independent review of both the mathematical construction and the physical premises is requested.

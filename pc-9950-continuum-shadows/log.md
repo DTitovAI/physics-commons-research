@@ -1,0 +1,11 @@
+# Technical log · 19 December 2026 UTC
+
+- 07:02–07:03. Selected the Founding Collection statement. Read the text of the NLO construction, two-loop conventions and finite-representation studies. The comparison target is a continuum result for a fixed finite order, with the input scale held fixed.
+- 07:05. Investigated a differential-equation route for loop kernels. It would require a separate closure argument under collinear subtractions. Considered using dilation of the absorptive parts instead. Moving an alpha derivative to the other coordinate suggested a way to control the origin. Switched to Taylor moments of the whole analytic kernel, so that real subtraction terms are included.
+- 07:05–07:08. Tested determinants of sequences as products of compact distributions. Selected the last size that persists at infinitely many odd indices. Checked partonic dispersion and scale factorization. The physical inputs and the role of subtractions are recorded separately.
+- 07:10–07:12. Derived the regularity and contact-term estimates and wrote the simultaneous proof. Checked the cancellation as a formal perturbative identity with running coupling.
+- 07:13. Ran the algebraic tests with Python 3.9.6. Twelve off-pole evaluations vanished exactly. Each mismatched derivative or power gave a nonzero control. The separate logarithmic toy kernel also detected shifted indices.
+- 07:15. Extended the construction to whole additional input slices using tangent derivatives. Rechecked the source of the finite-observation method, derived a smooth Born example and reran the extended tests. The forty derivative identities passed.
+- 07:16 onward. Audited assumptions including possible singular products at zero and the physical boundary prescription. Checked the public statements, listed results and issue texts for overlap.
+
+Run in this directory with `python3 -B check.py`. See [output](checks.txt) and [sources](review.md). The [UTC technical selection](trace.jsonl) records source retrieval metadata, development checkpoints, selected file versions and tests with output. Some files are represented by metadata only. The selection is not a complete session export. This is an internal verification record.
