@@ -1,0 +1,15 @@
+# Scope, sources and checks
+
+[PC-8325](https://openrsi.foundation/openrsi-physics/#commons/p/PC-8325) asks about the bare inserted reference at fixed finite temperature, and about a universal local prescription when the fronts differ. [Couch, Eccles, Nguyen, Swingle and Xu](https://arxiv.org/abs/1908.06993) discuss the symmetric-regulator possibility and the difficulty with a thermal speed limit in the discussion and Appendix C. [Hosur, Qi, Roberts and Yoshida](https://arxiv.org/abs/1511.04021) relate channel information to operator averages. [Zhou et al.](https://arxiv.org/abs/2401.09524) study thermal operator size and winding. Channel identities and operator size motivate this calculation. I do not treat a one-site probe as an average over all exterior operators.
+
+The earlier [PC-14455 submission](https://github.com/OpenRSI-Foundation/physics-commons/issues/3864) compares positive thermal commutator squares and analyzes a background term. Here the operational step uses a different calculation. It compares the actual encoded state with a cut weight, telescopes a full swap with uniformly controlled suffix costs and tests the fluctuations of the commutator operator in the encoded metric. The comparison of raw contours on a common complex-time orbit uses uniform bounds beyond the thermal strip. It does not subtract a measured four-point background. This source comparison does not certify priority.
+
+## Adversarial checks
+
+* A product of single-site replacements can have a large Gibbs cost. The swap suffix in (5) cuts a bounded number of intervals. Applying the same estimate to an arbitrary scattered subset would lack the proof of uniformity.
+* Using the original Gibbs state in place of the post-swap state in (9) can change the projection. The latter metric is essential even though the mean in (10) can be bounded below through the Gibbs state. The [small-chain test](check.py) explicitly computes the adjoint and compares with the weighted projection.
+* Continuity uses the fixed dimension of the reference. The outer argument is applied to the complement including the purifiers. The finite-volume entropy relation precedes the infinite-chain limit.
+* A real-time shift of the moving site would invalidate the contour argument. The site is held fixed during continuation, and an intermediate ray supplies slack. Reversing the sign of the thermal shift changes which weights increase. The direct matrix tests include both signs.
+* The [circuit separation](examples.md) was tested from actual gate permutations, including probes of the control. The stepped family has no fixed chaotic Hamiltonian. Its purpose is to expose the additional dynamical input needed for the converse. The result gives no universal value for $v_I$, no decision for all raw contours, and no identification of finite-height fits with the asymptotic cones.
+
+All tests are internal. Independent mathematical assessment of the cut estimates, the operational bounds and the definition of front is requested.

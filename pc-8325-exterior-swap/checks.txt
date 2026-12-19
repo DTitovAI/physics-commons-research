@@ -1,0 +1,4 @@
+Thermal swap, Bell expansion, weighted adjoint and contour shift tests: 99 passed
+Encoder A information in bits, successive kept sets: [0, 1, 1, 2]
+Encoder B information in bits, successive kept sets: [0, 0, 1, 2]
+All 2048 ordered one-site Pauli tensor entries matched.
