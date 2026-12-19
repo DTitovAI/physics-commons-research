@@ -1,0 +1,11 @@
+L=7 exact signed distance sectors, entries 64 off-diagonal resonances 36
+14 telescoping identities and all separated residual pairs at lags 1..5 passed
+alpha 0.25 L=16385 single sum 359.129011 swap sum 0.079711
+alpha 0.5 L=16385 single sum 19.176380 swap sum 0.232748
+alpha 0.75 L=16385 single sum 5.180558 swap sum 0.405749
+9 gap-pair integrals agree with product integrals
+L=5  X_avg=0 within tolerance  XX_avg=0.3504845  XX_Gibbs=0.3753498
+L=6  X_avg=0 within tolerance  XX_avg=0.3366563  XX_Gibbs=0.3573885
+L=7  X_avg=0 within tolerance  XX_avg=0.3248619  XX_Gibbs=0.3426420
+L=8  X_avg=0 within tolerance  XX_avg=0.3151727  XX_Gibbs=0.3312110
+Finite diagnostics only. Limiting XX for the tilted example = 0.2025.
