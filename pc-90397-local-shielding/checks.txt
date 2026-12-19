@@ -1,0 +1,7 @@
+Centre max relative residual [5.27474623465944998867723087718e-15 +/- 1.07e-45]
+Inverse Jacobian infinity norm [22.9999191766871842468615737944 +/- 2.00e-29]
+Brouwer radius [1.00000000000000000000000000000e-11 +/- 3.76e-42]
+Sides 1 5 widths [0.24237930 +/- 2.52e-9] [0.35890545 +/- 4.66e-9] partial vs total flux integrals [0.08240703 +/- 4.18e-9] [0.060033796 +/- 6.06e-10]
+Sides 2 4 widths [0.022730817 +/- 6.97e-10] [0.074266182 +/- 9.04e-10] partial vs total flux integrals [0.019692584 +/- 2.21e-10] [0.0035923510 +/- 4.96e-11]
+Pointwise separation on the two initial subarcs certified.
+D(P) [0.0908092929 +/- 7.03e-11] B(P) [0.142642904 +/- 3.85e-10]
