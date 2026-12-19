@@ -1,0 +1,6 @@
+Coefficient tests: 6336 exact equalities
+degree 3 ray 1.02529 1.00250 1.00025
+degree 3 circle 0.99990 1.00000 1.00000
+degree 5 ray 1.02302 1.00233 1.00023
+degree 5 circle 0.99796 0.99983 0.99998
+The leading-order product alone gives zero instead of the tested unit limit.
