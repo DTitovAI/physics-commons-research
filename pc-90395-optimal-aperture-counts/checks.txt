@@ -1,0 +1,9 @@
+positive bands: 50 sum of widths in thousandths: 1484
+minimum certified gap exceeds 12005 / 10000000
+combined lower bound exceeds 7176967 / 10000000
+order 1 upper budget 4
+order 3 upper budget 14
+order 6 upper budget 37
+order 10 upper budget 91
+order 23 upper budget 444
+order 24 upper budget 469

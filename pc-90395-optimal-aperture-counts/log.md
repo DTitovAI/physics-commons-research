@@ -1,0 +1,9 @@
+# Research log
+
+The attached [selected technical record in UTC](trace.jsonl) covers statement digests, source retrievals, proof files, tests and comparison metadata. Some searches, exploratory calculations and intermediate edits are omitted. Some ancillary files are represented by metadata only. This is not a complete session export.
+
+* The preliminary comparison used the public question, proposal and the angular rank method of Cheng and Yu. Search topics included positive spherical cubature, latitude formulas, Toeplitz moment matrices, cellular approximation and Borsuk–Ulam. See [the comparison](review.md).
+* The scalar cascade gives a known budget. For simultaneous completion, counting parameters would leave the existence question unresolved. The replacement was to identify the rank filtration under the Schur recursion and to use connectivity of a product subcomplex. Size-one and size-two degeneracies are checked separately in the review.
+* For the lower estimate the initial trial was interpolation on the nearest polar levels. The potential changes direction just outside the prefix. Evaluating only at the last node cannot give the desired bound. Testing widths on intervals of length 0.02 gave a total of 1.484 radians across the fifty bands. The certificate uses rational enclosures for the endpoint inequalities controlling each whole band.
+* The command was `python3 -B check.py` in the materials directory. It checked the band margins, lower sum and rank budgets through selected orders including 23 and 24. See [exact diagnostic output](checks.txt). The final text separates the rank construction, polar estimate and acoustic reduction.
+* The comparison uses the public card, listed solutions and open and closed submission texts. There is still a gap. No numerical tests imply equality for the new upper bound.
