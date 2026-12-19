@@ -1,0 +1,13 @@
+Discrete K4: mean 28/27 variance 518/729
+All 192 conditional variance increments agree. Omitting centring fails in 192
+Retained fraction 0 cost covariance 0
+Retained fraction 1/4 cost covariance 90503/746496
+Retained fraction 1/2 cost covariance 258853/944784
+Retained fraction 3/4 cost covariance 9398269/20155392
+Retained fraction 1 cost covariance 518/729
+Continuous K4: r 0 root moment 1 threshold moment of order 1 1/3
+Continuous K4: r 1 root moment 13/40 threshold moment of order 2 13/60
+Continuous K4: r 2 root moment 55/336 threshold moment of order 3 55/336
+Continuous K4: r 4 root moment 587/8400 threshold moment of order 5 587/5040
+Continuous K4: r 8 root moment 145/5148 threshold moment of order 9 145/1716
+V3: terms 3.289868133696 2.404113806319, v 0.885754327377
