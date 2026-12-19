@@ -1,0 +1,13 @@
+Three analytic identities checked through degree 35, zero-hole correction nonzero.
+Direct priority recursion agrees with run formula for every layer through length 8.
+Residue identity checked at both endpoints and interior examples.
+reciprocal curvature below 14/5
+g b2 below 10
+g c2 below 193
+g rem below 36
+a b2 below 29
+a c2 below 42
+a rem below 1
+Uniform m times second difference exceeds 1/4 for m >= 2048
+Exact n=5 per-pattern averages 1483/6300 373/4725 1/36
+Through length 2048 triples including equality 1045506 strict tests 1045505
