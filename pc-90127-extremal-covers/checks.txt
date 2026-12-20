@@ -1,0 +1,10 @@
+star plus one matching checks 15968
+denominators 800 800 m 2 connected 3 orbits 3 max single z times 2^56 in (90483421073532959, 90483421073532960) others upper 87957680931891695
+denominators 800 800 m 3 connected 26 orbits 7 max single z times 2^56 in (89392921205996999, 89392921205997000) others upper 87907959474737037
+denominators 800 800 m 4 connected 426 orbits 26 max single z times 2^56 in (89001294572227631, 89001294572227632) others upper 87549133379396810
+denominators 1000 1000000 m 2 connected 3 orbits 3 max single z times 2^56 in (95701244748729179, 95701244748729180) others upper 91246775180085245
+denominators 1000 1000000 m 3 connected 26 orbits 7 max single z times 2^56 in (95662182650031179, 95662182650031180) others upper 91246685249976301
+denominators 1000 1000000 m 4 connected 426 orbits 26 max single z times 2^56 in (95647967355124892, 95647967355124893) others upper 91246683240790599
+denominators 1000000 1000 m 2 connected 3 orbits 3 max single z times 2^56 in (95756068138842203, 95756068138842204) others upper 90602361328124209
+denominators 1000000 1000 m 3 connected 26 orbits 7 max single z times 2^56 in (95721801491543576, 95721801491543577) others upper 90602292300288273
+denominators 1000000 1000 m 4 connected 426 orbits 26 max single z times 2^56 in (95709331970333862, 95709331970333863) others upper 90602291552593239

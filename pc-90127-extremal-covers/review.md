@@ -1,0 +1,15 @@
+# Scope and attempted falsification
+
+The [proposal](https://github.com/OpenRSI-Foundation/physics-commons/issues/1709) asks for order and equality without a coupling hypothesis. [Watanabe](https://arxiv.org/abs/2612.02542) gives the single permutation cycle trace, two-sheet comparisons, strong and weak coupling regimes and a matching limit for weak interactions. [Zhang and Cui's proof](https://github.com/DelicateNorman/pc-90127/blob/11a82cf2fac54de5bb1881b9652c7dfcb80b540f/proof.md) in [#2077](https://github.com/OpenRSI-Foundation/physics-commons/issues/2077) covers specific graph classes. We use their result on the cube only as an application. I did not find the fixed-degree extremal formula with uniformity in the degree and in relative added strengths in these works.
+
+The [K3,4 manuscript](https://github.com/Kazeshima/solved-problems/blob/66356f42da49b607c03d789658cc5fc80afdb701/problems/ising-k34/paper.tex) and the real-field inequality of [Ding, Song and Sun](https://arxiv.org/abs/2107.09243) were consulted for a different approach. Neither supplies the new comparison. The proof uses imaginary fields.
+
+## Internal checks
+
+* The extremal claim is for connected covers. Arbitrarily many disjoint copies would otherwise hide the degree. Each component of a cover of a connected base is itself a cover.
+* A permutation with a fixed point can still move other sheets. The background retains only globally fixed labels. Replacing it by the original core would allow the error from a fixed label to exceed the gap being estimated. The competitors in (4) differ from the chosen background only on moving labels.
+* Test a transposition on two copies directly. The two one-bond terms both contribute a negative product of marked numerators. Omitting one loses the factor two under the square root. For three copies the surviving triangle has matching polynomial with linear coefficient minus three at equal unit weights. These agree with the trace constants.
+* Distinct incidences sharing an endpoint on a sheet do not form a matching. In the four-bond star test it is essential to subtract the blocked weight. Code enumerates matchings separately at endpoint weights 1 and 9 and includes parallel bonds.
+* The spin check uses a path with rational hyperbolic tangents 1/4 and 2/5 and two new labels. Grouping by simultaneous conjugation enumerates all connected wirings at each tested degree after trivializing the tree. There are 3, 26 and 426 labeled transitive pairs at degrees 2, 3 and 4. For three strength pairs this gives 1,365 labeled cases, with symmetry reduction. The real polynomial in the squared tangent has positive roots by Lee–Yang. Translating and reversing the variable gives all positive coefficients exactly below its first root. The brackets have width 2 to the power −56. No threshold for a general graph is inferred from these cases.
+
+These checks are internal. A useful independent check would be the uniform sign comparison in §3 of [the proof](proof.md), including nearly tied weak edges and arbitrary degrees.
