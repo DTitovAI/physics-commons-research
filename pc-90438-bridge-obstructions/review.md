@@ -1,0 +1,17 @@
+# Internal checks and scope · PC-90438
+
+## Target and prior results
+
+The [question](https://github.com/OpenRSI-Foundation/physics-commons/issues/3564) asks for existence for at least one separation and volume. [Zhang and Cui, §§3–8](https://github.com/DelicateNorman/liquid-bridge-genus/blob/ab3bc8ba02e03275f07d89ce5fbe0d5e8092a57b/proof.md) exclude rotational symmetry and circular rims. Their necessary length bound tends to $8\pi/3$ as $a$ tends to infinity and alone does not bound $a$ above. The two new exclusions are quantitative in the contact chords and uniform in the volume, respectively. A candidate must pass both tests. The remaining range $1<a<3.7$ with sufficiently distorted rims is unresolved.
+
+[Vogel](https://msp.org/pjm/2006/224-2/pjm-v224-n2-p10-p.pdf) treats rotationally symmetric bridges. [Souam, Theorem 3.5](https://arxiv.org/abs/1802.06848v3) uses a vertical Killing field in a slab. On replacing the spherical walls by concentric ones via a conformal change, a dilation need not give a homogeneous Jacobi equation in the physical metric. The convex ambient boundary assumptions in [de Carvalho and Santos](https://arxiv.org/abs/2609.31304v1) also differ. [Mazet and Mendes](https://arxiv.org/abs/2206.08198v1) illustrate the exterior Robin sign. The width input is the positive-part estimate for a **closed** embedded surface in [Topping, Theorem 1.4](https://arxiv.org/pdf/2610.34367). It is used as an external theorem. The surface with seams is rounded first.
+
+## Attempts to falsify the argument
+
+1. The conormal is $-w$, and for $z=y-c_i$, $2Y\cdot\eta=2(z\cdot w-1)/R$. Adding 1 gives $(d_i^2+r^2-1)/R$. At $y=c_i$ this is negative for $r<1$. Replacing the expression by an absolute boundary length in the identity would fail. The conformal factor used for the length bound exceeds its absolute value.
+2. A spherical Möbius transformation can lose geodesic convexity. Treating every transformed rim as having length at most $2\pi$ would eliminate a genuinely unproved case. We apply convexity only in the original metric. For a circle the comparison chord ratio equals one, and the conformal length bound of §4 is sharp on a great circle.
+3. The upper cap support integral uses the point maximizing a ratio for a **fixed azimuth**. That point need not maximize the support at all elevations. Taking its dot product gives a lower bound, as required. The positive-part contribution from a right edge is $\pi/4$ per unit length, since the turning angle is $\pi/2$ and mean curvature averages two principal curvatures. Applying the boundary diameter estimate with a different coefficient would change the exclusion.
+4. The finite calculation includes both endpoints of every cell and a separate analytic majorant for each tail. Monotonicity in the balance scale is used in opposite directions for $E$ and $r^2 E$. The second sum uses a different mesh, sorting convention for the two distances, and ceiling rule. The two runs use integer upper bounds. [Outputs](checks.txt) and [source](check.py) are supplied.
+5. The [Lean lemmas](Auxiliary.lean) verify the excess implication, a denominator comparison, and the last scalar contradiction. They do not check the geometric inequalities or the Python loops. See the [report](lean-report.txt).
+
+Both new bounds are necessary. The work leaves open whether the residual asymmetric class is empty. Independent review is requested.

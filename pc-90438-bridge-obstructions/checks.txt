@@ -1,0 +1,3 @@
+largest numerator, denominator, cell: 50648396992 51200000000 2685
+strict contradiction at and above a=37/10
+second grid upper sum: 6178495310 / 6250000000
