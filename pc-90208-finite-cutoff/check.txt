@@ -1,0 +1,9 @@
+Binary chain at n = 3 feasible at 1 infeasible at value + 1/10000
+Binary chain at n = 4 feasible at 5/3 infeasible at value + 1/10000
+Binary chain at n = 5 feasible at 2 infeasible at value + 1/10000
+Binary chain at n = 6 feasible at 2 infeasible at value + 1/10000
+Binary chain at n = 7 feasible at 2 infeasible at value + 1/10000
+Two vacua: equal costs give 1 vs gap 2; unequal costs give 5/6 vs gap 3/2
+Three sectors with m = 1/2: first exact level 6
+Entangled bonds: two commuting 64 by 64 projectors; product is a rank-36 projector
+Dropping the factor two or the commutation premise fails the corresponding control
