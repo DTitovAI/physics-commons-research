@@ -1,0 +1,9 @@
+J(m)=1/2 bracket: 0.76303538908 < m < 0.76303538909
+Dephased formula in ebits: 0.3495989460 < value < 0.3495989461
+80-copy isotropic block: normalization, mean, transform and 81 inequalities OK
+Trace proxy = 624178167797700854328578451984894755014490570310053194912 / 12089258196146291747061760000000000000000000000000
+Isotropic upper rate < 0.320272, gap > 0.0293269 ebits
+Binary Fourier transform and absolute sums, all pure weights through 8 OK
+PPT product versus Cauchy type bound, N=1,...,14 OK
+Complex contact grid and binary negative control OK: 3120
+Direct 40-copy kappa witness (S286) OK. Rate < 1/3
