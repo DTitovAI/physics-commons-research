@@ -1,0 +1,5 @@
+Cyclic column sets: 67584 feasible: 63327
+The unique minimum on each globally minimizing row mask passed.
+Direct full-rank witnesses for prime cyclic supports: 7425
+Shifted reflection example: full rank.
+Non-split case: full rank.
