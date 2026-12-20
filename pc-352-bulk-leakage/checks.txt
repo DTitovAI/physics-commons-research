@@ -1,0 +1,17 @@
+open L 8 checked 55 middle loss / L 0.0134702521 mean loss 0.0742113714
+open L 12 checked 377 middle loss / L 0.0109157896 mean loss 0.0984986616
+open L 16 checked 2584 middle loss / L 0.0100419000 mean loss 0.1218724114
+open L 20 checked 17711 middle loss / L 0.0095326256 mean loss 0.1450253062
+ring L 8 checked 42 middle loss / L 0.0005070994 mean loss 0.0126147121
+ring L 12 checked 315 middle loss / L 0.0030666092 mean loss 0.0392936591
+ring L 16 checked 2198 middle loss / L 0.0046606809 mean loss 0.0641355628
+ring L 20 checked 15116 middle loss / L 0.0054566335 mean loss 0.0880660566
+registered FSA control: 25 losses, 24 squared hops, exact mean all agree
+ring L 24 checked 103669 middle loss / L 0.0059288973 mean loss 0.1115768916
+density 0.25 u 0.8423370866 sigma2 0.0110513480 limit 0.0046544801
+density 0.5 u 2.7685330429 sigma2 0.0055154580 limit 0.0076348639
+density 0.75 u 7.5861412668 sigma2 0.0017202730 limit 0.0065251171
+ring L 8 mean (DR)^2/L 0.0001777778 max jump of DR 0.0755555556
+ring L 12 mean (DR)^2/L 0.0021423024 max jump of DR 0.7307936508
+ring L 16 mean (DR)^2/L 0.0042932610 max jump of DR 1.4674771143
+ring L 20 mean (DR)^2/L 0.0057979931 max jump of DR 1.7035108038
