@@ -1,0 +1,4 @@
+Depolarizing isometry: g_B=4 witness, h_B=4/3 witness, entangled-vector tests and two-residual completion OK
+Smoothing: all extension equations and PSD differences for h=1/2,1/10,1/1000 OK
+Two uses: nine rows, four inputs, mass 3, residual nonnegative. Altered flip weights fail NS as expected.
+Common shift and flagged-direction NS witnesses OK. Mask bound checked for n=1..100.
