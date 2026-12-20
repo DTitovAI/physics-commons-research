@@ -1,0 +1,5 @@
+directed vs reversed, auxiliary law 3.005203 4.630448
+cut derivative checks 120 max finite difference error < 1e-7 True
+two cubic minors at formal L=1 -1/2 -1241/180 -463/9 -1486/45 -13/32 67279/3024 350747/7560 43021/2268
+Sylvester determinant 712696040499820728063847/503979530342400000
+conditional resonance -0.020515148
