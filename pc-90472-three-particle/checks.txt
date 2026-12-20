@@ -1,0 +1,7 @@
+Gaussian residual at Boolean vertices: 3/2 (8/8)
+pair induction determinant: verified through 54 modes
+complex CAR identity and orthogonal pair budget: 12 cases, residual < 1e-11
+pair state 2 2 squared wedge norm 4/3
+pair state 2 3 squared wedge norm 3/2
+pair state 3 2 squared wedge norm 3/2
+pair state 3 3 squared wedge norm 9/5
