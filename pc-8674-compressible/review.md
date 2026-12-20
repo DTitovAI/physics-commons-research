@@ -1,0 +1,14 @@
+# Scope and internal review
+
+[Au Yeung, Friesecke and Schmidt, introduction (i)](https://arxiv.org/abs/0909.0927) formulate the all-particle-number expectation and separate it from a limiting shape. The [PC-8674 card](https://openrsi.foundation/openrsi-physics/#commons/p/PC-8674) asks for quantitative sufficient conditions or an obstruction. [Del Nin and De Luca, (1.1)–(1.2) and Theorem 3.5](https://arxiv.org/abs/2305.06449) use an infinite core below one. Here the allowed range includes both sides of one. The proof provides one explicit sufficient class and the exact minimum. No optimal slope or smooth-well theorem is proposed.
+
+## Attempts to break the proof
+
+* **Opposite compressed side.** With incident lengths $1,1$ and opposite length $\alpha$, the fan angle is less than $\pi/3$. Charging that fan only to its two incident bonds would fail. The triangle penalty is erased on deleting any vertex. Each physical edge deforms at most two three-cycles in the estimate of the initial score.
+* **Positive values and endpoints.** Deleting positive-energy bonds from the graph could remove the third edge needed for a deficient wedge. Every length in the closed band is retained. The slope hypothesis covers both endpoint values. Even a potential taking positive values within the band satisfies the same comparison if it obeys that hypothesis.
+* **Overlaps and holes.** Collinear overlaps would force an edge of length at least $2\alpha$. A vertex inside a three-cycle would be a neighbor of all three corners, contradicting acuteness about that vertex. A non-triangular hole has an extra side in the Euler estimate or persists after a boundary deletion unless incident to the deleted layer. In the all-unit equality case each successive fan at that layer bounds a triangular face.
+* **Separators in the induction.** The vertex cut requires the inequality with $m+n-1$. Merely comparing with $m+n$ would leave a gap. The cut inequality is strict, as is the comparison for a disconnected graph. A zero-edge singleton is treated separately. The rounding check uses the largest possible peeled boundary, which gives the smallest possible residual ceiling.
+* **Attainment at the last corner.** The last site of a ring is a corner with only one inward bond. Its second ring bond comes from closing the cycle. The first shell has separate increments. Every prefix of the first 200 rings was checked by counting actual adjacencies.
+* **Limit of the method.** For $1+V(1+h)=O(h^2)$, the linear lower bound on both sides of one fails as $h$ tends to zero. This is a limitation of the penalty comparison. It is not evidence against crystallization for smooth wells.
+
+The computations are finite diagnostics. The induction and the equality case are mathematical arguments submitted for independent checking. The comparison with earlier work is limited to the sources discussed.

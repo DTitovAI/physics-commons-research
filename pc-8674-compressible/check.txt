@@ -1,0 +1,4 @@
+exact shell prefixes through 120601 edges 360600
+rounding through 100000 and 250000 articulation tests passed
+9261 length triples and opposite-edge example passed
+seven-site subsets including distortions 2540 passed
