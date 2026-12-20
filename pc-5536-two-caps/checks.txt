@@ -1,0 +1,12 @@
+Weyl d 2 target 3.4641016, differences < 4e-6
+Weyl d 3 target 5.6568542, differences < 4e-6
+Weyl d 4 target 7.7459667, differences < 4e-6
+Weyl d 5 target 9.7979590, differences < 4e-6
+t 0.000: 5 widths, 27001 points per width, 8000 harmonics checked
+t 0.010: 5 widths, 27001 points per width, 8000 harmonics checked
+t 0.300: 5 widths, 27001 points per width, 8000 harmonics checked
+t 0.650: 5 widths, 27001 points per width, 8000 harmonics checked
+t 0.900: 5 widths, 27001 points per width, 8000 harmonics checked
+t 0.975: 5 widths, 27001 points per width, 8000 harmonics checked
+t 0.999: 5 widths, 27001 points per width, 8000 harmonics checked
+finite ladder K=17/8: path derivative verified at 4 lengths
