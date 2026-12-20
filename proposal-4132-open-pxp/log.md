@@ -1,0 +1,16 @@
+# Work log · 20 December 2026 UTC
+
+The starting point is the open-chain case of my [earlier Theorem 1](https://github.com/DTitovAI/physics-commons-research/blob/563d525fde30008ce2590d627c0d23825837d576/pc-352-bulk-leakage/proof.md#1-statements). The earlier [work log](https://github.com/DTitovAI/physics-commons-research/blob/563d525fde30008ce2590d627c0d23825837d576/pc-352-bulk-leakage/log.md) records the original derivation. I compared the proposal's normalization, hard ends, even lengths and floor convention with (1). The rightmost deletion site has a single adjacent creation to its right whose only prerequisite is that deletion. A terminal tile accounts for that flip.
+
+## Scope and prior submissions
+
+I compared the public proposal with the submitted text of #4260 and the linked proof. The one-step question in #4132 has an explicit answer there even though PC-352 is broader. Searches of GitHub titles and submitted texts by proposal number, "PXP" and "leakage profile" identified earlier work on early steps, revivals, a modified Hamiltonian and other targets. I found no other submitted endpoint laws for this observable in that comparison. This is a limited priority check. No claim of exhaustive literature priority is made.
+
+## Additional calculation
+
+* Replacing a four-entry mixed difference by a test against all positive paths gives the lower bound (9). At small fugacity this bound is saturated to leading order by the trial score $Y+V$. At high fugacity most paths are long. Removing the constant part with $Y+V/2$ leaves two exponentially localized terms, one on each end of an adjacent pair. Their covariance survives projection because the remaining scalar constraint changes the variance only at second order in $1/u$.
+* For a check on the high-density coefficient, sum the leading centered score over a row of independent tiles. Each interior tile occurs twice, while the first and last occur once. For $N$ pairs this gives $(4N-2)\operatorname{Var}(a_I)$, confirming the factor four in the variance per pair. Dropping the shared index changes this coefficient.
+* The command in the README passed twice, first for the exact and Decimal tests, then with direct evaluation at the quadratic minimum and a negative control. The 22-site open chain covered 46,368 configurations. The middle-layer loss per site was approximately 0.009351014829016. For the dense test the correct slope magnitude was approximately 0.21933404. Omitting adjacent covariance gave 0.10966702, which the test distinguishes. At the dilute end the scaled value approached 4/9.
+* A comparison helper first failed to resolve a local import. After correction the catalogue and submission comparison succeeded. The mathematical test program is independent of that helper.
+
+The accompanying technical record contains selected dated research notes, file versions, comparisons and test outputs. Timestamps on notes indicate when they were recorded. Some searches, setup commands, early calculations and editing steps are absent. The prior submission has its own [selected technical record](https://github.com/DTitovAI/physics-commons-research/blob/563d525fde30008ce2590d627c0d23825837d576/pc-352-bulk-leakage/trace.jsonl). The checks here are internal.
