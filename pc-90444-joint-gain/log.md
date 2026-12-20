@@ -1,0 +1,8 @@
+# Development record · 2026-12-20 UTC
+
+Selected steps, including the discovery tests and final calculations. The accompanying [technical record](trace.jsonl) is a selection of timestamped events. It covers source retrieval, technical notes, file revisions and runs. Some searches, exploratory calculations, intermediate edits and output are omitted. Later revisions supersede earlier ones.
+
+* 08:02–08:05. Checked the [proposal](https://github.com/OpenRSI-Foundation/physics-commons/issues/3532), the one-shot characterization and the [range witness](https://arxiv.org/abs/2608.12135v1). The support constraint fixes the right action of the effect. For orthogonal two-term rays the transpose sends the off-diagonal entries into one rectangular matrix.
+* 08:12. The two-edge test with amplitudes 4 and 3 separated the relaxation and the constrained optimum. The relaxed matrix alone exceeds identity. Coupling to a pure two-qubit state and placing the excess in its orthogonal direction gave a joint candidate. Parameterizing the Schmidt ratio by h gave simple saturation conditions. At h=9/10 a local phase gives rational real and imaginary parts.
+* 08:13 onward. Wrote the all-power witnesses and checked the diagonal and off-diagonal blocks separately. Reconstructed the full rational matrices independently of the block norm calculation. Ran `python3 -B check.py`. Both order bounds held, both norm inequalities held, and the negative control failed the ceiling as expected. See [output](checks.txt).
+* Compared the results to prior statements and distinguished additivity from efficient evaluation. Rechecked the links and the limiting effect of integer rounding. Later wording edits left the calculations unchanged.

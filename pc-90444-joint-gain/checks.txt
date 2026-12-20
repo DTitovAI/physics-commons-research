@@ -1,0 +1,4 @@
+Rank-two support. Exact effect and relaxation checked on 9 dimensions.
+Negative control. Relaxed optimizer violates the effect ceiling.
+Joint effect. Both order bounds and the two partial-transpose bounds pass on 36 dimensions.
+Separate versus joint rate advantage = log2(10659/10498) > 0.
