@@ -1,0 +1,13 @@
+Exact mass, all subset bounds, marginals and variance: 1366 inputs
+One-point twice-energy, direct integrals vs Gaussian integration
+s=-1.5 x=0.31 0.13061623
+s=-1.5 x=0.50 0.05427128
+s=-1.0 x=0.31 0.23886667
+s=-1.0 x=0.50 0.16666667
+s=-0.5 x=0.31 0.46101032
+s=-0.5 x=0.50 0.40947571
+s=+0.0 x=0.31 -1.73820133
+s=+0.0 x=0.50 -1.88629436
+s=+0.5 x=0.31 -2.88308862
+s=+0.5 x=0.50 -2.99018758
+Phase alignment and correlated-rounding negative control OK
