@@ -1,0 +1,6 @@
+Seven hinge identities including integer multiples of pi.
+Triangle profile at 2 pi has a double zero, diamond nonzero on horizontal ray.
+Twice first sinc critical point: 8.9868189158
+q 2.00, illustrative lower estimate 0.00393787888, sample 1.81339931
+q 4.25, illustrative lower estimate 8.65099994e-05, sample 0.253003142
+q 7.40, illustrative lower estimate 5.94039859e-06, sample 0.312463658
