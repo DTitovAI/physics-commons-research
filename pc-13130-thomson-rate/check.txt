@@ -1,0 +1,6 @@
+Epstein Z(1) -3.921031578640, unordered coefficient 0.553051293358
+Mellin quadrature -3.921031578640, matching erfc evaluation
+200 convexity tests pass, removing the count factor fails
+Equal area and sixfold trace cancellation: 4 radii
+Sampled far-field powers 5.015 (centered), 2.992 (offset)
+15 nonnegative discrepancy checks; deleting the diagonal fails
