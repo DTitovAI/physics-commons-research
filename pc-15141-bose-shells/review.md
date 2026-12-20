@@ -1,0 +1,24 @@
+# Scope, comparison and adversarial checks
+
+## What is covered
+
+[PC-15141](https://openrsi.foundation/openrsi-physics/#commons/p/PC-15141) asks for conditions for system observables to thermalize in individual eigenstates when the bath is free. The [proof](proof.md) gives a positive weak theorem with a fixed nonzero coupling and fixed or increasing subextensive energy width. It also gives a sequence violating the diagonal requirement of strong ETH inside a resolved sector, with all couplings active. The finite-time estimates precede the infinite-time limit.
+
+This is a partial result. Spectral weight convergence by itself is the starting assumption of the question. For the positive result we additionally impose an empirical frequency law, band bounds, regularity and a small-coupling return-to-equilibrium criterion. We do not classify arbitrary infrared behavior, strong coupling, widths tending to zero or the strongest possible uniform restrictions on the couplings. The strong counterexample allows a very small individual coupling and gives no conclusion about typical discretizations. Off-diagonal strong ETH is not asserted.
+
+## Sources and the proposed step
+
+* [Trushechkin, Merkli, Cresser and Anders](https://arxiv.org/abs/2110.01671) discuss the unknown ETH behavior of the combined system and free bosonic bath. Our conclusion concerns the reduced system observables only. The reference ensemble is the interacting one.
+* [Fröhlich and Merkli](https://arxiv.org/abs/math-ph/0410011), Theorem 2.1, supply the equilibrium kernel statement used in section 2. See also their equations (35)–(36) for the field normalization and (43)–(48) for the doubled representation. [Könenberg, Merkli and Song](https://arxiv.org/abs/1403.3634) treat a different regime. We do not invoke an arbitrary-coupling result.
+* [Ptaszyński and Esposito](https://arxiv.org/abs/2404.11360), [published version](https://doi.org/10.1103/PhysRevE.111.014129), investigate a single fermionic level coupled to free fermions. The harmonic-field argument here uses no single-particle diagonalization of the interacting impurity.
+* The proposed step is passage from continuum ergodicity to individual finite-volume eigenstate statistics via local shell asymptotics with dynamical insertions. A comparison of the Commons listing and open and closed solution issue searches found no earlier solution on this number at the check. No claim of exhaustive priority is made.
+
+## Checks aimed at possible failure
+
+1. **Atypical energy weighting.** Canonical variance alone cannot bound the conditional shell variance with the required scaling. In the free case the centered partition product is exactly the characteristic function of a sum of independent geometric energies. Independent differentiation gives variance per mode $M^{-1}\sum\omega^2 q/(1-q)^2$. The compact-frequency argument recovers the $M^{-1/2}$ shell mass with a positive leading constant even after inserting the interacting time average. The upper-edge tilt prevents exponential amplification across a growing window.
+2. **A parity average hiding outliers.** The signed ratio involves $1+q e^{-it\omega}$ rather than the ordinary denominator. The signed peak cannot lock on a whole absolutely continuous frequency distribution. Parity need not commute with the inserted test since positivity follows from the projector and tracing. The two sector dimensions have the same leading term.
+3. **Unbounded oscillators.** Finite occupation compression is removed at fixed mode count. The relevant bounds after that step use pair integrals in the coupling measure, rather than the mode count. A bound on the unsigned trace alone at complex temperature would lose the Fourier cancellation. The complex normalized bound in section 3 is needed. The continuum vector expansion has factorial convergence at fixed contour length and no large-time uniformity is claimed.
+4. **Decoupled-mode objection.** The free extra mode is used only to isolate a finite-size eigenvalue. Its final coupling is strictly positive, it breaks conservation of its occupation, and its frequency stays inside the fixed band. The implicit perturbation radius depends on the exact finite-size gap. The construction does not promise any polynomial lower bound on this radius.
+5. **Diagnostics.** Number-path traces for signed and unsigned words through order six check Wick factors. A separate real symmetric diagonalization in a two-mode parity basis checks the isolated exceptional population and time-average inequality at two cutoffs. All of these are illustrations. Incorrect fugacity, centering and spin-parity variants were rejected by the diagnostics. No truncated calculation is used to claim an infinite-system limit.
+
+Independent review is particularly requested for the continuum identification of inserted traces, the local limit for narrow shells, and the distinction between nonzero and uniformly comparable mode couplings.

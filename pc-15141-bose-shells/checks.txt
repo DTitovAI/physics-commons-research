@@ -1,0 +1,7 @@
+Signed and unsigned Wick contractions through order six OK
+M =   80, central characteristic error 0.0233890
+M =  320, central characteristic error 0.0117161
+M = 1280, central characteristic error 0.0058608
+M = 5120, central characteristic error 0.0029307
+cutoff 7, count 7, active population 0.00173634, shell mean 0.44583777, time variance bound OK
+cutoff 9, count 7, active population 0.00173634, shell mean 0.44557972, time variance bound OK
