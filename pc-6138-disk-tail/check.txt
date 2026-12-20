@@ -1,0 +1,13 @@
+six-star margins 0.12623 0.577601 0.362232
+disk N, defect, D/sqrt(N) 187 102 7.459
+disk N, defect, D/sqrt(N) 823 210 7.3201
+disk N, defect, D/sqrt(N) 3481 426 7.2203
+disk N, defect, D/sqrt(N) 14407 870 7.2482
+cell area and isotropic second moment 0.866025404 0.060140653
+radius, single shift and cell average 1.0 0.2377069 -3.62e-10
+radius, single shift and cell average 1.6 -0.0259631 -7.90e-10
+radius, single shift and cell average 2.8 0.0056933 -1.45e-10
+interior shift and strain diagnostics passed, R 2
+interior shift and strain diagnostics passed, R 4
+interior shift and strain diagnostics passed, R 8
+two variables, errors of omitting second and doubling first 7.040793 4.616726

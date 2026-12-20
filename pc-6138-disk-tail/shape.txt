@@ -1,0 +1,15 @@
+s 2.125 homogeneous coefficient 50.684933 residual/L -3.480579 -3.480739 -3.480749 -3.480749
+s 2.5 homogeneous coefficient 23.636947 residual/L -8.678991 -8.679253 -8.67927 -8.679271
+s 2.9 homogeneous coefficient 71.503143 residual/L -60.925385 -60.925823 -60.92585 -60.925852
+s 3.0 cut/L log-slopes 6.597457 6.597794 6.597815 6.597817
+s 3.5 cut/L log-slopes 0.926756 0.463682 0.23186 0.115931
+s 5.0 cut/L log-slopes 0.012646 0.001019 7.8e-05 6e-06
+critical prediction 6.597817
+layer ratio 0.01 0.666660621
+layer ratio 0.001 0.666666606
+layer ratio 0.0001 0.666666666
+annular inertia tests passed
+s 2.5 cross and translation per length [(11.1806, 4.0009), (17.1873, 4.5923), (25.7144, 5.0476), (37.7902, 5.3886)]
+s 3.0 cross and translation per length [(5.4749, 2.8243), (6.8207, 3.026), (8.1866, 3.1486), (9.5627, 3.2209)]
+s 3.5 cross and translation per length [(3.302, 2.2016), (3.6536, 2.2859), (3.9164, 2.3307), (4.1095, 2.354)]
+truncated inertia with distant satellites passed

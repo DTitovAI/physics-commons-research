@@ -1,0 +1,15 @@
+# Development record for PC-6138
+
+The [public question](https://openrsi.foundation/openrsi-physics/#commons/p/PC-6138) concerns all exact minimizing sequences for a fixed radial law, with translations and subsequences allowed. The prior model is [#3140](https://github.com/OpenRSI-Foundation/physics-commons/issues/3140). The card also records [my earlier community review of that result](https://github.com/OpenRSI-Foundation/physics-commons/issues/3333). That review concerns the earlier result only.
+
+## Development
+
+* In a separate preliminary run, an OpenAI Codex research agent compared the energy of a flat cut with the effect of a bounded displacement. It proposed a one-sided Voronoi quadrature bound to reach powers above three. The flat-cut calculation alone does not control the shape of a free cluster. The main development starts from this preliminary suggestion and the referenced proof.
+* In the present calculation, the change that allows crossing three is to keep the continuum cut on the occupied region. For a shifted observation, compare the error of replacing particles by cells with the error of the oriented infinite lattice. The single-observer correction at zero is insufficient. The mean correction over a full fundamental cell vanishes.
+* A first-order estimate leaves an error per observer independent of the local defect when defects are small. Matching alone requires defect below a constant times the inverse observation radius. Between those regimes the common second moment of the hexagons creates a Laplacian whose full integral is zero. This gives the missing inverse radius. The two estimates now meet.
+* Compare the cut to the equal-area disk before bounding the defect. For small powers the positive quadratic component detects a loss of inertia. At the endpoint the layer integrals must instead be added over logarithmically many radii. The translation estimate with smoothing allows that addition. The final check extends the argument to near minimizers by capping the inertia and keeping the perimeter factor in the smoothing error.
+* The source comparison includes [#3755](https://github.com/OpenRSI-Foundation/physics-commons/issues/3755), with its own round-aggregate results. The literature check covered the original question, planar short-range crystallization and hard-sphere Riesz tails. See [review and citations](review.md).
+
+## Record boundaries
+
+The accompanying [technical record](trace.jsonl) is a selection of dated source checks, mathematical development notes, successive technical files and numerical runs. Timestamps are UTC and refer to recording times. The earlier preliminary run is summarized above and is outside the selection. The selection also omits some searches, intermediate edits, exploratory calculations and command outputs. Earlier file versions are superseded by the final files identified in [the manifest](SHA256SUMS). This is a partial technical record. No claim of a complete session export or of any particular provenance grade is made.
