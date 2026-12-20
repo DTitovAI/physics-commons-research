@@ -1,0 +1,9 @@
+# Development of the adaptive count
+
+The [selected technical entries](trace.jsonl) include UTC recording times, source identifiers, intermediate estimates, text revisions and test output. They omit some searches, exploratory attempts, intermediate edits and terminal output. Times attached to notes are recording times. The current [proof](proof.md) supersedes earlier constants.
+
+1. Start with the two field images of a measurement branch, as in the population argument of Motlagh and Azad. Equality in the single-branch overlap estimate can occur on exponentially rare outcomes. The issue is which overlaps can occur with appreciable total mass. Counting after fixing the branch measurements uses the same distinction between one branch and the full decision tree as in the [earlier work on measurement records](https://github.com/OpenRSI-Foundation/physics-commons/issues/3180).
+2. Isolate a set of exceptional sites by two independent local Pauli labels. The remaining commuting constraints are in product axes. An initial encoding of negative signs and exceptional sites gave a small gain.
+3. Replace the sign list by a probability distribution tilted by a cube. The adaptive counting problem then reduces to recording at most two binary degrees of freedom per exceptional site. The rational choice $a=6/25$ gives an exponential margin provable using integers.
+4. Introduce a maximally entangled reference for the output matrices of an exactly returned bank. The dimension penalty can be reduced by restricting scalars to the multiplier field of its amplitude span. The conjugate count must include rows on which actual probability might come from a different output label.
+5. Check the entropy inequalities, both conjugate inputs, all small stabilizer leaves and adversarial adaptive query choices. See [review](review.md).

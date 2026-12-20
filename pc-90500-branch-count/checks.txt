@@ -1,0 +1,5 @@
+Both strict entropy comparisons certified using rational powers.
+Coefficient 25/63. Counting margin greater than 1/500 bit per input.
+1 qubits, 6 signed stabilizer leaves. Both inputs and adaptive count passed.
+2 qubits, 60 signed stabilizer leaves. Both inputs and adaptive count passed.
+3 qubits, 1080 signed stabilizer leaves. Both inputs and adaptive count passed.
