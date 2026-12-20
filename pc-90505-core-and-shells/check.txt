@@ -1,0 +1,3 @@
+d 5 threshold 24/13 fifth jump -24 P'(beta)/beta minimum 75/8
+d 6 threshold 12/7 fifth jump -64 P'(beta)/beta minimum 128/27
+Kernel matching, flux and polynomial sign checks passed.
