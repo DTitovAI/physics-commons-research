@@ -1,0 +1,10 @@
+# Selected work log · 20 December 2026 · UTC
+
+* Compared the public proposal and fixed proof with the site question. The local Hessian and the small-width result for fixed n were known. Considered band-limited comparison and separate placement of two edge trains. A direct positive minorant in the relaxed two-train model failed to supply the needed comparison.
+* Returned to the proposers' rectangular resolvent proof. Replaced each interrogation by an outer box with two deficits. Found that the different marginal costs on high and low pieces can be accommodated by using the integral of the integer count.
+* Derived the interval inequality by taking unions and intersections of trial functions. Used a cap at the grid peak for a uniform overlap cost. Explored estimates for the integrated intercept with a floating calculation in Python. A SciPy-based exploration was unavailable. A standard-library quadrature was exploratory only.
+* Grouped gaps shorter than a chosen length. Tested the extreme cases of disappeared gaps, a single cluster and touching intervals. Moved the comparison of extra excursions to after integration and used the logarithmic potential and its moments for explicit constants.
+* Added a separate consistency test for the endpoint pairing, including both tie orders. The mean count itself precludes losing every low gap at the certified widths.
+* Checked the width 1/25 and the merge length 3/8 in pulse units by rational bounds, covering variation with the period and the full harmonic sum. See [the scope check](review.md). No independence of the high and low lengths was assumed.
+
+OpenAI Codex assisted with search, calculation, writing and verification. The [technical record](trace.jsonl) includes selected retrieval metadata, contemporaneous technical notes, file versions and the supplied tests. Some searches, exploratory scripts and their output, edits and intermediate calculations are omitted. Times on technical notes record their creation. No claim of external verification.

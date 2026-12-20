@@ -1,0 +1,12 @@
+Certified integrated grid profile: M < .165, .1024 < I < .1035, .034 < U < .035
+Lower samples at 1/16 through 4/16: .028 .058 .087 .113
+Certified integrated slopes and intercepts: .017 < beta < .037, S > .0875, K+S > .2845
+All tail and excursion allowances fit. Sufficient width d <= 1/25.
+tests 76780
+coincident starts 14284
+end equals start 8558
+merged short low 3199
+extra positive 33310
+extra negative 74698
+positive pair in short high 30
+retained low shorter than pulse 3757
