@@ -1,0 +1,20 @@
+# Scope, comparisons and attempts to find a failure
+
+## Comparison
+
+* [Qingyun Qian's proposal](https://github.com/OpenRSI-Foundation/physics-commons/issues/3732) asks for all admissible $0<\gamma<1$. [Cuenin and Frank](https://arxiv.org/abs/2409.11285) ask for a local right side in Question 1. In (1)–(2) the powers of the potential and of $\hbar$ are exactly the requested ones. No reality, compact support, fixed cone, or bound on the number of occupied angular scales is assumed.
+* The moment-one and higher background is [Frank, Laptev, Lieb and Seiringer](https://arxiv.org/abs/math-ph/0605017) and [Bögli](https://arxiv.org/abs/2111.03938). [Frank](https://arxiv.org/abs/1510.03411) develops the regularized determinant approach and proves the algebraic multiplicity correspondence. We give the finite compression and residue argument for the sandwich used here.
+* The integrable-weight conclusion for these moments was **previously stated**, even for a broader range, in [Bögli and Petpradittha, v1, Theorem 12](https://arxiv.org/abs/2602.02359v1). Their [version 4](https://arxiv.org/abs/2602.02359v4) explains the difficulty and gives counterexamples to the abstract counting estimate. These matrix examples do not disprove the Schrödinger inequality. The present proof replaces that step by an integral of log positive parts using a potential split tied to the distance from the slit.
+* [Bögli and Petpradittha, §2](https://arxiv.org/abs/2510.02288) discuss sharpness, including a counterexample in dimensions at least two for nonintegrable monotone weights. The logarithmic summation in §1 agrees with that distinction. There is no assertion at $\sigma=d/2$.
+
+No matching submission was located for this PC number at initial comparison. The search covers selected papers, project listings and public submissions. It does not establish absolute priority.
+
+## Internal review
+
+1. **Which side of the split?** Using $q_+$ on the large values would make the integral diverge at zero. Independently, at fixed $v$ the substitution $y=rh/v$ gives $v^p h^{1-p}$ times $y^{p-q-1}\,dy$. Only the bounds in §2 are summable. With one exponent $q=p$ the estimate is logarithmically divergent. All powers of $\hbar$ come from a single momentum integral.
+2. **Singular values.** The minimum of two powers is not itself convex as a function of log scale at the join. The primitive used in the proof has derivative $\Phi(e^t)$ in log scale, which is nondecreasing on the entire line. The regularization exponential has no zeros. The use of $q$ arbitrarily close to 1 is legitimate because each application of the multiplier inequality is at $2q$.
+3. **Sign and count.** Mapping $z$ to $(e^{-ia}z)^\gamma$ on the sector gives the upper half-plane. The test becomes imaginary part and both boundary measures become ordinary real length $\gamma r^{\gamma-1}dr$, reproducing the sign and weight of the two terms in (5). A zero at the origin only contributes a vanishing small-circle term. No uniform control of that circle across compressions is used.
+4. **Defective eigenvalues.** For a Jordan block of length $l$, the physical resolvent has a pole of order $l$, with residue minus the identity on the entire block. This checks the sign and dimension in §4. The finite tests deliberately miss one copy in a second computation and reject it in every case. The contour argument first uses finitely many disks. Uniform convergence over all eigenvalues or over a neighborhood of the slit is unnecessary.
+5. **Attempt to pass below one half.** The first Dirichlet sine obstruction in §5 excludes this positive angular method even with a non-harmonic test of the same homogeneity. At $\gamma=1/2$ the available aperture would put both sides on the cut. The estimates of (4) are singular there. A new bound for an interior negative log contribution or a different argument would be required.
+
+[Tests](check.py) and [output](checks.txt) are diagnostics, with rational arithmetic for exponents and numerical quadrature of finite triangular models. The theorem is an analytic argument. No external mathematical review or formal proof is claimed.

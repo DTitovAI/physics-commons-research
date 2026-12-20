@@ -1,0 +1,5 @@
+Sector identities including reflection, zero and Jordan pair: 8
+Relative errors below 2e-7. Dropping one algebraic copy fails every test.
+Exact rational radial tests: 96
+Angular samples: 15075
+Endpoint aperture at gamma=1/2 fills the entire slit.
