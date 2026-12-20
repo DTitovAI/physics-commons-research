@@ -1,0 +1,9 @@
+Certified cells: 205
+Strictly positive after the first: 8159/1000000 through 1
+SHA-256 of integer coefficients, comma separated: 29db72dfb8546c32989c1e2e39e6b17dc85a154953d4a46943704301d631957d
+Rational reserve check passed.
+small rectangles and maximum depth (45, 13)
+before rectangles and maximum depth (32, 13)
+inside rectangles and maximum depth (20, 9)
+after rectangles and maximum depth (4, 2)
+All unrestricted checks passed.
