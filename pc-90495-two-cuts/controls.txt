@@ -1,0 +1,3 @@
+Full voltage, ordinary clock, four passes: lower excess > 0.02
+Scaled voltage, ordinary clock, one pass: lower excess > 0.04
+Both controls fail the desired supersolution test, as expected.

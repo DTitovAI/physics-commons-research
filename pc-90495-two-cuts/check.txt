@@ -1,0 +1,8 @@
+all {1000: 656, 2000: 148}
+large {1000: 90}
+middle {1000: 610}
+Certified cells: 205
+Strictly positive after the first: 8159/1000000 through 1
+SHA-256 of integer coefficients, comma separated: 29db72dfb8546c32989c1e2e39e6b17dc85a154953d4a46943704301d631957d
+Rational reserve check passed.
+PASS
