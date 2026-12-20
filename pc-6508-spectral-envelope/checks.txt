@@ -1,0 +1,3 @@
+divergence and zero spatial sum: 5 meshes x 4 alignments
+signed edge identity: all 25 cells, both coordinates
+Fourier folding: 3 label widths, all finite modes
