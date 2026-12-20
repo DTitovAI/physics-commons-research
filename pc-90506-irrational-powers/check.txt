@@ -1,0 +1,3 @@
+48 complex pairs passed chart and signed-series checks.
+Negative chart quadratic form at p=sqrt(23): -2.6055911E-24
+2601 rational comparisons passed for the local tensor-power obstruction.
