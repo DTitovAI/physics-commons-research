@@ -1,0 +1,3 @@
+p 0.515 settings 11 5 pairs 496 white-noise radial factor 1.0 residual 0.0e+00
+p 0.55 settings 11 5 pairs 496 white-noise radial factor 1.0 residual 0.0e+00
+p 0.585 settings 11 5 pairs 496 white-noise radial factor 1.0 residual 0.0e+00
