@@ -1,0 +1,7 @@
+# Counting the simultaneous tests and giving credit for the measurement strategy
+
+[Huai-Ming Yu's review #3536](https://github.com/OpenRSI-Foundation/physics-commons/issues/3536) identified the undefined symbol in the optional median-of-means implementation and suggested a finite-precision reference. [Appendix B §4](measurement.md) now counts all ordered Pauli pairs on the union of the supports and all centers. It also makes the order of introducing controls and compiling gates explicit. [Appendix C §3](schedule.md) already gives a direct Hoeffding bound. The copy order and the measurement model are unchanged.
+
+The [earlier version](https://github.com/DTitovAI/physics-commons-research/tree/1fcd91335344c8e7983a90efe5d00e17245acda4/pc-13547-unknown-support) understated the overlap with [Bergamaschi §1.3, Theorems 1.4 and 5.1 and Remark 1.5](https://arxiv.org/abs/2610.01074v1). The baseline plus local correction idea and optimal dependence on system size under polynomial growth are already there. [The comparison](review.md) now says so explicitly. The present claim concerns bounded degree without polynomial volume growth at fixed positive inverse temperature, using the specified measurement model.
+
+Use python3 -B count_control.py to enumerate the support counts through four sites. [Output](count_control.txt). This tests the convention used in the count. The arbitrary-size bound follows by choosing the support and overcounting the local pairs.

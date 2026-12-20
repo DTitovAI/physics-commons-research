@@ -1,0 +1,1 @@
+All ordered pairs for n=1..4 and support limits 0..5 satisfy the stated bound per center.
