@@ -1,0 +1,4 @@
+single-site neutral energy at s=1 agrees with polar integral within 1e-9
+Poisson normalization and background inequalities passed at 7 widths
+six-cap equality and strict geometric controls passed
+shrinking scale threshold and full-spacing negative control passed
