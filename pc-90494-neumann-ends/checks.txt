@@ -1,0 +1,16 @@
+sign 1
+N [4, 2, 2] 45 coefficients, zero: 0
+linear [6, 3, 3] 112 coefficients, zero: 0
+correlation [4, 2, 4] 75 coefficients, zero: 0
+slope [6, 2, 3] 84 coefficients, zero: 0
+slope2 [6, 4, 3] 140 coefficients, zero: 0
+gap [16, 8, 8] 1377 coefficients, zero: 162
+sign -1
+N [4, 2, 2] 45 coefficients, zero: 0
+linear [6, 3, 3] 112 coefficients, zero: 0
+correlation [4, 2, 4] 75 coefficients, zero: 0
+slope [6, 2, 3] 84 coefficients, zero: 0
+slope2 [6, 4, 3] 140 coefficients, zero: 0
+gap [16, 8, 8] 1377 coefficients, zero: 162
+All exact polynomial checks passed.
+Trace factor: 5/4 squared-norm factor: 5049/1568 log determinant margin: 43/108
