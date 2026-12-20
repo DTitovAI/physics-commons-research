@@ -1,0 +1,12 @@
+Upper vertices 11 and both trees regenerated
+All 4096 inputs routed in each policy, 64 leaf distributions verified
+Final frames available before the last syndrome in all 32 sibling pairs
+Endpoint counts (679704704, 674782528) (688746304, 681410720)
+remaining 6 states 1
+remaining 5 states 12
+remaining 4 states 384
+remaining 3 states 19824
+max 282550 J_count - 207131 P_count = 49871888242176
+Mixture 100027/518525 418498/518525
+P 74214119408/78750984375 J 204088828372/218752734375 J/P 99/100
+Perturbed leaf correctly rejected

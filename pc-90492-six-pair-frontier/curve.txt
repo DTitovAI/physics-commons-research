@@ -1,0 +1,28 @@
+vertex 0 p 0 0 0 0 0 0 0 j 0 0 0 0 0 0 0
+vertex 1 p 27 40 35 24 1 0 1 j 3 16 11 0 1 0 1
+vertex 2 p 63 70 95 24 1 2 1 j 3 46 11 0 1 2 1
+vertex 3 p 203 340 275 64 1 12 1 j 43 116 51 0 1 12 1
+vertex 4 p 221 390 319 76 3 14 1 j 49 130 59 0 3 14 1
+vertex 5 p 261 474 367 148 11 18 1 j 81 126 67 16 11 18 1
+vertex 6 p 365 650 495 228 35 18 1 j 121 158 67 48 35 18 1
+vertex 7 p 413 810 687 324 51 18 1 j 121 174 115 96 51 18 1
+vertex 8 p 469 882 775 348 67 18 1 j 137 178 135 108 63 18 1
+vertex 9 p 541 1098 911 420 83 18 1 j 137 214 171 152 75 18 1
+vertex 10 p 729 1458 1215 540 135 18 1 j 111 278 303 200 113 18 1
+extra vertex p 565 1074 903 412 99 18 1 j 113 226 199 124 87 18 1
+Integer coefficient tests on [13,29] 130
+Integer coefficient tests on [30,infinity) 143
+Lower-side tests omitting top coefficient 120
+Upper-side tests omitting constant 132
+Shared first nine edges on [29,30] 117
+Switch in t 29.2252547434, input fidelity 0.9069053131
+Crossing rational support excess < 2^-1050 (unnormalized)
+Minimum input fidelity for 99 percent lies in (0.819930900944,0.819930900945)
+Input 82 percent, optimal P at 99 percent 918563206176/2948974609375
+Input 85 percent, optimal P at 99 percent 173/250
+Input 90 percent, optimal P at 99 percent 74214119408/78750984375
+Input 91 percent, optimal P at 99 percent 97545655481087/101560781250000
+Input 93 percent, optimal P at 99 percent 85950042091007753/86778498867187500
+Input 95 percent, optimal P at 99 percent 1
+Input 97 percent, optimal P at 99 percent 1
+All checks passed
