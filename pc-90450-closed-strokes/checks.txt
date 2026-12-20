@@ -1,0 +1,6 @@
+Exact pointwise comparisons and equality cases: 17220
+Tail majorants for W/(2 pi) and logarithmic derivative: 2.961e-14 7.442e-13
+Conservative lower trial 18.5055082519, Jensen ceiling for L0 18.5055082520
+Window ratio grid maximum 5.05401369, analytic majorant 5.55235050
+Five sliding multiplier identities checked by quadrature.
+Exact elapsed-time group tests: 60
