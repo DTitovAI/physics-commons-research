@@ -1,0 +1,8 @@
+step 1 cap in millionths 30073 holds
+step 2 cap in millionths 29051 holds
+step 3 cap in millionths 26706 holds
+step 4 cap in millionths 21818 holds
+step 5 cap in millionths 13603 holds
+step 6 cap in millionths 4727 holds
+step 7 cap in millionths 500 holds
+step 8 cap in millionths 5 holds

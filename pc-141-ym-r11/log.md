@@ -1,0 +1,12 @@
+# Research log for YM-R11
+
+20 December 2026, UTC. This is a retrospective technical summary. The accompanying [selected record](trace.jsonl) preserves selected project file snapshots with their modification times and the actual local replay commands and output. It is not an original session export. It omits earlier drafts, intermediate tool interactions and searches.
+
+* 15:48. The initial test compared a shifted character expansion to the full positive kernel. An unshifted odd scalar truncation can be negative. A fixed degree also loses vacuum normalization under tensor powers. The ratio estimate instead controls the mixed matrix blocks and tracks the scale of the leading eigenvalue.
+* The existing purity tests of [Grover](https://arxiv.org/abs/2611.07400) and [rStation paper 4](https://rstation.ai/problems/yang_mills/papers/4) suggested controlling multiplicities via traces. In a direct complete doubling, the later transverse volumes amplify the early cost. Intermediate rectangles and accounting for the accumulated free-energy change led to the recurrence in §4.
+* 15:56. The stored calculation for an initial log defect of 0.0305 reached less than 0.000005 after eight scales. The test ratio in the two-level example is about 0.97370736. Degree 85 suffices for the stipulated error on the $8,16$ pair. This degree assertion concerns only the truncation.
+* 16:09. Testing a spanning-tree trace comparison at the physical coupling gave an upper bound of 327830 on the log defect at side eight. It cannot certify the hypothesis. The work stopped at the sufficient test.
+* The scalar calculation was subsequently checked with direct integer bisection on a different variable. See [reproduction instructions](README.md) for all commands and checks.
+
+The [PC-141 listing](https://openrsi.foundation/openrsi-physics/#commons/p/PC-141) and the materials of [#693](https://github.com/OpenRSI-Foundation/physics-commons/issues/693) and [#1760](https://github.com/OpenRSI-Foundation/physics-commons/issues/1760) were used for comparison. The first concerns a conditional continuum criterion and a directional estimate. The second gives explicit strong-coupling windows. Neither supplies the input at Wilson coupling 20. The physical Wilson transfer is treated directly here. Among related roadmap items we also checked [rStation paper 2](https://rstation.ai/problems/yang_mills/papers/2). No exhaustive priority claim is made.
+
