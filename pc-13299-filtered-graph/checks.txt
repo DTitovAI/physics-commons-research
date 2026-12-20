@@ -1,0 +1,6 @@
+Paired distances and line counts OK. X = 9
+Paired distances and line counts OK. X = 25
+Paired distances and line counts OK. X = 64
+Paired distances and line counts OK. X = 121
+Tangent pairs and polarization OK on 49950 cuts
+Triad cancellation against Gu OK. Against u it fails as expected.
