@@ -1,0 +1,4 @@
+golden ratio: 48 trajectories x 384 periods, direct leg and sheet agreement
+gap increases, decreases, cyclic steps, negative closing displacements: 280 282 13782 26
+rational b: one-sided interval checks 718 cut pairs 246 lengths [0, 1, 2, 3, 4, 5, 7, 8, 9, 11, 13, 14, 15, 19, 23, 24]
+Finite checks only. No record exponent is inferred from samples.
