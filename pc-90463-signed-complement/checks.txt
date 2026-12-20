@@ -1,0 +1,5 @@
+Bias bound checked. Moment coordinates: 109. Gram factors: 24
+Coefficient of unit moment: -104395963644926045963054802063
+Largest absolute residual: 6282470714077881096912
+Strict integer margin: 104358268820641578676473330063
+Negative control passed. Removing the signed-complement terms spoils this certificate.

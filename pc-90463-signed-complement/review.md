@@ -1,0 +1,15 @@
+# Comparison and internal review
+
+The [proposal](https://github.com/OpenRSI-Foundation/physics-commons/issues/3636) asks for the exact unrestricted dimension. [Rigby, Olivier and Jarvis](https://arxiv.org/abs/1907.04537) give the lower bound 100. We have not redone their construction search. [Rains](https://arxiv.org/abs/quant-ph/9704043) gives the odd-length ceiling and nonattainment at nine. [Chucheng Xiang, December 2026 preprint](https://doi.org/10.5281/zenodo.25102014) gives 109 for unrestricted codes and 108 for pure ones. We checked the partial-trace lemma, the quadratic step of Theorem 2 and the pure-code comparison in Theorem 6. We also consulted the accompanying verification material for the prior pure certificate. The present proof derives the needed inequalities and supplies its own certificate. The previous pure certificate is not a premise.
+
+Our contribution is the exclusion of 109 **including impure codes**, via (3)–(6) and a finite collection of degree-three moments. No general improvement at other lengths is claimed. No solution for this card was found in the listings or the issue-title and body search at comparison time. No absolute priority claim is made.
+
+## Potential failure modes
+
+* **Nonpositive complement.** Applying ordinary shadow positivity directly to $I-T_\ell$ would use a false premise when the local bias is nonzero. Equation (5) is a pointwise inequality on all pairs of signed eigenvalues. The opposite-sign case contributes $2r^2$, and the possible negative eigenvector is retained. Squared overlaps avoid assuming the two operators commute.
+* **Local rotation.** The Bloch rotation is used to establish (3) at a single site. Its expression is invariant under changing that site's basis. The enumerators and all Gram rows are then evaluated in the original Pauli basis. No code is averaged over permutations or assumed to have uniform local bias.
+* **Multiplicity and identity.** An ordered type sums all words of its type, and only its value is shared with permutations. Ordered types with two equal counts occur three times, and those with all counts equal occur once. The zero-weight contribution of $V_\ell$ equals $2Kr_\ell^2$. Dropping it in the mixed term changes (6). The factor $e$ in the reduced Gram rows counts allowed omissions.
+* **Separation despite numerical error.** The independent integer accumulator agrees with accumulation in the sparse search model on every coordinate. Both leave some nonzero coefficients. Their worst possible effect is bounded by (1). The numerical solver's accuracy warning is immaterial to this last inequality. Removing the signed rows invalidates this particular certificate. That test does not imply the necessity of those rows in every proof.
+* **Monotonicity and scope.** A rank-109 subprojection of a larger code obeys the same compression scalars. Purity is not needed. Failure of a numerical attempt at rank 108 establishes neither feasibility nor impossibility there.
+
+This is internal scrutiny. Independent review should focus on the mixed row, the two compression identities, the reduction factors and the integer replay.
