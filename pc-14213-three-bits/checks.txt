@@ -1,0 +1,5 @@
+Integer checks: 255 couplings x 256 events = 65280 checks. Center 3/2
+Small-error lower bound for t=(n,2,2,1), e=5/(n²+9):
+20 108/409 F/sqrt(e) at least 2.3882352
+200 1008/40009 F/sqrt(e) at least 2.253703
+2000 10008/4000009 F/sqrt(e) at least 2.2378543

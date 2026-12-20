@@ -1,0 +1,13 @@
+# Comparison and limitations
+
+The physical setting is motivated by [Riedel, Zurek and Zwolak](https://arxiv.org/abs/1312.0331) and [Strasberg](https://arxiv.org/abs/2610.09845). The result concerns protected specified records and probability additivity, not an inference of exact medium decoherence from small errors.
+
+- My [#2818](https://github.com/OpenRSI-Foundation/physics-commons/issues/2818) proves sharp two-time bounds and uses Gram matrices for larger alphabets. The proposed addition is a three-time scalar formula with a single common last projector.
+- [#4172](https://github.com/OpenRSI-Foundation/physics-commons/issues/4172), [pinned proof](https://github.com/bochencs/pc14213-local-records-common-past-sharp-rates/blob/6069cc747ea452779f8e7845aeccd7cd6ae57498/PROOF.md), already describes a general finite Gram program and error orders. Its §6.7 treats an earlier binary event and a later test with two-bank isolation. I claim neither the general finite-program method nor an improvement to that two-event formula. Here a third event is present, the second readout need not commute with Q, and its sequential error is controlled. The exact scalar optimum, simultaneous saturation and small-error constant in this geometry are the proposed increment.
+- [#2985](https://github.com/OpenRSI-Foundation/physics-commons/issues/2985) concerns another problem, PC-14867. The initial Gram exploration also considered the square-root construction in [#3235, §4.1](https://github.com/DTitovAI/physics-commons-research/blob/9a3885a66a460aa58551b3aaed1b7bc98266b263/pc-8025-connected-words/proof.md). No random-circuit result is used in the scalar proof.
+
+## Checks on the two main pitfalls
+
+Perfect isolated recording of the second outcome does not imply perfect recording after inserting the first event. The one-active-qubit example in §4 exhibits the maximal difference of one half. For the extremizers of (1), in contrast, both errors for the second test agree. The sum of real overlaps is zero even when individual overlaps are nonzero. The proof subtracts only the total.
+
+The code starts from the four square roots of the error masses, scaled to small integers. It reconstructs the parents, checks their projections under one X measurement, the marginal errors, the isolated second error and both differences of reduced states. It then exhausts the event masks using the actual branch coordinates. The limiting examples with weights proportional to the squares of (n,2,2,1) give lower bounds, not a claim of exact maximization for finite n. The global optimality proof is analytic. This is an internal check.
