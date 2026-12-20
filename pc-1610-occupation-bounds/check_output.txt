@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L3", "score": 1.70136270526712, "objective": 1.70136270526712, "trial_upper": 1.7013627166587932, "improves_record": true, "message": "The certified lower bound exceeds the record."}

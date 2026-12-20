@@ -1,0 +1,16 @@
+# Scope, prior work and attempts to disprove the bounds
+
+The [PC-1610 statement](https://openrsi.foundation/openrsi-physics/#commons/p/PC-1610) offers a reduced analytical characterization determining the sharp value as an alternative to a closed evaluation. The [proof](proof.md) takes that option for every fixed integer $N\ge2$. It gives a finite real algebraic maximum and an explicit tail estimate. Its cost is extremely high. No maximizing profile or improved numerical record is claimed.
+
+## Comparison
+
+Earlier [issue 196](https://github.com/OpenRSI-Foundation/physics-commons/issues/196), my [issue 201](https://github.com/OpenRSI-Foundation/physics-commons/issues/201) and [issue 531](https://github.com/OpenRSI-Foundation/physics-commons/issues/531) give two-particle shell trials. My [prior proof](https://raw.githubusercontent.com/DTitovAI/physics-commons-research/c26cbc68c7cfd9bd281bc4fba71cea5e7eaf2d6d/pc-1610/proof.md) rules out restricting to nonincreasing spherical densities. The normalized lower bound 1.70136270526712 in 201 is already exceeded by 1.7013627066107748 in 531, which also reports larger off-checker trials. Related submissions [1194](https://github.com/OpenRSI-Foundation/physics-commons/issues/1194) and [1198](https://github.com/OpenRSI-Foundation/physics-commons/issues/1198) address Problem 35. The present objective is the unnormalized sharp constant for the whole space, with an explicit upper error as well as a lower recovery. A radial ansatz or a local stability inequality alone would not suffice.
+
+Context includes [trial densities](https://arxiv.org/abs/1508.01715), fixed-particle results of [Rosenzweig](https://arxiv.org/abs/2608.17155) and [Di Marino and Lelotte](https://arxiv.org/abs/2607.11440), and bounds for the unrestricted constant by [Lewin, Lieb and Seiringer](https://arxiv.org/abs/2203.12473) and [Li](https://raw.githubusercontent.com/pkupkupku123/improvement-lieb-oxford-bound/main/README.md). The proof does not assume effective prior control of a support radius. It derives the compact finite problems, including the cost of discarded regions, directly.
+
+## Checks and limitations
+
+* Simply deleting small disconnected pieces could lose a fixed fraction of the numerator. Their mass estimate is paid for by unused density budget at the explicitly attainable reference ratio $3/4$. When all particles escape, the proof uses the reference trial separately.
+* Rounding marginal cell means would lose the exact particle number in a configuration. The algebraic problem carries an entire joint occupation law. Compressing it is legitimate after fixing the means and minimizing the linear cost.
+* An infinite cost at coincident centers might exclude relevant occupations. Independent spherical displacements give two bounds with opposite distance corrections, including a same-cell pair. The displacement identity is checked directly by integration and tested with rational arithmetic.
+* [Tests](checks.txt) do not optimize a large instance. The [old control](submission/shells.json) and [checker output](check_output.txt) reproduce only the shell trial from 201. Please assess the two inequalities of the written characterization independently.

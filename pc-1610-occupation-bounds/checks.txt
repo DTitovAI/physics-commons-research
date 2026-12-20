@@ -1,0 +1,12 @@
+Exact spherical averages and distance inequalities 6429
+N=2 through 8, same-cell pairs, split occupations and diffuse index passed
+N 2 n 10 cells 16000000000000 error coefficient divided by n 2.4714787835
+N 2 n 100 cells 16000000000000000000000000 error coefficient divided by n 0.2471478784
+N 2 n 1000 cells 16000000000000000000000000000000000000 error coefficient divided by n 0.0247147878
+N 3 n 10 cells 24000000000000 error coefficient divided by n 3.4862521185
+N 3 n 100 cells 24000000000000000000000000 error coefficient divided by n 0.3486252119
+N 3 n 1000 cells 24000000000000000000000000000000000000 error coefficient divided by n 0.0348625212
+N 10 n 10 cells 80000000000000 error coefficient divided by n 14.3917126571
+N 10 n 100 cells 80000000000000000000000000 error coefficient divided by n 1.4391712657
+N 10 n 1000 cells 80000000000000000000000000000000000000 error coefficient divided by n 0.1439171266
+No finite optimum or new trial score is inferred from these checks.
