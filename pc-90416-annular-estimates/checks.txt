@@ -1,0 +1,5 @@
+36 exact polynomial trials: incompatibility, projected metric, slice, Taylor and both boundary identities passed
+powers at M=L^(3/10): disk count 4/5 alpha/Delta -1/20
+powers of L in the lower, outside and removed contributions: -1/2 -1/2 -1/2
+endpoint exponential margins passed
+Finite checks only. The analytic estimates require proof review.
