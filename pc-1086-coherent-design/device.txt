@@ -1,0 +1,6 @@
+t 0.0 two maxima and derivative tests passed
+t 0.01 two maxima and derivative tests passed
+t 0.24 two maxima and derivative tests passed
+t 0.77 two maxima and derivative tests passed
+t 1.55 two maxima and derivative tests passed
+Exact logarithmic slopes in squared detuning: -2/9, 1.

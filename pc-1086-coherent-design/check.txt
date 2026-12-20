@@ -1,0 +1,5 @@
+b,d,p,initial,recovered 1 2 3 1 1
+b,d,p,initial,recovered 2 2 3 2 2
+b,d,p,initial,recovered 2 3 4 18 8
+b,d,p,initial,recovered 3 2 3 17 9
+Phantom moment and incompatible single-quadrature controls passed.
