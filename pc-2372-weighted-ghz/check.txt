@@ -1,0 +1,6 @@
+d,r,successful messages,total probability 5 4 100 1.0
+Negative partial transpose after each required deletion.
+d,r,successful messages,total probability 3 3 27 0.93
+d,r,successful messages,total probability 3 3 27 1.0
+Negative partial transpose after each required deletion.
+Cut, separation and unused-factor checks passed.
