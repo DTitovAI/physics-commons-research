@@ -1,0 +1,2 @@
+Full-rank flag conversion at 0.001, 0.5, 0.999, residuals < 1e-11.
+Separable leakage strictly reduces the allowed overlap.

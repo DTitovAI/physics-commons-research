@@ -1,0 +1,2 @@
+Contraction with rational forward differences confirmed.
+Both seed tests confirmed with a margin allowing coordinate perturbations.

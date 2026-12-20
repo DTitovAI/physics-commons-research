@@ -1,0 +1,1 @@
+This is the mathematical counterexample branch of PC-2102. See ../proof.md and ../certify.py. The registered Lean milestone asks for a proof of the universal affirmative implication. We dispute that implication by explicit states and have no Solution.lean for it. The verifier is run for disclosure, and expert review is requested.

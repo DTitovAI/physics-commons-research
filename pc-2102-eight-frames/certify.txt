@@ -1,0 +1,6 @@
+Center numerators at denominator 10^22: 8972656290700845694741 10609647216664731506304 -41840397435216840200084 2509174544314464012278 1470759191583826038040448 137250005309101890301688
+Newton map: center shift < radius/4, infinity Lipschitz bound < 1/4
+Weights and plane tests pass
+Seed 1 : all seven separation margins > 1/20
+Seed 2 : all seven separation margins > 1/20
+PASS (exact rational arithmetic)

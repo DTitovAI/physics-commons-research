@@ -1,0 +1,9 @@
+completeness residual < 1e-11
+filtered output residual < 1e-11
+top overlap residual < 1e-11
+dual relation residual < 1e-11
+input spectrum [0.05 0.1  0.15 0.7 ]
+input min PT eigenvalue -0.20000000
+output spectrum [0.02290658 0.08134342 0.12158847 0.77416154]
+output min PT eigenvalue -0.13720197
+All 8 tangent tests have rank 7 at numerical precision.
