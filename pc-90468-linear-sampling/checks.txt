@@ -1,0 +1,6 @@
+ordered mixed difference identities: 15
+1/h 16 area projection 2/9 mixed 2/9 upper bound after bisection -295/9
+1/h 64 area projection 2/9 mixed 2/9 upper bound after bisection -1159/9
+1/h 256 area projection 2/9 mixed 2/9 upper bound after bisection -4615/9
+1/h 1024 area projection 2/9 mixed 2/9 upper bound after bisection -18439/9
+block expansion (246, -652, 1410)
