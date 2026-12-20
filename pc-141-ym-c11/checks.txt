@@ -1,0 +1,11 @@
+Counter({'FF': 24, 'PF': 16, 'PD': 12, 'DDsame': 12, 'PP': 6, 'DDcorner': 4})
+one face 7133/10000 degrees 20 10 positive boxes {1: 3, 2: 2, 3: 8}
+second moment at 0.432 19/50 degrees 12 6 positive boxes {2: 14, 3: 8}
+ring 691/1000 degrees 12 6 positive boxes {1: 3, 2: 2, 3: 8}
+negative control: the same upper witness does not certify 0.690
+ring factor <= 439969/53125
+electric floor 42253/100000 extra for nontrivial sector 3071/20000
+lower obstruction at 0.431 13579211/2948160000
+interval 431/1000 691/1000 width 13/50
+relaxed one-face witness at 3 mean strictly between 29/50 581/1000
+relaxed one-face witness at 4 mean strictly between 677/1000 339/500
