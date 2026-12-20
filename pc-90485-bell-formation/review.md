@@ -1,0 +1,27 @@
+# Scope, references and internal challenges
+
+The [problem](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90485) is due to [Qingyun Qian, proposal 3616](https://github.com/OpenRSI-Foundation/physics-commons/issues/3616). The answer takes the constructive option. The series gives any prescribed accuracy for the single-copy value, every truncation has global affine lower witnesses, and a second limit selects actual optimal seeds. Large support and high precision can make the finite calculations prohibitive. No uniform rate for selecting the coordinates of an exact minimizer, elementary formula for the whole simplex, or statement about the regularized cost is included.
+
+### Comparison
+
+- The [QiQC problem entry](https://qiqc-op.com/problem/op_a3a8680c50800797/) and the proposal motivate the all-populations question. [Wootters](https://arxiv.org/abs/quant-ph/9709029) gives the special two-qubit solution. [Vollbrecht and Werner](https://arxiv.org/abs/quant-ph/0010095) give the symmetry reduction. Just leaving the continuous convex envelope to be evaluated would not supply (1).
+- [Terhal and Vollbrecht](https://arxiv.org/abs/quant-ph/0005062), [Fei and Li-Jost](https://arxiv.org/abs/quant-ph/0602137) and [Hellmund](https://arxiv.org/abs/1206.6269) provide background on the isotropic and diagonal-map cases. The qutrit edge and isotropic numbers in the proposal are used as calibrations. The edge theorem addresses the relative order of any two labels in every dimension, including different orders at fixed composite dimension.
+- The modulus uses [Audenaert's entropy continuity bound](https://arxiv.org/abs/quant-ph/0610146). See also [Tóth, Moroder and Gühne](https://arxiv.org/abs/1409.3806) for a different approach to convex roofs and [Unified framework for calculating convex roof resource measures](https://www.nature.com/articles/s41534-025-01012-1) for numerical optimization. Our claim concerns the explicit population-preserving rounding, its global witness error, the attaining limit and the edge classification. We do not claim that the general computability of convex roofs is new.
+
+### Failure tests
+
+1. Normalizing each rounded vector with the original sampling weight would bias the populations, particularly near a face. The squared-norm weighting is essential. The proof uses a covariance before normalization. Tests include missing and small amplitudes.
+2. Checking the dual only at the mesh cannot certify the continuous problem. Inequality (4) pays for both price enclosure and displacement. The phase-minimizing seed at a given population need not solve the roof. The order-three chord illustrates this exactly.
+3. A minimizing subsequence chosen by compactness alone does not specify an ensemble. Prefix selection in closed boxes handles multiple optima and zero rows. Finite approximants are certified in cost. A coordinate digit may change late.
+4. A sign error in an early executable version of the modulus was found at the saturated entropy cap. Those intervals were discarded. The final implementation checks the sign at the cap and compares the bound numerically in several dimensions. The displayed proof always uses a positive coefficient of the logarithm.
+5. A small example exercises a noncommuting triple of labels. In the two-label test at probabilities 19/20 and 1/20 the mesh upper cost is within 0.001 bit of the analytic answer, while the lower bound at that mesh is weak. The separate four-level example verifies exact primal and dual feasibility for one discretization. The floating tests illustrate the proof and do not certify all dimensions.
+
+Please check the constructive interpretation and the lower-witness argument independently. No expert evaluation or formal proof is claimed.
+
+### Updated comparison and new theorem
+
+At the final comparison [Qingyun Qian and Huai-Ming Yu, issue 4288](https://github.com/OpenRSI-Foundation/physics-commons/issues/4288) already had a uniform graded-mesh series, an attaining limit, the edge classification and a qutrit region. I credit their [public proof](https://github.com/QingyunQian/OpenProblemHunter/blob/fde58def0af725d67a23e68f8ed106564e327430/problems/PC-090485-bell-roof/proof.md) for those results. The original [grid derivation](proof.md) and code provide an alternative check of the overlapping part.
+
+The additional result in [precision.md](precision.md) deals with both the roof and the optional pure phase problem on the whole simplex. An explicit rational lower approximation valid down to eigenvalue zero replaces the amplitude net. The real algebraic decision problem has a fixed number of variables at fixed dimension. Increasing the accuracy then costs polynomial bit time for rational data by [Basu's Theorem 2.27](https://arxiv.org/abs/1409.1534). [Fawzi, Saunderson and Parrilo](https://arxiv.org/abs/1705.00812) give related context on logarithm approximation. The qutrit cubic uses the determinant and entropy argument in Section 6 of issue 4288 and extends the pure-phase formula outside its triangle. It gives no roof formula outside the triangle.
+
+The checks stress tiny positive and zero eigenvalues, nearly pure spectra, both sides of the triangle condition and the affine lower bound near missing populations. The real algebraic algorithm itself is specified mathematically. Computational practicality and the degree bound when dimension also varies are separate matters.

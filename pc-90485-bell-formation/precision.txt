@@ -1,0 +1,3 @@
+175 exact rational tests with independent log enclosures
+255 numerical qutrit purity and determinant checks including five proposed minima
+The real algebraic decision algorithm is theoretical and was not run.

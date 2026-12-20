@@ -1,0 +1,13 @@
+Finite LP d=4 M=4, distinct columns 91 exact value 15894323/10472000
+Dual prices 21247/11200 15490889/14660800 -3147517/14660800
+Weight 6001/9625 seed scaled by 16 (16, 9, 4)
+Weight 20203/163625 seed scaled by 16 (9, 9, 4)
+Weight 1183/4675 seed scaled by 16 (16, 1, 9)
+Coarse regression only. The uniform lower bound at this mesh is vacuous.
+Rounding trials 1250, largest scaled coordinate bias 5.171008
+Order three tangent population 0.088204678, 70/30 cost 1.155552789
+Phase and convexity samples passed, orders 2 through 24
+Qutrit isotropic calibration 1.418877210 > 1.418295834
+Modulus, complex phases, repeated roots and 72 spectral price tests passed
+Noncommuting qutrit triple M=2 0 16779265/16777216 seeds 2
+Qutrit edge M=16 bounds 0.264102021 1.509132485, analytic check 1.509050155
