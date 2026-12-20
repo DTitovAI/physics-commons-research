@@ -1,0 +1,9 @@
+# Selected work log · 20 December 2026 UTC
+
+* An internal AI-assisted exploration of the previous endpoint work proposed using the discrete Cole–Hopf representation for finitely many decreasing steps, followed by binomial smoothing in the second component. Reconsidered the strict speed condition and compared the public card with the older task description and issue 918.
+* To remove the finite-front restriction, replaced the log-sum scalar argument by a variational comparison for general uniformly convex scalar fluxes. Derived two separate one-sided bounds by conditioning on the running mean and using a random permutation with a prescribed endpoint.
+* A direct bound using a scalar error of order square root of the mesh does not give decay in the second row. Used the scalar primitive equation to convert that error to a difference along the contact transport, including the time increment and spatial commutator of the divided-difference ratio.
+* Checked flux orientation, both possible orderings of the families and the older endpoint obstruction. Used the exact solution's space and time bounds to estimate residuals even at shock interactions. Searched the related literature on triangular systems and on numerical variation.
+* Ran local Lean checks after changing an import unavailable in the partial build. Tested quadratic costs, sampling without replacement, independent transport arrays and binomial kernels in exact arithmetic. The result is a class theorem for written review.
+
+The [technical record](trace.jsonl) contains selected metadata, technical notes, file versions and tests. Times on notes reflect recording times. Some searches, internal precursors, intermediate edits and outputs are omitted. The final files supersede earlier revisions. OpenAI Codex assisted throughout.

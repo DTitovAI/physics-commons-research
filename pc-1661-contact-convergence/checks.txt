@@ -1,0 +1,5 @@
+hypergeometric bridges checked: 252
+quadratic primitive comparisons: 1350
+telescoping: two orderings x 48 steps with 19 sites
+binomial absolute differences: 150 exact kernels
+Finite checks only. No registered checker verdict.
