@@ -1,0 +1,4 @@
+12 zero-scale tensors, both horizontal kernel lines and positive vertical remainder
+36 nonzero-scale tensors, positive definite Ricci shift in exact arithmetic
+Unrotated finite-difference checks of the two leading coefficients 4 and 1 passed
+Samples only. The uniform small-parameter conclusion uses the proof.
