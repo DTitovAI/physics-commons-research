@@ -1,0 +1,8 @@
+Exact enclosures: 0 < c < 1/7 < a < b, 6.631 < t/s < 6.632
+Exact quadratic fields: rank-two zero, PPT zero, and both endpoint ensembles OK
+Numerical: full 9x9 endpoint twirls and PT identity within 1e-14. Omitting reflections fails.
+Normalized scalar downsets, n=1: 2 nonempty, threshold 1/n sharp for this relaxation
+Normalized scalar downsets, n=2: 5 nonempty, threshold 1/n sharp for this relaxation
+Normalized scalar downsets, n=3: 19 nonempty, threshold 1/n sharp for this relaxation
+Normalized scalar downsets, n=4: 167 nonempty, threshold 1/n sharp for this relaxation
+Outer-index permutations: 24. Pure entangled symmetric control violates reversed kernel inclusion.
