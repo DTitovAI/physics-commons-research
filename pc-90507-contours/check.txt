@@ -1,0 +1,3 @@
+range and count constants OK
+[('boundary drop above four', 14), ('mark on run', 72), ('one', 217), ('one contractions', 51), ('two', 1370), ('two contractions', 722)]
+track weights OK
