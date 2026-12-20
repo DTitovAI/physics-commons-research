@@ -1,0 +1,4 @@
+torus KL sum 0.698335234, relocation 0.410785432
+wall KL sum 0.281208943, relocation 0.165417025
+Signed filter moments and double subtraction exact
+Two-cell insertion ratios and factorial factors exact
