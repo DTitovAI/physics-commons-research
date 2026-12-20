@@ -1,0 +1,8 @@
+Exact rational bandwidth, correlations and inverse traces passed: m=2,...,32
+130 decimal working digits, 6 prescribed poles, both probes see all poles
+12 full sector constructions, stationary nullity one, 48 signals verified
+ideal core at half-time 16 0.5003975 -0.0324226
+ideal core at half-time 64 0.5 -0.0079365
+ideal core at half-time 256 0.5 -0.0019608
+ideal core at half-time 1024 0.5 -0.0004888
+ideal core at half-time 4096 0.5 -0.0001221
