@@ -1,0 +1,2 @@
+50 balanced contact families, angular and antipodal controls passed.
+8 signed-sum enumerations, each with 15 even tensor moments passed.

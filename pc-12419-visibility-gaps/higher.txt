@@ -1,0 +1,2 @@
+196 exact dimension/setting comparisons passed.
+Haar coordinates, bands, cap integral and rotation diagnostics passed for dimensions 2,3,5,9.

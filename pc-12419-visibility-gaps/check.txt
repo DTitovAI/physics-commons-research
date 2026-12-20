@@ -1,0 +1,5 @@
+27 new, old (approximate gaps) 2.9930084268e-05 3.0415475394e-05
+28 new, old (approximate gaps) 2.8342587926e-05 2.8218296744e-05
+100 new, old (approximate gaps) 4.1523914052e-06 2.1184376099e-06
+512 new, old (approximate gaps) 3.5688006558e-07 7.9732112858e-08
+Exact switch at 28 against the inverse-square expression for k>=5; finite range through 512 passed.
