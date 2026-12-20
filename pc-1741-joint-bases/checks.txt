@@ -1,0 +1,15 @@
+vertices 49 supporting triples 94 inradius times 1e6 rounded down 947532
+vertices 50 supporting triples 96 inradius times 1e6 rounded down 948714
+vertices 34 supporting triples 64 inradius times 1e6 rounded down 924471
+t 25643/1000000 alpha 923071/1000000 visibility 900064790147/1000000000000 bases at most 40834
+visibility 9/10 necessary budget at least 488
+visibility 900064790147/1000000000000 necessary budget at least 489
+scaled endpoints strictly inside (0.7937, 3.342)
+dimension estimates spot-checked for d = 3 through 35
+old sufficient budget 147197952 budget ratio rounded down 3604
+
+Optional floating-point example run
+targets 20 pivots 2402 binary axes 17
+worst absolute effect entry error 4.136418937430807e-15
+maximum number of nonzero mixture terms observed 135
+maximum compressed terms observed 19
