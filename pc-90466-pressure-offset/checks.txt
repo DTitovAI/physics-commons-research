@@ -1,0 +1,5 @@
+Exact scaled residual and evolution tests: 168
+Profile chain rule: OK
+Radial heat and time factors: OK
+Tent signs and weights: OK
+Peak localization factor: OK
