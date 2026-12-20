@@ -1,0 +1,5 @@
+Exact exponent tests: 799 interior values and endpoint obstruction
+Radial finite part vs beta integral: 15 matches, all negative
+Missing = images + gaps on three finite grids; gap contribution positive
+Angular cancellation: 4 area-preserving metrics
+400 count-balancing trials, 2704 exchanges, register and live-count bounds hold
