@@ -1,0 +1,8 @@
+2 rho in (7.13880,7.13882)
+k 1 order integration agrees for all 1 coefficients
+k 2 order integration agrees for all 2 coefficients
+k 3 order integration agrees for all 3 coefficients
+k 4 order integration agrees for all 4 coefficients
+k 5 order integration agrees for all 5 coefficients
+k 6 order integration agrees for all 6 coefficients
+k 7 order integration agrees for all 7 coefficients
