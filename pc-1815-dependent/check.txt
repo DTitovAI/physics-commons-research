@@ -1,0 +1,3 @@
+arity 2 proper pad marginals, decoding cost and exclusion optimum verified
+arity 3 proper pad marginals, decoding cost and exclusion optimum verified
+common prospective-outcome table with a baseline zero verified
