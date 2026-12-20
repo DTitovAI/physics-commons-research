@@ -1,0 +1,3 @@
+45 exact capped-block tests including a never-hitting state passed.
+27 exact inventory returns passed, including p=2^-50.
+16 block-count and bound comparisons passed.
