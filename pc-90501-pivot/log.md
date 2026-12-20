@@ -1,0 +1,10 @@
+# Work log · 2026-12-20 UTC
+
+The [technical record](trace.jsonl) contains source identifiers, mathematical development notes, file stages and selected runs. The timestamps on notes are their recording times. Some searches, numerical explorations, command invocations, working drafts and outputs are omitted.
+
+* Checked the source problem, proposal and the comparison with issue 4398 by title, body and pinned mathematics. The first part explicitly allows convergence of policies.
+* Tried a budget recursion with an optimistic abort. Conditioning at every block boundary after minimizing gives the geometric rather than first-moment modulus. Free moves require taking a finite closure. They cannot just be counted as independent time increments.
+* Examined size-only charges, then a charge on binary tensor cycles, with retained ancestry after a split. Searched affine-tail potentials by linear programming (SciPy). Replaced floating candidates with integer inequalities checked by substitution. Enumerated 4 by 4 cuts. Small junctions give one third asymptotically before using adjacent cross constraints to obtain 5/13.
+* Explored changing reserve sizes in the published two-bridge approach. Instead developed a one-bridge tree pivot with an extendible arm and two recycling counters. Early reserve estimates with more frequent replenishment gave values near 2900. Keeping the extra leaf and the exact joint distribution reduces this to about 2723.443. Four candidate horizontal limits 3 through 6 were checked. We do not infer global optimality of that policy.
+* Compiled the fixed policy before and after state reduction, ran the proposal program with --check-json and --target grid4x4. It accepted both 533 and 332 states at the same photon cost and peak. Ran `python3 -B check.py` for the potential, cuts, visits and rational balances, adding an expanded phase chain and direct edge tests for the flexible construction. See [replay](README.md).
+* The large-grid lower bound, the full stopping argument and the assembly proof are mathematical claims for expert assessment. No QArena submission or external certification of optimality is claimed.
