@@ -1,0 +1,21 @@
+# Scope and internal review of PC-1416
+
+[Problem](https://openrsi.foundation/openrsi-physics/#commons/p/PC-1416) · [Derivation](submission/proof.md) · [Tests](checks.txt)
+
+## Comparison
+
+[Submission 358](https://github.com/OpenRSI-Foundation/physics-commons/issues/358) and its [pinned proof](https://github.com/DTitovAI/physics-commons-research/blob/aab74bdee2c51296f3a6f82aefc34a110a370dcd/pc-1416/proof.md) used a two-dimensional simulator with a single mobile clock, a noncancellation condition for each edge and position dephasing bounded below. Its quadratic timescale was in clock positions. Here the program is in the initial basis state of a one-dimensional chain. All bulk bonds have the same nominal interaction. The relevant random variable is an occupation count of many moving particles. The timescale is linear in cells with a different encoding cost. A bound on the coherent part and a forward transport margin replace the old noise conditions. Dephasing may vanish.
+
+The context includes the questions about noisy devices posed by [Preskill](https://arxiv.org/abs/1801.00862), stability of analog simulation studied by [Trivedi, Franco Rubio and Cirac](https://arxiv.org/abs/2212.04924), and the local-observable and complexity results of [Kashyap et al.](https://arxiv.org/abs/2404.11081). In particular one should not infer novelty from a local readout of a dissipative computation alone. [Dünnweber et al.](https://arxiv.org/abs/2612.05978) also study translation-invariant simulation and stable Lindblad dynamics. Our input contains a spatially varying program, the chain has open ends, and the result is a finite-time statement. No claim of a translation-invariant preparation or infinite-volume mixing is made.
+
+Precedents for the construction include the product program of [Nagaj and Wocjan](https://arxiv.org/abs/0802.0886), the dissipative computation of [Verstraete, Wolf and Cirac](https://arxiv.org/abs/0803.1447), the interplay between stochastic and coherent exclusion of [Temme, Wolf and Verstraete](https://arxiv.org/abs/0912.0858), and the exponential height transform in biased exclusion used by [Labbé and Lacoin](https://arxiv.org/abs/1610.07383). The proposed advance is the combination of a fixed programmable scatterer, an exact change of frame for all shuffles, a scalar operator inequality for biases with coherent current, and deterministic single-site readout with explicit resources and calibration scales. This comparison is limited to the sources examined.
+
+## Attempts to falsify
+
+* The rightmost data particle can traverse the circuit before data on other wires reach it. Read the output row after the programmed shifts instead. A clean suffix suffices. Removing one padding particle changes the floor at the cut, so it is essential to use the same guard count in both the observable and the bound.
+* In a six-particle block the program enumerates 60 oriented exchanges and checks 15 successful cuts. The proof requires equality of the unitaries at the end of two legal crossing orders. Commuting only disjoint pairs is enough. A noninverse backward scatterer would fail this test already on a two-step loop.
+* The local comparison includes the off-diagonal term. With $a=5,b=1/2,h=3/4,r=4$ the worst determinant is zero, so a larger hopping allowance at this same comparison parameter would fail this certificate. Evolution of a four-site density matrix gives suffix failure near 0.06733 at time 5 versus the upper bound 0.40047. This numerical check is illustrative.
+* The data-routing tests include 500 programmed steps. For the gate-error extension 1,794 small programs check that addressed spatial bonds are distinct. The phase examples detect a mistake that would arise from centering a frozen calibration by averaging over repeated observations of the same device.
+* The unconditional result is an accuracy guarantee and a circuit reduction. The inference about classical intractability uses BPP different from BQP. The model still requires engineered computational collisions. Arbitrary logic faults of fixed strength and a native unprogrammed material remain outside the result.
+
+The finite checks are internal. No independent review of this version or experimental realization is claimed.

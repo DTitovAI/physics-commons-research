@@ -1,0 +1,7 @@
+exact drift terms 100 bad bias rejected
+optimized determinant saturated at r=4 for (5,1/2,3/4)
+boundary and comparison checks passed
+oriented exchanges 60 good cuts 15
+address and logical layer checks 500 max amplitude error 0
+forward/reverse/coherent flow at t=5, suffix failure 0.067328 bound 0.40047
+static-error addresses 1794 and phase laws passed
