@@ -1,0 +1,44 @@
+{
+ "terms": [
+  [
+   "IZIIII",
+   5
+  ],
+  [
+   "XIIIXI",
+   3
+  ],
+  [
+   "XZIIXZ",
+   3
+  ],
+  [
+   "YIIIYI",
+   3
+  ],
+  [
+   "YZIIYZ",
+   3
+  ],
+  [
+   "IIIZII",
+   -5
+  ],
+  [
+   "IIXIXI",
+   -3
+  ],
+  [
+   "IIXZXZ",
+   -3
+  ],
+  [
+   "IIYIYI",
+   -3
+  ],
+  [
+   "IIYZYZ",
+   -3
+  ]
+ ]
+}
