@@ -1,0 +1,5 @@
+N 1 h 2 k 1048576 log2 L 4096 log-prefactor exponent <= 351 penalty exponent >= 3447 distance >= 5/8
+N 100 h 100 k 17592186044416 log2 L 27487790 log-prefactor exponent <= 3524523 penalty exponent >= 20445973 distance >= 397/400
+two-site adaptive reward tables 16 largest actual minus revealed 281/4608
+joint marginal checks conditional on revealed words and query path 1024
+Finite illustrations and size bounds only.
