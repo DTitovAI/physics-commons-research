@@ -1,0 +1,14 @@
+12 exact moment certificates, each with 101 test points and 18 polarization budgets
+static amplitude ratio at f=0.7 and chi=-2+0.3i: 0.077677637
+24 dual checks against midpoint quadrature, max discrepancy < 2e-6
+halfwidth    pair/(u D h)   adjusted/(u D h/2)   sampled power ratio
+0.04000000   1.12484658       1.44229658             2.43297379
+0.01000000   1.02769946       1.14422355             3.22678836
+0.00250000   1.00672980       1.05653390             3.63177523
+0.00062500   1.00167059       1.02460249             3.82295355
+0.00015625   1.00041691       1.01140250             3.91357805
+electric sphere term / leading cross section, kR=0.0500: 1.00099960
+electric sphere term / leading cross section, kR=0.0250: 1.00024998
+electric sphere term / leading cross section, kR=0.0125: 1.00006250
+fixed-input old floor 8.63758051e-08, new bracket 3.988240520 4.011776791
+PASS
