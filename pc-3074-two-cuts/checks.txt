@@ -1,0 +1,5 @@
+r 1 ring, open even, open odd (total, [real, imaginary]) (0, [0, 0]) (0, [0, 0]) (0, [0, 0])
+r 2 ring, open even, open odd (total, [real, imaginary]) (2, [2, 0]) (2, [2, 0]) (2, [2, 0])
+r 3 ring, open even, open odd (total, [real, imaginary]) (8, [3, 5]) (4, [2, 2]) (4, [2, 2])
+r 4 ring, open even, open odd (total, [real, imaginary]) (17, [8, 9]) (10, [6, 4]) (10, [6, 4])
+r 5 ring, open even, open odd (total, [real, imaginary]) (28, [12, 16]) (16, [8, 8]) (16, [8, 8])
