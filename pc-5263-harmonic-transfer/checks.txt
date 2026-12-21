@@ -1,0 +1,6 @@
+Energy 0 to 24 states 1157 edges 2472
+Distinct shifts: linear 5 linear and quadratic 2472
+Word/energy tests 25861 allowed 8535 false permissions without spectator cost 512
+Single-harmonic order and phase tests 16
+Squeezing and two-mode coherence controls passed
+Atom with opposite parities: two-unit gap passes, unit gap fails at all 17 even orders
