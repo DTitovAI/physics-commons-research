@@ -1,0 +1,5 @@
+beta 0.8 entropy MI 1.363252 determinant MI 1.363252
+beta 4.0 entropy MI 1.252415 determinant MI 1.252415
+beta inf entropy MI 1.341233 determinant MI 1.341233
+PASS: 36 clipping inequalities, 12 crossing and Schur tests, 12 power sums, 3 entropy integrals
+admissible dimension and order triples: 2109
