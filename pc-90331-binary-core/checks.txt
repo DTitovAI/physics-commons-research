@@ -1,0 +1,17 @@
+four-letter example, n, projected nullity 2 12
+four-letter example, n, projected nullity 4 48
+four-letter example, n, projected nullity 8 192
+four-letter example, n, projected nullity 16 768
+cycle k r s 1 0 0 n 2 excess 14
+cycle k r s 1 0 0 n 4 excess 34
+cycle k r s 1 0 0 n 8 excess 74
+field k r s 2 2 0 n 2 excess 28
+field k r s 2 2 0 n 4 excess 128
+field k r s 2 2 0 n 8 excess 508
+middle k r s 3 2 0 n 2 excess 42
+middle k r s 3 2 0 n 4 excess 162
+nonzero k r s 2 0 2 n 2 excess 28
+nonzero k r s 2 0 2 n 4 excess -68
+nonzero k r s 2 0 2 n 8 excess -4588
+mixed k r s 8 6 2 n 2 excess 112
+mixed k r s 8 6 2 n 4 excess 316
