@@ -1,0 +1,7 @@
+Sparse rotations 2 representatives 113 disagreements 2601 aligned 3215
+Normalizer candidates among 36 free words 2 rank 0
+Sparse rotations 4 representatives 210 disagreements 9795 aligned 8244
+Normalizer candidates among 36 free words 6 rank 0
+Cat check-group dimension 3 per block, covariance singular values 1/2. Sampled Gaussian counts agree.
+Control with two anticommuting rotations selecting X twice fails sign alignment as required.
+Vacuum test with n^3-1 four-excitation vectors checked for n=8..80.
