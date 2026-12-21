@@ -1,0 +1,9 @@
+two-end identity: 20 tests, max absolute error < 1e-12
+RP2 degrees 1..8 passed
+RP3 degrees 1..8 passed
+CP3 degrees 1..8 passed
+HP2 degrees 1..8 passed
+OP2 degrees 1..8 passed
+RP7 degrees 1..8 passed
+negative control RP14, s=0.4, degree 2 is negative
+60 gamma comparison checks passed
