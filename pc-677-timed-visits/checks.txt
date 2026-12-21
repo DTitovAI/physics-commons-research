@@ -1,0 +1,7 @@
+exact Gram shifts, reversal, KL and cap: 72 AR blocks + 4 non-AR blocks
+u=1 r=1/2 C=129/64 full=128/387
+8 visits, exp(-eps)=99/100, B=6.60402685, rate=0.016464543, next covariance=0.6912809
+8 visits, exp(-eps)=9999/10000, B=6.66604440, rate=0.000165368, next covariance=0.7532565
+8 visits, exp(-eps)=999999/1000000, B=6.66666044, rate=0.000001654, next covariance=0.7538998
+8 physical reversal cost integrals within 1e-11; constant-mean controls strictly higher
+18000 cropped lists checked with an unlabelled gap exceeding 100000, both directions
