@@ -1,0 +1,10 @@
+s 0.40000 center 0.226270264 width 0.0008656 I_E 0.21887441135 I_M 0.00075278038291
+E/s^2 1.367965071 M/s^4 0.029405484 refinement difference 3.46e-08
+s 0.25000 center 0.143160219 width 0.0001395 I_E 0.086571194554 I_M 0.00011608524026
+E/s^2 1.385139113 M/s^4 0.029717822 refinement difference 5.27e-09
+s 0.12500 center 0.072019243 width 8.958e-06 I_E 0.021773028688 I_M 7.2922688458e-06
+E/s^2 1.393473836 M/s^4 0.029869133 refinement difference 3.3e-10
+s 0.06250 center 0.036065623 width 5.638e-07 I_E 0.0054514276488 I_M 4.5634579962e-07
+E/s^2 1.395565478 M/s^4 0.029907078 refinement difference 2.07e-11
+quadratic coefficient 1.396263402
+Finite-duration and frequency-split algebra passed. No quadrature tail certificate is claimed.
