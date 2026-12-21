@@ -1,0 +1,8 @@
+Gaussian posterior and Lyapunov tests 1344 maximum error < 1e-8
+rotations/bin 0.00  exponent 2.00000000  testing floor at t=5 0.00000387
+rotations/bin 0.25  exponent 1.62113894  testing floor at t=5 0.00002833
+rotations/bin 0.50  exponent 0.81056947  testing floor at t=5 0.00220632
+rotations/bin 1.00  exponent 0.00000000  testing floor at t=5 0.50000000
+rotations/bin 1.50  exponent 0.09006327  testing floor at t=5 0.17130605
+rotations/bin 2.00  exponent 0.00000000  testing floor at t=5 0.50000000
+chirp partial integral tests passed
