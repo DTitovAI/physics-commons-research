@@ -1,0 +1,15 @@
+# Comparison and stress tests
+
+The target is the full cost, including classical processing, in [PC-12688](https://openrsi.foundation/openrsi-physics/#commons/p/PC-12688). The [measurement challenge](https://github.com/OpenRSI-Foundation/physics-commons/issues/2916) motivates using product measurements, so no decomposition of a broad coherent circuit into small gates is needed. [Issue 3516](https://github.com/OpenRSI-Foundation/physics-commons/issues/3516) asks a distinct identity-testing question.
+
+The spatial generality in [Yang](https://arxiv.org/abs/2611.01520) comes with growing coherent regions. [Chen, Anshu and Nguyen](https://arxiv.org/abs/2504.02706) give an earlier local learning approach. [Kim and García-Pintos](https://arxiv.org/abs/2612.29316) already give the desired scaling on finite-range chains with single-site measurements. Their Theorems S5, S8, 3 and Lemma S13 are essential inputs, not conclusions of this submission. The decomposition into open rows in [PC-13741, 4465](https://github.com/OpenRSI-Foundation/physics-commons/issues/4465) motivates the geometry. Here the rows may interact indirectly through a correlated control law and no free-particle representation is used. The submitted extension concerns this class and the total cost of regression with its induced classical potential. No exhaustive priority claim is made.
+
+## Checks for possible failure
+
+1. Two distinct Hamiltonian terms can restrict to the same quantum Pauli on an observed sector. Separating them by sector would lose rank. Pooling signed control features and bounding the probability of each **local** pattern restores curvature. At low temperature the lower bound costs an exponential in beta, allowed in the problem.
+2. The control law after tracing out quantum paths can have effective long-range interactions. A bare control logistic fit is generally biased. The finite example compares this bias directly with the corrected log odds.
+3. A truncated evaluation with deterministic bias need not be the gradient of a convex potential. In the proof only the exact population map needs curvature. The comparison trajectory uses the same realized additive perturbations, so concentration is needed only for the actual algorithm at each fresh batch.
+4. Evaluating every sampled word to final accuracy is too expensive. Reusing a word at adjacent levels gives a pointwise bound on the difference. Independent words within that difference would destroy the cost estimate. Rounding sample counts upward is accounted for.
+5. A single unrestricted two-dimensional quantum patch after conditioning would invalidate the chain oracle argument. The structural partition is part of the hypothesis. The model includes two-dimensional interaction graphs without asserting a general algorithm on them.
+
+[check.py](check.py) uses small dense Gibbs matrices and population scores. It tests signs, local rank, quadrature and telescoping. It does not test a large-system optimizer, certify the cited preprints, or empirically establish a scaling law.

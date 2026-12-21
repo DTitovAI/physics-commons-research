@@ -1,0 +1,5 @@
+minimum tested pooled Hessian eigenvalue 0.0475879
+maximum absolute log odds error before 0.9408168 after 0.000000205
+quantum fit below 1e-6 in the population example
+shared-word telescoping passed
+normalized leading precision cost at 8/16/32 levels [3.200825, 3.400877, 3.414161]
