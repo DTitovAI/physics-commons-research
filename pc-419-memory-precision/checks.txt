@@ -1,0 +1,9 @@
+N 1 variance, (3), (4), correction 0.41 0.21370474 0.21149497 0.0
+N 2 variance, (3), (4), correction 0.817984 0.42894527 0.4223067 -0.00042467
+N 4 variance, (3), (4), correction 1.6248455 0.8502543 0.83943785 -0.00351659
+N 6 variance, (3), (4), correction 2.42505897 1.26326502 1.25313262 -0.00833151
+thermal hidden rate, mean, variance, initial term 1/2 53/36 1/36
+continuum part, two meshes 0.48803946 1.16968093 0.48803945 1.16990284
+telegraph (unit energy), covariance and projection 3.18896301 3.18896301
+drive, current, variance rate, flux rate, correction, bound, naive, traffic
+12 720/337 92704752/38272753 375109200/254293123 -70560/113569 6206732216496/3987906044341 108659376/35114389 1092/337
