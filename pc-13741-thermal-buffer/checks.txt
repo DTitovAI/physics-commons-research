@@ -1,0 +1,25 @@
+a,w,c,beta 1 1 1 0.75 spin 0.005405845968  bracket [0.0005369542,0.0203611]
+a,w,c,beta 1 2 2 1.6 spin 0.006869891975  bracket [0.001914548,0.05987735]
+a,w,c,beta 2 3 2 2.1 spin 0.003092544563  bracket [0.0007794904,0.05427536]
+a,w,c,beta 3 2 1 0.9 spin 0.0004793121721  bracket [0.0001305972,0.001939349]
+ends 1,1  beta 1.5  w  10  integral/leading 1.0702918
+ends 1,1  beta 1.5  w  11  integral/leading 1.0628205
+ends 1,1  beta 1.5  w  60  integral/leading 1.0098665
+ends 1,1  beta 1.5  w  61  integral/leading 1.0096982
+ends 1,1  beta 1.5  w 160  integral/leading 1.0036022
+ends 1,1  beta 1.5  w 161  integral/leading 1.0035794
+ends 1,1  beta 1.5  w 300  integral/leading 1.0019060
+ends 1,1  beta 1.5  w 301  integral/leading 1.0018996
+ends 1,1  beta 3.0  w  10  integral/leading 0.8085029
+ends 1,1  beta 3.0  w  11  integral/leading 0.8170086
+ends 1,1  beta 3.0  w  60  integral/leading 0.9415953
+ends 1,1  beta 3.0  w  61  integral/leading 0.9423848
+ends 1,1  beta 3.0  w 160  integral/leading 0.9752862
+ends 1,1  beta 3.0  w 161  integral/leading 0.9754276
+ends 1,1  beta 3.0  w 300  integral/leading 0.9863079
+ends 1,1  beta 3.0  w 301  integral/leading 0.9863513
+row checks pass
+multi-end 2 12 4 3.0 integral/leading 0.9102643
+multi-end 2 165 5 2.0 integral/leading 1.0000285
+multi-end 9 176 12 2.5 integral/leading 0.9941850
+multi-end 14 177 10 2.5 integral/leading 0.9942163
