@@ -1,0 +1,8 @@
+pair 2 1 all five margins > 1/20000 (exact)
+pair 3 1 all five margins > 1/20000 (exact)
+pair 3 2 all five margins > 1/20000 (exact)
+8-spin swap generator: 256 configurations OK
+diagnostic beta 2.093729 initial deficit 0.1780491
+diagnostic beta 2.566692 initial deficit 0.2429007
+diagnostic beta 2.783037 initial deficit 0.2696518
+diagnostic: reversed order at t=100
