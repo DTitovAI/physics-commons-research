@@ -1,0 +1,23 @@
+# Scope and internal review of PC-1413
+
+[Problem](https://openrsi.foundation/openrsi-physics/#commons/p/PC-1413) · [Derivation](submission/proof.md) · [Tests](checks.txt)
+
+## Earlier work and proposed contribution
+
+[Submission 1902](https://github.com/OpenRSI-Foundation/physics-commons/issues/1902) studied links already supplied as flagged Bell pairs or product states. The [graph width theorem](https://github.com/DTitovAI/physics-commons-research/blob/a1872c29ad5a033f34419e13409fa92ba73a2f10/pc-1413-critical-width/width.md) and [routing and fusion construction](https://github.com/DTitovAI/physics-commons-research/blob/a1872c29ad5a033f34419e13409fa92ba73a2f10/pc-1413-critical-width/circuits.md) are reused. The weaker exponential width estimate needed for polynomial approximation is proved again. No new claim for the earlier graph conjectures is made.
+
+The new physical layer has unreported loss and correlated phases. There is a common sampling upper bound for every noise law in a specified class, a matching example with exactly the same proper marginals as an easy example, and a sharp formula for perfect transmission between two specified nodes on any finite graph. For sampling, unit-modulus and modulus-weighted criteria coincide on a subclass. The compiler to the cubic-polynomial experiment removes the need for a bespoke assumption about the sparse grid probabilities.
+
+[Preskill](https://arxiv.org/abs/1801.00862) frames the problem of useful computation on noisy devices. [Broadfoot, Dorner and Jaksch](https://arxiv.org/abs/0906.1622) already obtain the two-copy conversion probability used in the two-rail example. Their [longer analysis, Appendix A](https://arxiv.org/pdf/0912.3214) supplies the product-span obstruction used in Section 2a. The new probability formula relies on a locally observable, orthogonal block decomposition peculiar to the present packets. [Browne et al.](https://arxiv.org/abs/0709.1729) previously used percolation to recover useful resources for measurement-based computation. [Haferkamp et al.](https://arxiv.org/abs/1908.08069) study quantum advantage with short-time dynamics. Here the ordinary-accuracy claim uses [Bremner, Montanaro and Shepherd, Conjecture 3](https://arxiv.org/pdf/1504.07999) via an explicit compiler. The required grid area can be large.
+
+The task of [Caha, Coiteux-Roy and Koenig](https://arxiv.org/abs/2312.09209) uses a restricted classical comparator. The simulation results of [Koenig and Tomamichel](https://arxiv.org/abs/2609.39448) and [Nelson, Rajakumar and Gullans](https://arxiv.org/abs/2510.06346) concern other noise assumptions or geometries. Our target is a joint output distribution, with bounded quantum depth, polynomial global classical feedforward and ideal on-site operations after the noisy preparation. Applicability to generic local depolarization is open. This is a focused comparison of prior work.
+
+## Attempts to falsify
+
+* Reading only the orbit can accept the vacuum. At four rails and survival 0.9 this would add false mass 0.0001. Measuring both endpoint weights first eliminates it. The code enumerates surviving sets and complementary terms up to eight rails.
+* The critical case occurs already at two perfect-survival rails and one packet. Critical clusters can be large. The simulation uses their width and includes the equality case. When survival vanishes the entire state is vacuum, and no logarithmic packet-count formula is used.
+* With four rails and survival 0.9 the parity law has weight 0.2460375. Two packets give bond probability 0.43154055 and three give 0.57140289. The second rotation in Section 2a raises the necessary packet count to four. For opposite nodes of a square, all 81 assignments of pure, rank-two and diagonal blocks agree with the product-span cut test.
+* Dropping the parity restriction preserves all lower-order statistics and destroys the residual coherence. The distance formula was checked on up to six copies. Perfect transmission and approximate sampling must be distinguished. A partially dephased entangled block can have zero perfect yield. There is no corresponding universal efficiency claim in the unresolved sampling interval.
+* The two-tree check covers 16,384 measurement records. The cubic compiler was checked for all 128 polynomials on three bits without a constant term. The counting argument allows two separate TV errors of 1/4096, one for extraction and one for simulation. The high-precision postselection implication uses a different argument. Postselection is not part of the noisy hardware protocol.
+
+The computational lower bounds are conditional. The graph and finite-network statements are independent of those hypotheses. These internal checks give no external certification.

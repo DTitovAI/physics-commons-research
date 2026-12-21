@@ -1,0 +1,11 @@
+d 2 survival 1 weight 1/2 first b 2 p(b-1), p(b) 0.5 0.75
+d 2 survival 9/10 weight 81/200 first b 2 p(b-1), p(b) 0.405 0.645975
+d 4 survival 9/10 weight 19683/80000 first b 3 p(b-1), p(b) 0.431540549 0.571402891
+d 6 survival 9/10 weight 531441/3200000 first b 4 p(b-1), p(b) 0.420063434 0.51637658
+d 8 survival 9/10 weight 301327047/2560000000 first b 6 p(b-1), p(b) 0.465353251 0.528284316
+false positive mass without weight test 1/10000
+fusion records 16384
+cubic distributions 128 fourth moment 11/256
+local distinguishability: products 1 through 6 passed
+second rotation, w 6561/40000 threshold b=4
+connectivity vs product-span cut: 81 block assignments, 4 weights
