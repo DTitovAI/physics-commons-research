@@ -1,0 +1,4 @@
+Count and threshold bounds hold with mu > 2^36
+Two-ray density, angular inclusion, fourth moments and reserve verified
+Maximum fraction charged to q_i below 1923/16384
+Conditional centering and nonuniform graph identity checked
