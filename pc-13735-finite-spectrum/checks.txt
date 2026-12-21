@@ -1,0 +1,10 @@
+16 sectors: all interface patterns pass
+20 sectors: all interface patterns pass
+32 sectors: all interface patterns pass
+patterns checked 544
+rank 4 F 0.693147181   variance 0   projection residual 0
+rank 8 F 0.229420741   variance 0.347   projection residual 0.197
+rank 2 F 1.386294361   variance 4.16e-17   projection residual 1.38e-16
+rank 8 F 0.000000000   variance 4.14e-32   projection residual 6.21e-17
+16 sectors: rank-based deformations 192 all F=1 bit
+20 sectors: rank-based deformations 240 all F=1 bit
