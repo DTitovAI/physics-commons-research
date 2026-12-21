@@ -1,0 +1,11 @@
+square 16 32 11552 11/19
+triangle 2 3 3 remote cost radius 1
+triangle 4 9 3 remote cost radius 2
+triangle 8 27 3 remote cost radius 4
+triangle 16 81 3 remote cost radius 8
+triangle 32 243 3 remote cost radius 16
+triangle 64 729 3 remote cost radius 32
+triangle 128 2187 3 remote cost radius 64
+interaction order 4 plane sign patterns 32
+interaction order 6 plane sign patterns 32
+511 free-boundary masks checked, periodic difference rank 6 of 7
