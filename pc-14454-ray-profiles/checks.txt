@@ -1,0 +1,4 @@
+individual commutator checks 288 max error < 2e-12
+complex band maxima checked
+exact nonlinear terms q^3/24 and q^5/120
+pressure separation checked at four offsets
