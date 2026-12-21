@@ -1,0 +1,20 @@
+ball 6561 5 norm 0.54885565 defect/dt 1.09771129 zero 0
+ball 390625 13 norm 0.33976357 defect/dt 0.67952714 zero 0
+ball 17850625 33 norm 0.21320785 defect/dt 0.42641569 zero 2.2e-16
+ball 276922881 65 norm 0.15191218 defect/dt 0.30382435 zero -4.4e-16
+angular 0 n 65 M 2 norm 0.516403 defect/dt 1.032816
+angular 0 n 257 M 4 norm 0.365508 defect/dt 0.731017
+angular 0 n 1025 M 8 norm 0.258544 defect/dt 0.517088
+angular 0 n 4097 M 16 norm 0.182837 defect/dt 0.365674
+angular 1 n 65 M 2 norm 0.532964 defect/dt 2.131912
+angular 1 n 257 M 4 norm 0.370756 defect/dt 1.483026
+angular 1 n 1025 M 8 norm 0.260291 defect/dt 1.041164
+angular 1 n 4097 M 16 norm 0.183435 defect/dt 0.733741
+angular 2 n 65 M 2 norm 0.516314 defect/dt 4.131288
+angular 2 n 257 M 4 norm 0.365506 defect/dt 2.924068
+angular 2 n 1025 M 8 norm 0.258544 defect/dt 2.068354
+angular 2 n 4097 M 16 norm 0.182837 defect/dt 1.462695
+angular 3 n 65 M 2 norm 0.532916 defect/dt 7.461454
+angular 3 n 257 M 4 norm 0.370755 defect/dt 5.190588
+angular 3 n 1025 M 8 norm 0.260291 defect/dt 3.644075
+angular 3 n 4097 M 16 norm 0.183435 defect/dt 2.568093
