@@ -1,0 +1,10 @@
+d 3 simple relative spectra 6 full path pairings 6 rank 1
+d 4 simple relative spectra 12 full path pairings 24 rank 2
+d 5 simple relative spectra 20 full path pairings 60 rank 3
+d 6 simple relative spectra 30 full path pairings 120 rank 4
+d 7 simple relative spectra 42 full path pairings 210 rank 5
+d 3 lower 41 upper 41 first order 45
+d 4 lower 96 upper 100 first order 112
+d 5 lower 177 upper 191 first order 225
+d 6 lower 300 upper 336 first order 396
+d 7 lower 457 upper 525 first order 637

@@ -1,0 +1,20 @@
+# PC-2711 · scope and internal checks
+
+The [public question](https://openrsi.foundation/openrsi-physics/#commons/p/PC-2711) asks for all gates up to local equivalence. The scoped benchmark asks for a dimension bound on arbitrary smooth families at **every** point before quotient. Here the family is unrestricted, its base point belongs to the stated generic controlled stratum, and the derivatives are taken before quotient. This is partial for both questions.
+
+## Prior comparisons
+
+* [Deschamps, Nechita and Pellegrini, Proposition 3.3 and Conjecture 8.1](https://arxiv.org/pdf/1509.06543) give the enveloping tangent computation and a dimension conjecture. We use their first-order benchmark.
+* [Cárdenes Wuttig, Sous and Sommers, Supplement §VI](https://arxiv.org/pdf/2612.13676) give 43 globally for qutrits, explicitly discuss the first-order excess and count 41 parameters in an embedded family. Neither that numeral alone nor the fact of overcounting in dimension three is claimed as new. Our bounds include every d≥3 under the explicit base-point conditions.
+* [My #441](https://github.com/OpenRSI-Foundation/physics-commons/issues/441) studies equivalence and distance on the controlled family. Here derivatives can point out of that family. The [PC-2711 listing](https://openrsi.foundation/openrsi-physics/#commons/p/PC-2711) attributes a separate orbit and completion algorithm to Ren Asagiri (#1272). Direct requests for that issue and report returned 404 during comparison. Only the indexed result was available. Priority against unavailable material is unresolved.
+
+## Failure modes checked
+
+1. The second equation has reversed block order. Multiplying the physical block variations and then tracing against P checks this independently of the S,T notation. Forgetting the reversal can leave false constraints even on the two elementary control rotations.
+2. Only a C¹ hypothesis is available. The trace difference has identically zero linear part in the finite increment. A limit of quadratic expressions suffices. Terms through the endpoint blocks vanish after the limit because the off-diagonal derivative commutes with the relative unitary.
+3. A single sum of paths may vanish by cancellation. The proof isolates paths only after taking the common weighted limit of an entire echelon basis. Complexification follows elimination of adjoints and the trace equations remain polynomial. There is no assumption that the directed limiting basis is physically attainable.
+4. The rank witness starts at a repeated spectrum. The projector minor is continuous under perturbations in the specified bases, while the passage to powers occurs after splitting the eigenvalues. For commuting simple relative unitaries diagonal in one basis all the trace pairings can vanish. The genericity restriction cannot be silently discarded.
+5. The lower family uses spectral projections of the **varying** unitaries. The additional rotations are identity at the base, so differentiating with respect to diagonal data alone gives the original diagonal variations. Free rotations on matched edges use a complement of two already counted complex directions.
+6. The script reduces rational complex examples modulo 65537 using i ↦ 256. Each two-coordinate rotation has rational cosine and sine and a rational unit phase. Its inverse is reduced explicitly, avoiding complex conjugation inside a prime field. Independence of d powers after reduction certifies independence before reduction, and a nonzero minor certifies the same lower rank in characteristic zero. The proof supplies the matching upper rank. The tests cover 420 ordered triple pairings over dimensions 3 to 7. They also test both radical directions, the physical-block formula, and the small triangle budgets. They do not prove a statement about all base points.
+
+The remaining issue is the locus with degenerate or rank-deficient pairings and bases outside the controlled orbit. A bound at controlled points does not give the dimension of every nearby component.
