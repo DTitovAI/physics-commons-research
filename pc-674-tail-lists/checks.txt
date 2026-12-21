@@ -1,0 +1,5 @@
+nonzero spectral directions including multiples 168 circle sample 94
+rational strip and near-tag tests 972
+angular coefficient and grid ceiling checked
+unequal-velocity escape examples 80 equal-velocity control retained
+No test of existence, spectral convergence or Palm stationarity.
