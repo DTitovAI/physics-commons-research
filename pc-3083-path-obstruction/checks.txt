@@ -1,0 +1,5 @@
+Independent left and right changes of bases: 2304
+Pairs by (compressed dimension, gap spans all): [((2, False), 5), ((2, True), 4), ((3, False), 16), ((4, True), 1)]
+Individual bottleneck rank 1, lifted dimension 9
+Two colours and spectator multiplicity 2, dimension 10
+Nonzero colour words for lengths 1 through 9: [2, 2, 2, 2, 2, 2, 2, 2, 2]
