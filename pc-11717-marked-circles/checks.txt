@@ -1,0 +1,6 @@
+through height 2 probability at least 0.0008098902
+through height 3 probability at least 0.0030376598
+through height 4 probability at least 0.0036456422
+through height 5 probability at least 0.0036762886
+nu at least 0.0112126150
+verified nu > 11/1000
