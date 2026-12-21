@@ -1,0 +1,14 @@
+width 1 row dimension 3 pure top dimension 0, stripped increments 1,2,4 OK
+width 2 row dimension 6 pure top dimension 0, stripped increments 1,2,4 OK
+width 3 row dimension 10 pure top dimension 0, stripped increments 1,2,4 OK
+width 4 row dimension 14 pure top dimension 0, stripped increments 1,2,4 OK
+width 5 row dimension 18 pure top dimension 0, stripped increments 1,2,4 OK
+width 6 row dimension 22 pure top dimension 0, stripped increments 1,2,4 OK
+width 7 row dimension 26 pure top dimension 0, stripped increments 1,2,4 OK
+width 8 row dimension 30 pure top dimension 0, stripped increments 1,2,4 OK
+L 3 all charge rungs, nonzero single insertion and zero summed current OK
+L 4 all charge rungs, nonzero single insertion and zero summed current OK
+L 5 all charge rungs, nonzero single insertion and zero summed current OK
+L 6 all charge rungs, nonzero single insertion and zero summed current OK
+L 7 all charge rungs, nonzero single insertion and zero summed current OK
+L 8 all charge rungs, nonzero single insertion and zero summed current OK
