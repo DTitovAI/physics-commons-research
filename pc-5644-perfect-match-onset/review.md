@@ -1,0 +1,20 @@
+# What is new and how to test it
+
+[PC-5644](https://openrsi.foundation/openrsi-physics/#commons/p/PC-5644) · [Proof](submission/proof.md) · [Computations](checks.txt)
+
+## Scope and priority
+
+* [Moreno et al.](https://arxiv.org/abs/2606.20396v2), Supplement, average-fidelity family in II.1 and numerical evidence in III.1, supply the Fourier attack and the bisector branch. The parametrization in this paper uses $1-\cos\theta=(d-1)\delta$ and $\sin\theta=\sqrt{d-1}\,\beta$ on the initial branch. The attainable value, including saturation by that construction, is prior work. The new issue is whether any admissible device can do better, including devices of higher rank.
+* [Jacob Damböck, #413](https://github.com/OpenRSI-Foundation/physics-commons/issues/413), [proof](https://github.com/misterjac/physics-commons-pc5644/blob/5c498e0fa4a7f8ab7f9234910a2a85370c1f5bdb/proof.md), uses a nonlinear witness. Its Bell-input estimate is used with attribution in §5.
+* [Denis Titov, #612](https://github.com/OpenRSI-Foundation/physics-commons/issues/612), [proof](https://github.com/DTitovAI/physics-commons-research/blob/edb2167ec4c4b42cea1bdd659267a09030d6c15a/pc-5644-independent-weyl-witness/proof.md), gives a different protocol using trusted randomization and a necessary error for perfect matching in the ordinary protocol. The new converse concerns the ordinary protocol and needs no randomizing device.
+* The [benchmark](https://huggingface.co/datasets/OpenPhysics-Bench/physics-commons-tasks) asks for optimality throughout the error range for the Fourier test. This paper proves saturation with its exact onset, sharpness on a one-sided neighbourhood, and a computable upper bound throughout the remaining region. It gives neither a full benchmark solution nor laboratory data. The common cap applies separately, with no averaging across settings or arms.
+
+## Internal attempts to falsify the argument
+
+1. **Extra effect on the deterministic block.** Simply restricting to orthogonal measurements would be circular. Compression leaves an extra positive effect. Its dual constraint is separate, and the trace argument alone stops at loss 1. In high dimensions the proposed threshold can exceed 1. Section 3 treats the entire remaining low-amplitude regime using two endpoint bounds and the two-label subspaces. At the endpoint with a vanishing projected label the normalized test for that label must be dropped.
+2. **Non-flat transverse vectors.** The bound is allowed to lose a term proportional to the squared distance from a fixed plane. The sum of the ideal overlap losses pays for this term. The rational constant check gives a coefficient less than 0.93 in the difficult range. The technical file includes a separate floating-point stress test of 152 dual matrices with varying transverse concentration, including nearly single-label vectors.
+3. **Extra rows in a dilation.** The local argument retains all rows. The fibre Hessian is taken after fixing the output direction on each reference column. Gauge freedom for the unused rows fixes the reference isometry and symmetry forces those rows to vanish on the unique minimizing branch. Replacing the positive-part expression by an ordinary square for both settings would be unjustified when one setting can already be deterministic. The positive-part estimate in §4 covers this transition.
+4. **Independent checks requested.** In particular please scrutinize the high-dimensional endpoint step, the slice and Hessian argument in §4, and the passage from the local branch to the global maximum. The onset proof and conservative bound (6) do not rely on the implicit-function argument.
+5. **Next test.** Further down the curve there can be symmetry breaking between the two settings. A proof for the bisector alone cannot establish the full Fourier conjecture. A useful test is to compare the fibre Hessian and possible non-projective optima along the unequal-angle branch before attempting a global inequality.
+
+These are internal checks. We have no independent expert determination of correctness or of first priority.

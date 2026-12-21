@@ -1,0 +1,11 @@
+Rational checks: dual coefficient < 0.9227648953956143
+Endpoint lower bounds at V=.54,.65: 1.099147297831059 1.0590098835284436
+d=61 cap 0.007: separable < 1.90823, Bell >= 1.944392
+d=3 onset ~ 0.14297115471
+d=4 onset ~ 0.127991532072
+d=19 onset ~ 0.0428755142873
+d=61 onset ~ 0.0152938538403
+d=140 onset ~ 0.00703199518848
+d=1000 onset ~ 0.00104770891454
+d=1000000 onset ~ 1.08457942195e-06
+Direct Fourier constructions checked at four angles in six dimensions.
