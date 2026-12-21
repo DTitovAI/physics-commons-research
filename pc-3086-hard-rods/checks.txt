@@ -1,0 +1,13 @@
+T 0.5 P 0.22737983 r 0.16676554 2a 2.33353108 physical susceptibility 0.05739514
+L 8 partition 4.118055105 tilt residual 1.1e-16
+two-rod sector, Kubo residual 4.98e-18, |mean|^2 0.000207812772, C_n 0.0176687887, C_S 0.0205873879
+physical L=24 mean density 0.13511520 variance/L 0.05679415
+physical L=48 mean density 0.13902249 variance/L 0.05709464
+physical L=96 mean density 0.14097613 variance/L 0.05724489
+physical L=192 mean density 0.14195296 variance/L 0.05732002
+n 10 free covariance 0.00398101 -0.00047764i, limit 0.00400894
+n 20 free covariance 0.00400149 -0.00024307i, limit 0.00400894
+n 40 free covariance 0.00400706 -0.00012201i, limit 0.00400894
+T 0.1 P 0.10685831 r 0.07604923 2a 2.15209845 physical susceptibility 0.03133441
+T 0.025 P 0.05509780 r 0.03876890 2a 2.07753780 physical susceptibility 0.01736020
+T 0.00625 P 0.02803666 r 0.01961494 2a 2.03922989 physical susceptibility 0.00918463
