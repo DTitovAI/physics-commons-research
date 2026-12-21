@@ -1,0 +1,5 @@
+Exact mixed-moment symmetry checks: 1176
+Shell and sliced endpoint laws, dimensions 3, 4, 5, 8, 15, 61: OK
+Schur power at critical q: -1. At q strictly above critical: integrable.
+Example with central mass t^0.1 and uniform displaced part passes the L^5 ratio test.
+Finite checks only. The null-set and compactness arguments are in the paper.

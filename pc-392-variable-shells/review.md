@@ -1,0 +1,17 @@
+# Independent checks requested
+
+[PC-392](https://openrsi.foundation/openrsi-physics/#commons/p/PC-392) · [Proof](submission/proof.md) · [Calculations](checks.txt)
+
+## Relation to prior work
+
+[Aaronson, Bouland, Chua and Lowther, §4](https://arxiv.org/abs/1303.2834) distinguish overlap for some pair from the much stronger condition of overlap for all nonorthogonal pairs. Here only one pair would be needed, and the law can vary with the prepared ray. [Denis Titov, #636](https://github.com/OpenRSI-Foundation/physics-commons/issues/636), [proof](https://github.com/DTitovAI/physics-commons-research/blob/e57c51941682bbed51501bcb24d5034bf6e0deb7/pc-392-hidden-ray-rigidity/proof.md), treats a common displacement law and separately the arbitrary-law case with central probability uniformly greater than one half. We reuse its exceptional-centre observation at the end of §4. The variable-law arguments in §§2–6 do not use the fixed-law eigenfunction multiplier. There is no general assumption in the [benchmark](https://huggingface.co/datasets/OpenPhysics-Bench/physics-commons-tasks) that the response span be finite or that (9) hold.
+
+## Internal stress points
+
+* **Volume and slices differ.** A whole orthogonal hyperplane is null in volume. Neither central atoms on that slice nor adaptive thin shells can be handled by discarding a volume-null exceptional set without argument. The proof uses the countable dense coefficient set for central signs, then a simultaneous estimate for all displaced radii for the one fixed outcome. No Fubini argument in an unmeasurably indexed response family is made.
+* **Lowest dimension.** The reciprocal sine squared is not integrable over pairs in a projective line. The sliced proof needs the improved reciprocal sine bound in the interior. The zero-overlap endpoint needs its own argument. In contrast, the full-centre calculation can use reciprocal sine squared. Its square is not integrable at d=3, so an attempted direct Hilbert–Schmidt limit of the cross products would be insufficient there.
+* **Concentrating shells.** For d=3 the step in the angular density can be discontinuous when one overlap is zero. The exceptional equality involves the other overlap and just one centre's selected law, so integrating out the first centre removes it. For the compactness argument (7) controls concentration near unit overlap. The Schur calculation is strict in the exponent. The endpoint is not claimed.
+* **Finitely many basis responses versus volume classes.** Equality of response combinations holds initially only almost everywhere. The extension to all centres concerns the continuous target functions in (5). The substitute law is used only to prove volume rigidity. The original law and actual responses are used again for the exceptional-centre claim.
+* **Uncovered cases.** There may be an infinite response span together with zero central probability on a set of positive volume, or a divergent ratio. The compactness of an averaging operator by itself does not imply that its nullspace is finite dimensional. The next test is to control the nonnegative preimages of the quadratic target functions in that case, as opposed to the whole kernel.
+
+The finite checks exercise the marginal and joint moments in both orders and the critical exponent. They cannot establish the slice, selection or compactness lemmas. Expert review is requested particularly for those steps. No independent verification or priority conclusion is asserted.
