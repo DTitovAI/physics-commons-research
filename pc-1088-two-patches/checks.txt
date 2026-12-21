@@ -1,0 +1,16 @@
+tangent 0.392009968, two-patch coefficient 0.710647532, uniform columns 0.677951927, gain 4.822703%
+planar ratios to leading TM, TE at d=0.01: 0.99884467 0.99997650
+planar ratios to leading TM, TE at d=0.003: 0.99935841 0.99999809
+planar ratios to leading TM, TE at d=0.001: 0.99975791 0.99999981
+planar ratios to leading TM, TE at d=0.0003: 0.99992440 0.99999907
+450 modal kernel tests passed
+edge defect partial sum at d=0.01: 0.02621050
+edge defect partial sum at d=0.003: 0.01015963
+edge defect partial sum at d=0.001: 0.00408368
+96 Laplace mirror bounds passed
+finite TE cap 0.002538667, proxy floor 0.381216608, gap floor 0.378677942
+finite planar TE, q=0.6, weighted midpoint total 4.50209613e-05
+finite planar TE, q=0.8, weighted midpoint total 6.002390443e-05
+finite planar TE, q=1.0, weighted midpoint total 7.502356983e-05
+finite planar lower prefactor 0.985315601
+PASS
