@@ -1,0 +1,11 @@
+sites 2 exact nested commutators through 4 maximum bit changes <= 2
+sites 4 exact nested commutators through 16 maximum bit changes <= 2
+sites 6 exact nested commutators through 36 maximum bit changes <= 2
+p 3 max p^2 times entry fourth moment, distances 0-2 3.375
+p 5 max p^2 times entry fourth moment, distances 0-2 4.125
+p 7 max p^2 times entry fourth moment, distances 0-2 4.875
+p 11 max p^2 times entry fourth moment, distances 0-2 5.5568182
+p 17 max p^2 times entry fourth moment, distances 0-2 5.9779412
+p 31 max p^2 times entry fourth moment, distances 0-2 6.3266129
+p 61 max p^2 times entry fourth moment, distances 0-2 6.5348361
+Finite consistency checks passed.
