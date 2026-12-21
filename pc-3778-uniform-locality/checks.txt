@@ -1,0 +1,16 @@
+d,N,r,k 2 4 1 1 K [(2, 2)] charge spaces 3 total codimension 13
+d,N,r,k 2 4 1 2 K [(4, 0), (1, 3)] charge spaces 3 total codimension 13
+d,N,r,k 2 6 2 2 K [(2, 4), (5, 1)] charge spaces 5 total codimension 49
+d,N,r,k 2 6 2 3 K [(0, 6), (6, 0)] charge spaces 5 total codimension 26
+d,N,r,k 2 6 2 3 K [(5, 1), (1, 5)] charge spaces 5 total codimension 49
+d,N,r,k 2 6 2 3 K [(6, 0), (4, 2), (2, 4), (0, 6)] charge spaces 5 total codimension 49
+d,N,r,k 3 6 2 2 K [(5, 1, 0), (0, 5, 1), (1, 0, 5)] charge spaces 19 total codimension 271
+d,N,r,k 3 6 1 2 K [(3, 3, 0), (0, 3, 3)] charge spaces 7 total codimension 49
+Matching full rational equation spaces 52
+Both sides of the interval threshold and triangle identity checked at q=1,2,3,7,16
+Eligible buffer coefficients checked 18
+Energy constraints and assignments d,r,N 2 1 5 classes 6
+Energy constraints and assignments d,r,N 2 2 10 classes 11
+Energy constraints and assignments d,r,N 2 3 18 classes 19
+Energy constraints and assignments d,r,N 3 2 8 classes 30
+Energy dimension witnesses checked for d=2..5 and r=1..4
