@@ -1,0 +1,11 @@
+invariant law checked 32768 1
+exchange 1 Gibbs b 2 full energy Taylor orders 0..4 both log coefficients match
+exchange 1 Gibbs b 3 full energy Taylor orders 0..4 both log coefficients match
+invariant law checked 32768 -1
+exchange -1 Gibbs b 2 full energy Taylor orders 0..4 both log coefficients match
+exchange -1 Gibbs b 3 full energy Taylor orders 0..4 both log coefficients match
+label determinant [-6905844,-6905843] / 1000000000
+ratio for slower minus [2155092442,2155092443] / 1000000000
+delta = 1e-18: 3 disjoint cubic brackets, nodes 1/6,1/4,1/3 +/- 0.001
+uniform per-mean perturbation bound 6561/125000000000000
+3 positive times, two temperatures, both alternatives: certified
