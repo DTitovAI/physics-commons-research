@@ -1,0 +1,15 @@
+# Scope, attribution and stress tests
+
+[PC-90520](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90520) / [proposal #3902](https://github.com/OpenRSI-Foundation/physics-commons/issues/3902) asks whether the outer code is MDS and whether the projective length limit holds. The affirmative argument for those questions, including its higher-degree extension, is already in [#4492](https://github.com/OpenRSI-Foundation/physics-commons/issues/4492) by Qingyun Qian and Huai-Ming Yu. Section 2 credits and verifies that input using the [pinned original](https://github.com/QingyunQian/OpenProblemHunter/blob/ae21cbaf082a3521ca39ffed05a69d0b83327b71/problems/PC-090520-transversal-rigidity/README.md). Its attribution and CC BY 4.0 notice are retained here for the adapted argument. No external test code was imported.
+
+[Prakash](https://arxiv.org/abs/2612.00424), Theorem 3.4 and Sections 4–6, supplies the bound, evaluation and puncturing constructions, the distinction between diagonal and general logical forms and the outer-code question. [Mirandola and Zémor](https://arxiv.org/abs/1501.06419), Proposition 5.4, supplies the Product-MDS classification. The projective evaluation method, puncturing to produce a diagonal gate, Chinese remaindering and algebra centroids are established tools. The contribution offered here is the necessity and sufficiency at equality for the entire nested weighted triple, including the full-line exception and the sharp diagonal ceiling. Searches on the transversal Singleton bound, equality rigidity, logical tensors and diagonal Reed–Solomon constructions found no equivalent classification in the materials compared. No assertion of global priority.
+
+### Controls
+
+* Replacing $W_0$ by the radical without checking dimensions could change the distance. Section 2 instead compares $W_0$ directly with $H$ by pivots.
+* A single affine chart containing all physical points need not exist. Moving one of the physical points to infinity guarantees that the denominator has full affine degree. Section 3 keeps both homogeneous coordinates until this is justified.
+* A polynomial that factors into linear factors with repetition does not suffice. The repeated-root test has no diagonal basis. A distinct nonsplit example over the same field also has none. Exhaustion uses mixed trilinear values and works in small characteristic, where testing only a diagonal polynomial can lose information.
+* The proof needs $r\ge2$ for the strict product distance threshold, and $t\ge3$ for recovering multiplication from a third slot. It does not extend either criterion to the binary distance-two example in the proposal.
+* Scaling the weights by a nonzero common constant is absorbed in the relation or the form $g$. Distinct parametrizations may yield the same triple. Unweighted physical implementations impose extra conditions.
+
+The calculation has been checked internally. A separate review of the converse and the basis-independent logical criterion would be useful.

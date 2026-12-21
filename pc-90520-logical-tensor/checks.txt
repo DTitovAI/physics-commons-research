@@ -1,0 +1,4 @@
+q 11 split N 9, r 2, K 2, dZ 3, ordered bases 13200 diagonal 200
+q 11 double N 9, r 2, K 2, dZ 3, ordered bases 13200 diagonal 0
+q 11 irreducible N 9, r 2, K 2, dZ 3, ordered bases 13200 diagonal 0
+q 8 irreducible N 9, r 2, K 2, dZ 3, ordered bases 3528 diagonal 0
