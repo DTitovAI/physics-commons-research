@@ -1,0 +1,9 @@
+Four branches. target n 499.995000, output n 499.996928, T 30.000450
+Radial lower 0.96464012, grid lower 0.97319707, grid F 0.98599644
+Sign readout scale 1, target 2.307618, output 3.754569, F 0.42552929
+Sign readout scale 12, target 331.151700, output 331.162359, F 0.93828380
+R 2, Fourier F 0.90768374, converse upper 1.00000000
+R 5, Fourier F 0.93759909, converse upper 0.94340334
+R 10, Fourier F 0.94199073, converse upper 0.94344425
+R 30, Fourier F 0.94329680, converse upper 0.94345844
+PASS
