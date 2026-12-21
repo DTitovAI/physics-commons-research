@@ -1,0 +1,8 @@
+Ordered four-state tests: 10584 positive equalities: 56 failures if first jump deleted: 756
+Exterior two-layer inequalities: 15625
+Complete-component level tests: 329
+Gap bins times 10^7 at exp(t)=1,2,3,6: [(412583, 412584), (304247, 304248), (242680, 242681), (124948, 124949)]
+Gap bins times 10^7 at exp(t)=1,2,3,6: [(1529, 1530), (617, 618), (382, 383), (184, 185)]
+Gap bins times 10^7 at exp(t)=1,2,3,6: [(708, 709), (177, 178), (79, 80), (20, 21)]
+Mixed all-strength test: 1-r = 7175/18355151 below smaller root
+Opposite-sign star after switching fails automatic domination
