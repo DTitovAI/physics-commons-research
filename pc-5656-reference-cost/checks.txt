@@ -1,0 +1,9 @@
+Two-port Haar matrix elements through sector 13: 1015
+Two-mode attenuation and inverse, matrix units: 1323
+Fidelity and tail tests: 540
+F 0.1 coherent factor 111.06968 intermittent factor 95.139864
+F 0.01 coherent factor 10101.007 intermittent factor 951.39864
+F 0.001 coherent factor 1001001 intermittent factor 9513.9864
+F 0.0001 coherent factor 1.0001e+08 intermittent factor 95139.864
+A reference diagonal in number hides all nonzero differences.
+Imaginary signal coherence: recovered with its sign
