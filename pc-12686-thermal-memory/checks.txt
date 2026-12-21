@@ -1,0 +1,8 @@
+Connected count graph sizes: [4, 16, 64, 256, 1024, 4096, 16384, 65536]
+n=2 variance 3.38330605, normalized local overlap 1/4
+n=2 max active frequency 7.23606798, Davies energy 0.18227683
+All 40 joint channels, modular identities and integrated drift passed.
+n=4 Davies quotient upper bound 2.5
+n=8 Davies quotient upper bound 0.009765625
+n=16 Davies quotient upper bound 1.49011612e-07
+n=32 Davies quotient upper bound 3.46944695e-17
