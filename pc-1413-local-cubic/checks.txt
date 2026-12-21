@@ -1,0 +1,25 @@
+reset ordering negative control, odd X parity 0 vs 1/2
+Kraus calculation checked on both parity blocks for five relaxation strengths
+joint q=3 r=1 h=1 p=0 TV=0.406982422 u=0.000000000
+joint q=3 r=1 h=1 p=1/4 TV=0.570686338 u=0.874999994
+joint q=3 r=1 h=3 p=1/4 TV=0.570678533 u=0.874979216
+joint q=3 r=1 h=71 p=1/4 TV=0.407008114 u=0.000226671
+joint q=3 r=1 h=5 p=1/2 TV=0.570686340 u=0.875000000
+joint q=3 r=6 h=1 p=0 TV=0.007862571 u=0.000000000
+joint q=3 r=6 h=1 p=1/4 TV=0.490021232 u=0.875000000
+joint q=3 r=6 h=3 p=1/4 TV=0.490021232 u=0.875000000
+joint q=3 r=6 h=71 p=1/4 TV=0.007943827 u=0.001301705
+joint q=3 r=6 h=5 p=1/2 TV=0.490021232 u=0.875000000
+exact joint probability comparisons 10240
+relative parity blocks checked
+all physical X outcomes checked for 128 syndromes on 9 data sites
+q 3, repetitions 1 TV for reset 0, 1/2, 1 0.0 0.406982421875 0.9921875
+q 3, repetitions 2 TV for reset 0, 1/2, 1 0.0 0.165771484375 0.9921875
+q 3, repetitions 3 TV for reset 0, 1/2, 1 0.0 0.07209396362304688 0.9921875
+q 3, repetitions 6 TV for reset 0, 1/2, 1 0.0 0.007862570811994374 0.9921875
+q 1 polynomials 2 third moment 4 TV vs uniform nonzero shift 1
+q 2 polynomials 8 third moment 17/2 TV vs uniform nonzero shift 1/2
+q 3 polynomials 128 third moment 23/2 TV vs uniform nonzero shift 9/16
+q 4 polynomials 16384 third moment 211/16 TV vs uniform nonzero shift 429/1024
+detector offsets and phase flips checked
+counting slack checked
