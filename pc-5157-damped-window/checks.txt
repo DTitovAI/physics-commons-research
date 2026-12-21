@@ -1,0 +1,3 @@
+Nine columns in the population and coherence basis passed. First log correction 20 = -1/4
+Population and coherence factors are pairwise coprime. Damping margin: 68
+Marked-site counting n<=10 and endpoint absorption r<=12 passed.
