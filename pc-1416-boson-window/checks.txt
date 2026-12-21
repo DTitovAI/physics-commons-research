@@ -1,0 +1,11 @@
+L=64 k=-pi/4 scaled residual 4.07551, scaled edge distance 0.95314
+L=64 k=-pi/2 scaled residual 1.43187, scaled edge distance 0.95314
+L=256 k=-pi/4 scaled residual 4.12310, scaled edge distance 0.91981
+L=256 k=-pi/2 scaled residual 0.75757, scaled edge distance 0.91981
+L=1024 k=-pi/4 scaled residual 4.13589, scaled edge distance 0.90266
+L=1024 k=-pi/2 scaled residual 0.38755, scaled edge distance 0.90266
+L=4096 k=-pi/4 scaled residual 4.13924, scaled edge distance 0.89397
+L=4096 k=-pi/2 scaled residual 0.19577, scaled edge distance 0.89397
+40 block configurations, masked hopping and commutator checked
+unmasked transition to a triple has amplitude sqrt(3)
+three-site top sector, one-body survival factor 0.6376282, predicted 0.6376282
