@@ -1,0 +1,16 @@
+diff(1) min 2240317/50000000 top 2240317/50000000
+-1 start min 0 top 170979681/25000000
+-1 middle min 0 top 129280197/25000000
+-1 end min 0 top 38444169/25000000
+1 start min 0 top 320178303/125000000
+1 middle min 0 top 17464401/12500000
+1 end min 0 top 26026227/25000000
+scaled derivative z in 0 2 min 194540286663508299/250000000000000000
+scaled derivative z in 2 4 min 264900829789612863/250000000000000000
+label and atom bounds passed
+K(x) = 1/70 K endpoints = -276077/19370800 -4480637/303067000
+100 rational boxes, all stated polynomial margins above 1/100
+threshold q 0.265063077824, escape constant 0.070107331412
+outward interval for escape constant in millionths 70107 70108
+cooling absolute order at [0, 10, 60, 100] : + - - +
+heating absolute order at [0, 10, 60, 100] : + - - +
