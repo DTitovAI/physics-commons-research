@@ -1,0 +1,3 @@
+Bernstein identity on 9 x 5 grid, nonnegative coefficients: 45
+Both tilt regimes, time and mass identities: 50 rational cutoffs
+Seven labels including a repeated ray. Dropping the frame term fails for 7
