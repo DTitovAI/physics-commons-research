@@ -1,0 +1,21 @@
+edge n 2 ordinary [2] folded [2] certificate True triangles 0
+path3 n 3 ordinary [1, 3] folded [1, 3] certificate True triangles 0
+triangle n 3 ordinary [3, 3] folded [3, 3] certificate True triangles 1
+triangle plus two isolates: multiplicity factor 20
+star4 n 4 ordinary [1, 1, 4] folded [2, 4] certificate False triangles 0
+cycle4 n 4 ordinary [2, 2, 4] folded [8] certificate True triangles 0
+star5 n 5 ordinary [1, 1, 1, 5] folded [1, 1, 1, 5] certificate False triangles 0
+bipartite5 n 5 ordinary [2, 2, 3, 5] folded [2, 2, 3, 5] certificate False triangles 0
+tripartite5 n 5 ordinary [3, 3, 5, 5] folded [3, 3, 5, 5] certificate False triangles 4
+boundary n 6 ordinary [4, 4, 6, 6, 6] folded None certificate True triangles 12
+below n 6 ordinary [3, 3, 3, 3, 6] folded None certificate False triangles 0
+prime7 n 7 ordinary [4, 4, 5, 5, 7, 7] folded [4, 4, 5, 5, 7, 7] certificate True triangles 12
+carry8 n 8 ordinary [4, 4, 4, 4, 4, 4, 8] folded [32] certificate False triangles 0
+branching K5 minus K3, triangles 3
+branching K11 minus K7, triangles 46
+branching K12 minus K5, triangles 140
+branching K25 minus K20, triangles 210
+branching K27 minus K18, triangles 732
+formal ambiguity at p=2 verified; all exact checks passed
+{'classes': 21, 'labelled': 728, 'nonintegral classes': 9, 'nonintegral labelled': 492}
+Exact fifth powers and triangle identities passed for every connected class on five vertices.
