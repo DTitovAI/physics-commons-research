@@ -1,0 +1,20 @@
+Bright double pole -5.637385784 at g 4.967148711. Detuning derivative nonzero.
+Distinct candidates 15
+   regular  g=0.200000000  fixed-probe center=0.191892491
+         2  g=0.573787265  fixed-probe center=0.185322650
+         1  g=0.657731162  fixed-probe center=0.183037851
+         1  g=0.808213471  fixed-probe center=0.178271296
+         1  g=1.857353128  fixed-probe center=0.129131106
+         0  g=2.368658348  fixed-probe center=0.102430733
+         0  g=2.924732374  fixed-probe center=0.076470076
+         3  g=3.353819021  fixed-probe center=0.059474263
+         2  g=4.306597247  fixed-probe center=0.030223414
+         1  g=4.581031386  fixed-probe center=0.023719494
+         3  g=4.591378976  fixed-probe center=0.023491041
+         2  g=4.717732003  fixed-probe center=0.020801737
+         3  g=4.737542411  fixed-probe center=0.020397036
+         4  g=4.750000000  fixed-probe center=0.020144914
+         0  g=4.967148711  fixed-probe center=0.016047281
+         0  g=5.287285269  fixed-probe center=0.011045136
+Regular F > .1917, every candidate optimized F < .1881
+PASS
