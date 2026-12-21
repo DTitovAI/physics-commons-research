@@ -1,0 +1,10 @@
+Quaternion coefficients, one-site Gram data at orders 2..8, and selected contractions at every pair of even orders 4,6,8 agree.
+N=5  f=61  radius endpoint ratio minus one 0.0116418357
+N=6  f=183  radius endpoint ratio minus one 0.0087439729
+N=10  f=14763  radius endpoint ratio minus one 0.0046445870
+N=20  f=871696101  radius endpoint ratio minus one 0.0013368885
+N=50  f=179474496922963147192563  radius endpoint ratio minus one 0.0002330255
+N=100  f=128844380183002832759115282441405318175526880501  radius endpoint ratio minus one 0.0000599919
+N=200  f=66403497218968692334695330508944906707308363163348623993643740434773122725325545748596174761001  radius endpoint ratio minus one 0.0000152222
+Both scalar inductions and the closed form agree through 200. No certification of global optimality for finite N.
+Threshold and parity controls agree. Three sites require the physical-boundary argument.
