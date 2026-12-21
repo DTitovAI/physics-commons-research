@@ -1,0 +1,4 @@
+Cell contours: inner and outer perturbations below 1, disjoint intervals.
+End estimates: contraction, trace, low equations and final threshold slack passed.
+Ideal two-mouth equations: 16 complex input pairs passed.
+Stress test: an absolutely small sheet error can still destroy the second channel.
