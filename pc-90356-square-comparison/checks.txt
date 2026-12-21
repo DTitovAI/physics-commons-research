@@ -1,0 +1,5 @@
+Square center torsion at half-side 1 in (0.294685, 0.294686)
+1.063 < R < 1.064 and |q4| < 0.485
+Square budget < 0.48 and cavity Dirichlet budget < 82
+Checked n=4,...,11 and the increasing first term from n=12
+Combined bound < 452/53 < 9
