@@ -1,0 +1,4 @@
+Thermal gate: 512 involution/energy cases and 64 matrix units passed.
+Mismatched matrix units if record is omitted: 48
+Five-site sweep: 1023 nonconstant Pauli words passed.
+First relative drive term: degree 3 for symmetric half, degree 2 for asymmetric control.
