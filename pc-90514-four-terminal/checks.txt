@@ -1,0 +1,11 @@
+rank-2-only control -1 full coefficient 1
+cyclic component control 10
+size 1 skeletons 1 representatives 2 distinct cumulative vectors including direct edges 11
+size 2 skeletons 1 representatives 7 distinct cumulative vectors including direct edges 56
+size 3 skeletons 2 representatives 94 distinct cumulative vectors including direct edges 527
+size 4 skeletons 6 representatives 1166 distinct cumulative vectors including direct edges 5628
+strictly positive ordered pairs 28879379
+ordered truncated pairs 31674384 max mass 560
+rank two with two direct edges 118188
+direct edges 3 tests 56 range 0 1
+direct edges 4 tests 126 range 0 4
