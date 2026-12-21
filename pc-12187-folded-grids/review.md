@@ -1,0 +1,18 @@
+# What the repeated tensor does and does not prove
+
+**Partial result for [PC-12187](https://openrsi.foundation/openrsi-physics/#commons/p/PC-12187).** The tensor works for all large sizes, including primes. At any fixed $m$ the estimate against the side-$2m$ target is unconditional under the nearest-neighbour assumptions and the cited open-square theorem. To infer the requested convergence of the distance we assume convergence of the target marginal, with a power rate on the even sizes for the polynomial conclusion. Section 5 gives separate sufficient conditions. Approximating each accumulation point by its own tensor does not mean one tensor works for different accumulation points.
+
+### Comparison
+
+* [Cirac, Garre-Rubio and Perez-Garcia](https://arxiv.org/abs/1903.09439) discuss the broader PEPS questions. This proof concerns a local norm and $L$-independent tensors. It does not give a global-vector approximation with one repeated tensor.
+* [Huang, Theorem 3 and equations (41)–(49)](https://arxiv.org/abs/1903.10048) builds a superposition of translated blocks with an exponential bond estimate under a rectangular Renyi hypothesis. The proof there takes common multiples in the tiling construction. [Dalzell and Brandao](https://arxiv.org/abs/1903.10241) study locally accurate MPS. [Zeng et al.](https://arxiv.org/abs/2608.10365) discuss translation-averaged block marginals in infinite chains. Translated blocks and spatial averaging are prior ideas.
+* Part 2 uses [OpenAI, Theorem 1.1](https://github.com/openai/math/tree/main/preprints/Polynomial-PEPS-approximation-of-gapped-square-grid-ground-states-September-24-2026) as stated, without independently checking its full proof. It concerns open squares, nearest-neighbour terms and size-dependent tensors. We add folding with projection of three local spins, selection by spatial variance, and two cyclic grids with local flag suppression of interference for all sufficiently large tori.
+* [Proposal #4154](https://github.com/OpenRSI-Foundation/physics-commons/issues/4154) is about efficiently estimating observables of an already given uniformly injective tensor. We do not assume injectivity, give a contraction algorithm or solve that proposal. No corresponding earlier PC-12187 solution appeared in the targeted search. Priority outside the sources examined remains open.
+
+### Internal review
+
+1. A fixed period can produce a zero vector when it fails to divide the side. Here $r=L\bmod b$ long gaps suffice once $n\ge r$. Check the factor per site on a long line. A single constant penalty per line would not justify the exponential suppression used in (4).
+2. Two maximal grids may differ in only one coordinate direction. Horizontal versus vertical orthogonality then need not occur. The crossing flag gives an overlap strictly below one at linearly many sites. The estimate survives omission of any fixed patch.
+3. Projection of an approximant onto an arbitrarily prescribed rare outcome could amplify errors. The mean-square calculation is before selecting the outcome. Translation invariance is used on the original ground density only. The selected ket need not be translation invariant.
+4. The finite-size estimate in (6) is for energies. A derivative requires control on a neighbourhood, supplied here by a separate response assumption. The argument gives no theorem transferring the unperturbed gap to that neighbourhood.
+5. Please check the transition from the folded open-square theorem to (3), the all-size coherence estimate and the field criterion independently. The local tests are diagnostics. They do not certify the external theorem, the large-size asymptotics or a full solution.

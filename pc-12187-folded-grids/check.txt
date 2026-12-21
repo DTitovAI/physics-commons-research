@@ -1,0 +1,5 @@
+folds: sides 4 through 36, all fibres and positive edges OK
+cyclic transition counts, weights and distinct marker sets: 105
+distinct paired grids tested: 8369
+non-square patch phase count OK
+weighted residual selection OK
