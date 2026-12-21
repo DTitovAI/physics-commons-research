@@ -1,0 +1,5 @@
+families 11520, count vectors 563, unique families 59
+cycle groups 148 with root-independent masses
+111210 mass, sum, minimum, gap (6, -2125, -351, 19)
+121110 mass, sum, minimum, gap (11, -4322, -391, 21)
+Four rational assignments, all 336 root-arc marginal checks passed
