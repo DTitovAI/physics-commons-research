@@ -1,0 +1,3 @@
+Spin commutator columns, every five-link configuration: 98304
+Driven boundary term and integral identity: Simpson residual below 1e-9.
+Example: tolerance 1/10, bad fraction 1/100, tau=10^14, R=16 tau, T>=10^19.
