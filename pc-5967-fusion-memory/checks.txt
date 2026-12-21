@@ -1,0 +1,17 @@
+Verified all 120 wire orders up to local Clifford frames.
+IID corrected counts by weight [1, 15, 0, 60, 135, 45]
+Corrected counts by number of changes, adapted [4, 24, 48, 72, 108] blind [1, 15, 57, 93, 90]
+1296 normalized frames. Optimal counts by retained gaps [256, 256, 144, 40, 4]
+p, r, v = 3/4 19/20 1 linear, blind, ML error 0.073125000 0.741539063 0.073125000
+p, r, v = 1/10 19/20 1 linear, blind, ML error 0.018387778 0.100255930 0.018387778
+p, r, v = 1/10 0 1 linear, blind, ML error 0.261777778 0.079508148 0.079508148
+p, r, v = 3/4 19/20 99/100 linear, blind, ML error 0.093228864 0.735737435 0.093228864
+critical p 0.137627564304, critical r 0.903602003610, critical tau/spacing 9.8652138495
+p=3/4, r=.95, v=1, ideal boundary resets
+distance 3 linear 0.073125 blind 0.741539063
+distance 9 linear 0.0452817617 blind 0.749997308
+distance 27 linear 0.0185149435 blind 0.75
+distance 81 linear 0.00328906612 blind 0.75
+distance 243 linear 0.00010739095 blind 0.75
+distance 729 linear 1.15300641e-07 blind 0.75
+PASS
