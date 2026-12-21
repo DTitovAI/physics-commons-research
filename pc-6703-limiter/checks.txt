@@ -1,0 +1,17 @@
+time-dependent boosted FLRW, 32 cells, full/empty/constant checks passed
+moving-frame sharp test, limited items 74 smallest factor 0.136121
+periodic sharp test, limited items 67 number residual 1.78e-15
+smooth |Kzz,Lzzz errors| rest 0.01066667 0.00000000 oblique 0.01150877 0.00414316
+slab |Kzz,Lzzz errors| rest 0.00464251 0.00622211 oblique 0.00302205 0.00478408
+opposed |Kzz,Lzzz errors| rest 0.10937500 0.00000000 oblique 0.11800165 0.04247849
+filled cone |Kzz,Lzzz errors| rest 0.00000000 0.00000000 oblique 0.00000000 0.00000000
+oblique clipped inversions 15
+smooth streaming errors 0.00058992269 0.00014886955 3.7283044e-05 9.3217618e-06
+Pauli exchange tau=0.2 J=(0.87205284 0.47136363 0.03002577) balance 0 residual 8.46e-17 iterations 3
+Pauli exchange tau=10 J=(0.34962461 0.50120435 0.20267151) balance 2.22e-16 residual 8.04e-15 iterations 4
+Pauli exchange tau=10000 J=(0.27868676 0.49542685 0.22885890) balance 4.44e-16 residual 6.67e-12 iterations 4
+exchange endpoints and detailed balance passed
+boosted FLRW smooth errors 3.913316e-07 9.8126644e-08 2.4567211e-08 6.1461724e-09
+particle-hole with sources tau=0.1 complement error 8.88e-16
+particle-hole with sources tau=32 complement error 1.11e-15
+particle-hole with sources tau=1000 complement error 6.66e-16
