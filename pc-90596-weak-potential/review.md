@@ -1,0 +1,17 @@
+# Internal review and relation to previous work
+
+[Problem PC-90596](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90596) isolates the ordinary velocity current in the free-diffusion proposal of [Fischer, Chun and Seifert](https://arxiv.org/pdf/1912.01469). The earlier [PC-6890 contribution 2507](https://github.com/OpenRSI-Foundation/physics-commons/issues/2507) uses higher odd powers. It gives no counterexample to the present comparison. [Submission 4977](https://github.com/OpenRSI-Foundation/physics-commons/issues/4977) by Qingyun Qian and Huai-Ming Yu reports an all-time reduction to the long-time problem at small drive for fixed potential and weight, including a growing time window. Here the new parameter is weak potential. The slope estimate gives an actual all-time conclusion near the joint origin, with independent radii. No proof step assumes that submission. The comparison uses its submitted claim.
+
+Related work includes [Latorre, Pavliotis and Kramer](https://arxiv.org/abs/1208.2150) on drift and diffusion expansions in external forcing and [Joubaud, Pavliotis and Stoltz](https://arxiv.org/abs/1403.1883) on forced Langevin motion. The question uses drift divided by force, which differs from differential mobility. I did not find the above uniform gap theorem in the sources inspected. The comparison is limited and establishes no priority.
+
+## Checks against failure
+
+* Reversing the sign of the drive leaves the quadratic gap coefficient unchanged. No reflection symmetry is assumed for the potential. The third-order Taylor comparison of the integrated fluctuation identity matters for asymmetric potentials.
+* An independent check on the slope comes from the formal tilted generator. Conjugating the free displacement tilt $L_f+zv$ by $e^{zv}$ gives $L_{f+2z}+fz+z^2$. The perturbation is $F(\partial_v+z)$. Applying the centered free resolvent to the first-order forcing $zF$ and averaging the perturbation once more gives per mode
+  $z\int_0^\infty r(u)[z\cos(k(f+2z)u)-k h'(u)\sin(k(f+2z)u)]du=-z(f+z)C(k(f+2z))$.
+  The drift and half-variance coefficients give exactly (3). This is a cross-check only. The proof avoids a spectral assumption for an unbounded tilted generator.
+* The short-time limit of (2) divided by $t^2$ uses $W_t(u)/t^2\to(1-e^{-u})/4$. Since $r''/k^2=[k^2(1-e^{-u})^2-e^{-u}]r$, two integrations by parts recover the energy identity. In the first derivation the outer filter was missed. Its omission changes that limit and invalidates a proposed finite-time sign test. The corrected expression is checked against direct integration. At intermediate times the theorem retains only the regimes justified in Sections 5–6.
+* A fixed-time positive expansion alone would not control times growing with inverse potential strength. The slope is bounded below after division by both squared parameters, and the remainder is bounded separately. At equilibrium the remainder is strictly positive in second order. The interval for a nonconstant weight can shrink as its primitive tends to zero.
+* A constant potential or zero force removes strictness in the long-time comparison. At zero force the original nonzero-current question is undefined. The use of the limiting ratio is internal to the proof.
+
+The script tests finite samples and includes a deliberate filter omission. No numerical threshold is certified or used to prove a universal statement. No external expert verification is claimed.

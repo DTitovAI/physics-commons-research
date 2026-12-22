@@ -1,0 +1,5 @@
+18 causal convolution and primitive tests passed
+12 drift, short-time and diffusivity coefficient checks passed
+12 zero-drive finite-time lower comparisons passed
+Floating-point checks only. No sampled value is an input to the proof.
+Negative control passed: dropping the filter changes the sampled coefficient by >0.01.
