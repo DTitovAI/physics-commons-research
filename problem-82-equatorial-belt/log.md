@@ -1,0 +1,7 @@
+# Technical log · 22 December 2026 UTC
+
+Start with the required full observed table. Conditioning on a steered pure qubit suggests positive-part densities with a deterministic hemisphere response. Simply normalizing their envelope does not handle a biased marginal in the single-detection sector. Keep the two orientations unnormalized, compute the even excess and mix with an adjustable weight. This leaves two scalar nonnegativity constraints. A failure for two full spheres motivated restricting only one set of axes.
+
+The small-bias calculation was saved at 15:30 UTC. A constant cap-charge estimate loses information about the second angular moment. The varying comparison function cancels the degree-two term before clipping. For the belt method the maximum has an interior angular optimizer, a boundary optimizer and sometimes a terminal axial term. Integration followed by an interval cover gave two uniform parameter ranges. At 15:31 UTC the rational verifier reproduced both and the endpoint comparison. Check small bias separately from the two belts.
+
+At 15:32 UTC the official checker reproduced a two-setting calibration above 2/3. Comparison and additional stress tests followed. See the README for commands. The selected technical record uses file modification times in UTC. It includes a preliminary calculation and recorded test results, with private data excluded. It does not capture every intermediate derivation, search or edit.

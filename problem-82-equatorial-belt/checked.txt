@@ -1,0 +1,3 @@
+small bias 4979921/5806080 < 85/99
+belt 1/5 efficiency 2/3 factor 1 intervals 259 certified lower bound 2001/1000 > 2
+belt 1/3 efficiency 33/50 factor 7/8 intervals 220 certified lower bound 39/20 > 33/17
