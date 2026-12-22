@@ -1,0 +1,5 @@
+k=8 sample 0 score 291329 exact identity OK
+k=8 sample 1 score 523677681/2500 exact identity OK
+k=8 sample 2 score 8502353/40 exact identity OK
+k=8 sample 3 score 1048928079/5000 exact identity OK
+k=8 sample 4 score 424754367/2000 exact identity OK

@@ -1,0 +1,10 @@
+k=2 cases=6 direct=True target=17 OK
+k=3 cases=4 direct=True target=99 OK
+k=4 cases=6 direct=True target=449 OK
+k=5 cases=4 direct=False target=2403 OK
+k=6 cases=6 direct=False target=11537 OK
+k=7 cases=4 direct=False target=59139 OK
+k=8 cases=6 direct=False target=291329 OK
+k=9 cases=4 direct=False target=1469763 OK
+k=10 cases=6 direct=False target=7309457 OK
+Integer coefficients tested for k=5..100.
