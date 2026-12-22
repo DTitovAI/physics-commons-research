@@ -1,0 +1,8 @@
+Both entropy identities hold coefficient by coefficient.
+Ingleton is strictly inside (-0.107, -0.106)
+Z is strictly inside (0.29, 0.291)
+measured is strictly inside (0.268, 0.269)
+4x4x4x4 comparison. Local eigenbases are nondegenerate.
+Both selected losses lie in (0, 0.0001).
+Claim 3(c), Eq. (5) on the joint registers is below -0.96.
+The signed criterion exceeds 0.0047. Ingleton is below -0.09.
