@@ -1,0 +1,9 @@
+D 3 h 4 ceiling of 1000*(d+e)^2 = 778
+D 4 h 3 ceiling of 1000*(d+e)^2 = 611
+D 5 h 3 ceiling of 1000*(d+e)^2 = 272
+D 6 h 3 ceiling of 1000*(d+e)^2 = 159
+D 7 h 3 ceiling of 1000*(d+e)^2 = 109
+D 8 h 3 ceiling of 1000*(d+e)^2 = 83
+D 9 h 3 ceiling of 1000*(d+e)^2 = 68
+D 10 h 2 ceiling of 1000*(d+e)^2 = 899
+Exact inequalities and doubled-triangle tests passed.

@@ -1,0 +1,4 @@
+vertices 2 labelled connected bridgeless supports 3 root/order checks 12
+vertices 3 labelled connected bridgeless supports 14 root/order checks 84
+vertices 4 labelled connected bridgeless supports 196 root/order checks 1568
+vertices 5 labelled connected bridgeless supports 4465 root/order checks 44650
