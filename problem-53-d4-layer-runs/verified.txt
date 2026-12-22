@@ -1,0 +1,5 @@
+Control Gram determinant 4
+128 corner checks at trace excess 37/50 k 1
+Joint cost lower bounds (star, triangle, uniform) 2981/2500 630868581/625000000 26405223957/20000000000
+Diagonal nonzero endpoints 21/16 81/64 81/64 81/64
+Cube mesh points 6561

@@ -1,0 +1,4 @@
+Four-gap upper bound on forbidden distance squared 2540/1539
+Upper bound at the three-layer interface 395929/200000
+81 four-step words, 12 missing-color transitions
+Opposite pairs in three cross-cell representatives
