@@ -1,0 +1,9 @@
+L = 12 exact rank of old leakage = 12 of 13
+thermal witness, coupling 0.0677659386, analytic 0.0677659386
+g = 0.03, conjugacy, leakage, time derivative and commutator OK
+g = -0.125, conjugacy, leakage, time derivative and commutator OK
+g = 0.7, conjugacy, leakage, time derivative and commutator OK
+L = 12 all 13 Y-Dicke levels, minima of witness^2, R, Q-local, Q-total/m
+0.2272727273 0.5909090909 1.4634986226 0.8539944904
+projected energy-moment inequalities and rational constants OK
+exact local Y-basis tests for all 840 levels at L = (12, 18, 24, 60, 120, 600)
