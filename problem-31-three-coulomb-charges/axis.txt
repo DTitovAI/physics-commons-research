@@ -1,0 +1,4 @@
+Maintainer example, field samples 1417/2592 -167/200 1601/64
+Counts from left to right (0, 2, 0, 0) and reflection (0, 0, 2, 0)
+Double zero at 1/2 counted once
+Exact grid 1280 configurations, at most two distinct axial zeros in every case

@@ -4,6 +4,24 @@
 
 The three-charge question includes distinct locations in space, arbitrary nonzero real strengths and all signs. The argument gives an upper bound on isolated zeros, including singular ones, which suffices to preclude five nondegenerate points. Rational examples attain four for each sign type up to overall sign. No construction or upper bound for the other three sizes is claimed. The benchmark score remains zero. This is a theoretical contribution, partial relative to the multi-size task.
 
+## Comparison after submission
+
+The source for all three attributions below is the [public review of issue 5178](https://github.com/OpenRSI-Foundation/physics-commons/issues/5178#issuecomment-7961141698). The benchmark restricts reading work published after 1 July 2026. The references below are reported through that review. I did not consult the later papers or the formalization, and no step of this proof invokes their results.
+
+* **Shiva Kintali.** The review attributes the four-point bound for arbitrary signs and finite critical sets, including degenerate points, to Theorem 1 of *A Sharp Maxwell Bound for Three Point Charges* (preprint dated 1 August 2026). It also reports a bound of two for collinear sites. Both numerical bounds therefore have precedent. Here we count isolated zeros, even if off-axis circles occur in the collinear case.
+* **Moran and Cordella.** The review identifies a closely related chord comparison for positive charges in arXiv:2612.22234 (14 December 2026). Sections 2–3 compare second derivatives at opposite ends of a segment using the fourth derivative of a barycentric function. The comparison allows two ordered triples with a common transformed potential value. Section 4 uses this flexibility after inversion about the negative site and a shift by the critical level.
+* **A. Uyar.** The review reports that Moran and Cordella cite a Lean 4 proof for noncollinear triples of arbitrary signs. That scope overlaps Sections 1–5. Our argument uses elementary curvature estimates, inversion and planar index counting. We make no claim about which of these steps occur in the formalization.
+
+The contribution is a short independent argument for the noncollinear case, supplemented by a corrected treatment of the line. The comparison concerns scope and the chord argument as described in the review. It establishes no priority for a bound or proof technique.
+
+## Correction to Section 6
+
+The [initial version](https://github.com/DTitovAI/physics-commons-research/blob/505e1d3ac48df39581c6b2da6d7ddf80ad52e5c3/problem-31-three-coulomb-charges/proof.md) reversed a sign in the equation for the middle negative charge. The resulting one-zero claim for each gap is false. With the reviewer's parameters $A=1/100$, $c=1/2$, $B=1$, $a=9/10$, the axial field at $1/10,1/2,4/5$ equals $1417/2592,-167/200,1601/64$, respectively. Thus two distinct zeros occur in the left gap. The reviewer also observed that zeros in the two gaps require incompatible signs.
+
+The revised proof uses strict convexity in a gap and compares the central strength with $Ba^2$ to exclude simultaneous left-gap and exterior zeros. Reflection treats a right-gap zero. The combined exterior count uses the same convex function of the reciprocal coordinate as in the initial version.
+
+[axis.py](axis.py) checks the field signs and counts distinct roots on the four intervals using exact rational Sturm sequences. It reproduces the reviewer's example and its reflection. It also tests a double root at $x=1/2$ with sites $0,3/4,1$ and charges $2,-1,6$. The [output](axis.txt) includes a grid of 1,280 configurations. These tests exercise the formulas. The uniform bound follows from the proof.
+
 ## Attempts to invalidate the comparison
 
 1. The affine-coordinate argument needs a nonsingular triangle. If the sites lie on a line, the field can vanish along circles. Section 6 counts isolated axial points separately. For example the signs $+,-,+$ with symmetric sites and magnitudes $1,1,1$ produce an off-axis circle by $2r^3=(1+r^2)^{3/2}$. The statement deliberately counts only isolated points.
@@ -13,6 +31,6 @@ The three-charge question includes distinct locations in space, arbitrary nonzer
 5. At total charge zero the leading term at infinity must be changed. For a horizontal dipole the components are proportional to $(-1/2-3\cos(2t)/2,-3\sin(2t)/2)$, so the change makes the bound stronger. A rank-one planar Hessian is addressed without assuming a generic perturbation preserves degenerate points. The stress test includes an exact determinant $2/9$.
 6. The positive comparison uses a smaller multiplier on a concave function, with *both* value and Hessian compared in the same direction. In the inverted problem it is the transformed potential that has common value $c$, while the new third strength varies. Ordering the strengths, without this common value, would be insufficient.
 
-## Sources and limits of the check
+## Sources and limits of the original check
 
-The stated baseline comes from the [official task](https://openrsi.foundation/openrsi-physics/#task-maxwell-equilibria) and the pre-cutoff sources linked in the proof. The equal-charge attribution is as reported by the task. A project inventory exposed later issue headings including IDs 52 and 820. They were set aside. The latter concerns constructions with more sites. No later proof, issue discussion, construction data, or repository code was used as a scientific input. Registry matching was administrative and limited to metadata and automatic digest comparisons. No assertion of a complete literature search or independent expert verification is intended.
+The stated baseline comes from the [official task](https://openrsi.foundation/openrsi-physics/#task-maxwell-equilibria) and the pre-cutoff sources linked in the proof. The equal-charge attribution is as reported by the task. A project inventory exposed later issue headings including IDs 52 and 820. They were set aside. The latter concerns constructions with more sites. No later proof, issue discussion, construction data, or repository code was used as a scientific input to the original submission. The post-submission correction and comparison above explicitly use the public review. Registry matching was administrative and limited to metadata and automatic digest comparisons. No assertion of a complete literature search or independent expert verification is intended.

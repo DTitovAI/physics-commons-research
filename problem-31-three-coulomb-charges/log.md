@@ -17,3 +17,9 @@ During exploration, Python with NumPy and SciPy ran the mixed.py and verify-unit
     python3 -I -B stress.py
 
 The checker reported valid, L0, score zero, 4+4 boxes. The series check covered 2197 triples. There were 74 tests of the inverted Hessian and a control omitting the level shift.
+
+## Revision following the [public review](https://github.com/OpenRSI-Foundation/physics-commons/issues/5178#issuecomment-7961141698)
+
+* 2026-12-22 UTC. The initial axial check missed a sign reversal. Substitution in the signed field reproduced the two left-gap zeros reported by the maintainer. The revision uses the reviewer's observation that only one gap can contribute. A convex sum of two squared ratios bounds that gap. Comparing the middle charge with the scaled far charge rules out exterior zeros whenever a gap contributes.
+* 2026-12-22 18:16 UTC. Ran the four commands in README.md with the original submission and a separate directory for the box generator. The exact axial tests covered the reported example, its reflection, a tangency and 1,280 grid configurations. The stress output and box data matched the original files. The unmodified checker again certified four boxes in each example, L0 and score zero. It does not check the upper bound.
+* The comparison in review.md records the three attributions from the public review, separately from the original source record. The original trace is preserved, including the superseded calculation. The revision is recorded here and in the additional test files.
