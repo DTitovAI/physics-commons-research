@@ -1,0 +1,26 @@
+# Internal review of PC-90612
+
+[Proof](proof.md) · [Finite tests](check.py) · [Output](checks.txt)
+
+## Scope and comparison
+
+The [star question](https://github.com/OpenRSI-Foundation/physics-commons/issues/4738) requires the exact permutation on every input, including the hub. Its lower bound one uses a single leaf. In [Devulapalli et al.](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=958987) the comparison points are Eq. (37), Theorem 4, Corollary 1, Theorem 5 and the discussion on pp. 15–16. In their restricted setting the time exponent on the star is $1/2-\delta$ for fixed $\delta>0$ and their mean entropy estimate includes a size factor to power $\delta$. Sections 2–7 give both endpoint bounds by one differential argument. Eq. (37) bounds individual coefficients, which costs a factor of at most three in normalized Hilbert-Schmidt norm. The constant in (1) uses the operator norm cap in PC-90612.
+
+The search covered the proposal, the public problem and intake texts, the routing paper and work on star dynamics and incremental entangling. It found no submission indexed to this question. There is no claim of absolute priority for conditional entropy inequalities, Pauli-chain methods or the use of a Choi probe. [Stottmeister](https://arxiv.org/pdf/2609.39814) gives an operator-norm rate estimate. Using the operator norm of the full crossing Hamiltonian in that style of bound would lose the root scaling. [Lucas](https://arxiv.org/abs/1903.01468) studies many-body dynamics on a star. [Dahlsten, Oliveira and Plenio](https://arxiv.org/abs/quant-ph/0701125) develop the second-moment approach for random circuits. [Shou and Vikram](https://arxiv.org/abs/2612.00128) analyze entanglement generation under graph-dependent circuit and optical dynamics. Our pulses use a single hub, simultaneously active edges with common direction, and a schedule of different lengths.
+
+## Attempts to invalidate the bounds
+
+1. **A kernel in the conditional logarithm.** The support inclusion is necessary. The negative exponential moment loses the unused part of the trace of the comparison operator. In the positive direction one can independently use $\operatorname{Tr}\sigma^+\rho^2 = \|\sigma^{+1/2}\rho^{1/2}\rho^{1/2}\|_F^2\le D_b$. The kernel convention is immaterial on the tested vector. The spectral law does not treat the operators as commuting.
+2. **A rank change at a Bell product.** The scalar derivative of $-s^2\log s^2$ at zero vanishes. The dilation deals with crossings and equal singular values. Bounds apply almost everywhere along the path, sufficient for integration.
+3. **Spurious coherent growth.** Without removal of pure hub parts, choosing $h_{bj}=Z_b\otimes I_j$ gives a trace square of $m^2$ with no entanglement. After projection the generator is zero in this example. Orthogonality uses the full maximally mixed physical marginal, which is guaranteed for the Choi probe throughout. For the 1-design result it holds on average with the same propagator. An individual arbitrary input need not have this marginal.
+4. **Wrong cut size or free resources.** Sending $m$ leaves in each direction crosses $2m$ Bell pairs, and the isolated Choi side has dimension $4^m$. The passive reference is a matrix index, neither initialized nor accessed by the protocol. All actual pulses act on the hub and leaves alone.
+5. **Memory in the hub.** The nonidentity Pauli name may encode previous outside flips. Conditional on a fixed name the next independent uniform direction still anticommutes with probability $2/3$. Equivalently for a fixed outside parity character of size $l$ the two flag weights $(a,b)$ after one pulse are
+$$
+ \left(a(1-f)+bf/3,\quad af+b(1-f+2z^l)/3\right),\qquad f=(1-z^k)/2.
+$$
+This direct Fourier recursion gives the same return law. Multiplying it for two pulses recovers the upper bound in (9). Conditioning on the exact final hub Pauli would be unsafe for that recursion. The second stage uses uniform complementary labels because the first-stage mask and all other labels used for conditioning ignore their initial values.
+6. **Comparing entropy to the goal.** The bound of Section 9 follows also from the matrix of signs indexed by $x,z$. Its rows form $2^m$ distinct orthogonal characters repeated the same number of times. Its normalized operator norm is $2^{-m/2}$. Even the best choices of the two block families cannot make this the target. This obstruction does not apply to arbitrary controls. Neither a linear lower bound nor a sublinear routing construction follows.
+
+## Reproduction and limits
+
+The standard-library script checks trace projections, rank-deficient spectra, phase overlaps, finite differences, the two-flag bound and the multiscale sum. Additional scripts and outputs in the technical record use NumPy 2.3.5. They compare the two spectral expressions on 256 states, including 224 noncommuting examples, and the differential on 50 four-qubit evolutions. A separate check averages 288 three-qubit unitaries for (7) and (8) and compares 36 full-chain examples to the flag recursion. Those experiments support the calculations. The size-uniform inequalities rely on the proof. There is no official checker or external review in this package.

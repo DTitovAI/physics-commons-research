@@ -1,0 +1,8 @@
+Crossed pair counts checked for 2 to 11 leaves.
+Projected Pauli trace sums checked on 11 stars.
+Conditional moment spectra checked: 165
+Commuting example: normalized rate at m=4096 0.85331, limit 0.85328
+Exact routing lower bound coefficient on sqrt(floor(n/2)): 0.526324
+Exact pulse pair bounds: 800
+Dyadic return sums checked at eight sizes up to m=128.
+All tests passed.
