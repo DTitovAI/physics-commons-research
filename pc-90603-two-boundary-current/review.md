@@ -1,0 +1,31 @@
+# PC-90603 · Internal check of scope and proof
+
+## Claim compared to the sources
+
+The [problem proposed by Huai-Ming Yu](https://github.com/OpenRSI-Foundation/physics-commons/issues/4479) and [the Commons statement](https://openrsi.foundation/openrsi-physics/commons/p/PC-090603/) ask only for the current, with fixed integer capacity at least two and both attempted boundary rates in $(0,1]$. There is no selection of a floor in the case of ties. The order is stationarity at fixed size, then size tending to infinity.
+
+[Baryshnikov and Stolyar, arXiv:2603.13610, v2](https://arxiv.org/pdf/2603.13610) give the single-floor case, the one-ended input facts and special two-ended regimes, in particular Theorem 8 for input at or above the capacity-dependent critical rate and exit at least $1/2$. In §5.1 their Eq. (6) defines the max–min and [Conjecture 10(i)](https://arxiv.org/pdf/2603.13610#page=21) states the flux prediction. The published work is [J. Stat. Phys. 193, 105 (2026)](https://link.springer.com/article/10.1007/s10955-026-03671-6). Numbering and technical inputs in the proof refer to the arXiv version. We take the one-sided critical theorem as a published input. Neither a spatial profile nor interface behavior in the two-ended model is deduced.
+
+The contribution is the comparison using short time blocks, including the alternating-start lower estimate, to obtain the entire two-ended current formula. Searches for the model and flux conjecture and checks of the problem listings and submission texts did not identify an earlier solution of this scope. These checks cannot establish universal priority.
+
+## Attempts to break the argument
+
+1. **Stationary limit versus a short run.** A separate derivation of (2) uses a stationary occupancy start $Y$ in height coordinates. Define $V_+(Y)=\max_i(Y_i-x_i)$ and $V_-(Y)=\min_i(Y_i-x_i)$. If $Y'$ is the evolution after one block, comparison with translates of $x$ gives
+   $V_+(Y')-V_+(Y)\le\max_i\Delta_i$ and $V_-(Y')-V_-(Y)\ge\min_i\Delta_i$.
+   Both functions minus $Y_0$ depend only on the finite occupancy vector and have stationary expectation. Thus both expected changes equal $TJ_N$. This verifies (2) even when $T$ is very short. Moving the expectation inside the extrema can fail. With one site, capacity 2, both rates 1, the stationary law is uniform, giving current $2/3$. For a single uniformized step from occupancy 1 each cut has expected increment $1/2$, or 1 per unit time. The expected minimum is zero. Using the smaller expected increment as a lower bound would exceed the stationary current.
+
+2. **The two comparisons use different orders.** At a shared input attempt a larger occupancy can block an input, but a larger height profile cannot fall below a smaller one. The coupling of accepted counts in §4 uses occupancy order and equal rates. The comparison for $r>a_k$ uses height order and the same deterministic start. Increasing capacity at equal rate is used only in the height comparison. No comparison of raw currents from ordered occupancies at different input rates is required.
+
+3. **The sign of the flux comparison.** At the boundary, $U\ge_{\rm st} L$ gives $F(U)\le F(L)$. A density argument would fail above $1/2$. In a simultaneous spatial limit, the law from the critical process is fair iid by its exact current. Order of the block averages then puts both other mixing densities below $1/2$. Equivalently one can couple the limiting densities $X\le Y\le1/2$ by a common quantile. The bulk difference is $\mathbb E[(Y-X)(1-X-Y)]\ge0$. This supplies the missing sign even if a mixture is nontrivial. No uniqueness of nonminimal one-sided stationary measures is assumed.
+
+4. **From local laws to large prefixes.** Convergence at a uniformly sampled site alone cannot guarantee uniform prefix sums. The proof uses *all fixed windows* and their fair iid law. The sum of the absolute smoothed window errors bounds every prefix simultaneously, at the cost of $2kb$ for endpoints. The limits are size first and window width second. There is no claimed bounded height difference on an infinite interval.
+
+5. **Bulk stationarity and entropy.** At zero-mass blocks use the stationary indicator identity before taking logs. For each boundary the allowed binary flip has only one possible source for a fixed target. The two ends cost at most two even for a strongly correlated exterior. The projection estimate counts distinct bonds by fixing one relative bond position. This gives exchangeability without an assumption of ergodicity under spatial shifts.
+
+6. **Two ends.** At positive baseline a real exit can remove a baseline particle. For example a singleton at the baseline can exit, whereas the reduced empty site cannot. Only a half-line admits exact subtraction. On the original interval even the center is at least $\lceil N/2\rceil$ interior rings from the opposite boundary for the specified half. Reflection reverses the cuts without an extra increment. At odd length both phases of the alternating pattern are covered. The exponential error dominates the polynomial cost of the finite clock counts.
+
+7. **Extremes and plateaux.** The upper templates $j=0,c$ need a zero-capacity half-line with zero flux. The lower templates always have positive effective capacities. If both rates are 1, each positive-capacity entry is $1/4$. If $\beta=1$, the first lower candidate already gives $\phi(\alpha,c)$, the largest possible value. At $c=1$ the formula also reduces to the lesser single-floor current. The discrete crossing proof uses a weak inequality at the first index, so a plateau cannot escape it.
+
+## Reproduction
+
+The finite script uses the occupancy rules to construct the generator, independently solves its normalized stationary equations by rational elimination, then propagates a distribution for 23 uniformized attempts. At total attempt rate $R$ the discrete stationary current per step is $J_N/R$. The same order proof applies to these discrete blocks, so the increments are scaled by $R/23$. Bounds are compared exactly and only rounded for display. The script also checks the least vertical translate for pairs of height profiles, the hole reflection, baseline subtraction away from the exit, and monotone lists with ties. These are internal consistency tests. No official checker or external expert verdict is claimed.
