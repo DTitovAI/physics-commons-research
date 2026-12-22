@@ -1,0 +1,1 @@
+{"valid": true, "level": 2, "milestone": "L2", "score": 30, "records_version": "8c8fda13f8ac", "message": "matches the incumbent (using built-in records)", "threshold_lower": "0.387154346471795", "threshold_upper": "0.387154346471796", "acceptance_at_zero": "1/1728"}

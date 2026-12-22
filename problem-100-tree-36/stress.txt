@@ -1,0 +1,3 @@
+13824 isotropic block quadruples checked
+Perturbed multiplier rejected
+Missing input rejected

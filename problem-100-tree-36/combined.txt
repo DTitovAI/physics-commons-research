@@ -1,0 +1,3 @@
+seeds 13 rays 921 identities 1334 pairs 424581 zero products 39
+PASS: minimum normalized coordinate >= -13/75. Hence Strange fidelity <= 19/25.
+ternary representatives 398910 free including zero 344868 zero 14 exact identities 4247 PASS
