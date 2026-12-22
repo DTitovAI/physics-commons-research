@@ -1,0 +1,13 @@
+# Work log · 22 December 2026 UTC
+
+1. Compared the protected two-time bound in #2818 and the calculation in #4242 with the question about increasingly long histories. The direct use of a single final prefix estimate can cost a growing factor.
+2. Extended the three-event sign array to a path of bits. Grouping pairs by the last disagreement showed how to split the prefix vectors orthogonally without changing earlier readouts. This gave the unequal-budget result.
+3. Grouped error strings according to the first mismatch. For isolated tests a linear loss in prefix length was summable after counting possible continuations. Replacing each original prefix before and after its next event gave a quadratic loss, which remains summable. This allowed interleaved families.
+4. Searched issue titles and bodies for both PC number formats and for decoherent histories with records. Compared the public card and the proofs associated with #2818, #4172 and #4242. See [sources](review.md).
+5. To test the order with two separately consistent families, combined a deterministic branch and a qubit with alternating bases. Mixing the deterministic vector with the *opposite* basis vector at the last time produces both terms in the bound. A rare branch can have conditional error one. Added a classical block with a full-support error-weighted distribution to address this.
+6. Ran `python3 -I -B check.py`. An initial test wrongly predicted the same isolated and sequential error for an X measurement. Corrected that test. Checked 50 settings for lengths 1 to 10, the identity on 49 inputs and a ternary control. The lower example with the classical block has discrepancy above 0.14 at each of the five displayed boundary tests.
+7. Ran `python3 -I -B law.py` on 24 exact error laws at lengths 1 to 6. Checked prefix orthogonality sector by sector, the error conventions, sign formula, and all event masks up to two early bits. See [outputs](checks.txt).
+
+8. Derived the exact feasible range of the second sequential error at fixed isolated error and first error. The dephasing identity and two-vector affinity bound are reversible using a real reflection. Ran `python3 -I -B isolated.py`. The first endpoint input mistakenly used the complementary plane mass 16/25 in place of 9/25. Corrected the input and checked 405 grid cases plus the endpoint and an excluded value.
+
+The [timestamped technical selection](trace.jsonl) records derivation milestones, search metadata, selected file states including a failed test version, and numerical output. Personal data have been removed. The selection omits some searches, commands, intervening edits and outputs. It is incomplete as a session record. The final files here supersede trial versions.

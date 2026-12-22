@@ -1,0 +1,21 @@
+check.py
+Binary identity: 49 exact inputs. Ternary control: 544/81 != 12928/2187
+Direct paths, parents, coarse sums, overlaps and padded conditionals: 50 cases passed.
+m = 2   padded discrepancy at epsilon = 2^(-m): 0.140364293
+m = 4   padded discrepancy at epsilon = 2^(-m): 0.160382951
+m = 6   padded discrepancy at epsilon = 2^(-m): 0.155409719
+m = 8   padded discrepancy at epsilon = 2^(-m): 0.149216589
+m = 10   padded discrepancy at epsilon = 2^(-m): 0.145216044
+
+isolated.py
+405 reflection tests passed. At p=1/10, x=0 the endpoint 9/50 is attained. 1/5 fails the exact test.
+
+law.py
+m = 1  last test discrepancy = 0
+m = 2  last test discrepancy = 11/14
+m = 3  last test discrepancy = 69/40
+m = 4  last test discrepancy = 987/248
+m = 5  last test discrepancy = 2375/336
+m = 6  last test discrepancy = 29605/2032
+24 exact laws passed, including sectorwise prefix orthogonality, both error tests and sign-event discrepancy.
+
