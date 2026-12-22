@@ -1,0 +1,3 @@
+total enclosed in units of 10^-18: 38087667972445139 38087667972445140
+after integrating leaf 3 enclosed in units of 10^-18: 496599594412092 496599594412093
+averaged conditional enclosed in units of 10^-18: 37591068378033047 37591068378033048

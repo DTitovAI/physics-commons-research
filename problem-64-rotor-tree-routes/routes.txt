@@ -1,0 +1,10 @@
+n 3 parents (0, 1, 2, 3) disjoint (truncated zero), shared (strict with tail) 171 1974
+n 3 parents (0, 0, 0, 0) disjoint (truncated zero), shared (strict with tail) 267 1878
+n 3 parents (0, 1, 1, 2) disjoint (truncated zero), shared (strict with tail) 201 1944
+n 4 parents (0, 1, 2, 3) disjoint (truncated zero), shared (strict with tail) 171 1974
+n 4 parents (0, 0, 0, 0) disjoint (truncated zero), shared (strict with tail) 267 1878
+n 4 parents (0, 1, 1, 2) disjoint (truncated zero), shared (strict with tail) 201 1944
+n 7 parents (0, 1, 2, 3) disjoint (truncated zero), shared (strict with tail) 171 1974
+n 7 parents (0, 0, 0, 0) disjoint (truncated zero), shared (strict with tail) 267 1878
+n 7 parents (0, 1, 1, 2) disjoint (truncated zero), shared (strict with tail) 201 1944
+Totals 1917 17388
