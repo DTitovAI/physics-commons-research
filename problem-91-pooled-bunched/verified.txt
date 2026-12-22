@@ -1,0 +1,3 @@
+Equal intensities <= 1/9. 250 intervals and 4 spectral tails.
+General bound < 231/2000. Exact area 1. Depth 15
+Leaf boxes 7666 [('inverse moment', 50), ('other slope', 3176), ('radius', 133), ('self loss', 13), ('small determinant', 2), ('spectrum', 55), ('trace', 182), ('two slopes', 4055)]

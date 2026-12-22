@@ -1,0 +1,2 @@
+Bernstein coefficients and tails verified. Only contact at k=3, v=1.
+Rational cover verified 6807 [('R', 17), ('T', 158), ('W', 18), ('cap', 3935), ('cap2', 2534), ('outside', 26), ('single', 114), ('tiny', 5)]

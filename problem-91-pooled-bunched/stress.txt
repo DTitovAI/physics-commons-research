@@ -1,0 +1,3 @@
+Witness, repeated-row factorial mutation and 120 phase/splitting tests passed.
+100 unequal-modulus successes passed. Reflection restricted to equal moduli.
+Two-slope endpoint, switch and interior stress tests passed.
