@@ -1,0 +1,3 @@
+2 16 {'orbits': 6, 'nonnegative': 24}
+3 256 {'orbits': 22, 'nonnegative': 170, 'squares': 6}
+4 65536 {'orbits': 402, 'nonnegative': 6310, 'squares': 340, 'corner': 7}

@@ -1,0 +1,4 @@
+45 filtered harmonic tests OK
+8 four-leg complex derivative tests OK
+Oriented K5 example, transpose and marginal checks OK
+Four all-filter failure controls above b=2 OK
