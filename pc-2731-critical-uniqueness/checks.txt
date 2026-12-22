@@ -1,0 +1,3 @@
+Symmetry and slot transfer: 729 triples
+Quartic residual identity: 729 triples
+One-test kernel and endpoint powers checked
