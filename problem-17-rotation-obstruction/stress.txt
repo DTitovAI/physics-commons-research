@@ -1,0 +1,6 @@
+pair 3 minimum residual > 0.00009 True
+pair 8 minimum residual > 0.00009 True
+pair 11 minimum residual > 0.00009 True
+triple 5 20000 unfolded random samples passed, constant-price control rejected
+triple 7 20000 unfolded random samples passed, constant-price control rejected
+degree and opposite-count checks passed
