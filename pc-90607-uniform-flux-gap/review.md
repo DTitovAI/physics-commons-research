@@ -1,0 +1,22 @@
+# Scope, checks and a barrier to continuation
+
+## What changed
+
+[Guo and Zworski, equations (1.14) and (1.15)](https://arxiv.org/pdf/2605.08481v2#page=5) treat the weak-potential asymptotic and exact half flux. [Guo, Appendix A.2 and A.3](https://arxiv.org/pdf/2610.21462v2#page=33) states Conjecture 1 and discusses exponentially close levels. Factoring $\cos(B/2)$ from the minor estimate retains control even when $\pi-B$ approaches zero faster than any power of $1/h$. Neither an asymptotic error alone nor an upper estimate on splitting excludes coincidence. The small-field region uses a different estimate. We claim no optimality of the constants.
+
+The model and related momentum-space formulations also occur in [Tan and Devakul](https://arxiv.org/abs/2403.04196) and work by Ozawa, Price and Carusotto on [momentum-space Harper–Hofstadter systems](https://arxiv.org/abs/1411.1203) and the [momentum-space Hall effect](https://arxiv.org/abs/1602.07523v2). Our argument uses the exact fiber specified by [the proposal](https://github.com/OpenRSI-Foundation/physics-commons/issues/4485). Comparison of the problem, open and closed solution texts, and searches on the model, conjecture and perturbative result did not identify a matching bound. We have no priority guarantee. The elementary momentum-circle observation is included for scope.
+
+## Checks against false positives
+
+1. **Infinite lattice.** The certificate rounds positive masses upward and covers the unbounded remainder. Its local finite row test is auxiliary. The three distance cases in the proof are the justification on the full lattice. The endpoint weight is included before the last hop. For backward propagation after step 24, the suitable supersolution is $Tw$, since $T(d^*)^{-1}Tw\le(3/4)Tw$.
+2. **Possible singular submatrix.** The minor identity can also be obtained for $\Delta>0$ by eliminating the two other corners. In that order the diagonal entries of their inverse are $v/\Delta,u/\Delta$. Multiplication by $\Delta$ extends the polynomial formula across zero. No division by a small determinant enters the proof.
+3. **Signs at the endpoint.** In the absence of excursions the off-diagonal numerator is $(v+u e^{iB})/4$. Exactly at $B=\pi$ the projected real part vanishes, as it must. Bounding complex moduli before this projection would lose all control near the endpoint. Along $A,D,B_0,C$ the chord factors are $0,1,0$ and along $A,B_0,D,C$ they are $0,-1,2$. Both add to one.
+4. **Checking the scale change.** For the circle trial the difference between $1/\sqrt 2$ and the quotient divided by $h$ is $h(b-2h)/[b(2b-h)(b+h)]$ with $b=2\sqrt2$. In the lower bound the quadratic after expansion is $u^2+4(h-1)u+h^2-4h+3$. The constraint at zero has complex codimension one for every twist. The same twist need not be imposed on the two separated half intervals in the lower estimate.
+5. **No assumption of real hopping at nonzero flux.** The nonnegative trial vector in the energy upper bound belongs to the zero-field problem. The phases in the symmetric gauge differ from the given ones by the gradient of $-B(mn+mk_2-nk_1)/2$.
+6. **Multiplicity.** The two-site split is used when a far diagonal is large. The four-site argument bounds a singular-value product rather than only the separation of eigenvalues of a finite cutoff.
+
+## Why absolute walk weights cannot cover every small scale
+
+Fix $0<B<\pi$ and fix $k$. On one unit square the sum of half the squared magnetic differences is at least $(1-\cos(B/4))$ times the squared vertex norm. Distribute the phase evenly on the four-cycle and diagonalize by its four Fourier modes. Summing over squares counts edges twice and vertices four times. Thus $E_1\ge-2\cos(B/4)$ even after adding the nonnegative trap.
+
+Take a fixed $m\times m$ square in the exterior so large that $2\cos(\pi/(m+1))>2\cos(B/4)$. The unsigned adjacency with edge weight $1/2$ on that box has this larger eigenvalue by the product sine vector. As $h$ decreases, the maximum of $d_x$ on the fixed box is at most $2\cos(B/4)+o(1)$. Consequently $d^{-1/2}T d^{-1/2}$ has norm greater than one for sufficiently small $h$, by testing with the sine vector multiplied by $\sqrt d$. Absolute convergence via a contraction cannot extend there. Any extension by this route must retain cancellations inside the exterior or change the comparison. This is an obstruction to the estimate, with no implication that the true gap vanishes.

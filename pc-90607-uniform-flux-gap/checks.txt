@@ -1,0 +1,11 @@
+start (0, 0) prefix mass numerator at 24 2326590671210720 scale 1000000000000000000000
+start (1, 0) prefix mass numerator at 24 1044447601822145 scale 1000000000000000000000
+AB mass < 0.080 area moment < 0.180
+AD mass < 0.080 area moment < 0.180
+BC mass < 0.025 area moment < 0.055
+BB mass < 0.320 area moment < unused
+AC mass < 0.002 area moment < 0.010
+BD mass < 0.003 area moment < 0.020
+normalized minor margin >= 35279/1250000
+small-h margin > 1/32
+All tests passed.
