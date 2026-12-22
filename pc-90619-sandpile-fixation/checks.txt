@@ -1,0 +1,4 @@
+paired target checks through level 16: 64
+compensated loss bound: 7/36 density: 29/36
+verified finite ray steps: 2800 double histories: 1178
+finite checks passed
