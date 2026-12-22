@@ -1,0 +1,3 @@
+Scale 512 nodes 35036 edges 106494 sweeps 13 max 2598742
+PASS  entropy < 653941/1000000
+PASS  redundant checks, grid enters retained nodes in 12 rounds
