@@ -1,0 +1,1 @@
+No checking program for this problem. Verification type in the public card is expert. See checks.txt for local tests only.
