@@ -1,0 +1,6 @@
+squared iteration norm, near columns <= 907221680338 / 1000000000000
+residual numerators 394750819 13334500115 denominators 5000000000000000000000000000000 25000000000000000000000000000000
+trial norm ceilings 6 15 20 31 41 21
+real coefficient upper, in millionths -28952
+real coefficient upper, in millionths -1785066
+All tests passed.
