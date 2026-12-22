@@ -1,0 +1,4 @@
+Matching versus induced excess: 3454 finite checks passed.
+Abstract whole-average trap: mean degree 5.6, subpopulation excess 4.
+First-order ties: 3125 exact Hessian tests, 5 flat axial cases including zero.
+12 equal axial slides preserve contact, all 12 transverse repairs open it.
