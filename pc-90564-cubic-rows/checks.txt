@@ -1,0 +1,1 @@
+Direct Pauli sums passed: 80 variable supports, 5 coincident-row cases, 2 trace cubics at equality.

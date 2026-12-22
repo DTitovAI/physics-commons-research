@@ -1,0 +1,7 @@
+The result is partial. Unlike the full-complex ball in [4852](https://github.com/OpenRSI-Foundation/physics-commons/issues/4852), this is a global inequality on a structured family. It includes arbitrary unequal positive row weights over all 25 sites, and zeros. A paired linear derivative may collide with another row. The squared weight only increases then. The zero translation uses an exact Fourier sum. The direct computation checks normalization, sparse rows, coincident peaks and both equality cases. The proof is analytic and the diagnostics are floating point.
+
+[Knipfer et al.](https://arxiv.org/abs/2607.07197) · [Sparse certificate](https://gist.github.com/Smart-turtle/4b0e69a4fc08476f5167f87966df57d0) · [Projection tests](https://gist.github.com/Magicalliuning/abfa3db86e72842829b1ba5f143d4fc7).
+
+## Further check of the independent cubic coefficients
+
+[Extension](independent.md). The Gram calculation excludes the zero shift before substituting its exact Fourier contribution. All quadratic irrationals and all midpoint averages in [the certificate](cubic.cpp) are rounded toward a lower bound, including negative coefficients. The second build with undefined-behavior checks returned the same node count and depth. [Separate orbit enumeration and numerical tests](audit.txt) agree. The gap applies to nonconstant leading profiles only. The perturbation argument permits arbitrary complex changes within the stated radius. Rows with unrelated entry magnitudes at arbitrary distances remain outside the result.

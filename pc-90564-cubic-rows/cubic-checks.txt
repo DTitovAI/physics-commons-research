@@ -1,0 +1,2 @@
+Leading representatives 52, quadratic representatives 1400
+Verified strict 175000 / 175000, nodes 88879750, maximum depth 13
