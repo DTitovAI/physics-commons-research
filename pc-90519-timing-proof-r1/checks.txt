@@ -1,0 +1,15 @@
+P2 eps 1/16 q 0 t 767/512 M 1024 N 16384 path probability 0.99471685 probability greater than 3015/3136
+P2 eps 1/1024 q 20464 t 38529/8192 M 8192 N 131072 path probability 0.99991643 probability greater than 200583/200704
+P3 eps 1/16 q 0 t 4443/2048 M 8192 N 805306368 path probability 0.99729823 probability greater than 3015/3136
+P3 eps 1/1024 q 207712 t 436327/65536 M 65536 N 51539607552 path probability 0.99995771 probability greater than 200583/200704
+P4 eps 1/16 q 0 t 230417/8192 M 16384 N 3221225472 path probability 0.99158853 probability greater than 3015/3136
+P4 eps 1/1024 q 3817744 t 27335/512 M 131072 N 206158430208 path probability 0.99991459 probability greater than 200583/200704
+P5 eps 1/16 q 0 t 1543907/32768 M 32768 N 10737418240 path probability 0.99906952 probability greater than 3015/3136
+P5 eps 1/1024 q 12613400 t 19969965/65536 M 262144 N 687194767360 path probability 0.99985512 probability greater than 200583/200704
+resonance (1,2) signs (1, 0) mean loss estimate True
+resonance (1,2) signs (1, 1) mean loss estimate False
+P2 split-window example, final phase enclosed exactly, index valid
+P8 endpoint obstruction, negative-sign sum -3
+P3 x P4, M 4194304 t 69158406633/2097152 counter 12
+Max phase error bounded by 9/500 radians, probability >= 249919006561/250000000000 > 0.99967
+Direct integer/rational arithmetic, supplied winding witness, not a runtime test.
