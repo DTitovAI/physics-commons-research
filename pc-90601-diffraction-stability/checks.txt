@@ -1,0 +1,4 @@
+Fourth moments: all 625 masks, matrix and quadratic identities passed.
+Dyadic decompositions: 234 Rowwise Taylor tests: 166572
+PSD decompositions including mask-dependent choices: 13
+Single adaptive row obstruction verified. All tests passed.
