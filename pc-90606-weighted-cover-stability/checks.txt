@@ -1,0 +1,13 @@
+Pair norm and minor checks: 408
+Bridge obstruction, its region double and 12 closed odd cycles checked.
+Dual vertices 3 degree 6 labeled cases 1 equality 0
+Dual vertices 4 degree 6 labeled cases 25 equality 6
+Dual vertices 4 degree 8 labeled cases 42 equality 6
+Dual vertices 5 degree 4 labeled cases 148 equality 0
+Dual vertices 5 degree 6 labeled cases 644 equality 0
+Dual vertices 6 degree 3 labeled cases 640 equality 0
+Dual vertices 6 degree 4 labeled cases 3160 equality 0
+Dual vertices 7 degree 2 labeled cases 465 equality 0
+Dual vertices 8 degree 2 labeled cases 3507 equality 315
+Five positive rational activities tested by exact integer arithmetic.
+All tests passed.
