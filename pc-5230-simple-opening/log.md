@@ -1,0 +1,9 @@
+# Development record, 2026-12-22 UTC
+
+The [selected technical record](trace.jsonl) supplies recording times, trial versions and local outputs. It is a partial record of this work.
+
+1. Compared the previous example with the precise fixed-interaction and open-spectrum requirements. The old conserved-label basis is insufficient. Long frozen domains with the same local counts cannot be distinguished by finite-range diagonals alone.
+2. Tried a free path with a tunable end potential. The opening prescription makes such a potential unreliable. Used one zero beyond each end and transferred pairs of unequal bonds between the gaps. The path has only hopping terms in the free specialization. For the final perturbation, retaining the minimum of the path is enough to control the tail favored by the bias.
+3. Constructed a two-range free specialization and used a circulant with two coordinates deleted to force a double eigenvalue at a chosen pair of adjacent ranks. Allowed simultaneous disjoint collisions in the induction. Developed the trace test with two oriented marks to distinguish the ordered sectors. Used a positive mobile penalty and a wall replacement to rule out an identically repeated factor involving frozen words.
+4. Checked both ends, all local jumps and all input words through length 14. An initial jump enumerator rotated the two vacancies instead of exchanging endpoint occupations. Corrected that diagnostic. The first finite-field probe missed sectors. Replaced it by two full-support probes and obtained full degrees for lengths 7 through 12.
+5. Rechecked the block inverse estimate under perturbations, the phase convention, normalization after tilting, and the order of quantifiers. Ran the two Python files, compiled the auxiliary Lean file and ran the package checker on the written submission. The checker requires a separate completed formal proof. See [review.md](review.md) for the tests and unresolved verification status.

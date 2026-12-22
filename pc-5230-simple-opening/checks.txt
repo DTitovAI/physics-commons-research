@@ -1,0 +1,16 @@
+check.py
+local: words, forward transfers, frozen, frozen wall images
+L=1..14, all counts (32766, 92163, 2087, 3226)
+Toeplitz: prescribed adjacent doublets and rank-two splitting, d=2..40 780
+ring: L=8..17, sectors summed and low configurations (48550, 125)
+
+exact.py
+gap traces, k=1..7 and H=1..4, total basis sizes 1274
+prime 1000000009 square root of -1 569522298
+open L 7 full recurrence degree 35 square-free
+open L 8 full recurrence degree 56 square-free
+open L 9 full recurrence degree 126 square-free
+open L 10 full recurrence degree 210 square-free
+open L 11 full recurrence degree 462 square-free
+open L 12 full recurrence degree 792 square-free
+
