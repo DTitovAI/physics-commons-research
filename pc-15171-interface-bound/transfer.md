@@ -1,0 +1,32 @@
+# A fixed-radius criterion from the contact calculation
+
+This supplements [the unconditional comparison](proof.md). We give a class of laws in any dimension for which an exact (arbitrarily small loss) conclusion at the prescribed radius is available. No universality assertion for lattices of dimension four and above is used.
+
+## Statement
+
+Fix a compact hyperbolic manifold, with lattice $\Gamma$. Take any sequence of finite covers whose minimum injectivity radii tend to infinity. Such covers exist by residual finiteness of the lattice, since only finitely many conjugacy classes have displacement length below any fixed bound. Write $I_k(r)$ for the best number of radius-$r$ centres per unit volume in cover $k$. For a weak Poisson factor $X$ of radius-$r$ packings in the sense of [Bowen, Michelen and Perkins, Definition 5](https://arxiv.org/pdf/2607.23873#page=7),
+$$
+ \liminf_k I_k(r)\ \ge\ \rho(X)-\xi_n(X).
+$$
+Here $\rho$ is the intensity and $\xi_n=\sup_T(e(T)-n\rho(T))$ is the contact excess over jointly isometry-invariant marked subsets, as in [the contact calculation](https://github.com/DTitovAI/physics-commons-research/blob/89fe7fb110883283c03f0b30d7b543079ad42244/pc-14291-exact-contacts/proof.md).
+
+Consequently if the invariant optimum is approached by such laws with vanishing excess, periodic approximation holds at that exact radius. In particular one optimizer of this type with at most $2n$ contacts per centre suffices. We do not know this hypothesis for every optimum. The same authors give examples in the plane where a weak Poisson factor cannot achieve the unrestricted optimum.
+
+## Proof
+
+Call an action modelled on these covers if for every finite-valued measurable observable and every finite list of translates, the distribution of its name can be approximated within any given total variation error by labelings of the finite coset sets for all sufficiently large $k$. The cosets have uniform law. The following facts explain exactly how much modelling is used.
+
+1. A Bernoulli $\Gamma$-process is modelled. Approximate any finite-valued observable in probability by a cylinder observable, then put independent labels of the base law on the coset set. Any fixed finite coordinates at any root are distinct for all sufficiently large $k$ by the injectivity radius assumption. Pattern probabilities are therefore correct in expectation. Each indicator of a pattern shares underlying variables with at most a fixed number of other indicators, independent of $k$. The variance of each frequency is $O(1/[\Gamma:\Gamma_k])$. There are only finitely many patterns. A deterministic labeling exists by the resulting concentration. This covers standard nonatomic base spaces too.
+2. Factors inherit this property by pulling back observables. Products with an independent Bernoulli action inherit it as well. Approximate the observable in probability by a function of a finite partition of the first action and finitely many Bernoulli coordinates, using density of the rectangle algebra. Model the first partition on a sufficiently large name window, then add independent coordinates and use the same variance estimate, conditional on the first labeling.
+3. For laws on the compact packing space, the property is closed under weak limits of invariant laws. For the limiting law approximate a finite labeling in probability by a partition into continuity sets, using regularity and balls whose boundary has limiting measure zero. Any finite name for this new partition has a continuity set as its event by invariance and continuity of the action. Use a single sufficiently good law from the approximating sequence, then all sufficiently large covers for that law.
+4. The restriction of a Poisson input to $\Gamma$ is Bernoulli by dividing the underlying space into translates of a fundamental region and identifying the independent restrictions with a common random variable. This applies to marked inputs and, for Poisson inputs on the isometry group, to a fundamental region in that group too. Thus weak Poisson factors are modelled by steps 1–3.
+
+Apply Sections 2–4 of [the contact calculation](https://github.com/DTitovAI/physics-commons-research/blob/89fe7fb110883283c03f0b30d7b543079ad42244/pc-14291-exact-contacts/proof.md) to $X$. For any $\epsilon>0$ the resulting law has intensity at least $\rho(X)-\xi_n(X)-\epsilon$ and separation at least $2s$ for some $s>r$. This law is a factor, as a $\Gamma$-action, of the input with extra independent Bernoulli marks. To see this, assign iid random streams to fundamental regions. Enumerate the vertices in each region by coordinates in its translated chart and the needed finite paths by their vertices, using distinct indices for all rounds. A path can be assigned an owner by the smallest independent continuous vertex mark on it, where left nodes and slots have their own marks. Distinct streams for overlapping paths can then be assigned by enumeration at their owner. The limiting matching uses measurable limits. For the Gaussian field use independent standard tangent Gaussians in these frames and take row sums of the projection applied to them. Each row is square-summable and its Gaussian series converges in mean square, with covariance exactly the projection. Equivariant versions follow by taking a common almost sure subsequence over countably many coordinates and group elements. The conditional laws of all marks are intrinsic, so the resulting packing laws still have the full isometry invariance needed by the intensity argument.
+
+Finally use a finite net and a finite neighbor test at $r$ as in Section 1 of the contact calculation. By steps 2 and 4 the rounded list labels can be modelled with arbitrarily small error on the prescribed covers. Erasing all conflicting lists has vanishing cost in intensity as the finite model error goes to zero. Let $\epsilon$ tend to zero to get the claim.
+
+## Unconditional comparison with the Poisson optimum
+
+Let $\Lambda_{\rm Pois}(r)$ be the supremum of intensity of Poisson-factor packings of radius $r$. Apply the finite net argument directly at each $s>r$ and take the supremum to obtain
+$$\liminf_k I_k(r)\ge\Lambda_{\rm Pois}(r+).$$
+This implies the comparison with $\Lambda_{\rm Pois}(r)$ itself off a countable set because the latter function is nonincreasing. The fixed-radius criterion above is usable even at the exceptional radii. None of these arguments identifies the Poisson optimum with the invariant optimum.

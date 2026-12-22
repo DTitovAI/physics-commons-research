@@ -1,0 +1,5 @@
+Exact interval checks (n=4, 0<r<=1/100): integral > 287/1000 loss coefficient <= 18662941/6250000 < 3
+Guaranteed fraction at r=1/100 is greater than 97/100
+Two zero-cell formulas agree in 16 angular quadratures (diagnostic). Maximum relative residual 1.1052714299353283e-10
+Cap normalization and one-sided enclosure checks passed.
+Exact signed cap tests: 9240 plus 12 collinear equality configurations checked separately.
