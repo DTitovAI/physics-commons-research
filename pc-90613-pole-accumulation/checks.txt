@@ -1,0 +1,20 @@
+d=2 n=16 ell=0  |k-pole|=7.3503e-04  n|z-center|=1.0635  fine residual < 2e-5
+d=2 n=16 ell=4  |k-pole|=7.2686e-04  n|z-center|=0.7602  fine residual < 2e-5
+d=2 n=32 ell=0  |k-pole|=1.8904e-04  n|z-center|=1.0793  fine residual < 2e-5
+d=2 n=32 ell=5  |k-pole|=1.8819e-04  n|z-center|=0.8392  fine residual < 2e-5
+d=2 n=64 ell=0  |k-pole|=4.7967e-05  n|z-center|=1.0876  fine residual < 2e-5
+d=2 n=64 ell=8  |k-pole|=4.7824e-05  n|z-center|=0.9495  fine residual < 2e-5
+d=3 n=16 ell=0  |k-pole|=8.2268e-04  n|z-center|=0.0732  fine residual < 2e-5
+d=3 n=16 ell=4  |k-pole|=7.9910e-04  n|z-center|=0.1206  fine residual < 2e-5
+d=3 n=32 ell=0  |k-pole|=2.1224e-04  n|z-center|=0.0744  fine residual < 2e-5
+d=3 n=32 ell=5  |k-pole|=2.0980e-04  n|z-center|=0.1240  fine residual < 2e-5
+d=3 n=64 ell=0  |k-pole|=5.3899e-05  n|z-center|=0.0749  fine residual < 2e-5
+d=3 n=64 ell=8  |k-pole|=5.3506e-05  n|z-center|=0.1416  fine residual < 2e-5
+d=3 n=16 ell=0  |k-pole|=2.8716e-04  n|z-center|=0.2905  fine residual < 2e-5
+d=3 n=16 ell=4  |k-pole|=2.8636e-04  n|z-center|=0.2877  fine residual < 2e-5
+d=3 n=32 ell=0  |k-pole|=7.4003e-05  n|z-center|=0.2951  fine residual < 2e-5
+d=3 n=32 ell=5  |k-pole|=7.3915e-05  n|z-center|=0.3059  fine residual < 2e-5
+d=3 n=64 ell=0  |k-pole|=1.8788e-05  n|z-center|=0.2974  fine residual < 2e-5
+d=3 n=64 ell=8  |k-pole|=1.8772e-05  n|z-center|=0.3324  fine residual < 2e-5
+18 supplementary shooting tests, floating point only.
+All tests passed.
