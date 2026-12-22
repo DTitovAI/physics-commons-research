@@ -1,0 +1,6 @@
+check.py
+24 drives, worst projected and return errors < 1e-10 and 1e-8
+Replacing the inverse step by the forward step gives an error > 0.5 in at least one test
+Both thresholds and 5 setting-loop returns passed, including closure and angle controls
+Three escaping pulses confirmed at power 2 with unchanged derivative at zero
+
