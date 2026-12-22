@@ -1,0 +1,1 @@
+{"calibration_gap": "64000102000009/576000144000036000009000000000000", "level": "A", "local_bound": 0, "message": "Target Bell value at or below the local bound (built-in records)", "milestone": "L2", "records_version": "3607e1b2c9ad", "score": 0, "target_gap": "-132002211/160000040000010000002500", "valid": true}

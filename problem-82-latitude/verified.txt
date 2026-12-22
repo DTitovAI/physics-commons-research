@@ -1,0 +1,4 @@
+eta 2/3 low/high/idle erasure 1418 2729 1320
+eta 33/50 low/high/idle erasure 1418 2787 1342
+failure of balanced budget beyond range confirmed
+control: 81 deterministic strategies, local bound 0 strict above 8000002/12000001

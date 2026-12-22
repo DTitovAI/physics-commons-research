@@ -1,0 +1,2 @@
+17280 mixed/reduced Born entries checked within 2e-13
+8 by 8 settings, both efficiencies, complex effects, all nine outcome pairs
