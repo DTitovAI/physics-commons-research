@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L0", "score": 0, "message": "Ritz certificate valid; moment in [1.34457524227, 1.34457524228], radial potential integral upper 21.3333333333; no strict violation certified; built-in frozen records", "records_version": "d28df07f3e24", "seconds": 0.012}

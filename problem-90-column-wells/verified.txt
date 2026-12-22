@@ -1,0 +1,11 @@
+b=3 a <= 1/2 cap 1/20 certified subintervals in this band 10
+b=3 a <= 1 cap 11/100 certified subintervals in this band 8
+b=3 a <= 3/2 cap 27/200 certified subintervals in this band 12
+b=3 a <= 2 cap 141/1000 certified subintervals in this band 17
+b=3 a <= 9/4 cap 18/125 certified subintervals in this band 11
+b=3 a <= 5/2 cap 293/2000 certified subintervals in this band 16
+line a <= 27/10 cap 1469/10000 certified subintervals in this band 48
+b=3 averaged through 15/4 cap 14699/100000 cells 959 upper endpoint ppm 146546
+line averaged through 4 cap 14699/100000 cells 1023 upper endpoint ppm 146507
+A=9/2: full-line mean exceeds 0.148, lower ppm 148699
+a=3: lift obstruction verified with two strict lower brackets

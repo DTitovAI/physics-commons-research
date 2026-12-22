@@ -1,0 +1,4 @@
+b=3 A 3.75 numerical mean 0.1463046
+line A 4 numerical mean 0.1462807
+line A 4.5 numerical mean 0.1489204
+Diagnostic quadrature only. Use verify.py for rigorous inequalities.
