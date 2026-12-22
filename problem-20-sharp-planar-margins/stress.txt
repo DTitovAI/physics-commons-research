@@ -1,0 +1,6 @@
+A4 24 direct rational tests and one perturbation detected
+C5 24 direct rational tests and one perturbation detected
+D5+ 24 direct rational tests and one perturbation detected
+D5- 24 direct rational tests and one perturbation detected
+F20_0 24 direct rational tests and one perturbation detected
+F20_2 24 direct rational tests and one perturbation detected
