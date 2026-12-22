@@ -1,0 +1,4 @@
+binary paths tested, splices, delayed, negative join terms: 171824 169877 83172 250913
+prefix trials: [('covered', 1091), ('outside and different', 702), ('outside and equal', 7)]
+signed harmonic systems checked exactly: 2046
+finite checks passed
