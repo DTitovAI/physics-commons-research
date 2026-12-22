@@ -1,0 +1,3 @@
+Four terminals: all coefficients agree with contraction expansion
+Three terminals: all coefficients agree with contraction expansion
+SymPy 1.14.0

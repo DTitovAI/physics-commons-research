@@ -1,0 +1,4 @@
+Seven-site control Delta 294597667652521292657/2622799872000000
+A nonproportional perturbation invalidates this substitution as expected
+3 terminals, tests, positive Delta, zero Delta 160 144 16
+4 terminals, tests, positive Delta, zero Delta 320 264 56

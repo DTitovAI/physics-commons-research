@@ -1,0 +1,2 @@
+All forest counts, contractions and strict gaps verified. 504 630 (disjoint, adjacent)
+Control scaled gap -1016011829965146791160753008640000000
