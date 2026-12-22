@@ -1,0 +1,4 @@
+33554432 states, positive slopes, integer test passed
+rate 79/50: corrected drift <= -1/2500
+rate 1581/1000: corrected drift >= 1/2500
+finite checks passed
