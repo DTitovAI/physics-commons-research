@@ -1,0 +1,4 @@
+Repeated color upper bound on distance squared 256/135
+Power cut beyond 4/5 121/360
+Normalized area lower bounds at 8/5 and 5/3 5008/4875 1435/1404
+Power cut endpoint pairs 900
