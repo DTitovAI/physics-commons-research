@@ -1,0 +1,4 @@
+three-state propagation and detuned negative control passed
+exact 12 central nodes, gross margin before tolerance and interpolation 5.5243e-08
+finite 12 central nodes, gross margin before tolerance and interpolation 4.8057e-05
+negative controls at larger assumed bandwidth failed as expected
