@@ -1,0 +1,13 @@
+halo defects < 0.002, 1.5e-13, 4.8e-13
+strict halo margins > 0.003, 1e-11, 1.4e-12
+tail integral linearization error < 0.00015
+ray: -36 steps 792 sign test OK
+ray: 5 steps 1110 sign test OK
+matching mismatch < 5e-13 at nominal data, affine errors < 3e-10
+preconditioned error 0 < 0.006
+preconditioned error 1 < 0.006
+preconditioned error 2 < 0.006
+2.20637646 < alpha < 2.20637653
+0.00233166 < c1 < 0.00233168
+2.952 < amplitude < 2.955
+finite checks passed
