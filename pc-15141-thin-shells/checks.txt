@@ -1,0 +1,13 @@
+check.py
+Tilt 0.1254987  target ratio 0.7514317  entropy limit 1.1910391
+M= 40  rank digits= 18  target ratio=0.6908938  other in buffer=6.765e-01  log rank/M=1.0276910
+M=100  rank digits= 49  target ratio=0.7276346  other in buffer=2.648e-01  log rank/M=1.1162077
+M=220  rank digits=111  target ratio=0.7406828  other in buffer=6.896e-02  log rank/M=1.1550791
+M=460  rank digits=235  target ratio=0.7463049  other in buffer=3.436e-03  log rank/M=1.1729700
+Missing multiplicity and distinguishable-quanta controls rejected.
+cut= 8  amplitude=0.0e+00  ranks=6+2  diagonal variance=0.750000
+cut= 8  amplitude=5.0e-08  ranks=6+2  diagonal variance=0.750000
+cut=10  amplitude=0.0e+00  ranks=6+2  diagonal variance=0.750000
+cut=10  amplitude=5.0e-08  ranks=6+2  diagonal variance=0.750000
+Finite tests passed. No infinite-size or infinite-cutoff inference from these tests.
+
