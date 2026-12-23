@@ -1,0 +1,3 @@
+PASS: all 255 nonscalar core directions, 8 exact positive metrics and 8 strict dissipation inequalities
+PASS: direct four-mode derivation, thermal Wick signs and independently assembled core
+PASS: strict rational feedback margin and four independent Laplace-kernel comparisons
