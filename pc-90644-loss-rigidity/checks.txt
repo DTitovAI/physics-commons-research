@@ -1,0 +1,5 @@
+432 loss and adjoint ladder identity pairs plus four trace-duality checks passed
+2744 two-mode label aggregation pairs passed
+4 exact strict thresholds and 4 mixed-order splitting checks passed
+12 coherence tests and the unit-transmission negative control passed
+finite checks passed
