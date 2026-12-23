@@ -1,0 +1,6 @@
+integer characteristic polynomial and stability checks 960
+Gaussian-integer storage, mixing, ambiguity and two-column tests 729
+common-pump versus isolated probe controls 48
+six starts, RK4 steps 0.02 and 0.01, T=90, terminal differences and residuals < 1e-8
+both leaking controls retain gap > 0.05
+finite checks passed
