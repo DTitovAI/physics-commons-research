@@ -1,0 +1,3 @@
+PASS: nine rising samples, offset removed, exact recurrence, disk and midpoint tests at sample error 1e-20
+PASS: two spins, 54 nonconstant harmonics, 12 signed doubled gaps, missing pairs fail the count
+PASS: spectator contrast 16 vs 0 and exact resonances force abstention
