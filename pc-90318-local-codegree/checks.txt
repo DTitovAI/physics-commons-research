@@ -1,0 +1,15 @@
+graph order minimal-per-star cap-at-four states components
+K4 4 3 1 28 10
+K6 6 0 1 30 15
+K8 8 0 0 56 28
+K18 18 0 0 306 153
+crown6 12 0 1 60 30
+crown8 16 0 0 112 56
+K6xK2 12 1 1 132 51
+K6xK4 24 3 1 1128 270
+K6xK6 36 0 1 1260 405
+K8xK6 48 0 0 2256 708
+Q5/antipodes 16 5 1 496 106
+Q6/antipodes 32 6 1 2016 333
+negative controls: C5 fails pair parity, Sp(4,2) fails the bit test
+finite checks passed
