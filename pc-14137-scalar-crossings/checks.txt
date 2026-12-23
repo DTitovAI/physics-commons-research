@@ -1,0 +1,20 @@
+k=0.35 sign=-1, radius, full transfer difference, matter/radiation difference, ratio
+0.080 6.768028e-05 3.362653e-07 -
+0.040 8.411999e-06 4.767189e-08 8.0457
+0.020 1.050020e-06 6.133058e-09 8.0113
+0.010 1.312066e-07 7.720534e-10 8.0028
+k=1.00 sign=1, radius, full transfer difference, matter/radiation difference, ratio
+0.080 6.768028e-05 6.197242e-06 -
+0.040 8.411999e-06 7.443655e-07 8.0457
+0.020 1.050020e-06 9.210680e-08 8.0113
+0.010 1.312066e-07 1.148408e-08 8.0028
+k=4.00 sign=1, radius, full transfer difference, matter/radiation difference, ratio
+0.080 2.039045e-04 7.503277e-05 -
+0.040 2.482184e-05 8.902416e-06 8.2147
+0.020 3.081097e-06 1.098300e-06 8.0562
+0.010 3.844554e-07 1.368375e-07 8.0142
+Direct / clock and coarse / fine discrepancies below 2e-9
+Three readings at the same exit: scale, field speed and matter amplitude
+Before compensation 1.05002e-06
+Control coefficients -2.66054e-05 4.32173e-05 1.46034e-06
+Residual in refined direct and clock calculations below 2e-9
