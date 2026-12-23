@@ -1,0 +1,5 @@
+cells 2 pressure projection, return norm, energy, triad and transfer orders 1 to 1 PASS
+cells 3 pressure projection, return norm, energy, triad and transfer orders 1 to 2 PASS
+cells 4 pressure projection, return norm, energy, triad and transfer orders 1 to 3 PASS
+cells 6 pressure projection, return norm, energy, triad and transfer orders 1 to 3 PASS
+separate spectral cuts 12 all initial fluxes 3/4: PASS
