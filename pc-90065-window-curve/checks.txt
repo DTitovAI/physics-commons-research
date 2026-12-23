@@ -1,0 +1,5 @@
+rational entrance and withdrawal margin tests 264
+maximizer 1/2 memory coefficient 10/3 exponent 2/3
+maximizer 8/9 memory coefficient 20/11 exponent 8/11
+spectral envelope, two segment costs and dense grid comparisons 302
+finite checks passed
