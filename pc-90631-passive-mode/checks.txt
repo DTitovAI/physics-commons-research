@@ -1,0 +1,4 @@
+boson cases 81 equality 11
+fermion cases 81 equality 11
+wrong mode transfer: initial entropy 0, remaining thermal occupation 9/16
+finite checks passed
