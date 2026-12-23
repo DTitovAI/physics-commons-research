@@ -1,0 +1,11 @@
+three-row guarded comparisons 59049
+return False deterministic False dimension 12 blocks 16 paths True nested False
+return False deterministic True dimension 4 blocks 4 paths True nested True
+return True deterministic False dimension 24 blocks 24 paths False nested False
+return True deterministic True dimension 4 blocks 4 paths True nested True
+visibility 0 return mismatch 1/2
+visibility 1/4 return mismatch 257/512
+visibility 1/2 return mismatch 17/32
+visibility 3/4 return mismatch 337/512
+visibility 1 return mismatch 1
+finite checks passed
