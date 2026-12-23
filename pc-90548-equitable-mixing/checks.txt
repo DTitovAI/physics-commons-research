@@ -1,0 +1,6 @@
+order 14 simple, vertex and squared-column separation modulo 1009 (vertex polynomials over Z)
+characteristic polynomial coefficients [1, 0, -21, 0, 162, -6, -584, 46, 1027, -110, -814, 96, 218, -30, -9]
+order 16 simple, vertex and squared-column separation modulo 1009 (vertex polynomials over Z)
+characteristic polynomial coefficients [1, 0, -60, -112, 756, 1636, -3808, -8550, 8318, 19640, -7096, -19448, 1296, 6368, -243, -394, 21]
+no proper nonsingleton module, no flat mode, slope 31/22 threshold 59/50
+finite checks passed
