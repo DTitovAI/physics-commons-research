@@ -1,0 +1,7 @@
+80 independent frame vectors, exact centroid and vertex-radius checks passed
+Tiles: realignment lower bound >= 1055242 / 1000000 after 4 Newton steps
+radial parameter 1/11 ranks (9, 9)
+radial parameter 1/2 ranks (9, 9)
+radial parameter 1 ranks (4, 4)
+mixture collision, zero-factor obstruction, octic remainder controls passed
+finite checks passed
