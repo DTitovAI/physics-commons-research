@@ -1,0 +1,7 @@
+SLD, primal and lifted derivative costs agree: 45
+sequential controls with both derivative terms: 27
+tail majorant at q=1/32: 1296836434926180225/891469187615031296
+full Gram head certificates: 16
+q=1/32, E=1/8, QFI: 7/65472
+wrong zero cross block: cost above intended 1/12: 17/144
+finite checks passed
