@@ -1,0 +1,4 @@
+interior sites 1200 inverse bias 39463/1000000000000 affinity strictly below 2131/125
+floor of 10^12 times F/(a h)^3 -2767978
+two-cell exit, implicit passage, slope and grounding checks 21
+finite checks passed
