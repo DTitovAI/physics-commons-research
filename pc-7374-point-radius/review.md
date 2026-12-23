@@ -1,0 +1,21 @@
+# Internal review of PC-7374
+
+## Match to the question
+
+The [card](https://openrsi.foundation/openrsi-physics/commons/p/PC-007374/) asks about all **visited** sites at every fixed $d\ge2$, every finite positive $\lambda$, one source, and both ball inclusions in probability. The theorem in §1 gives radii $(b\pm C\eta) n^{1/d}$. Their continuum volumes divided by $n/\rho$ are $(1\pm C\eta/b)^d$, eventually inside the requested tolerance for any fixed positive tolerance. The outer argument includes first visits followed immediately by sleep. The lower estimate uses actual departures. The occupation field has a different question, PC-7375.
+
+## Attempted disproofs and scope limits
+
+1. **Singular source.** In $d>2$ the source potential at the pole can be of order $n$. An additive estimate $O(R^{7/4})$ for its fluctuations everywhere would fail as a basis for the proof. In §2 the error scales with the mean. Only a lower bound is used when the mean is large. The potential difference in §3 cancels $n\delta_0$ exactly.
+2. **Boundary and sign.** As a separate normalization check, the radial outward flux of the continuum potential with sign reversed, divided by $2d$, is $n-t\omega_d r^d$ at radius $r<r_t$. It vanishes at contact. In dimension two the coefficient of $-\log r$ for one source is $2/\pi$. A maximum of $I-P$ applied to a function is not what is used. At a maximum of the function, $(I-P)$ applied there is nonnegative. An upper comparison requires the negative sign at that point. For straddling cubes the upper comparison remains valid, while the lower one uses an exterior sample instead. Odd reflections are across the missing neighbouring lattice planes.
+3. **Quadratic loss.** The shift in density moves the reference radius by $O(\eta R)$. The remaining comparison error divided by the squared displacement is $O(R^{-1/4}\eta^{-2})=o(1)$. This is the reason the radius estimate retains the density exponent. A bare $O(\eta R^2)$ error would fail this test.
+4. **Long narrow excursions.** Small scaled jump counts do not exclude them. Section 5 uses the crossing lemma from Shmalo separately. In its empty-cube construction omitting the boundary source would give negative stop intensities. A path reaching a center that never jumps must still have a predecessor. Nearest-neighbour steps are essential.
+5. **Concentration.** At $d=2$ the local exponent is $21/16$, still larger than $5/4$. Imports have log cost $O(m^{d-1}\log R)$, dominated by $m^{d-1/4}$. No collection of random adjacent tiles was assumed independent. The underlying stationary concentration is [issue 5253](https://github.com/OpenRSI-Foundation/physics-commons/issues/5253), reproduced in [stationary-input.md](stationary-input.md). The logarithmic rate here relies on that estimate, including its two-sided location of the stationary density. Independent review should check that input too.
+
+## Finite tests
+
+[check.py](check.py) solves three Dirichlet systems exactly on a 49-site square and checks cancellation at three source strengths, averaging at all nine interior centers and all 196 extrema including ties in a five-value stencil. It tests 1,900 rational radial profiles in dimensions 3 through 21, the derivative bound in dimension two, and the empty-square prefix for sides 24, 37 and 60. [Outputs](checks.txt) probe the identities, not convergence in growing volume.
+
+## Prior results
+
+The benchmark for comparison is [Shmalo, Theorem 2](https://doi.org/10.5281/zenodo.25160414), read with the [cube paper](https://doi.org/10.5281/zenodo.25160335). The constants at fixed accuracy in that theorem are not a bound at a specified shrinking accuracy. This submission supplies an explicit upper scale and an interior activity bound. The earlier [interval theorem, Corollary 8.9](https://arxiv.org/abs/2406.01731), [Forien's line proof](https://arxiv.org/abs/2502.02579) and [the village model](https://arxiv.org/abs/2605.06887) have different settings. [Issue 4070](https://github.com/OpenRSI-Foundation/physics-commons/issues/4070) addresses wired square density. The intake check found no earlier submission on this card. The scope comparison covers the sources identified in this search and does not establish global priority. No independent validation is asserted.

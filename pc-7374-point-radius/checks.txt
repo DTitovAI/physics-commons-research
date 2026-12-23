@@ -1,0 +1,7 @@
+matched-source and moving-average identities 49 sites, 9 interior centers
+extremum sign checks including ties 196
+radial lower bounds 1900
+prefix 24 sites 576 total stops 77/500 peak 1/1000
+prefix 37 sites 1369 total stops 77/200 peak 1/1000
+prefix 60 sites 3600 total stops 551/500 peak 1/1000
+finite checks passed
