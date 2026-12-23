@@ -1,5 +1,9 @@
 # An explicit Rayleigh gap for forests on a complete graph with product activities
 
+Scott Schubr, [*Stable stars, rank-one replacement and negative edge correlation in random forests*, first edition, 20 November 2026](https://doi.org/10.5281/zenodo.24404885), [second edition, 16 December 2026](https://doi.org/10.5281/zenodo.25314130) (LO-2026-0160), also [LO-2026-0158](https://doi.org/10.5281/zenodo.24472576), has priority for the replacement and overlapping signs. The [curator's comparison](https://github.com/OpenRSI-Foundation/physics-commons/issues/5208#issuecomment-7981598475) identifies Corollary 4.1 and Theorem 4.2 for exact rank-one replacement, Theorems 2.2 and 3.1 for incident-edge nonpositivity on arbitrary positively weighted graphs and strictness exactly on a common cycle, and Theorem 6.1 via Theorem 5.3 for strict negativity on product-weighted complete graphs. Equation (20) there gives a different lower bound. The contributions here are the direct determinant and differentiation proof without Grassmann variables, the short spectral decomposition for four terminals, and the explicit quantitative bounds in the disjoint and adjacent cases below. No priority for those sign results is claimed.
+
+This update records priority after the original derivation. The cut-off for mathematical inputs is 10 November 2026. The December issue statements, the bibliographic records and the curator's theorem references are used here to compare scope only. The proof does not invoke the later papers or later Commons results.
+
 ## Result and limits
 
 Give every vertex $i$ a mass $x_i>0$ and every edge $ij$ activity $x_i x_j$. The two tested edges $e,f$ can instead have **arbitrary** positive activities. Include each unrooted forest once, with weight equal to the product of its edge activities. Write $F$ for the sum of weights, and use subscripts for partial derivatives in the independent edge activities before specialization. Then
