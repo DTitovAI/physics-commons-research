@@ -1,0 +1,6 @@
+Exact recurrence identities including the resonant coefficients: 2808
+Strict gap for sampled allowed degrees: 99 pairs, d=5..15 and m=0..8
+Degree three at m=1..8: neutral for d=4 and above threshold for d=3
+Dimension-four common partner and potential identity: 304 rational tests
+Dimension-six quotient tie at m=1: True
+finite checks passed
