@@ -1,0 +1,11 @@
+squared integrated variance, reset / continuous shear: 17/32
+carrier 48 seed 9262 low energy start/end 0.065296 0.056247 mean nonlinear input 0.014833
+sep 1: lower 0.3932554 full 0.4935788 upper 0.664971 occupied 4 history swap 0.4405772
+sep 2: lower 2.083883 full 2.491071 upper 3.392873 occupied 4 history swap 2.504305
+sep 4: lower 14.9081 full 21.30545 upper 31.11697 occupied 3 history swap 20.27308
+adjoint, mass, restart and forward covariance checks: PASS
+carrier 64 seed 2431 low energy start/end 0.088522 0.082026 mean nonlinear input 0.021383
+sep 1: lower 0.1600986 full 0.3344605 upper 0.3688415 occupied 4 history swap 0.1489705
+sep 2: lower 3.084576 full 5.721778 upper 6.372463 occupied 4 history swap 2.774125
+sep 4: lower 18.49075 full 31.84219 upper 37.12883 occupied 3 history swap 18.80594
+adjoint, mass, restart and forward covariance checks: PASS
