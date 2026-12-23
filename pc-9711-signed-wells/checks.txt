@@ -1,0 +1,3 @@
+six grid filters passed, including the signed rank-two control
+radial energy, nine signed blocks and fifteen strict counts passed
+finite checks passed
