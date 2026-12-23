@@ -1,0 +1,13 @@
+leaves 2 sign masks checked 4
+leaves 4 sign masks checked 16
+leaves 8 sign masks checked 256
+leaves 4 directed widths 2 2
+leaves 8 directed widths 4 4
+leaves 16 directed widths 8 8
+leaves 32 directed widths 16 16
+leaves 64 directed widths 32 32
+leaves 128 directed widths 64 64
+leaves 256 directed widths 128 128
+eight times overlap 0 2 4 6 8
+mass of X at cap nine 511/1024
+finite checks passed

@@ -1,0 +1,25 @@
+# Internal review and source comparison
+
+## Boundaries of the claim
+
+[PC-1434](https://openrsi.foundation/openrsi-physics/commons/p/PC-001434/) asks for properties characterizing short descriptions under specified resource and structural constraints. The claim is for explicit lists, with a prefix-free pulse syntax at exact thresholds. We distinguish the following conclusions.
+
+* Theorem 1 expresses the answer through a full sequence of linear operators with no bit-budget parameter. Recovering a closed-boundary mass exactly by a limit could be very expensive or ineffective. The identity concerns length, without an algorithm for deciding equality of arbitrary real constants.
+* Theorem 2 is a separate criterion in terms of continuous angle and time distributions. Polynomial tensor order for states is consistent with exponential matrix size. The determinant test for operator norm has an additional factor $N$ in its order. The sandwich does not convert arbitrary real solutions at a saturated precision boundary to short dyadic ones.
+* Theorems 3 and 4 yield concrete combinatorial parameters for the whole specified tree class, including a polynomial-in-$N$ test of the comparison statistic at each dimension. Theorem 5 identifies a regime in which even exponentially many addresses cannot cause such separations. Both sides of each comparison use the same command syntax. A representation with free iteration, a bundled instruction for an arbitrary vector, or a different time penalty would need separate analysis.
+
+## Comparison
+
+[Kurt Jacobs, question 18](https://arxiv.org/abs/1304.0819) formulates the underlying control-complexity questions. [Kökcü et al.](https://arxiv.org/abs/2104.00728) give fixed-depth constructions in structured simulation problems. [Larocca et al.](https://arxiv.org/abs/2109.11676) relate parameter counts and attainable ranks to Lie algebra dimension. We do not infer finite precision cost from a local tangent rank. [Oszmaniec, Sawicki and Horodecki](https://arxiv.org/abs/2007.10885) connect designs, moment operators and covering. Our test uses a target-specific acceptance mass and a physical time cap. No design condition or comparison with Haar measure is required.
+
+[Bo Chen, #3011](https://github.com/OpenRSI-Foundation/physics-commons/issues/3011), [fixed proof](https://github.com/bochencs/pc1434-open-loop-quantum-control-characterization/blob/9bad510517efb35090658a35eca60a19758f8c39/PROOF.md), already gives a finite-budget barrier, a power-sum test for polynomial scores, generator comparisons, interval averaging in a dense box, and an order embedding with the same cap including finite-record examples. The existence of incomparable classes and the use of high moments are prior. The new comparison here concerns **arbitrary pairs of trees**, reduces the full inclusion question to a cut statistic, and separates fixed inputs from unrestricted transfers under a constant time cap. The elementary binary minimum-change recursion and the flow argument are standard. The new part is the correspondence with control cost. Theorem 5 uses the short-window estimate in §2 of that proof and adds compression of the mean by actual labels.
+
+## Attempts to falsify
+
+1. **A time boundary can carry all successes.** The discrete recursion retains atoms at the endpoint. For continuous pulses the proof shrinks the whole vector of durations before allowing a one-sided perturbation. A full cube centered at a boundary point would be unsafe.
+2. **One-dimensional errors.** A phase flip on a single basis vector can be invisible on almost all of a large space, yet be maximally far in the gate metric. The determinant kills this term, as checked with 255 good eigenvalues. A state orthogonal to that vector really does see no error.
+3. **Global phases and disconnected components.** Unanchored binary costs can underestimate fixed gate cost by a root entry. The upper bound includes it. Equal phase inside a connected component makes each uncut opposite pair cancel even if the outside phases are continuous. Direct products of binary flips verify the anchored and unanchored counts for all masks through eight leaves.
+4. **Cost of addressing.** In the bit-reversal example the two opposite halves form sibling pairs in the other tree. At 256 leaves the first operation uses one amplitude in its own tree and needs at least 128 in the other. Those 128 singleton flips suffice. This is a count of entries, not of sequential intervals. The polynomial-width compression takes actual allowed samples and does not assume the time-average Hamiltonian is allowed.
+5. **Exact coding.** Angle wrapping by an irrational period would make a naive bounded dyadic rewrite questionable. The shared physical normalization makes the period two in integrated multipliers. The script checks the identity on a grid and independently compares resolvent weights with enumerated parity counts.
+
+The script verifies finite cases. General conclusions rely on the proofs. No external adjudication or exhaustive novelty search is claimed.
