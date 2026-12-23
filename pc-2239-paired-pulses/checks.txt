@@ -1,0 +1,5 @@
+PASS: both orientations and multi-site shifts with a singular open-chain filter
+PASS: finite-time readout on a disordered nonnormal chain and invariance to drive covariance
+PASS: separate half-drives, failure of a one-port counter and deficient excitation
+PASS: paired complex pulses and a negative control dropping the required cross term
+PASS: finite-apparatus constants, truncation tail and rounding budget in Section 4
