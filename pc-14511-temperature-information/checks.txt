@@ -1,0 +1,10 @@
+Breaks a,c,b,t (mHz) 0.33 2.9642973 3.63 0.1010415
+Wall branches 0.416667 0.8 duration 0.0259899
+T values GeV 100 69.4444
+Overlap log radii fixed/free amplitude 0.00389925 0.00194294
+Max fractional difference of sums 9.622743e-05
+Recovered u (mHz) 0.0165
+Euclidean separation / peak, before and after nuisance fit 4.434259e-06 1.451872e-06
+Analytic unit-column joint rank 11 smallest singular value 1.6501e-07
+Two finite-difference cross-checks passed.
+Four-year ideal Gaussian bins through 0.5 Hz 63115200 intervals 91 KL upper 281935751389/1000000000000000 equal-prior error > 0.4938
