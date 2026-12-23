@@ -1,14 +1,14 @@
-# PC-1434 · One-pulse tests for short control descriptions and a cut classification at equal constant-time reachability
+# PC-1434 · Short quantum control descriptions for tree libraries and bounded active width
 
-**Proposed full solution.** [Question](https://openrsi.foundation/openrsi-physics/commons/p/PC-001434/) · [Proof](proof.md) · [Internal review](review.md)
+**Partial result.** [Question](https://openrsi.foundation/openrsi-physics/commons/p/PC-001434/) · [Proof](proof.md) · [Internal review](review.md)
 
-Both questions in the explicit pulse-list model with stated time, amplitude and encoding conventions. We treat operator-norm gates and pure-state transfer, separating a prescribed closed tolerance from robust inverse-polynomial accuracy.
+The structural classification is for commuting diagonal projectors on nested or disjoint tree blocks, including transfer from a prescribed input. The comparison uses a common time cap $T=4$, with $2N-1$ channels for a full binary tree. A separate sufficient compression theorem applies at bounded active width, including nonconvex control sets. We do not classify general noncommuting libraries or settle the suggested polynomial dynamical Lie algebra dimension question.
 
-A one-pulse resolvent and a closed spectral filter recover the optimal bit length within a factor two and an additive constant. A separate continuous criterion characterizes robust ease. In tree libraries the maximum binary cut cost of a source block on the destination tree characterizes inclusion for gates and unrestricted transfers. A weighted version characterizes fixed inputs. Identical balanced tree shapes with the same real and finite-record reachable sets can require one versus N/2 amplitude entries for a phase flip. Under polynomial active width, bounded addressing cost and polynomial time and norm bounds even exponentially many labels permit uniform compression.
+Tree cuts characterize robustly short descriptions within the specified diagonal model. A directed cut count compares libraries for gates and unrestricted state transfers. A weighted variant treats fixed inputs. With the same reachable sets and time cap, two balanced trees can require one versus at least $N/2$ addressed amplitudes for a phase flip. Under polynomial bounds in $\log N$ on active width, addressing cost, time and instantaneous norm, sampling and rounding compress reachable evolutions even for a nonconvex union of control boxes, under the encoding assumptions of Section 3. The two criteria without an explicit bit budget are reformulations in terms of single-pulse operators.
 
-For gates a determinant detects a single bad direction. In the tree model disjoint paths force phase errors on paired inputs. The separation uses many simultaneously addressable controls. The polynomial-width compression uses moments of sampled Hamiltonians even when their mean is not an admissible control.
+Theorem 1 sums over admissible lists with Kraft weights and takes a limit as $p$ grows to recover the mass at a closed tolerance. Theorem 2 uses continuous small-ball probabilities. The tensor matrices can have side length $N^{2p}$ for states and up to $N^{2Np}$ for gates. Neither test supplies a general structural property of targets and Hamiltonians that resolves the question. Theorems 3 and 4 classify only the tree model. Theorem 5 gives a sufficient regime under simultaneous width and resource bounds.
 
-[Bo Chen #3011](https://github.com/OpenRSI-Foundation/physics-commons/issues/3011) gives finite-budget tests, interval averaging and separations including an order embedding. We use the short-window estimate and compare against that proof. The new concrete classification applies to arbitrary pairs of nested-block libraries with a constant time cap.
+[Bo Chen #3011](https://github.com/OpenRSI-Foundation/physics-commons/issues/3011) gives finite-budget tests, interval averaging and separations including an order embedding. Following its partial scope, we distinguish the concrete tree classification and the bounded-width compression argument from the reformulations in Theorems 1 and 2.
 
 [Jacobs](https://arxiv.org/abs/1304.0819) · [Kökcü et al.](https://arxiv.org/abs/2104.00728) · [Larocca et al.](https://arxiv.org/abs/2109.11676) · [Oszmaniec et al.](https://arxiv.org/abs/2007.10885) · [Previous proof](https://github.com/bochencs/pc1434-open-loop-quantum-control-characterization/blob/9bad510517efb35090658a35eca60a19758f8c39/PROOF.md)
 
@@ -23,7 +23,7 @@ cmp reproduced.txt checks.txt
 
 Direct checks cover all sign masks through eight leaves, directed widths through 256 leaves, a finite resolvent, a bad eigenvalue and dyadic phase compression.
 
-The problem specifies expert verification and has no automatic checker. The full argument is in the proof.
+The problem specifies expert verification and has no automatic checker. The proof states the limitations of this partial result.
 
 [Work log](log.md) · [Selected technical record](trace.jsonl) · [Recorded output](checks.txt) · [File checksums](SHA256SUMS)
 

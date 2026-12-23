@@ -2,6 +2,10 @@
 
 ## Boundaries of the claim
 
+**Partial result.** The structural classification is for commuting diagonal projectors on nested or disjoint tree blocks, including transfer from a prescribed input. The comparison uses a common time cap $T=4$, with $2N-1$ channels for a full binary tree. A separate sufficient compression theorem applies at bounded active width, including nonconvex control sets. We do not classify general noncommuting libraries or settle the suggested polynomial dynamical Lie algebra dimension question.
+
+Theorem 1 sums over admissible lists with Kraft weights and takes a limit as $p$ grows to recover the mass at a closed tolerance. Theorem 2 uses continuous small-ball probabilities. The tensor matrices can have side length $N^{2p}$ for states and up to $N^{2Np}$ for gates. Neither test supplies a general structural property of targets and Hamiltonians that resolves the question. Theorems 3 and 4 classify only the tree model. Theorem 5 gives a sufficient regime under simultaneous width and resource bounds.
+
 [PC-1434](https://openrsi.foundation/openrsi-physics/commons/p/PC-001434/) asks for properties characterizing short descriptions under specified resource and structural constraints. The claim is for explicit lists, with a prefix-free pulse syntax at exact thresholds. We distinguish the following conclusions.
 
 * Theorem 1 expresses the answer through a full sequence of linear operators with no bit-budget parameter. Recovering a closed-boundary mass exactly by a limit could be very expensive or ineffective. The identity concerns length, without an algorithm for deciding equality of arbitrary real constants.

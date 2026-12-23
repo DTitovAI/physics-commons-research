@@ -1,8 +1,12 @@
-# How short is a quantum control description?
+# Short quantum control descriptions for tree libraries and bounded active width
 
 Denis Titov · [PC-1434](https://openrsi.foundation/openrsi-physics/commons/p/PC-001434/)
 
-## 1. Answer and conventions
+## 1. Scope and conventions
+
+**Partial result.** The structural classification is for commuting diagonal projectors on nested or disjoint tree blocks, including transfer from a prescribed input. The comparison uses a common time cap $T=4$, with $2N-1$ channels for a full binary tree. A separate sufficient compression theorem applies at bounded active width, including nonconvex control sets. We do not classify general noncommuting libraries or settle the suggested polynomial dynamical Lie algebra dimension question.
+
+Theorem 1 sums over admissible lists with Kraft weights and takes a limit as $p$ grows to recover the mass at a closed tolerance. Theorem 2 uses continuous small-ball probabilities. The tensor matrices can have side length $N^{2p}$ for states and up to $N^{2Np}$ for gates. Neither test supplies a general structural property of targets and Hamiltonians that resolves the question. Theorems 3 and 4 classify only the tree model. Theorem 5 gives a sufficient regime under simultaneous width and resource bounds.
 
 Put $n=\max(2,\lceil\log_2 N\rceil)$. Charge all bits of an explicit pulse list, including durations, amplitudes and addresses. Ease means existence of descriptions of length polynomial in $n$ eventually in the family. This is a nonuniform question. A program generating an exponentially long list would be a different model.
 
@@ -35,7 +39,7 @@ This is exactly the mass with error at most $e$. At every eigenvalue up to and i
 $$
  4^{-b}\le M(e)\le 2^{1-b}.
 $$
-Indeed Kraft's inequality gives total single-pulse mass at most $1/2$. Every list of cost $j$ contributes weight $4^{-j}$ and there are at most $2^j$ such lists by unique parsing. Sum the resulting geometric tail from $b$. Zero mass means infeasibility. Thus ease is equivalent to $-\log_2 M(e)$ being polynomially bounded. This literal-threshold test can require infinite moment orders. It implies no efficient decision procedure. The next tests extract structure without the discrete code distribution.
+Indeed Kraft's inequality gives total single-pulse mass at most $1/2$. Every list of cost $j$ contributes weight $4^{-j}$ and there are at most $2^j$ such lists by unique parsing. Sum the resulting geometric tail from $b$. Zero mass means infeasibility. Thus ease is equivalent to $-\log_2 M(e)$ being polynomially bounded. This literal-threshold test can require infinite moment orders. It implies no efficient decision procedure. Section 3 gives a different reformulation. The structural classification in Sections 4 and 5 is restricted to tree libraries.
 
 ## 3. Continuous control criterion
 
@@ -70,7 +74,7 @@ All these libraries have exactly the entire diagonal torus as capped reachable e
 
 Attach a dummy parent of phase one above the root. Cutting edges partitions the tree into components. Give each component one free unit phase except that the dummy component must have phase one. Write $z_i$ for the resulting phase on leaf $i$.
 
-**Theorem 3 (all targets).** A family is robustly easy exactly when, at every inverse polynomial tolerance, polynomially many cuts suffice as follows.
+**Theorem 3 (all targets within the commuting tree model).** A family is robustly easy exactly when, at every inverse polynomial tolerance, polynomially many cuts suffice as follows.
 
 * For a general target gate $V$, the operator norm of $\operatorname{diag}(z)-V$ must be within twice the tolerance for some component phases. Equivalently for robust ease, the off-diagonal part of $V$ must have norm smaller than every inverse polynomial eventually, and the leafwise phases $V_{ii}/|V_{ii}|$ (choose one at zero) must admit such componentwise uniform approximation.
 * For a transfer $x\to y$, use the following cost of the cut partition, over its leaf components $C$:
@@ -81,7 +85,7 @@ It must be within the tolerance. This formula also covers zero input weights.
 
 Indeed the product of all records is diagonal. Delete the incoming edge of every addressed vertex, taking the union over the whole list. Only leaves in different components can acquire different phases. Conversely prescribe each cut by the phase ratio to its parent component, and set all these ratios in **one** duration-four pulse. Round the corresponding amplitudes toward zero at mesh $2^{-b}$. With $s$ cuts, error is at most $\pi s 2^{-b}$, so one may start at half the tolerance and use polynomial bits. The gate equivalence follows since diagonal extraction contracts operator norm, hence the off-diagonal remainder of a gate within $\eta$ of a diagonal unitary has norm at most $2\eta$, and radial normalization of its diagonal costs at most $\eta$ more. For states the displayed sum is the largest possible overlap magnitude by aligning component contributions. A component attached to the dummy merely fixes the common phase.
 
-## 5. Comparing all objectives without quantifying over them
+## 5. Comparing two tree libraries by cuts
 
 For a leaf set $S$, write $c_B(S)$ for the fewest edges of tree $B$ whose deletion separates every leaf of $S$ from every leaf of its complement, ignoring the dummy. This is the minimum number of changes of a binary vertex label extending the specified leaf colors. Indeed take components of a separating cut and color each, choosing empty component colors arbitrarily. It is computable bottom up by two numbers per vertex. At a leaf use zero for its prescribed color and infinity for the other. At each internal vertex and parent color $i$ sum over children the lesser of their costs for $i$ and one plus their costs for $1-i$. Take the cheaper root color.
 

@@ -1,5 +1,13 @@
 # PC-1434 · Technical log
 
+## Scope correction · 2026-12-23T19:43:30Z
+
+**Partial result.** The structural classification is for commuting diagonal projectors on nested or disjoint tree blocks, including transfer from a prescribed input. The comparison uses a common time cap $T=4$, with $2N-1$ channels for a full binary tree. A separate sufficient compression theorem applies at bounded active width, including nonconvex control sets. We do not classify general noncommuting libraries or settle the suggested polynomial dynamical Lie algebra dimension question.
+
+Theorem 1 sums over admissible lists with Kraft weights and takes a limit as $p$ grows to recover the mass at a closed tolerance. Theorem 2 uses continuous small-ball probabilities. The tensor matrices can have side length $N^{2p}$ for states and up to $N^{2Np}$ for gates. Neither test supplies a general structural property of targets and Hamiltonians that resolves the question. Theorems 3 and 4 classify only the tree model. Theorem 5 gives a sufficient regime under simultaneous width and resource bounds.
+
+The original technical records below and the archived traces document the earlier development. The revised issue, README, proof and review supersede any broader characterization there. The original code and output are unchanged. A local rerun reproduced the stored output byte for byte.
+
 ## Work record in UTC, started 23 December 2026
 
 - 2026-12-23T12:56:25Z · specification. PC-1434 and issue 3011 distinguish a structural criterion from an exponential finite-record test. Consider small-ball probabilities under a one-pulse ensemble and cut invariants for nested diagonal controls. Require identical capped reachability in comparisons. Bulk catalogue and prior submission texts omitted. See the public links.
