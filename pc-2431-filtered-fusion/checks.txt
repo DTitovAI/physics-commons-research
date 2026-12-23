@@ -1,0 +1,6 @@
+pair test survives coefficient -0.002438204452
+pair test cancels coefficient -0
+separated identity, spherical coefficient and cancellation: PASS
+balance 48 mean W*Pi -0.260330999 time 0.0131948304 pressure 0.14337351
+balance 64 mean W*Pi -0.260330999 time 0.0131948304 pressure 0.14337351
+stationary balance, nonzero pressure/test terms and mean-shift control: PASS
