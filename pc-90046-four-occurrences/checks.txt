@@ -1,0 +1,18 @@
+n 5 scale 536870912 sizes 28 18 22 13 coefficient slots 595 OK
+n 6 scale 1073741824 sizes 14 8 10 5 coefficient slots 195 OK
+n 7 scale 536870912 sizes 46 32 38 25 coefficient slots 1459 OK
+n 8 scale 536870912 sizes 21 12 16 8 coefficient slots 405 OK
+n 9 scale 536870912 sizes 68 50 58 41 coefficient slots 2831 OK
+n 10 scale 536870912 sizes 28 18 22 13 coefficient slots 711 OK
+n 11 scale 1073741824 sizes 94 72 82 61 coefficient slots 4975 OK
+n 12 scale 536870912 sizes 37 24 30 18 coefficient slots 1169 OK
+n 13 scale 536870912 sizes 124 98 110 85 coefficient slots 7863 OK
+n 14 scale 536870912 sizes 46 32 38 25 coefficient slots 1751 OK
+n 15 scale 536870912 sizes 158 128 142 113 coefficient slots 11863 OK
+n 16 scale 536870912 sizes 57 40 48 32 coefficient slots 2553 OK
+n 18 scale 536870912 sizes 68 50 58 41 coefficient slots 3499 OK
+n 20 scale 536870912 sizes 81 60 70 50 coefficient slots 4741 OK
+n 22 scale 1073741824 sizes 94 72 82 61 coefficient slots 6139 OK
+n 24 scale 536870912 sizes 109 84 96 72 coefficient slots 7917 OK
+direct integer word comparisons 96
+finite checks passed
