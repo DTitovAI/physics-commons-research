@@ -1,0 +1,6 @@
+supersolution slack 79585876678879805/250563284231373023922 failure upper bound 8750/148959
+local cost cases 50421
+overlap and unordered assignments passed
+three-layer masks 1024 bad roots 932
+additional forced-boundary tests 600 largest selected error set 30
+finite checks passed
