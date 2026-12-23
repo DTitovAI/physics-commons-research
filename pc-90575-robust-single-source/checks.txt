@@ -1,0 +1,5 @@
+40 nonideal tilted identities on 2 x 3 passed
+36 ideal tilt saturations, 12 real Gram matrices and both flag conventions passed
+two sharing-line geometries and missing-third-flip negative control passed
+5 weighted column checks including a vanished direction passed
+finite checks passed
