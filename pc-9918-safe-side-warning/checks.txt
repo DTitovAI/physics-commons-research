@@ -1,0 +1,6 @@
+fold 0 distance in 49939/2080000 6257/260000 rate in 488183593723/7812500000000 488378906277/7812500000000
+fold 1 distance in 24939/2080000 783/65000 rate in 976171874973/7812500000000 976953125027/7812500000000
+cusp 0 distance in 19037/2080000 38309/4160000 rate in 7807812258713/2000000000000000 7817187741287/2000000000000000
+PASS: exact safe probes at two correlated drivers, tilted distance and reversed trends
+PASS: rank 20 of 35, requested row recoverable only on the tested driver line
+PASS: eliminating the stable mode changes the cubic and the predicted saddle
