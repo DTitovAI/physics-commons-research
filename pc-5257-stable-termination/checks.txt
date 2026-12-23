@@ -1,0 +1,4 @@
+PASS: lower-band Chern magnitudes 0 -> 1 on two meshes (decoupled particle blocks)
+PASS: width 14 relaxed two-cut profile, real active spectrum and opposite left-edge offsets
+PASS: width 23 relaxed two-cut profile, real active spectrum and opposite left-edge offsets
+PASS: three particle-hole symmetric resonant perturbations with growth equal to coupling
