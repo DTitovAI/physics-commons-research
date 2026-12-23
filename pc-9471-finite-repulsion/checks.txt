@@ -1,0 +1,8 @@
+exact mode and pair normalizations 198
+external Gibbs derivative controls 625
+Gaussian control gamma 1 radial 0.0375340 Fourier 0.0375341
+Gaussian control gamma 3 radial 0.0034762 Fourier 0.0034762
+fixed bump gamma 0.5 estimates 0.1387522 0.1387532 0.1387532
+fixed bump gamma 1.0 estimates 0.0553038 0.0553043 0.0553043
+fixed bump gamma 2.0 estimates 0.0200055 0.0200057 0.0200057
+finite checks passed
