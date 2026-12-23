@@ -1,0 +1,13 @@
+Rational bounds, decimal displays only
+wall lower 0.50616387
+path upper 0.46282167
+fork upper 0.42917440
+star upper 0.31446541
+wall outer weights 0.81000000 0.81000000
+path outer weights 1.50222552 0.11777448
+fork outer weights 1.62000000 0.00000000
+Nominal transfer, four notches and common shift passed
+wall illustrative passes / 60000 31134
+path illustrative passes / 60000 25889
+fork illustrative passes / 60000 24341
+star illustrative passes / 60000 12714
