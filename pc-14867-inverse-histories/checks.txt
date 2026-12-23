@@ -1,0 +1,10 @@
+common local algebra: 48 unknowns, 44 independent constraints, 4 atoms
+axes recovered: 2. One step trains the quarter turn, six subsequent steps pass
+decoherent Walsh alternatives: every single-fragment distribution identical
+false labeling: minimum local child leakage 1/2
+false two-time labeling: all isolated marginals pass, stacked squared defect 1
+noisy blocks, times 2 upper lost mass in millionths 609
+noisy blocks, times 4 upper lost mass in millionths 1217
+noisy blocks, times 8 upper lost mass in millionths 2434
+N=4096, 8 samples: uniform event norm < 1e-19, lost weight < 1e-50
+finite checks passed
