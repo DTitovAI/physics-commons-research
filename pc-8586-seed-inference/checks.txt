@@ -1,0 +1,14 @@
+Minimum growth times (Myr) 279.6574 72.4247
+Observed bin 2, detected heavy share, intrinsic share 0.446154 0.461538 0.3
+Affinity, upper bound at n=50, sufficient n for .05 0.96815952 0.1983106 93
+k= 4 share contrast 0.098235 chi2 [window, threshold*, all*] 4.373e-06 0.004549 0.006675
+k= 8 share contrast 0.015506 chi2 [window, threshold*, all*] 6.67e-14 3.759e-07 5.284e-07
+k=12 share contrast 0.003255 chi2 [window, threshold*, all*] 4.118e-23 6.882e-12 9.437e-12
+* Integrals truncated at +/-12. Finite quadrature examples only.
+Moment tests passed through degree 6 Taylor bias at k=3 3.75138e-06
+Growth cap 180 intrinsic bounds 0.65 0.65
+Mock n 880 95 percent projected bounds 0.50611 0.83009
+Mock n 8800 95 percent projected bounds 0.60158 0.70287
+Growth cap 300 intrinsic bounds 0.25 0.65
+Mock n 880 95 percent projected bounds 0.14013 0.83009
+Mock n 8800 95 percent projected bounds 0.21442 0.70287
