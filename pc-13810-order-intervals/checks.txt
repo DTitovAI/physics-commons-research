@@ -1,0 +1,5 @@
+Swap trace identities and symmetric support equality for d=4..9
+Rank endpoints d=4..9 and non-PPT controls d=4,6,8
+Filtered projective second moment entries: 881
+Adaptive coefficient sharpness d=4..40, tensor rank k=1..5, NPT endpoint d=5
+finite checks passed
