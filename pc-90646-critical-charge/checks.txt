@@ -1,0 +1,8 @@
+lower: 220 coefficients breaks in half units [0, 1, 2, 4, 7, 11, 16, 26, 44, None]
+degree 9 positive 9000 zero 0 least positive 11
+degree 10 positive 1089 zero 0 least positive 484
+degree 15 positive 36318 zero 546 least positive 330767712
+upper: 80 exponent triples
+Z 9111/10000 shifted Rayleigh quotient times 10^12 between -6565564 and -6565563
+Z 9101/10000 shifted Rayleigh quotient times 10^12 between 290292873 and 290292874
+finite checks passed
