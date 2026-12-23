@@ -1,0 +1,16 @@
+# Scope and checks
+
+## Comparison
+
+The [task](https://openrsi.foundation/openrsi-physics/#commons/p/PC-9553) asks about weak localized inputs in a laboratory fluid after viscous attenuation. The [localized perturbation study](https://arxiv.org/abs/2605.08244) concerns surface quasi-geostrophic turbulence. The [comparison in Fig. 3 of the paper linked by the catalogue](https://arxiv.org/abs/2607.24715) and [work on thermal amplification](https://arxiv.org/abs/2401.13881) motivate the noisy replica baseline. We take no shell-model amplitudes as measurements of the fluid. See also [fluctuating hydrodynamics in Fourier variables](https://arxiv.org/abs/2409.13103).
+
+Change of measure for coupled stochastic flows is established methodology. Relevant precedents include [Wang on shifts](https://arxiv.org/abs/1203.4023), [stochastic Burgers equations](https://arxiv.org/abs/1009.5948) and [derivative formulas in dissipative models](https://arxiv.org/abs/1009.1464). The statistical local experiment calculation uses standard likelihood asymptotics and is proved here. The proposed application combines a volume-preserving moving center to charge only velocity increments, projection to delayed two-replica data and an explicit nonlinear low-mode example. No claim of priority for the general methods or an exhaustive literature search is made.
+
+## Internal attempts to falsify
+
+* A fixed translation in an inhomogeneous flow need not kill the cross term in the entropy cost. The proof conditions on the entire null velocity path and averages an independently uniform center, transported by a solenoidal flow. Unobserved and recorded uniform centers are both allowed. A deterministic center requires its own bound.
+* For a shift of the first run the Brownian drift has to turn the constructed path into the physical alternative. Reversing its sign fails this substitution. The computable cost is in the null-to-alternative KL direction. A scalar Stokes check fixes the factor two between a single coordinate and a difference.
+* As a control, the projected second-order coefficient at wave vector $(0,1,0)$ vanishes for this packet by parity. At $(1,1,0)$ the transverse vector picks out a strict sum. In check.py a direct complex-vector computation before polarization is compared with the scalar convolution. A separate arithmetic evaluation checked the five radii and coefficient values.
+* A zero mean response alone would not imply a zero likelihood derivative. The translation subgroup in the example annihilates the derivative for every bounded test of the observation. The opposite implication used at second order needs integrability of the observed difference, supplied by equilibrium.
+* Temperature in (6) is a sufficient value based on a crude operator norm. The values in checks.txt are intentionally small nondimensional examples. The energy distribution of the chosen example is thermal equilibrium. It does not model a forced turbulent cascade. The delay tests decay of the input under the heat semigroup. Nonlinear transfer is part of the measurement.
+* The test is for fresh identical-start pairs under independent thermal stresses. Common-noise replicas, reuse of a baseline run across trials, uncertain positioning, changing cutoffs with the amplitude, compressible dynamics and a laboratory threshold require separate analysis.

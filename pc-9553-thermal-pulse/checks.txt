@@ -1,0 +1,6 @@
+p= 2 modes=   250 radius<=1.54299 m0=0.00419894443 m*=0.000204110691 theta=7.471e-24 penalty/m*=0.25000
+p= 3 modes=   686 radius<=1.17083 m0=0.00284375799 m*=0.000125272464 theta=4.005e-25 penalty/m*=0.25000
+p= 5 modes=  2662 radius<=0.78710 m0=0.00141873947 m*=5.61068576e-05 theta=6.474e-27 penalty/m*=0.25000
+p= 8 modes=  9826 radius<=0.52665 m0=0.000655799998 m*=2.40223196e-05 theta=1.138e-28 penalty/m*=0.25000
+p=12 modes= 31250 radius<=0.36514 m0=0.000317267396 m*=1.10667588e-05 theta=3.172e-30 penalty/m*=0.25000
+Gaussian scores, Hellinger orders and heat joining cost: PASS
