@@ -1,0 +1,7 @@
+exact triples and three inverse tolerances: 3694
+rectangular, complex and missing-mode tests: 150
+three settings on 55 frequencies passed the 8192-tap bounds
+cells 12 active 256 max |power error| 0.239275 max positive absolute excess 0.083668
+cells 36 active 2048 max |power error| 0.026605 max positive absolute excess 0.046883
+cells 108 active 8192 max |power error| 0.016323 max positive absolute excess 0.008445
+finite checks passed
