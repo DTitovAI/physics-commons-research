@@ -1,0 +1,8 @@
+three-site stack programs 19683
+high-activity cuts 17012 with sleeper 403 with future import 11235
+unguarded failures 7441
+first failure: instructions, index, state, jumps, imports, real, replay ((-1, -1, -1, -1, 0, -1, -1, -1, 0), 7, (0, -1, 1), (0, 0), 0, (0, -1), (0, 0))
+deterministic next-bit law 1/2, last-success next-bit law 1 on 15 paths
+discounted propagation 625 vectors, corner coefficient 9/988
+scale checks 17797
+finite checks passed
