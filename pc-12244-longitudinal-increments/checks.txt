@@ -1,0 +1,9 @@
+80 shear monomials: exact residual and strain
+A, B, g*rho^2, d^2/g threshold: 60/7 25/7 24/5 14/25
+2000 threshold, resolvent and optimization checks
+R = 0.25 : L_R^2 = 0.00124801 +0.00123610 cos(2x)
+R = 1.00 : L_R^2 = 0.01949708 +0.01664792 cos(2x)
+R = 2.00 : L_R^2 = 0.07229000 +0.03543122 cos(2x)
+R = 4.00 : L_R^2 = 0.21544244 -0.05048914 cos(2x)
+periodic production, energy, gradient power: 0.25, 1, 1.5
+PASS
