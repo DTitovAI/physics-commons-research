@@ -1,0 +1,8 @@
+G^4 upper bound 2930906294117128470528 ratio upper bound 71298/78125
+d 3 subsets per CSS sector 459 0,1,2 endpoints [(60, 222, 177), (78, 225, 156)]
+d 5 subsets per CSS sector 2383 0,1,2 endpoints [(280, 670, 1433), (322, 735, 1326)]
+d 7 subsets per CSS sector 6835 0,1,2 endpoints [(756, 1358, 4721), (834, 1533, 4468)]
+d 9 subsets per CSS sector 14871 0,1,2 endpoints [(1584, 2286, 11001), (1710, 2619, 10542)]
+small UF configurations 512
+targeted path cases 4 reabsorption observed True
+finite checks passed
