@@ -1,0 +1,7 @@
+All bit strings, n=1..6, direct XY mirror passed
+All chain lengths n=1..64, single excitation and action passed
+cold odds 63 N 0.352736671  coherent net 0.020651176  competing ceiling 0.022046042  margin -0.001394866
+cold odds 1023 N 0.334324229  coherent net 0.021632805  competing ceiling 0.020895264  margin 0.000737541
+time 14.922565105  loss 0.009539822  critical loss 0.020545829  allowed velocity factor 1.03529705
+drive input -0.332356771  output after losses 0.322816948  net efficiency 0.48564822
+Banded PSD bound and extremizers passed for b=0..16
