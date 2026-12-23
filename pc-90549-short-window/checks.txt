@@ -1,0 +1,7 @@
+J=1200  max near error 0.020352  max injection error 0.077225
+J=12000  max near error 0.006450  max injection error 0.023758
+J=120000  max near error 0.002041  max injection error 0.007436
+J=300000  max near error 0.001291  max injection error 0.005784
+84 centers, three angles, zero-shift test and wrong-fold negative control passed
+packet normalization and squared mesh cost passed
+finite checks passed
