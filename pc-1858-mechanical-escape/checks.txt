@@ -1,0 +1,5 @@
+flat crossing controls passed
+9 mean-time grid checks and 27 Laplace-transform checks passed
+3 opposite-tilt tests passed
+3 finite action-correction controls passed
+finite checks passed
