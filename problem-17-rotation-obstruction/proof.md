@@ -68,10 +68,11 @@ The last expectation in (2) equals $\mathbb E H(x,W)/m$. By permutation symmetry
  \frac1{3m}\sum_{\rm cyclic} H\!\left(x,\tfrac12(L(y)+L(z))\right),\qquad
  (x,y,z)=(D(X,Y),D(Y,Z),D(Z,X)). \tag{3}
 \]
-The sum is symmetric in its three arguments. The next section bounds (3) by a number strictly smaller than $-1/2000$. Hence $d<0.69$ for $\epsilon\le1/8000$. For $\epsilon=0$ we obtain
+The sum is symmetric in its three arguments. The next section bounds (3) by a number strictly smaller than $-1/2000$. Hence $d<0.69$ for $\epsilon\le1/8000$. For $\epsilon=0$ write $g_5=1758789/3125000000$ and $g_7=110959003/183750000000$ for the two certified gaps from Section 5. Equations (2) and (3) imply $(d-0.69)\mathbb EW\le -g_m$. Since $0<\mathbb EW\le 1.023$ and both $g_m>1.023/2000$, we obtain
 \[
- d < 0.69-\frac{1}{2000\cdot1.023}<0.6895.
+ d\le 0.69-\frac{g_m}{1.023}<0.69-\frac1{2000}=0.6895 .
 \]
+The two upper bounds before the strict comparison are less than $0.689450$ and $0.689410$, respectively. The smaller common gap $1/2000$ alone suffices for the transport estimate above.
 
 ## 5. Exact, continuum-wide verification of (3)
 
