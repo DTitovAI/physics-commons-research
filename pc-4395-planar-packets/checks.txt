@@ -1,0 +1,5 @@
+phase, central gap, wall and moment checks: N=1..18
+separation checks: ordinary endpoints and compression corners
+edge integral: local compensation passed, uncompensated control failed as expected
+compression and constant-speed control: levels 1..60
+finite checks passed
