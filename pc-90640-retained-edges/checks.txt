@@ -1,0 +1,8 @@
+beta interval 223/1000 8/25
+B lower 991395/10^6 (floor) D upper rounded up 1026816 /10^6
+F upper rounded up 1265709 /10^6 deletion lower 11417/10^6 (floor)
+beta interval 8/25 71/100
+B lower 960667/10^6 (floor) D upper rounded up 1049863 /10^6
+F upper rounded up 1665919 /10^6 deletion lower 12106/10^6 (floor)
+length-seven words tested 16384 with a crossing pair 2024
+finite checks passed
