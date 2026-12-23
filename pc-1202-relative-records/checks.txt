@@ -1,0 +1,5 @@
+qubit TP directions 12 visible jointly 2 visible singly 0
+16 controlled routes, two single TV distances 0, joint TV 1/2
+positive histories 10 block counts [2, 4, 6]
+deterministic no-effect tables 16 of 256, hidden ordered pairs 2 of 36
+finite checks passed
