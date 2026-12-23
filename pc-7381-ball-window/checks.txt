@@ -1,0 +1,3 @@
+stationarity under every drive, 320 commutation and 625 product tests
+minimum ratios for five additions, balanced and repeated leaf 1 1/4
+finite checks passed
