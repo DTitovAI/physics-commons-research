@@ -1,0 +1,5 @@
+p 1/9 max atom ratio 202160/172803 bound 75/64
+p 1/2 max atom ratio 130235/115392 bound 75/64
+p 8/9 max atom ratio 57254435/55345728 bound 75/64
+signed truncations 5184
+finite checks passed
