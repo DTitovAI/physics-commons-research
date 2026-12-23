@@ -1,0 +1,12 @@
+n 1 orbit sums 16 transpose passed Gram counts passed
+n 2 orbit sums 136 transpose passed Gram counts passed
+n 3 orbit sums 816 transpose passed Gram counts passed
+n 4 orbit sums 3876 transpose passed transpose only
+omitted antisymmetric block control: -24
+128 Bell block checks passed
+flagged Bell p=1/2, n 32 tail times 1e6 floored: 110184
+flagged Bell p=1/2, n 64 tail times 1e6 floored: 32765
+flagged Bell p=1/2, n 128 tail times 1e6 floored: 3374
+prior #4221 strict example: gap lower estimate > 3/2^20
+qutrit pair: identical spectra and both marginals, NPT blocks, support majorant and test norm verified
+finite checks passed
