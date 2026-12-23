@@ -1,0 +1,16 @@
+noncommuting weights: 4 columns compress to 3, matrix moments verified to order 7
+one spin: exact moments through 2n-1, first missed moment at 2n, n=1..4
+n, q, degree, dimension, largest block 3 4 92 256 36
+computed populations 0.13117975015 0.36882024984 0.36882024984 0.13117975015
+trace distance upper 0.00000610594 relative polynomial error < 1e-18
+continuum double occupancy [ 0.13117364421 , 0.13118585609 ]
+n, q, degree, dimension, largest block 4 4 92 1024 100
+computed populations 0.13117975158 0.36882024841 0.36882024841 0.13117975158
+trace distance upper 0.00000000924 relative polynomial error < 1e-18
+continuum double occupancy [ 0.13117974235 , 0.13117976083 ]
+bare double occupancy [ 0.05960146100 , 0.05960146103 ]
+second order of normalized state [ 0.15652142180 , 0.15652142183 ]
+ratio after second order of unnormalized weights [ 0.11142344618 , 0.11142344621 ]
+double occupancy discrepancy at least 0.02534166098
+double occupancy discrepancy at least 0.01975629614
+finite checks passed
