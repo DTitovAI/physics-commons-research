@@ -1,0 +1,11 @@
+anchors 12 local nonempty even patterns 63 singleton check OK
+s 2 floor(1e12 x) 1233238395397 ceil(1e18 b) 20113925523402
+s 3 floor(1e12 x) 1200660613349 ceil(1e18 b) 1430972149917
+s 6 floor(1e12 x) 1182615080881 ceil(1e18 b) 140667564014
+s 11 floor(1e12 x) 1171913596911 ceil(1e18 b) 14229566522
+s 21 floor(1e12 x) 1162479564447 ceil(1e18 b) 2313333804
+s 31 floor(1e12 x) 1155306636201 ceil(1e18 b) 1055898664
+s 41 floor(1e12 x) 1147570760338 ceil(1e18 b) 707088431
+floor(1e6 tail margin) 7500
+middle-rooted contact triples 50232 count by ticks [0, 6393, 30219, 13620, 0, 0, 0, 0, 0]
+finite checks passed
