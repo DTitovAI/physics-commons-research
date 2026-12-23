@@ -1,0 +1,4 @@
+PASS: path masks in both directions, arbitrary backgrounds, comparisons 3926
+PASS: first through cost at W=2 is 4, dropping even top parity reduces it to 2
+PASS: unique influence monomial and nonzero response up to five faces, exact rational rates
+PASS: distinct generator labels across each full family of translated paths, tests 2578
