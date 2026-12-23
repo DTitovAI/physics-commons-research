@@ -1,0 +1,3 @@
+PASS: four overlapping diagonals, translated ranks through 100, small spectra
+PASS: signed two-step Pauli transfer, echo angles and word counts
+PASS: half-ball counts in dimensions 1 to 4 and flat spectra for 1 to 6 pairs
