@@ -1,0 +1,23 @@
+reversible A=1  p=1/3  bridge=0.00000000  precision=0.674590289
+reversible A=1  p=1/8  bridge=0.00000000  precision=0.980885833
+reversible A=1  p=1/20  bridge=0.00000000  precision=0.999999215
+reversible A=1  p=1/50  bridge=0.00000000  precision=1.000000000
+reversible A=1  p=1/3  bridge=0.00100000  precision=0.673651893
+reversible A=1  p=1/8  bridge=0.00100000  precision=0.977342470
+reversible A=1  p=1/20  bridge=0.00100000  precision=0.989053990
+reversible A=1  p=1/50  bridge=0.00100000  precision=0.970040674
+reversible A=1  p=1/3  bridge=0.00111111  precision=0.673547747
+reversible A=1  p=1/8  bridge=0.00015625  precision=0.980331073
+reversible A=1  p=1/20  bridge=0.00002500  precision=0.999723106
+reversible A=1  p=1/50  bridge=0.00000400  precision=0.999876720
+odd ring c=5  precision 0.59340659
+odd ring c=20  precision 0.82071960
+odd ring c=100  precision 0.95518956
+zero-entropy orientation 0.230769231
+odd score optimization passed
+homodyne p=0.1000  precision 0.26539429
+homodyne p=0.0100  precision 0.82930986
+homodyne p=0.0001  precision 0.99800343
+two-ring grid D=0.30  entropy for second ring 0.173125  precision 0.299613333
+two-ring grid D=0.75  entropy for second ring 0.053125  precision 0.461304043
+two-ring grid D=1.00  entropy for second ring 0.000000  precision 0.616343569
