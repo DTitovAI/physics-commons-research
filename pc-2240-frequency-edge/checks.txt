@@ -1,0 +1,4 @@
+PASS: all spin and orbital parities, scalar loss, block comparison and missing-partner control
+PASS: free bands on both paths and the exact critical twist
+PASS: half-filled 2 by 2 interacting torus, common-twist Chern counts 2, 2, 1 and a nonzero commutator
+PASS: 64-dimensional direct generator, target block, trace preservation at s=1 and frequency penalty
