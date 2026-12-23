@@ -1,4 +1,4 @@
-# Transverse simplices and a quartic incidence construction for every bipartite PPT-entangled state
+# Transverse simplices for PPT entanglement with a nonseparability certificate
 
 [Physics Commons PC-9973](https://openrsi.foundation/openrsi-physics/commons/p/PC-009973/)
 
@@ -6,9 +6,11 @@
 
 Write $N=mn$, $d=N^2-1$, $C=I_N/N$, and $\Gamma=T_B$. Use the real Hilbert space of Hermitian matrices, with the Hilbert–Schmidt norm. Denote the convex hull of pure product projectors by $S$ and the trace-one PPT body by $P$. Mixed local factors give the same $S$ by spectral decomposition.
 
-**Theorem.** For each pair of dimensions in the question there is one finite real-algebraic parameter space and polynomial forward map with image exactly $P\setminus S$. The structural data specify an entire transverse simplex. The output uses freely chosen barycentric weights, then a radial coordinate through that simplex. The parameter constraints use only finite coefficient identities, matrix factorizations and scalar inequalities. No entanglement witness, test on the output, or elimination on its entries is needed. Section 5 also gives an elementary way to generate a covering collection of simplices by rational arithmetic alone.
+**Partial result.** This work is parallel in scope to [#2933](https://github.com/OpenRSI-Foundation/physics-commons/issues/2933). This is a certified representation by transverse simplices and radial extensions, including PPT boundary points. It does not furnish the requested general construction from structural constraints alone.
 
-The size of the uniform algebraic space is enormous. This is a construction in the sense of the stated problem, not an efficient detection algorithm or a classification up to local equivalence.
+**Certified coverage theorem.** For fixed local dimensions, the polynomial map below on frames supplied with the Section 2 certificate, together with weights and a radial parameter, has image exactly $P\setminus S$. The certificate is essential to the statement.
+
+**Scope limitation.** Let $S$ be the separable body. By Sections 2 and 3, existence of the gradient-quotient data is equivalent to requiring that the entire simplex miss $S$. This implicitly encodes universal nonseparability on the simplex. In $3\times3$, $K=81$, $d=80$ and $h=2K(3+3)+d=1052$. The polynomial $u$ uses $L=9^{1052}$ real coefficients, approximately $10^{1004}$. The corresponding coefficient count in [#2933](https://github.com/OpenRSI-Foundation/physics-commons/issues/2933), Section 3, is $3^5+5^5+7^5=20{,}175$. These counts concern auxiliary coefficients. Section 5 avoids the certificate only by unbounded enumeration over $k$, with no single fixed finite parameter domain supplied by that route.
 
 ## 1. Input frame and output
 
@@ -37,7 +39,7 @@ This is polynomial in the supplied parameters. The radial interval deliberately 
 
 ## 2. Fixed finite data for the frame
 
-The point is to prevent two **homogeneous polynomial images** from meeting away from their vertices. The indeterminates below are formal variables of polynomials, never continuously quantified input constraints.
+The point is to prevent two **homogeneous polynomial images** from meeting away from their vertices. The indeterminates below are formal polynomial variables. The existence of the resulting coefficient data still encodes exclusion of every separable point from the simplex.
 
 Take $K=N^2$ pairs $x_i\in\mathbb C^m,y_i\in\mathbb C^n$ and $d$ reals $z_j$. List their $h=2K(m+n)+d$ real coordinates as $X$. Form the quartics
 $$
@@ -82,7 +84,7 @@ Conversely, at any common point use at most $K$ pure products by Carathéodory i
 
 The output is in $P$ by convexity on the permitted radial interval. If it were separable, mixing with $C\in S$ in proportion inverse to its radial multiplier would make $C+W$ separable. This violates the frame condition.
 
-## 4. Coverage, including singular faces
+## 4. Coverage with certified frames, including singular faces
 
 Fix any $\rho\in P\setminus S$ and write $D=\rho-C$. Compactness of $S$ follows from the finite mixture representation above. Choose $0<r<1$ sufficiently close to 1 that $X_0=C+rD$ is outside $S$. Both $X_0$ and $X_0^\Gamma$ are strictly positive even when either endpoint matrix is singular. Take a ball around $X_0$ contained in the strict PPT region and missing $S$.
 
@@ -90,7 +92,7 @@ In the $(d-1)$-dimensional traceless hyperplane perpendicular to $D$, choose a s
 
 ## 5. Direct generation of frames without polynomial incidence data
 
-For clarity, here is a second, elementary construction of a covering supply of frame constants. It uses no dual information, polynomial system solving or oracle for deciding separability. The single finite lift above avoids any need to specify a maximal enumeration level.
+For clarity, here is a second, elementary construction of a covering supply of frame constants. It uses no dual information, polynomial system solving or oracle for deciding separability. This separate route requires an unbounded range of levels. The single finite lift above instead retains the implicit nonseparability condition.
 
 For integers $k\ge2(m+n)$, take in each local space every nonzero complex vector with real and imaginary parts in $\{-k,\ldots,k\}$ and form its projector divided by squared length. Take all mixtures of $K$ products of these projectors with nonnegative integer numerators summing to $k$ and denominator $k$. This finite rational list $G_k$ lies in $S$ and is a net with radius
 $$
@@ -100,7 +102,7 @@ Indeed round $k$ times each unit vector to the nearest lattice point. After divi
 
 Enumerate rational independent frames with the strict positivity conditions of Section 1. Use $X_*=C+\sum V_j/d$, and any positive rational $R$ larger than all distances $\|C+V_j-X_*\|_2$. Keep the patch if all list points have squared distance to $X_*$ greater than $(R+\eta_k)^2$. All operations at a given level can use rational arithmetic, bounding frame and radius numerators and denominators by $k$. Every point of the whole simplex then misses $S$. Each retained frame supplies the same free weights and radial interval as before.
 
-This supply still covers every target **exactly**. In Section 4 take the transverse simplex arbitrarily small compared to the distance of $X_0$ to $S$. Small rational perturbations preserve strict positivity and independence. The coefficients of $D$ in the perturbed frame stay positive with sum greater than 1 by continuity of matrix inversion (before perturbation that sum is $1/r$). Normalize the coefficients to recover $W$ and use their sum as radial multiplier. The center stays far enough from $S$ to choose $R$ strictly between the frame radius and that distance. The finite net test passes for all sufficiently large levels. Rational frame enumeration is independent of the requested output. It is not a uniform bound on search time.
+This supply still covers every target **exactly**. In Section 4 take the transverse simplex arbitrarily small compared to the distance of $X_0$ to $S$. Small rational perturbations preserve strict positivity and independence. The coefficients of $D$ in the perturbed frame stay positive with sum greater than 1 by continuity of matrix inversion (before perturbation that sum is $1/r$). Normalize the coefficients to recover $W$ and use their sum as radial multiplier. The center stays far enough from $S$ to choose $R$ strictly between the frame radius and that distance. The finite net test passes for all sufficiently large levels. Rational frame enumeration is independent of the requested output. No uniform cutoff in $k$ or single fixed finite parameter domain follows from this enumeration.
 
 ## 6. Small chart and an exact example
 
@@ -108,7 +110,7 @@ One can also admit small frames by a sufficient shortcut. Realign $H_{ij,kl}$ in
 $$
  \|\mathcal R(X_*)\|_1>1+\min(m,n)R.
 $$
-This shortcut is not needed for completeness. It implies existence of the full coefficient data. It can replace them on this branch using a positive square root of the realigned Gram matrix.
+This sufficient branch alone is not proved exhaustive. It implies existence of the full coefficient data. It can replace them on this branch using a positive square root of the realigned Gram matrix.
 
 For the $3\times3$ Tiles example [3] let $B$ be the rank-four normalized complement of the five orthogonal product vectors given in the check script. Use $X_*=C+(99/100)(B-C)$. The script verifies $\|\mathcal R(X_*)\|_1>1.04$ by a rational lower bound. Choose a transverse simplex about $X_*$ with radius at most $1/2000$. Both positivity margins at the center are $1/900$, and partial transposition preserves perturbation Hilbert–Schmidt norm. The frame is admitted. On the central ray $b=100/99$. The output has rank nine for $0<e<1$ and rank four for $e=1$. The partial transpose has those same ranks. This checks that the final interval cannot simply be open at both ends.
 

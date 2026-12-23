@@ -1,12 +1,12 @@
 # Internal check of PC-9973
 
-The claim is surjectivity in all stated finite dimensions, including rank-deficient states, with explicit finite algebraic input constraints. There is no efficiency or uniqueness claim. This is a self-review. The problem asks for expert review.
+**Partial result.** This work is parallel in scope to [#2933](https://github.com/OpenRSI-Foundation/physics-commons/issues/2933). This is a certified representation by transverse simplices and radial extensions, including PPT boundary points. It does not furnish the requested general construction from structural constraints alone.
 
-## Main objection to test
+## Structural limitation
 
-A hidden call to decide whether the output is separable, a universal product-witness inequality, or a table of eliminated tests on the state entries would miss the point. Here the coefficients of a quartic incidence problem refer to an entire transverse frame, before the weights and radial distance are chosen. A single frame supplies an open set of rays and all far endpoints on those rays. The algebraic lift certifies absence of collisions with the primal mixture map. It carries information about separability of a region, which is exactly what the soundness proof must supply. Whether the construction meets the intended structural standard is an important question for review.
+Let $S$ be the separable body. By Sections 2 and 3, existence of the gradient-quotient data is equivalent to requiring that the entire simplex miss $S$. This implicitly encodes universal nonseparability on the simplex. In $3\times3$, $K=81$, $d=80$ and $h=2K(3+3)+d=1052$. The polynomial $u$ uses $L=9^{1052}$ real coefficients, approximately $10^{1004}$. The corresponding coefficient count in [#2933](https://github.com/OpenRSI-Foundation/physics-commons/issues/2933), Section 3, is $3^5+5^5+7^5=20{,}175$. These counts concern auxiliary coefficients. Section 5 avoids the certificate only by unbounded enumeration over $k$, with no single fixed finite parameter domain supplied by that route.
 
-The second construction lets one generate rational frames up front by comparison with finite lists of explicitly separable points. These frames are sufficient even for targets with irrational directions. The coordinates of the target ray in a basis of rational frame vectors can be irrational. Only the first construction is asserted to have a uniform finite size.
+The realignment test in Section 6 is sufficient on a restricted branch. Certified coverage of the general family does not settle the structural question.
 
 ## Attempts to break the proof
 

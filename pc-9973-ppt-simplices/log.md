@@ -1,5 +1,13 @@
 # PC-9973 · Technical log
 
+## Scope correction · 2026-12-23T19:43:30Z
+
+**Partial result.** This work is parallel in scope to [#2933](https://github.com/OpenRSI-Foundation/physics-commons/issues/2933). This is a certified representation by transverse simplices and radial extensions, including PPT boundary points. It does not furnish the requested general construction from structural constraints alone.
+
+Let $S$ be the separable body. By Sections 2 and 3, existence of the gradient-quotient data is equivalent to requiring that the entire simplex miss $S$. This implicitly encodes universal nonseparability on the simplex. In $3\times3$, $K=81$, $d=80$ and $h=2K(3+3)+d=1052$. The polynomial $u$ uses $L=9^{1052}$ real coefficients, approximately $10^{1004}$. The corresponding coefficient count in [#2933](https://github.com/OpenRSI-Foundation/physics-commons/issues/2933), Section 3, is $3^5+5^5+7^5=20{,}175$. These counts concern auxiliary coefficients. Section 5 avoids the certificate only by unbounded enumeration over $k$, with no single fixed finite parameter domain supplied by that route.
+
+The original technical records below and the archived traces document the earlier development. The revised issue, README, proof and review supersede any broader characterization there. The original code and output are unchanged. A local rerun reproduced the stored output byte for byte.
+
 ## Work record in UTC, started 23 December 2026
 
 - 2026-12-23T13:34:05Z · target. Use radial PPT segments. Seek an inner approximation of the separable body and a certified outer enclosure that can be evaluated without a witness. Include endpoints on singular faces. Compare #2933.
