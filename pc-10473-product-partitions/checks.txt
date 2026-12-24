@@ -1,0 +1,4 @@
+9 x 4: all 630 off-diagonal tests passed. Exact maximum on first list 8
+Unmixed control admits 9 orthogonal first factors
+16 x 3: all 1128 off-diagonal tests passed. All 8 colourings blocked
+13 x 13: all 14196 off-diagonal tests and both cross-block tests passed
