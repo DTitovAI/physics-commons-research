@@ -1,0 +1,12 @@
+# Technical record · 24 December 2026 UTC
+
+This retrospective guide uses times of recorded technical checks and file checkpoints, rounded down to the minute. They are not timestamps of discovery. The three original outputs of the final verification reruns are in [trace.jsonl](trace.jsonl). No complete session export, search history or complete history of attempts is supplied.
+
+* **09:34.** Retrieved the E11 and D15 statements, current source versions and earlier contributions by title and body. The optional comparison presupposes agreement of matched local data. A group-independent stress bound alone would still require control on the entire receiving space.
+* **09:37.** Recorded the invisible-factor test and split the problem into global flux, the flat constraint and genuine Wilson endpoints.
+* **09:38.** Checked integer cube pivots and order-three boundary shifts. A single shifted pairing can have the wrong sign. Averaging unnormalized integrals yields a projection. This led to keeping the same reflected product while suppressing successive sets of twists.
+* **09:39–09:40.** Recorded the three-cut inequality and its use on separated replicas. The first density argument would have paired an eighth power converging only in the first norm with a possibly unbounded density. Strengthened the test approximation before passing to indicators.
+* **09:41.** Recorded the single-face comparison and the triangular selection of cube constraints. The upper and lower exponents for the extremal no-defect probability were different.
+* **09:42–09:43.** Used the SU(3) trace triangle to maximize a face Fourier coefficient. Counted all components for an upper bound and only edge-separated cubes for the lower bound. Tested the distinction between cycles and boundaries by two winding sheets and checked the elementary count on a four-cube.
+* **09:44.** Recorded a sufficient estimate along the path to a prescribed faithful action. Independently checked the opposite coupling regime using the dual faces and a union bound for colliding marks. Added a differential test for the observable and measure terms.
+* **09:46–09:47.** Compared the result again with the E11 statement, the earlier pinned proofs and the current submission texts. The spin-two estimates, twisted ensembles, flux projections and the elementary cube itself are prior ingredients. The precise additions and limitations are stated in the [guide](README.md).

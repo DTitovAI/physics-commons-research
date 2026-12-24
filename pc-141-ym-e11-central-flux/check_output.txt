@@ -1,0 +1,10 @@
+Local checks only. No official checker for this block.
+
+$ python3 -I -B reflection.py
+{"differential_tests": 3, "half_configurations": 1296, "tests": [{"avg_minus_periodic": "-10559049698496255/988727034953641531", "reflected_numerators": [229507112854, 225117505845, 225117505845], "twist_avg_over_periodic": "13723162688/13833224529", "weight": [11, 3, 2, 1, 2, 3]}, {"avg_minus_periodic": "-628505906485/1350222449682400137", "reflected_numerators": [780957742614, 780957728245, 780957728245], "twist_avg_over_periodic": "27887775808/27887779089", "weight": [1, 7, 2, 5, 2, 7]}, {"avg_minus_periodic": "636594329386730753/28098579678925623167", "reflected_numerators": [59951740710, 26836207981, 26836207981], "twist_avg_over_periodic": "164025016384/164454405105", "weight": [3, 2, 5, 13, 5, 2]}]}
+
+$ python3 -I -B pivots.py
+{"binomial": ["64/343", "144/343", "108/343", "27/343"], "cube_pivots": {"(2, 2, 2, 2)": 45, "(2, 3, 4, 5)": 357, "(4, 4, 4, 4)": 765, "(4, 6, 8, 10)": 5757, "(6, 6, 6, 6)": 3885}, "dependent": ["16/343", "92/343", "139/343", "96/343"], "su3_tests": 9126}
+
+$ python3 -I -B surfaces.py
+{"character_tests": 8100, "crossover_envelopes": 4, "hypercube": {"0": 1, "6": 16, "10": 48, "11": 48, "12": 96, "14": 288, "15": 224, "16": 342, "17": 576, "18": 392, "19": 96, "20": 60}, "log_per_site_leading": "1/8", "single_cube": ["1", "2049/2048", "33/32", "80600313/47045881"], "wrap_with_flux": {"0": 1, "32": 2}, "wrap_without_flux": {"0": 1, "16": 4, "32": 4}}
