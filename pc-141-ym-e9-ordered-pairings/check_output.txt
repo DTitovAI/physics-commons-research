@@ -1,0 +1,41 @@
+Local checks only. No official checker for this block.
+
+$ python3 -I -B test_atoms.py
+Exact: 4 gap transforms, all transition weights, multiplicity and 4 diagonal moments OK
+Detected absolute levels [1, 2, 3, 5] in log(2) units. Thermal frequency 4 rejected.
+Dropping coincident-source cross terms undercounts the fourth-order atom at 4.
+Two simple-top distributions: same purity, different energy ratios.
+
+$ python3 -I -B test_repair.py
+k 4 last matching moment 19 raw Gram different; corrected Gram 1/4
+k 8 last matching moment 23 raw Gram different; corrected Gram 1/4
+k 16 last matching moment 31 raw Gram different; corrected Gram 1/4
+k 32 last matching moment 47 raw Gram different; corrected Gram 1/4
+PASS: full and truncated polar correction with noncommuting label matrices
+
+$ python3 -I -B test_slices.py
+S3 beta=1.5 b= 4 TV=0.5206033 A^2=0.6321916807 R=1.57955287
+S3 beta=1.5 b= 5 TV=0.4004202 A^2=0.7646814354 R=1.307300028
+S3 beta=1.5 b=12 TV=0.06738273 A^2=0.9924671027 R=1.007590059
+S3 beta=1.5 b=13 TV=0.0524091 A^2=0.9953929628 R=1.004628357
+S3 beta=2.5 b= 4 TV=0.8690674 A^2=0.1814084679 R=4.999242841
+S3 beta=2.5 b= 5 TV=0.8331288 A^2=0.2358350837 R=4.00922793
+S3 beta=2.5 b=12 TV=0.4880082 A^2=0.6799969479 R=1.46832758
+S3 beta=2.5 b=13 TV=0.4418922 A^2=0.7279068623 R=1.372510469
+tensor b=4 one-spin TV=0.2352941 all-spin p0=0.379085332
+tensor b=10 one-spin TV=0.03121951 all-spin p0=0.368058997
+tensor b=20 one-spin TV=0.0009765616 all-spin p0=0.367879617
+tensor b=40 one-spin TV=9.536743e-07 all-spin p0=0.367879441
+PASS: sections, noncommutation, invisible multiplicity and odd-rounding controls
+
+$ python3 -I -B test_scale.py
+PASS: exact constant inequalities, all residues and enlargement inequalities
+M=256 beta=1/36, full-section TV upper bound 3/131072
+
+$ python3 -I -B test_majority.py
+Third moment: 343 frequency triples and 3 real gap changes agree exactly.
+Omitting cross terms at a double source changes 27 triple coefficients.
+Boundary: 648 exact matching four-insertion traces. Only shared positive energy is 1/k.
+Majority: vacuum weight above 3/5 on all tested volumes. Different bounded cube-root sums.
+Moving omitted frequency: max of sums 1/20 versus sum of maxima 41/40
+Tail exponent 1/12 exact. Unordered square-root checks passed (floating point).
