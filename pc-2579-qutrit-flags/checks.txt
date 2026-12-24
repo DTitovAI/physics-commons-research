@@ -1,0 +1,5 @@
+Rational comparisons certify h=7 fails and h=8 works for p=1/3
+Root bracket width below 2^-85 in cos^2(alpha)
+3 paths, 48 certainty links, 198 memory-sector commutators passed within tolerance
+Perturbed angle breaks terminal orthogonality on all 3 paths
+24-dimensional circuit: prefix cancellation passed, undressed control failed as expected
