@@ -1,0 +1,10 @@
+Embedding, dual and cross blocks exact. c0 = 8171/27267
+Coefficient identities for all 25 ordered polynomial matrix products verified.
+All ordered products, ranks, pullback and separator exact at six test points.
+Gaussian integer grid, feasible tuples without / with a zero coordinate: 1100 4093
+Both low moment blocks exceed I/8. Quartic value = -1.
+k = 2 D = 24 B = 2^42 epsilon = 2^-2520
+k = 18 D = 216 B = 2^62 epsilon = 2^-27528
+k = 19 D = 228 B = 2^62 epsilon = 2^-29016
+k = 40 D = 480 B = 2^68 epsilon = 2^-66096
+Finite tests only. No full tensor array or optimizer is used.

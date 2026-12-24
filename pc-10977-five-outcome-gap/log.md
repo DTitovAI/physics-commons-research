@@ -1,0 +1,15 @@
+# Technical record
+
+24 December 2026 UTC. Read PC-10977 and checked open and closed issue titles and bodies and the project registry. The target is the unmodified hierarchy, with zero outcomes and higher ranks allowed in the underlying projective measurements.
+
+The first construction used several subspace copies and a common orthogonal complement. Quadratic conditions on real rank-one symmetric matrices could be encoded this way, but requiring reality and many minors made the ambient dimension large. Switched to unit-modulus characters of a three-torus. The difference set must contain the frequencies of a nonnegative trigonometric polynomial with a Motzkin leading term. Ran python3 -I -B work/fourier.py. A restricted search reduced the character list from 12 to 9. There are 43 frequencies including zero. This search makes no general minimality claim.
+
+A comparison by subject rather than number found our earlier PC-9503, issue #2894, Theorem 2. Its construction already gives a violation at dimension 60 with seven labels, at every prescribed finite level. The nine-character plan from the preliminary search is superseded. The new target is dimension 18 and five labels. The prior structure is the saturated complement construction and its positive truncated moment functional.
+
+Take six coordinates (xy,yz,zx,1,z,xyz) and two complex orthogonality equations. They suffice for a quadratic separator valid on entire subspaces, including the coordinate boundary. Use the dual of the three leaf embeddings for the central range to avoid a fourth six-dimensional block. Clear both variable projection denominators and check that the sign of the separator survives the resulting weights.
+
+The first finite grid used numerical absolute values. Replaced it in the final check with integer pairs and squared norms. For each prescribed finite level the polynomial degree is at most 12 per factor. The additional denominator is normalized at the constant coordinate. The sign estimate uses a coefficient sum bound and an explicit scaling parameter. The earlier degree-six and torus trials in the technical record were exploratory and are not used in the final proof.
+
+Ran python3 -I -B check.py from the solution directory or the equivalent command with the directory prefix. The rational calculation gives c0 = 8171/27267. All six sample tuples passed. Of the feasible grid tuples, 1100 have no zero coordinate and 4093 have at least one. Added a coefficient check of every ordered product, including the complement, and reran the tests. At level 18 the parameters are D = 216, B = 2^62 and epsilon = 2^-27528. See checks.txt for the complete final output.
+
+Checked the original hierarchy and conjecture in arXiv:2511.04446, asymptotic completeness in arXiv:2606.06204 Appendix B and the Choi–Lam example linked in proof.md. Rechecked the catalogue, submitted issue titles and bodies, and the pinned proof in #2894. No direct issue under PC-10977 was located in the search. The earlier negative result under the other number is explicit in the scope statement.
