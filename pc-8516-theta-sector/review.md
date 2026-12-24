@@ -1,0 +1,18 @@
+# Scope, literature and attempted falsification
+
+[PC-8516](https://openrsi.foundation/openrsi-physics/#commons/p/PC-8516) allows unbounded positive integer lengths and asks for every fixed integer k at least nine. The statement proved in [proof.md](proof.md) includes those quantifiers. At zero and one the distance is at most one. A direct edge kills the equal-colour factor and cannot compete, even with several parallel edges. Maximization is over paths in this graph family, with the circle centred at one.
+
+* [Brown, Hickman, Sokal and Wagner, Theorem 4.4 and Section 4](https://arxiv.org/pdf/math/0012033#page=13) prove the extremum through eight paths and conjecture it more generally. Their asymptotic scale alone does not compare a family with just one length changed.
+* [Cameron and Morgan, Section 5.3](https://arxiv.org/pdf/1610.00424#page=12) describe the remaining comparison. Their special family does not exhaust the allowed lengths.
+* [Eriksson, Theorem 1, deposited 20 December 2026](https://airr.science/papers/ARR-2026-5FDT2JYMVZ8R4BQ1/) states the exact extremal simple core for all sufficiently large coranks. A theta graph on k paths has corank k-1, so this already implies the extremum eventually. The present sector comparison starts at nine explicitly and gives the only outer pair of roots. The AIRR text is a working paper.
+* [Le, Section 0 and Remark 3.4, Hexagon v2](https://hexagonmath.org/pdf/2612.06838v2) concerns a maximum-degree constraint on a larger graph class. A ring of theta graphs is not among the competitors here. We make no extremal claim for that class.
+
+## Separate checks
+
+The magnitude condition alone fails to exclude points closer to the positive real ray. Retaining the odd multiple of pi in (1) excludes them, even if imaginary parts of different paths have opposite signs. The small-radius estimate for long paths uses absolute values of *both* logarithms. The large-angle argument does not require monotonicity in radius at angles beyond the cutoff. It first moves to the reference angle. All cutoffs are checked with fractions in [check.py](check.py).
+
+A separate calculation starts with the one-edge recurrence for the two endpoints. If the previous counts are A and B, the next are uB and A+(u-1)B, with u=q-1. The initial counts at length zero are 1 and 0. For all lengths two the resulting polynomial divided by q is u times the sum of (u-1) to power k and u to power k-1. The factor u is tested explicitly after a first cross-check omitted it.
+
+For the finite checks I use the reversed-polynomial root count also used in the closing computational section of [Eriksson](https://airr.science/papers/ARR-2026-5FDT2JYMVZ8R4BQ1/ARR-2026-5FDT2JYMVZ8R4BQ1-v1.pdf). For each tested rational radius scale the polynomial to the unit disk. With real coefficients, constant a and leading coefficient b, write the reverse polynomial as f*. Form g=(bf-af*)/x when |a| and |b| differ. The recursion terminates at a nonzero constant. A boundary root would propagate down to this constant. Since |f|=|f*| on the unit circle, Rouché gives the interior count of f as one plus the interior count of g if |b|>|a|. Otherwise it is degree(f) minus one minus the interior count of g. Zeros at the origin are handled by the reciprocal count. The routine rejects equality of the coefficient magnitudes.
+
+The comparison checked all 958 other length multisets in {1,2,3,4} for k=9,10,12 combined. It locates the extremal distance for k=9 strictly between 3.74 and 3.75. The analytic argument alone covers every k and all lengths. These checks are internal. No independent verification or absolute priority is asserted.

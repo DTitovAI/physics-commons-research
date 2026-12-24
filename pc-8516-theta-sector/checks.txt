@@ -1,0 +1,5 @@
+sector bounds passed; argument coefficient 11850/12649 phase clearance above 22/7 40219/3360000
+paths 9 extreme open interval 187/50 15/4 other multisets excluded 219
+paths 10 extreme open interval 203/50 407/100 other multisets excluded 285
+paths 12 extreme open interval 467/100 117/25 other multisets excluded 454
+All checks passed.
