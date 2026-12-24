@@ -1,0 +1,11 @@
+d 2 digits in M 26 digits in number of centres 51
+d 3 digits in M 36 digits in number of centres 108
+d 4 digits in M 47 digits in number of centres 186
+M 21098633623226981176371016655199587532800000000 radius 1 / 84394534492907924705484066620798350131200000000
+d 5 digits in M 58 digits in number of centres 287
+d 6 digits in M 69 digits in number of centres 413
+d 8 digits in M 92 digits in number of centres 736
+d 16 digits in M 191 digits in number of centres 3045
+d 32 digits in M 406 digits in number of centres omitted
+d 64 digits in M 870 digits in number of centres omitted
+Exact arithmetic checks passed.
