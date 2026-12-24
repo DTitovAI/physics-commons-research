@@ -1,0 +1,10 @@
+# Internal checks and failure cases
+
+- The axis entries of $n$ must have appropriate squared values. At separation along a coordinate axis the available squared nodes are only 0 and 1. The polynomial $s(1-s)$ vanishes at both but has average $2/15$. Even the four-label readout needs the stated geometry or an appropriate replacement rule.
+- A transverse scalar amplitude has vanishing projected weight. In the Wick calculation a longitudinal sign error can fake a nonzero answer. The axial identity and the Lorentz contraction were checked separately. A massless ray proportional to $p\otimes p$ need not vanish as a tensor even when its invariant traces vanish.
+- The comparison with the free kernel uses covariance of the whole smeared experiment. A direction-dependent pointwise error or a bound depending on derivatives that blow up with shrinking support could invalidate the estimates. No unrestricted pointwise approximation was used.
+- A discrete spectrum can satisfy the ultraviolet conclusion. Part 3 gives a check by rounding. A short-distance measurement does not establish an infrared threshold. The polynomial comparison controls jumps, and its degree must grow slowly enough to compensate for exponential coefficient growth.
+- A quadratic contact term is left free unless the mixed trace is prescribed. Without the growth restriction higher local terms such as $L(D)$ are available. Without parity, the classification would require additional structures. The local probe preserves separated supports, and its high derivative cost does not control arbitrary coincident products.
+- Arbitrary spin-two mixing could cancel the signal for a different physical tensor. The kernel statement for scalar improvements does not exclude this. In particular a nonzero signal for the associated tensor is only one step toward matching an actual Ward tensor.
+
+[Four local checks](check_output.txt) cover rational projections, finite moment and polynomial tests, trigonometric grids, tensor polynomials and boosted and null amplitudes. These checks are reproducible and finite. None verifies a theorem about the Wilson limit or serves as independent expert assessment.

@@ -1,0 +1,13 @@
+Local diagnostics only. The project calls for expert review.
+
+$ python3 -I -B axes.py
+{"c_times_pi2_b2": ["9/32", "9/16"], "fourth_entries": 81, "nodes": ["0", "1/5", "4/5"], "trace_leak": 0, "weights": ["1/6", "5/9", "5/18"]}
+
+$ python3 -I -B windows.py
+{"degree_checked": 128, "grid_only": 30006, "kappa_times_pi_b2": ["3/320", "3/160"], "moments": 402}
+
+$ python3 -I -B projector.py
+{"all_slots_per_vector": 81, "contact_single_trace": "-D", "descendant_power": 13, "tt_rank": 2, "vectors": 26}
+
+$ python3 -I -B shells.py
+{"boosts": 5, "null_square": 0, "null_trace": 0, "uv_times_b2": "3/256"}
