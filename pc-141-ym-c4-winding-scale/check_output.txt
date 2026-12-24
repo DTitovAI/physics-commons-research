@@ -1,0 +1,13 @@
+Local diagnostics only. The project calls for expert review.
+
+$ python3 -I -B lags.py
+{"anchors": 52, "failed_cutoff_controls": 180, "square_cases": 1440}
+
+$ python3 -I -B paths.py
+{"anchors": 510, "largest_energy": "609/32", "max_r": 128, "paths": 43690}
+
+$ python3 -I -B seam.py
+{"charge_cases": 34, "cut_cases": 8, "cut_equalities": 8}
+
+$ python3 -I -B shells.py
+{"half_arcs": 4980, "length_cases": 6150, "stages": 17430}

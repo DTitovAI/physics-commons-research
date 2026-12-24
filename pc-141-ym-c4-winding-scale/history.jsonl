@@ -1,0 +1,13 @@
+{"kind": "technical file snapshot", "utc": "2026-12-24T17:20:57.482441Z", "file": "1-seam.md", "bytes": 4449, "sha256": "2ba21e391c19968081c7c0fddca75a1d4033b8241d6bf8562b9c98b73785dfa3"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T17:24:03.120762Z", "file": "2-rectangles.md", "bytes": 10292, "sha256": "7965daf41fc1984e7db8645b559342565fef4f5e3a505e60ae8accd1d7813248"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T17:24:18.165179Z", "file": "paths.py", "bytes": 1823, "sha256": "e1abcb7264f1581491bdf2113deb10372b2b1f8f8ac8ddc5b39242862b5d7f11"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T17:24:40.511979Z", "file": "lags.py", "bytes": 925, "sha256": "329f136c838c7e679f3f89d0b52d301d041511b2d063e3dc68cd1ce4617e197d"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T17:25:26.934118Z", "file": "3-winding.md", "bytes": 5550, "sha256": "c6df575f45aa7c467b1c7a50a4d95236e5e8b900abdcfe5f2fcb96eec4939053"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T17:26:36.246675Z", "file": "4-periodic.md", "bytes": 4199, "sha256": "c242e17b962cf817509524971941431a4f2b3841504699d0a5b2f4ed414eb9e5"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T17:26:56.974200Z", "file": "seam.py", "bytes": 2318, "sha256": "4caa26ba7fa513d4c366929fbf8dd1ecd7920f005a6400d669da6dc8b69e0257"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T17:27:07.621211Z", "file": "shells.py", "bytes": 1474, "sha256": "7082de183d49a575fe9b8b410d57dcc6d5971a3d4ea37df07b72a1016e3716bb"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T17:28:29.853006Z", "file": "5-comparison.md", "bytes": 4149, "sha256": "7239d157982f748d1c118c96e28c72f2c9680479cab8c287908f50e29ee27ff2"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T17:28:51.530946Z", "file": "proof.md", "bytes": 3068, "sha256": "a0393df477a77e1819c39ec4608f8adaf99431e883d15dca7f1a8eebf1fd072c"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T17:29:23.103559Z", "file": "audit.md", "bytes": 3826, "sha256": "8b2fc254b539094a6a38b13fc3f667bb54a8527d04c4dacf65074c9e8d4de4dc"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T17:30:21.259405Z", "file": "4-periodic.md", "bytes": 5719, "sha256": "4c481c73cdf230fe43464419b38dc548bf2bc29fcb6b050401dc67198275c65f"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T17:30:45.197124Z", "file": "proof.md", "bytes": 3315, "sha256": "9762a89bd26667b7c69117793b2174271999df73bf06b97d06cdde1fd5cce013"}
