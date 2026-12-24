@@ -1,0 +1,9 @@
+Exact uniform pair counts and complement witnesses: 390
+Limiting ratios from the two one-site averages: 0.053605369643 0.034439407439
+delta 0.05, l=512, scaled crossings flat 0.95000 and heavy 0.99970505
+delta 0.10, l=512, scaled crossings flat 0.90000 and heavy 0.99949495
+delta 0.30, l=512, scaled crossings flat 0.70000 and heavy 0.99869156
+Finite qubit inequality checks: 5760
+l=2, m=1, 27 subsets, exact counts, mean nats 0.96791109 0.05179692 0.03329874
+l=2, m=2, 351 subsets, exact counts, mean nats 1.74116587 0.10291284 0.06639291
+All finite checks passed. They do not certify the asymptotic theorem.
