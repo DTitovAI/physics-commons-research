@@ -1,0 +1,35 @@
+# Scope, prior results and checks
+
+## What the question requires
+
+[PC-141, YM-D11](https://openrsi.foundation/openrsi-physics/yang-mills/YM-D11/) asks for convergence of a normalized loop expectation around a fixed smooth contractible circle at fixed positive physical flow time on a selected [D6](https://openrsi.foundation/openrsi-physics/yang-mills/YM-D6/) four-torus. Uniform approximation with a length bound is allowed. [Theorem A](proof.md) proves an estimate for that initial law at the indicated times, with geometric consequences on growing lattice scales that shrink in physical units. B and C address the missing selection step under additional assumptions. The block is open in this work.
+
+## Comparison with the two D11 contributions
+
+[Huai-Ming Yu #4736](https://github.com/OpenRSI-Foundation/physics-commons/issues/4736), [proof](https://github.com/hmyuuu/OP/blob/8bdff4f10e22a063d820ef467ec957f3a7aea78a/problems/PC-141-YM-D11/proof.md), supplies the cube identity, small-energy interior estimate (2), local energy maximum (19), ribbon comparison and initial exponential bound (26). We rely on these results in the specified finite-lattice normalization. His (27) propagates a mean total energy bound of $9 N^4/\beta$ and §7.4 gives the Wilson comparison scale $\beta^{1/4}$. His conditional approximation independence under tightness still needs one reference expectation. Section 8 shows the danger of interchanging subsequence selection and comparison.
+
+Here the energy estimate improves to $C N^4\beta^{-10/7}$ after time $\beta^{2/7}$ in lattice units, with scale $\beta^{5/14}$ at the later observation times of III. The improvement concerns the power at large coupling parameter $\beta$ with $N\ge4\beta$. No smaller explicit finite-$\beta$ constant is claimed. In IV–VI we use (19) on a two-dimensional family of paths and all fixed orders of covariant differentiation to replace a macroscopic reference observable by specified local data.
+
+[Jinchen He #5946](https://github.com/OpenRSI-Foundation/physics-commons/issues/5946), [proof](https://github.com/Greyyy-HJC/PC-141-D11/blob/bcc54fdc3658024101eea73cb5ae4abd01680793/proof.md), gives exact matching of joint polynomial tests with summed radius times degree up to a budget $N^{2-o(1)}$, identical limiting rescaled moments and agreement on small projected areas, yet opposite circle limits. He also obtains a sharp tail test within a stationary fixed-plane flux sector. His local patches may be at different sites and times. His reflection-positivity and initial plaquette controls are additional features of certain examples.
+
+Theorem C measures **absolute discrepancy tending to zero for bounded single traces at one time in one box**, uniformly over a common path length budget. There is no rescaling of discrepancies or polynomial coefficients. The sufficient direction includes noncommuting fields. The negative direction concerns even the regime of very many repetitions, uses nonstationary nonlinear flows of smooth random modes, and has an exponential energy moment. It does not assert exact polynomial matching, reflection positivity or agreement of all small fixed circles. There is no contradiction between these different observation models.
+
+## Other inputs and context
+
+* [Titov #6817](https://github.com/OpenRSI-Foundation/physics-commons/issues/6817), [transfer argument](https://github.com/DTitovAI/physics-commons-research/blob/0d61ff20f63021ad38ad96fdc71d6c5ece8fcc94/pc-141-ym-e4-perimeter-force/1-transfer.md). We adapt the initial perimeter estimate in Part I, which uses the spatial path method of [#6476](https://github.com/OpenRSI-Foundation/physics-commons/issues/6476). II gives the argument in real quaternion coordinates. Later times do not use transfer positivity.
+* [Lüscher, 1006.4518](https://arxiv.org/abs/1006.4518) describes the defining lattice flow. [Lüscher and Weisz, 1101.0963](https://arxiv.org/abs/1101.0963) study its perturbative behavior. Our estimates use the nonlinear lattice equation, with time normalized as in #4736.
+* [Cao and Chatterjee, 2111.12813](https://arxiv.org/abs/2111.12813) provide background on regularized gauge observables in three dimensions. The four-dimensional local compactness and identification in IV–V are proved here with the stated input.
+* [Technical assessment, Theorem 4.1](https://raw.githubusercontent.com/yang-mills-group/YM/main/docs/assessment-1.pdf) and the D6 statement inform the scope comparison. No identification of time-zero calibrated insertions with joint jets at positive physical time is assumed to follow from that construction.
+
+The comparison used public problem statements, catalogue entries, open and closed issue bodies and pinned proofs. This is a comparison with the located work, with no assertion of exhaustive priority. Citing a submitted proof does not establish independent certification of it.
+
+## Attempts to invalidate the argument
+
+1. **Rare initial spikes.** A global smallness event would cost a factor $N^4$. The event of II is local at one specified site, and the exponential weight bounds influence from outside. Translation is used on norms, even after choosing a random frame. No global gauge estimate follows.
+2. **Order of norms.** A time integral of pointwise probability norms does not follow from an integrated energy inequality. In II the comparison for $B$ is averaged in its starting time before taking a probability norm. The extra iteration with moment $4p$ fits because $S^3\le\beta$.
+3. **Order of factors.** Reversing only some side factors in the cube changes the curvature equation. The ordered identity and the two conjugated coplanar faces were tested on random noncommuting links in all signed planes. The divergence split uses a covariant derivative at the preceding vertex. A raw heat replacement without that split loses a scale factor.
+4. **Regularity and topology.** The mesh estimates only hold one fixed order at a time. Uniform factorial control is proved on the limiting equations. Smoothness alone would not justify continuation. The frame is built on the lift, and the proof expressly requires closed lifts. The compact graph argument is qualitative and gives no modulus of continuity for reconstruction in noisy data.
+5. **Unbounded repetition.** Weak convergence of finitely many low derivatives cannot make highly oscillatory tests agree. VII couples those differences exactly with high probability using total variation before estimating the Taylor remainder. The rank-deficient color case and the bounded-radius subsequence are handled explicitly.
+6. **Iteration in time.** The initial perimeter estimate is essential in III. The evolved law need not have the initial one-step kernel. Applying the same gain at successive times without a new estimate would be unjustified.
+
+The diagnostics in [README](README.md) are finite controls. There has been no independent expert check of these results. Neither convergence on the fixed physical circle for the D6 law nor a mass gap is claimed.

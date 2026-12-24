@@ -1,0 +1,13 @@
+{"kind": "technical file snapshot", "utc": "2026-12-24T15:55:31.153069Z", "file": "proof.md", "bytes": 7035, "sha256": "09439287a339b9889a4e91d3bc168fe8ee7ac1bac3cf51fd80a6b3f868548bd4"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T15:59:12.844511Z", "file": "1-calculus.md", "bytes": 6209, "sha256": "cf5463969cdd6eabdf0fa1b07f78dbc32f457a1554a4688e3df203e6627e72cc"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T16:00:15.649872Z", "file": "2-initial.md", "bytes": 8665, "sha256": "15f932dacf4e8fe55118d186250ae580e65544b7206d211ca77fba046b6b87c2"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T16:00:50.561383Z", "file": "3-dissipation.md", "bytes": 6788, "sha256": "c7b3a42bec5542f3bc33401ac85a3a3c41044ffea23b31bb02b971551f2ec518"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T16:01:46.550254Z", "file": "4-regularity.md", "bytes": 9853, "sha256": "51fafba545095d76a174533adac0ea818d21d34d587cdc63ecd3220f53e623ac"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T16:02:17.963377Z", "file": "5-recovery.md", "bytes": 5701, "sha256": "804210b05d7babf732fcc7093fa5e0b06212300908f3a61fa307d7b815e4745c"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T16:02:54.352076Z", "file": "6-tests.md", "bytes": 7107, "sha256": "6b3e2ab6032f5f837fc549224dc016ed3a9b5be0886b2d9b54d22137e1e42eec"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T16:03:30.936594Z", "file": "7-obstruction.md", "bytes": 7943, "sha256": "89ad3489ca27cde4ef6949d2b76202318aee198be1081d57f21ca56613bc3e9e"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T16:04:03.338800Z", "file": "flow.py", "bytes": 2936, "sha256": "f6cc05ca6bc6ea617f87496d38418833ef32ca2a082cdd8533dbe633258c4a81"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T16:04:19.301846Z", "file": "heat.py", "bytes": 1541, "sha256": "256c0f86339fb3e6b6ac66c38853fe4c0c769eba2fac02a75687e3d0b47bae96"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T16:04:32.017316Z", "file": "words.py", "bytes": 1822, "sha256": "6dc365920efa20a4ec5689a4f669f6a297f8a65b3c0ab8b4395191ccac2e9c0d"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T16:04:44.273699Z", "file": "obstruction.py", "bytes": 1414, "sha256": "89e0402ae25d4c9c593b06ec1c64bb5a6205b2a3c8c48c8b36ba228b82f03576"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T16:07:22.866558Z", "file": "audit.md", "bytes": 7027, "sha256": "96624ab36c19d494d3c63607cbabd225b540960df7754ca7f95c4800e4cf7bda"}

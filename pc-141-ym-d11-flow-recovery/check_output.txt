@@ -1,0 +1,13 @@
+Local diagnostics only. The project calls for expert review.
+
+$ python3 -I -B flow.py
+{"planes": 48, "checks": ["all_faces", "commutator", "cube", "divergence", "force", "opposite"], "all_within_1e_11": true}
+
+$ python3 -I -B heat.py
+{"heat_times": [0.0, 0.125, 0.5, 1.0, 3.0, 12.0, 25.0], "walk_terms": 320, "balance": "1/7", "energy_exponent": "10/7", "box_exponent": "5/14", "time_exponent": "5/7"}
+
+$ python3 -I -B words.py
+{"powered_word_orders_times_rates": [[0, -0.42, 0.999], [0, 0.57, 0.999], [1, -0.42, 1.004], [1, 0.57, 1.004], [2, -0.42, 1.001], [2, 0.57, 1.005], [3, -0.42, 1.01], [3, 0.57, 1.005]], "oriented_trace_separates": true}
+
+$ python3 -I -B obstruction.py
+{"exact_orders": [0, 24], "positive_weights": true, "first_unmatched_verified": true, "flow_sizes": [11, 32, 75]}
