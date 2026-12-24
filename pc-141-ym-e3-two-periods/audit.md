@@ -1,0 +1,20 @@
+# Internal checks and possible failure modes
+
+The object tested is a sufficient transfer criterion plus a conditional argument on a given matched Hilbert space. Neither the target uniform integral nor the construction of that space was checked by a program.
+
+## Finite propagation
+
+* **Largest branch.** The scalar two-level expression can turn around if the normalized excited sum exceeds one. The probability estimate in (1) excludes that branch before any inversion. In the one-excited-level case the comparison is attained. For rank one the trace test is zero and all tail estimates hold.
+* **Endpoint sign.** At the new long endpoint the comparison supplies a lower bound. An upper bound could not be subtracted in (2). Scaling the convex difference by $(cw)^{-t}$ leaves the same signs as the original comparison. It is crucial that $c\le1$. No termwise differentiation of an infinite sum is needed.
+* **Loss sign and powers.** The tangent upper estimate in the size ratio is an excess $N/L$. The slope in $\log w$ is $m A$, so the required increment is $N/(x A L^2)$. Moving the state toward $w=1$ increases this slope on the interval used. The second side is charged after decreasing $G$ by at most $3/h$. The derivative during both moves uses $u-6/h$. The recursion uses $G_{L+1}=(L+1)g_{L+1}$, explaining the factor $1+1/h$.
+* **Rounding.** Rewriting (4) with $h$ fixed gives $B_h=(\log(1+p_*)/(x_-p_*)+y e^{-(1-\alpha)y}/(1+e^{-y}))/(1/(1+p_*)-e^{-(1-\alpha)y}/(1+e^{-y}))$. A separate 70-digit decimal calculation using this expression reproduced all seven counts and the lower bounds rounded down at six decimals. The rational proof is [rates.py](rates.py). The printed final claim is weaker than the rounded-down check in every row.
+* **Thin rectangles.** A stopped side is never recut. Time control starts only at the stated fraction of the longer side. A gap bound without multiplicity control would not imply this trace estimate.
+* **Diagnostics.** [paths.py](paths.py) exercises 22,500 endpoint comparisons, 5,240 symmetric recuts of a toy two-level trace, 2,620 numerical moves and 3,600 rectangular stopping paths. They serve as numerical checks of the displayed proof.
+
+## Physical passage
+
+* **Wrong conclusion from two lags.** [lags.py](lags.py) checks 99 exact pairs from distinct spectral models and 396 escape examples. A necessary upper bound on a spectral edge cannot supply a positive lower bound. Density in (8) concerns a linear family, including superpositions. A list of basis elements without their sums would not justify extending the quadratic inequality.
+* **Wrong contraction factor.** As another check on (7), for uniform scaling of the excited diagonal weights decompose $d_i$ into its $p$-weighted mean plus a zero-mean vector. The zero-mean cost scales by $\rho$. The mean cost scales by $\rho(1+R_N)/(1+\rho R_N)$. Decreasing individual weights can only reduce the minimum. This also works over complex coefficients.
+* **Rare states.** [periods.py](periods.py) evaluates connected readings by direct traces and subtraction rather than the proof's variance bound. It checks 456 exact comparisons, 912 shifts of the center, 95 sharp cases where the smaller factor fails, and 96 large diagonal examples. At the critical growth rate a spurious constant remains, despite the cutoff gap.
+* **Finite-width words.** A position-independent constant is the transfer $T^w$ across the entire slab. Replacing it by the operator identity for positive width would change the comparison. For a positive width the norm-only variant keeps $Q_{N-2w}/Q_N$ and uses a longer auxiliary period to bound it. The input is always the same marked slab at both periods.
+* **Order and scope.** The measurement hypothesis is for the very sequence supplying the matched hierarchy. Choosing an unrelated faster exhaustion, substituting a different field or dropping the shorter-period test is not justified. No independent expert check, measured Wilson seed or construction of the continuum hierarchy is claimed.

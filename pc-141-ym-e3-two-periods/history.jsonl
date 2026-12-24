@@ -1,0 +1,12 @@
+{"kind": "technical file snapshot", "utc": "2026-12-24T17:49:20.954236Z", "file": "1-ratios.md", "bytes": 2466, "sha256": "78c7e32daf07da0b7eb076d9499d04b6d93334306f83de56a3db092eb4637a85"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T17:49:30.604635Z", "file": "lags.py", "bytes": 878, "sha256": "8d22cc7956b7115998a1ca658812d19d1cc8ae6a39882fe65041e30716105f14"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T17:50:24.875452Z", "file": "rates.py", "bytes": 2100, "sha256": "df793ce75d1699a1052b8ce555ba331406a882ba728ace8bfc0e6f7a2f8132db"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T17:50:56.558367Z", "file": "2-growth.md", "bytes": 5133, "sha256": "c783c1a809fdcc95bb7a91068eb58074a338cd33c276499e6e86e66ac04f4cca"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T17:51:15.278890Z", "file": "3-certificates.md", "bytes": 3311, "sha256": "0560ddb34e76250008e29481b6bcc349546fc73d5be37d704b1805ba64d52455"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T17:51:43.615994Z", "file": "paths.py", "bytes": 2961, "sha256": "f2a515c0b46d373c989a8e6e7821e354cf1581b87def1eefb898382a69b695a6"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T17:52:58.683437Z", "file": "4-limit.md", "bytes": 7210, "sha256": "8b2e6c01c477f037615495f90c5b5d76444b34aafaea6fa3e40b46c1eb6bdd80"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T17:53:07.906149Z", "file": "4-limit.md", "bytes": 7209, "sha256": "3a8797bfcd9cbf29a3d9768ca1808e04631cd9c1d32f1b2a469452d3f9d293b8"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T17:53:32.466876Z", "file": "periods.py", "bytes": 2212, "sha256": "0769ceb34c9bf6121c1a96fac6f0eddcabd49533c9310f5e78f3819a1d2e7e81"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T17:54:54.571452Z", "file": "5-comparison.md", "bytes": 5124, "sha256": "c846f02fba6c6c38514a9c5b63ce4c64c1a0560985692fb72c05a0101d30f95f"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T17:55:26.246792Z", "file": "proof.md", "bytes": 5902, "sha256": "f30a18c5ce555c51c261e7420f2d848c5cdc24052c9870a6f72a482dbcd2c55e"}
+{"kind": "technical file snapshot", "utc": "2026-12-24T17:56:21.252823Z", "file": "audit.md", "bytes": 4024, "sha256": "02d148907583e55dd3f60dc37f15d15e61b3bb88a849dc3f49b227c7ba96b5af"}
