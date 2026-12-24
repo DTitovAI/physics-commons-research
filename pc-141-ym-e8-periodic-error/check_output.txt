@@ -1,0 +1,10 @@
+Local checks only. No official checker for this block.
+
+$ python3 -I -B levels.py
+{"pairs": 648, "three_level_vacuum": "1/8", "three_level_periodic": [0.0883116883, 0.0833528305, 0.0833333336, 0.0833333333, 0.0833333333]}
+
+$ python3 -I -B filter.py
+{"regulators": 105, "verified": 1110, "isolation_indices": [6, 1, 1, 6, 2]}
+
+$ python3 -I -B limits.py
+{"single_and_square": [0, -21], "collision_d_C_error2_defect": [[2, 1.0, 0.9999998, 2.4e-07], [3, 0.5000001, 0.9999998, 3.6e-07], [5, 0.2500001, 0.9999998, 6e-07], [11, 0.1000001, 0.9999998, 1.31e-06]], "active_spectator_degree_one": 288, "tail_points": 36}
