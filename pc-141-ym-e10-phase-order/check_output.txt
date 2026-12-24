@@ -1,0 +1,10 @@
+Local checks only. No official checker for this block.
+
+$ python3 -I -B order.py
+{"ratios": 624, "comparisons": 1872, "least": "-9/64", "largest": "1/64", "equal_weight_average": "-1/16"}
+
+$ python3 -I -B fibers.py
+{"threshold_cases": 465, "moment_cases": 51, "last_mean": "1/203"}
+
+$ python3 -I -B transport.py
+{"linear_tests": 1225, "extremizer": "1/32768", "tangent": "1/2", "old_over_new_squared_floor": 3841}
