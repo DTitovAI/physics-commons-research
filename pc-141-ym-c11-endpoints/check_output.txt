@@ -1,0 +1,20 @@
+Local checks only. No official checker for this block.
+
+$ python3 -I -B certificate.py
+active matrices {1: 113, 2: 29, 3: 4} smallest pivot > 7/100000
+target 91/200 positive mass, tail (display only) 0.0 1.2029049468263927e-10
+target 4551/10000 positive mass, tail (display only) 0.02830097184561625 1.2029564059982276e-10
+target 91/200 positive mass, tail (display only) 0.033839498856183405 1.1589700300188392e-10
+PASS
+
+$ python3 -I -B audit.py
+explicit colour check: diagonal 338 all entries 2738
+
+$ python3 -I -B controls.py
+short-period incidence tests 72
+fixed scalar coefficient, no end condition: pivot in (-.0841,-.0840)
+Taylor degree 24 certifies 91/200 False
+Taylor degree 28 certifies 91/200 True
+Taylor degree 32 certifies 91/200 True
+Taylor degree 36 certifies 91/200 True
+Taylor degree 40 certifies 91/200 True
