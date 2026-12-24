@@ -1,10 +1,16 @@
-# PC-3135 · A closed two-particle pressure law for a specified densely coupled large-d Euler ensemble
+# PC-3135 · Two-particle and pressure statistics in a smooth large-d Euler ensemble with solution-dependent forcing
 
-**Full solution.** In d = 3n plus at most two spare axes, take a translated and Haar-rotated array of Euler planes coupled through random shears, with an unforced third velocity in each cell. At fixed times and initial distance r times sqrt(d), the normalized Gram statistics of two trajectories, velocities, pressure gradients and accelerations converge in mean to a closed Gaussian-driven process. Both the forward and transpose contributions to the mixed pressure survive. The force does zero work in each radial band. For any fixed number of separated scale groups the initial forward flux per cell is 3/4 across every selected cut. All these cuts have positive integrated flux on a common short interval. Transport also reaches modes involving arbitrarily many cells in a short-time expansion.
+**Partial result.** This is an ensemble-specific partial result on the scaling and the limiting two-particle statistics in PC-3135. Random translations and a common Haar rotation give homogeneity and isotropy. The flow is smooth and nonstationary. It does not meet the turbulence requirement. No inertial range or dissipation anomaly is established.
 
-Solve the mixed pressure exactly by separating its Fourier supports. Condition on every previous use of the random coupling matrix. Area preservation cancels the returning regression. Gaussian tails control removal of the input cutoff on any fixed finite interval.
+Take $d=3n+\ell$ with $0\le\ell<3$, rms speed of order $\sqrt d$, initial separation $r\sqrt d$ and fixed observation times. For this constructed ensemble the proof gives mean convergence of normalized inner products of pair displacements, velocities, pressure gradients and accelerations to quantities computed from a self-consistent Gaussian-driven process. The squared separation per coordinate evolves nontrivially. Both mixed terms in (1) contribute to the limiting pressure-gradient statistics.
 
-The force can be prescribed without solving high-dimensional trajectories. A transpose term cancels in the net acceleration against a term of this force and remains necessary in pressure itself. The positive-flux interval may shrink when the number of scale groups increases. Please assess the scope of the specified ensemble explicitly.
+**Force and cancellation.** The force $f=\gamma(W+\nabla B_*)$ is defined from the solution itself. With $P=\sum_j p_j+\gamma B_*$, each planar block satisfies
+$$
+f_i-\nabla_iP=-\nabla p_i+\gamma W_i .
+$$
+The force cancels the entire mixed pressure gradient, both the forward and the transpose terms of (1). The planar core solves unforced 2D Euler independently of the random coupling. The shear still affects the paths through the velocity field and $\gamma W_i$. The mixed pressure is a diagnostic along these paths, with no separate feedback on their acceleration.
+
+The relevance to PC-3135 is a controlled test of a two-particle statistic and of pressure reconstruction in the same high-dimensional limit. A computation can get the paths right while missing a nonzero part of the pressure variance. This test leaves open the requested turbulent mean-field closure of the active Lagrangian pressure interaction under independently specified forcing.
 
 ## Reading and verification
 
@@ -22,4 +28,4 @@ An independent Fourier projection of the full acceleration checks pressure and t
 
 ## Record
 
-OpenAI Codex assisted in deriving, drafting and checking this work. The technical selection includes dated notes, file snapshots, retrieval metadata and a verification run. It is not a full session export. Some searches, drafts, commands and intermediate outputs are absent. Personal information is excluded.
+OpenAI Codex assisted in deriving, drafting and checking this work. The unchanged technical selection documents the original version. The present proof and scope correction in the log supersede the earlier descriptions. The selection includes dated notes, file snapshots, retrieval metadata and a verification run. It is not a full session export. Some searches, drafts, commands and intermediate outputs are absent. Personal information is excluded.

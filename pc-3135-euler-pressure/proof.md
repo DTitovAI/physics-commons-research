@@ -1,10 +1,20 @@
-# A pressure law and a pair process for a densely coupled Euler ensemble
+# Two-particle and pressure statistics in a smooth large-d Euler ensemble with solution-dependent forcing
 
 ## 1. Statement and scope
 
-Here is an ensemble-specific construction for [PC-3135](https://openrsi.foundation/openrsi-physics/#commons/p/PC-3135). For every finite observation interval, it gives a closed process for two marked particles, including the pressure gradients along their paths. The normalized joint Gram matrices at any fixed number of times converge in mean. The pressure gives a strictly positive contribution to the relative acceleration. Two dense parts of that pressure survive. A component with **no** applied force transfers energy into modes involving arbitrarily many cells in the large-d limit, in the precise short-time sense of Section 4.
+**Partial result for [PC-3135](https://openrsi.foundation/openrsi-physics/#commons/p/PC-3135).** This is an ensemble-specific partial result on the scaling and the limiting two-particle statistics in PC-3135. Random translations and a common Haar rotation give homogeneity and isotropy. The flow is smooth and nonstationary. It does not meet the turbulence requirement. No inertial range or dissipation anomaly is established.
 
-This is a smooth, nonstationary random flow with transfer between scales. The solenoidal forcing is highly structured and correlated with the initial velocity. The construction requires neither a singular Euler solution nor independent random stirring. It does not establish a universal turbulence closure, a stationary inertial range, or a dissipation anomaly. If “turbulent” is taken to require any of those additional properties, that stronger question is open here.
+Take $d=3n+\ell$ with $0\le\ell<3$, rms speed of order $\sqrt d$, initial separation $r\sqrt d$ and fixed observation times. For this constructed ensemble the proof gives mean convergence of normalized inner products of pair displacements, velocities, pressure gradients and accelerations to quantities computed from a self-consistent Gaussian-driven process. The squared separation per coordinate evolves nontrivially. Both mixed terms in (1) contribute to the limiting pressure-gradient statistics.
+
+**Force and cancellation.** The force $f=\gamma(W+\nabla B_*)$ is defined from the solution itself. With $P=\sum_j p_j+\gamma B_*$, each planar block satisfies
+$$
+f_i-\nabla_iP=-\nabla p_i+\gamma W_i .
+$$
+The force cancels the entire mixed pressure gradient, both the forward and the transpose terms of (1). The planar core solves unforced 2D Euler independently of the random coupling. The shear still affects the paths through the velocity field and $\gamma W_i$. The mixed pressure is a diagnostic along these paths, with no separate feedback on their acceleration.
+
+The relevance to PC-3135 is a controlled test of a two-particle statistic and of pressure reconstruction in the same high-dimensional limit. A computation can get the paths right while missing a nonzero part of the pressure variance. This test leaves open the requested turbulent mean-field closure of the active Lagrangian pressure interaction under independently specified forcing.
+
+The transfer tests in Sections 4 and 8 are short-time results for fixed thresholds or fixed finite lists of cuts. The third velocity component has no applied force. These properties do not change the scope of the two-particle result.
 
 ## 2. An exact Euler flow in every dimension
 
@@ -15,7 +25,7 @@ $$
  \psi=\cos x+\cos(2y)+\alpha\cos(x+2y),\qquad
  \alpha=-1/2,\qquad v(0)=(\psi_y,-\psi_x).
 $$
-Only this fixed planar solve is needed to prescribe the force. Write $v^x,v^y$ for components, put $a(y)=g(y)=\sin y$, and fix $\gamma\ne0$. Independently of the rotations and shifts, sample $A_{ij}$ as independent $N(0,1/n)$ for $i\ne j$ and set $A_{ii}=0$. Write $h_i=\sum_j A_{ij}g(y_j)$. Subscripts on planar functions indicate evaluation in cell $i$. Define
+We use this planar solution to construct both the velocity and the force. Write $v^x,v^y$ for components, put $a(y)=g(y)=\sin y$, and fix $\gamma\ne0$. Independently of the rotations and shifts, sample $A_{ij}$ as independent $N(0,1/n)$ for $i\ne j$ and set $A_{ii}=0$. Write $h_i=\sum_j A_{ij}g(y_j)$. Subscripts on planar functions indicate evaluation in cell $i$. Define
 $$
  U_i=v_i+\gamma e_x a_i h_i,\qquad
  (\partial_t+U\cdot\nabla)\theta_i=0,\qquad \theta_i(0)=\cos x_i .
@@ -33,14 +43,20 @@ $$
  B_*=\sum_i h_i b_i,\qquad
  f=\gamma(W+\nabla B_*),\qquad P=\sum_i p_i+\gamma B_*,
 $$
-with zero force on every $w$ and spare coordinate. These formulas for $f$ are available from the planar data and $A$ before solving any high-dimensional trajectory or transport problem.
+with zero force on every $w$ and spare coordinate. The force uses the solution $v(t)$ through both $W$ and $B_*$. One can evaluate it after the planar solve without computing the high-dimensional trajectories. This order of evaluation does not make it an independently specified force.
 
-Indeed the shear advects neither itself nor a different shear. The planar material derivative is $-\nabla p+\gamma W$. Its mixed divergence is $\gamma\sum_i 2h_i a'_i\partial_x v_i^y$. The zero diagonal and $g''=-g$ give $\Delta B_*=-\operatorname{div}W$. This proves the full Euler equation, the pressure Poisson equation and solenoidality of the prescribed force. Explicitly
+Indeed the shear advects neither itself nor a different shear. The planar material derivative is $-\nabla p+\gamma W$. Its mixed divergence is $\gamma\sum_i 2h_i a'_i\partial_x v_i^y$. The zero diagonal and $g''=-g$ give $\Delta B_*=-\operatorname{div}W$. This proves the full Euler equation, the pressure Poisson equation and solenoidality of the constructed force. Explicitly
 $$
  \nabla_iP=\nabla p_i+\gamma h_i\nabla b_i+
           \gamma e_y g'_i (A^Tb)_i.                                      \tag{1}
 $$
-The last term comes from differentiation in the *other* cell. It cancels with the corresponding part of this specially chosen force in the net acceleration. Discarding it in pressure alone while keeping the same force is erroneous.
+The last term is a derivative in the other cell. In the planar particle equation write $D_i=h_i\nabla b_i+e_y g'_i(A^Tb)_i=\nabla_iB_*$. Then, at every finite $n$,
+$$
+ f_i-\nabla_iP
+ =\gamma(W_i+D_i)-(\nabla p_i+\gamma D_i)
+ =-\nabla p_i+\gamma W_i .
+$$
+Both the forward and the transpose parts of $D_i$ cancel pointwise. This does not set the pressure to zero. The planar core $(v,p)$ evolves by unforced 2D Euler independently of $A$. Its pressure gradient acts on the particles, and the dense shear changes their paths. The mixed gradient is reconstructed along those paths. It supplies no separate interaction to be closed in the reduced acceleration. The force as a whole is solenoidal because $\operatorname{div} W=-\Delta B_*$, even though $W$ and $\nabla B_*$ need not be solenoidal separately.
 
 ## 3. Normalization and pressure size
 
@@ -62,7 +78,7 @@ At time zero,
 $$
  b=\cos(x-y)/3+(1+\alpha)\cos(x+y)/3+\alpha\cos(x+3y)/11 .
 $$
-Thus neither dense contribution is negligible.
+Thus both dense contributions are present in the pressure observable at time zero.
 
 For a pair increment $\delta$ at time zero, multiply each summand in the one-point Fourier energy by $2(1-e^{-r^2 K^2/2})$ in the limit, with $K^2=|k|^2$ for core modes and $K^2=|k|^2+1$ for $b_k$ times a remote sine or cosine. This follows from uniform spherical projections of the separation, or from Section 5. In particular the returning term alone contributes
 $$
@@ -73,7 +89,7 @@ $$
  d^{-1} E|\delta\dot u(0)|^2
   =d^{-1} E(|\delta f(0)|^2+|\delta\nabla P(0)|^2),
 $$
-where the dot is material. Dropping all pressure gives a strictly different observable with the force held fixed. The one-cell and two-cell terms in (1) exhaust the pressure.
+where the dot is material. This is a squared-norm identity for the full solenoidal force and the full gradient. Dropping the gradient while holding the force fixed would change the acceleration, since that force still contains $\gamma D_i$. The identity is consistent with the pointwise cancellation in Section 2 and cannot demonstrate an autonomous dynamical effect of the mixed pressure. The one-cell and two-cell terms in (1) exhaust the pressure.
 
 ## 4. Nonlinear transfer test
 
@@ -113,7 +129,7 @@ $$
  \nabla p(t,Z^\beta)+\gamma H^\beta\nabla b(t,Z^\beta)
           +\gamma e_y g'(Y^\beta)J^\beta .
 $$
-The third pressure components vanish. To recover the forces, add the material acceleration to the pressure gradient. In $W$, the input $A(g'v^y)$ is represented jointly by $\dot H$, since differentiating the feature $g(Y)$ gives $g'(Y)v^y(t,Z)$. Equivalently use Gaussian inputs on the two features and their full covariance kernel. The derivative is in mean square.
+The third pressure components vanish. Equation (3) evolves the planar tags using $H$ alone as random input. The returning field $J$ is needed to reconstruct the pressure observable, even though it drops out of the acceleration. Thus a path-only test would miss an error from omitting $J$ in the pressure. The strictly positive time-zero variance in Section 3 gives a quantitative check for $r>0$. To recover the forces, add the material acceleration to the pressure gradient. In $W$, the input $A(g'v^y)$ is represented jointly by $\dot H$, since differentiating the feature $g(Y)$ gives $g'(Y)v^y(t,Z)$. Equivalently use Gaussian inputs on the two features and their full covariance kernel. The derivative is in mean square.
 
 For vectors formed from separation, displacement, velocities, pressure gradients, forces and accelerations at fixed times, the limiting normalized inner product is **one third of the expected inner product of the corresponding triples**. Absolute positions use the initial first particle as origin and displacements on the lift. This specifies finite-particle statistics without a hierarchy. For example the squared separation per coordinate starts at $r^2$ and equals
 $$
