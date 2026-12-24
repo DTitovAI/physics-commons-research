@@ -1,10 +1,16 @@
-# PC-9262 · Fourth-order passive scalar scaling from stopped signed tracer transport with carrier memory
+# PC-9262 · Exact interval bounds for the passive-scalar fourth moment and conditional stopped zero modes
 
-**Partial result.** For the normalized difference of two conditional tracer distributions, the fourth power of the residual mass times a stopped harmonic extension is conserved in expectation up to an exit. The sum of the one-interval square costs transported with these weights, including the initial cost and nonexit paths, determines the fourth-order logarithmic scaling exponent whenever it exists. For N thresholds and x = separation / reference length, the error in the reference slope is at most log(N+1) / |log x|. A separate sufficient test reduces the exponent to one terminal survival law under residence and visibility bounds.
+**Partial result.** For a smooth stationary incompressible carrier at fixed regularization, positive diffusivity and independent white-in-time Gaussian scalar forcing, this gives an exact decomposition of the conditional variance and bounds on the fourth moment. The carrier can have memory. Calculating the turbulent exponent from independently available carrier statistics remains open.
 
-Condition on velocity history and integrate out the source. Stop the signed cloud at successive sizes, retaining the reversed carrier state. Positivity bounds the missing cross terms. The calculation uses no measured scalar multiplier transition probabilities.
+Let $I$ be the scalar increment variance conditional on the carrier and the sampled dipole. Split it as $I=\sum_{i=0}^N I_i$ over successive exit intervals, retaining the final interval even on nonexit. Put $A_i=\mathbb E[I_i^2]$. Positivity and Cauchy–Schwarz give
+$$
+3\sum_i A_i \le S_4=3\mathbb E[I^2]\le 3\left(\sum_i\sqrt{A_i}\right)^2\le 3(N+1)\sum_i A_i.
+$$
+For $N=0$ this is exactly $S_4=3\mathbb E[I^2]$. Equations (3)–(4) bound the moment and compare logarithmic slopes from a fixed reference. The $A_i$ are pieces of the same second moment of integrated variance and may be as hard to evaluate as $S_4$.
 
-These are boundary-stopped observables on an enlarged state including a conditional distribution. No homogeneous four-tracer eigenfunction, verified turbulent inertial asymptotic or numerical value of the inverse-cascade exponent is claimed.
+**Conditional statements.** Both the stopped zero-mode result and $A_i=\mathbb E_{\rm init}K_i g_i$ assume the strong Markov property at the exit times for the enlarged state consisting of the normalized signed tracer distribution and a sufficient reversed carrier state or history. On this assumption the stopped harmonic extension weighted by the fourth power of the residual mass is a martingale, and the same weight transports the squared interval cost. Keeping history alone does not establish the hypothesis. The direct moment bounds require no restart property.
+
+For $0<x=r/L<1$ and positive moments the fixed-reference slope gap is at most $\log(N+1)/|\log x|$. This estimates the loss in the bracket only. No cheaper evaluation of the interval costs, verification of the terminal survival, residence and visibility conditions for a turbulent carrier, or independent prediction of its exponent is supplied.
 
 ## Reading and verification
 
@@ -22,4 +28,4 @@ A short-time shear calculation gives a 17/32 fourth-moment ratio when the carrie
 
 ## Record
 
-OpenAI Codex assisted in deriving, drafting and checking this work. The technical selection includes dated notes, file snapshots, retrieval metadata and a verification run. It is not a full session export. Some searches, drafts, commands and intermediate outputs are absent. Personal information is excluded.
+OpenAI Codex assisted in deriving, drafting and checking this work. The unchanged technical selection documents the original version. The present proof and scope correction in the log supersede the earlier descriptions. The selection includes dated notes, file snapshots, retrieval metadata and a verification run. It is not a full session export. Some searches, drafts, commands and intermediate outputs are absent. Personal information is excluded.

@@ -1,10 +1,16 @@
 # Scope, prior work and checks
 
+## Limits of the partial result
+
+For $0<x=r/L<1$ and positive moments the fixed-reference slope gap is at most $\log(N+1)/|\log x|$. This estimates the loss in the bracket only. No cheaper evaluation of the interval costs, verification of the terminal survival, residence and visibility conditions for a turbulent carrier, or independent prediction of its exponent is supplied.
+
+The direct costs $A_i=\mathbb E[I_i^2]$ require no Markov restart. With $N=0$ the bracket gives the original fourth moment identically. For the stopped zero mode and $A_i=\mathbb E_{\rm init}K_i g_i$ the strong Markov hypothesis (H) concerns the normalized signed distribution and a sufficient reversed carrier state or history at exit times. Replaying a sampled path tests mass rescaling. It cannot verify a conditional law over future paths.
+
 ## Baseline and proposed difference
 
 The [problem](https://openrsi.foundation/openrsi-physics/#commons/p/PC-9262) asks for a relation to the carrier dynamics. [The shell-model connection](https://arxiv.org/abs/2402.04198), [the two-dimensional inverse-cascade scalar measurements](https://arxiv.org/abs/2504.11616) and [the perturbative multiplier calculation](https://arxiv.org/abs/2605.26359) provide complementary baselines. In particular a finite-memory kernel inferred from measured scalar multipliers already provides an approach to exponents. The present calculation takes a carrier and prescribed source covariance as inputs, with no measured scalar multipliers.
 
-Neither the use of backward trajectories nor exit operators is claimed as new. Compare [Lagrangian Monte Carlo](https://arxiv.org/abs/cond-mat/9803190), [shape dynamics](https://arxiv.org/abs/nlin/0001067), [the review of particles and fields](https://arxiv.org/abs/cond-mat/0105199), [statistically preserved structures](https://arxiv.org/abs/nlin/0107016) and [inverse-cascade intermittency](https://arxiv.org/abs/chao-dyn/9909038). The proposed contribution is the particular positive decomposition for a normalized **signed** conditional law, its fourth-power entrance weights and the quantitative comparison (3)–(4) including nonexit, plus a sufficient terminal-exponent test. The comparison concerns the exponent from a fixed reference. It is not a method for obtaining precise local slopes from a few scale steps.
+Neither the use of backward trajectories nor exit operators is claimed as new. Compare [Lagrangian Monte Carlo](https://arxiv.org/abs/cond-mat/9803190), [shape dynamics](https://arxiv.org/abs/nlin/0001067), [the review of particles and fields](https://arxiv.org/abs/cond-mat/0105199), [statistically preserved structures](https://arxiv.org/abs/nlin/0107016) and [inverse-cascade intermittency](https://arxiv.org/abs/chao-dyn/9909038). The proposed contribution is the particular positive decomposition for a normalized **signed** conditional law, its fourth-power entrance weights and the quantitative comparison (3)–(4) including nonexit, plus a sufficient terminal-exponent test. The comparison concerns fixed-reference slopes, conditional on knowing the interval costs. It is not a method for obtaining precise local slopes from a few scale steps.
 
 The checked intake texts and Commons listings did not yield an earlier submission for this problem. These checks do not establish priority over all literature.
 
