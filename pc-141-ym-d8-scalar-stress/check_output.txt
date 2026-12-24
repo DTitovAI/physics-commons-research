@@ -1,0 +1,13 @@
+Local diagnostics only. The project calls for expert review.
+
+$ python3 -I -B axes.py
+{"signed_group": 384, "quadratic_words": 21, "projector_trace": 1, "wick_tree_per_color": 48, "triangles": 20, "squared_trace_factor": "1/4"}
+
+$ python3 -I -B flux.py
+{"tree_pi2": ["2", "-2/3", "-2/3", "-2/3"], "flux_through_two": ["4", "0", "-2"], "wrong_sign_rejected": true}
+
+$ python3 -I -B flow.py
+{"tests": 27, "degree": 10, "scalar_log_over_b": 4, "trace_omega_over_b_squared": -4, "wrong_log_rejected": true}
+
+$ python3 -I -B scheme.py
+{"conversions": 75, "missing_output_leg_detected": 75, "distinct_degree_six_examples": 15}
