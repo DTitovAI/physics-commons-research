@@ -1,0 +1,17 @@
+# Technical work record · YM-E2
+
+Selected notes dated 24 December 2026, UTC. Times mark saved drafts, site comparisons and checks. They do not date the origin of every idea. The single-test argument developed from an earlier working note. The [verification record](trace.jsonl) contains three timed script reruns with their exact outputs. It is a selection and omits the original session export, source searches, earlier drafts and failed commands.
+
+* 09:58:04 — Retrieved the task, site data, issue texts and earlier proof files. The repository-wide update endpoint encountered a rate limit. The issue search for PC-141 returned 71 of 71 hits. Checked the two formulations on the roadmap, including the example of a removed massive shell.
+* 09:59:25 — Saved Part I. Testing only zero spatial momentum fails for a spatial derivative. Fixed a nontrivial time transform at one nonzero momentum, handled null spectral support separately, then tested which infinite invisible sets can actually be realized.
+* 09:59:35 — Ran the shell control. Thirty finite-product zero checks passed. The sign-change calculation allows an isolated pole to disappear while the two-particle edge remains visible.
+* 10:00:45 — Saved the two tail identities. A pure fifth moment starting at positive separation would retain an unwanted boundary term. Subtracting the separation squared times the cubic weight removes it, giving the scalar contribution with factor 6/5. The first identity gives a same-separation ratio by tilting the energy law.
+* 10:01:00 — Checked the two moment identities using a separate energy integral with the time polynomials integrated first. All 16 pairs passed at tolerance 1e-10. The unit mass comparison at separation 1000 gave 0.9985019.
+* 10:01:17 — Added the endpoint moment criterion for a test of arbitrary order at zero. The lower estimate uses a ball scaled by the mass, away from any zeros of the leading polynomial.
+* 10:02:46 — Saved the fast gapless model and the slow endpoint model. The heat-kernel representation makes the heavy-mass compensator work even for dependent readings. The stress field of this example has zero translation charge.
+* 10:03:14 — Saved the comparison with genuine charges. A canonical massless scalar would spoil the leading trace coefficient. The improved version keeps it when added to a suitable base but its trace vanishes at exactly zero spectator mass. Restricted that conclusion to arbitrarily small positive edges.
+* 10:03:36 — Checked the ultraviolet constant, three matched scalar tensor readings with eight light masses, and 101 algebraic parameter cases. The fitted heavy weights remained positive.
+* 10:04:43 — Rechecked the catalog, the open YM-E2 statement, the previous stress results and related solutions. Search covered 71 PC-141 hits, 2 YM-E2 hits and 95 Yang–Mills hits, with overlap. A separate search covered 255 recently updated issues as a fallback for the rate-limited list. All 39 PC-141 solution entries in the site data had issue records. These counts describe search coverage, with no inference of novelty from counts.
+* 10:05:28 — Reran the three scripts in isolation and compared their outputs with the development runs. Commands, output and bounds of the checks are in [check_output.txt](check_output.txt) and [audit.md](audit.md).
+
+The open step is an upper bound on $aB(a)/G(a)$ uniform along an unbounded sequence for the actual selected phase.

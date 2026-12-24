@@ -1,0 +1,10 @@
+Local checks only. No official checker for this block.
+
+$ python3 -I -B shells.py
+{"exact_finite_zero_checks": 30, "filter_grid": 100000, "max_away_from_zero": 0.9999999867, "off_shell_values": 4, "rate_ratio": 2, "sign_change_masses": 3}
+
+$ python3 -I -B tails.py
+{"gapless_ratio": "4/t", "integral_coefficients": [0, 2, 14, 54, 120, 120], "mass_one_ratio": [0.3704412, 0.8669889, 0.9851856, 0.9985019], "relative_errors_below": 1e-10, "shell_pairs": 16}
+
+$ python3 -I -B matching.py
+{"dependent_toy_cases": 101, "extra_shells": 8, "fitted_weights": [0.6, 1.263672, 0.903105], "matched_components": 3, "relative_residual_below": 1e-12, "uv_numerator": 9}
