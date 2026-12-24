@@ -1,0 +1,10 @@
+Local checks only. No official checker for this block.
+
+$ python3 -I -B rotations.py
+{"trials": 120, "tilt_controls": 120, "reversed_edge_controls": 119, "cross_sign_controls": 120}
+
+$ python3 -I -B shell.py
+{"sites_in_fourier_tests": 63938, "separated": 6, "overlap_controls": 3, "mean_identity": 3, "reflected_stencils": 5}
+
+$ python3 -I -B spectrum.py
+{"proxy_checks": 4, "incorrect_sign_controls": 4, "spectral_shapes": 2, "moment_tests": 25, "lag_pairs": 13}
