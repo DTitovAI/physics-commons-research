@@ -1,0 +1,6 @@
+atom tests 360 merged rays 4 positive recovery passed
+modules 1 epsilon 1/100 achieved loss 8/69163137
+modules 2 epsilon 1/100 achieved loss 13648/73639701
+modules 5 epsilon 1/100 achieved loss 4265080/14387882499
+modules 20 epsilon 1/100 achieved loss 1296914720/3685457339829
+Exact arithmetic checks passed.
