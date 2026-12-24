@@ -1,0 +1,10 @@
+Local checks only. No official checker for this block.
+
+$ python3 -I -B geometry.py
+{"axes_tested": 24, "even": [180, 180, 180, 180, 180, 180], "face_counts": {"1": 20, "4": 1}, "odd": [100, 100, 100, 100, 100, 100]}
+
+$ python3 -I -B certificate.py
+{"coef": [675, -915, 0, 0, 0, 361, -121], "feasible": ["1/2", "3/5"], "signed": ["-58/183", "2/27"], "upper": "45/61"}
+
+$ python3 -I -B walk.py
+{"checks": [[2, 72, 41], [4, 7336, 321], [6, 920064, 1289], [8, 133031592, 3649]], "slots": 6}
