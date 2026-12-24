@@ -1,0 +1,7 @@
+2 no certificate at this resolution through r=2
+4 no certificate at this resolution through r=2
+8 cells used 11 r 11/8 upper depth / K 509765747/1000000000 gap in units of K exceeds 66043791/2000000000
+16 cells used 18 r 9/8 upper depth / K 722072327/1250000000 gap in units of K exceeds 8951507/1250000000
+32 cells used 35 r 35/32 upper depth / K 231556771/400000000 gap in units of K exceeds 105353191/5000000000
+64 cells used 68 r 17/16 upper depth / K 5891109317/10000000000 gap in units of K exceeds 93658807/10000000000
+All strict rational tests passed.
