@@ -1,0 +1,7 @@
+# Development log · 24 December 2026 UTC
+
+The catalogue asks for thermodynamically motivated sufficient conditions. Wreszinski and Abdalla, Theorem 1.1, gives a common boundary entropy. Pointwise convergence of the entropy alone cannot be differentiated by exchanging a limit and a volume derivative.
+
+First try a secant in volume on each side of the chosen point. Only one sign of the curvature needs control. In Helmholtz variables this becomes a one-sided bound on the temperature slope of the isothermal bulk modulus. Balancing the caloric estimate and the curvature estimate suggests the volume scale T^((1+a-b)/2). A Helmholtz term of amplitude T^(1+a) varying on that scale has the required response powers. Use a saturating thermal coordinate T/(1+T) to maintain stability at all positive temperatures.
+
+An additional test asks whether the size of the change of the bulk modulus suffices without a slope bound. Pressure convexity or concavity on the chosen isochore allows a second secant argument. Without regularity, use smooth local copies of x y times a regularized logarithm of the radius. Pure second partials stay uniformly bounded while the mixed partial at the centre can be arbitrarily large. Choose the amplitude far below both prescribed powers. A small monotone thermal background keeps the entropy strictly increasing along every positive isotherm, including outside the supports. This also checks the transversality issue in the axiomatic description.

@@ -1,0 +1,7 @@
+a=1/2 b=0: central mixed derivative 11.999634 -> 192
+a=1/2 b=1/2: central mixed derivative 0.99996948 -> 1
+a=1/2 b=1: central mixed derivative 0.078122616 -> 0.0048828125
+a=1/2 b=3/2: central mixed derivative 0.0058591962 -> 2.2888184e-05
+a=1/2 b=2: central mixed derivative 0.0058591962 -> 2.2888184e-05
+Exact jet checks: 60
+Bump Hessian, peak and support checks passed. Finite tests only.
