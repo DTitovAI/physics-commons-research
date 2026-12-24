@@ -1,0 +1,13 @@
+Local diagnostics only. The project calls for expert review.
+
+$ python3 -I -B geometry.py
+{"strip_counts": [7, 514, 3895, 12425], "dyadic_max": 16, "independent_vs_locked_ridge_denominators": [1089, 33]}
+
+$ python3 -I -B certificate.py
+{"square_constant_ceiling": 80, "triple_enlargement_at_one_percent_scaled_floor": 89322431, "tested_spectral_profiles": 1492, "exact": true}
+
+$ python3 -I -B walk.py
+{"ray_R_cells_edge2_face2": [[3, 1, 3.0, 0.0], [6, 16, 4.5925926, 1.3796296], [9, 36, 4.9421296, 3.6412037], [12, 144, 5.1622222, 6.6480556], [16, 484, 5.3022921, 11.3720127]], "k_R_D_F": [[2, 1, 0.32072829, 0.3410067], [4, 1, 0.33236855, 0.33444663], [4, 2, 0.41440361, 0.42455095], [6, 3, 0.44698794, 0.45396765]]}
+
+$ python3 -I -B charge.py
+{"casimir": 2.66666667, "noncommuting": 40, "center_checks": 1600, "cutoff_examples": 4}

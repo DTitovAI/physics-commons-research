@@ -1,0 +1,12 @@
+# Development checkpoints
+
+All dates below are 2026-12-24 UTC. Times denote recorded local file checkpoints or catalogue retrievals. This is a technical summary written up from those checkpoints. The attached trace contains four isolated reruns and their actual output. No full original session export, complete search history or complete sequence of tool calls is included.
+
+* 14:33. Recorded the [YM-C3 statement](https://openrsi.foundation/openrsi-physics/yang-mills/YM-C3/) and the target quantifiers. Separated what must be proved at all large b from what a criterion at one b can give.
+* 14:38. Recorded the mixed test iteration. One height increase leaves the second height to be addressed. Reading the second direction at half height costs an enlargement by four on the first one. Widening both directions of the loop plane leaves a fourth power and a partition ratio. This route still requires input at a scale depending on b.
+* 14:43–14:44. Recorded the unconditional route and drafted the multiscale extension and conditional energy estimate. A single face term in the extension misses the ridges. The corrected cost separates them and the favorable box uses eight independent face coordinates.
+* 14:47–14:49. Wrote the one-step conditional estimate and the reverse comparison on infinite-time cylinders. A direct additive error in a long rectangle would dominate its small expectation. The energy truncation moves the near-unit spectral weight instead. Wrote the center recurrence and the charged-sector Hölder estimate.
+* 14:50–14:51. First versions of the four local checks. The charge Hessian uses a noncommuting example. The geometry check keeps the last vertical links.
+* 14:52. Compared the public block, the catalogue and open and closed submission titles and bodies. Reviewed the pinned periodic-pair note of Kim and related results listed in the [audit](audit.md).
+* 14:54–14:55. Added the path average for a longer separation window, requiring weighted surface control in addition to edge control. Compared the conditional test with the periodic square estimate. Extended the walk check to exact surface incidences and the spectral diagnostic to times proportional to b.
+* Final checks. [Selected reruns](trace.jsonl) record each command, script digest, UTC start and end, output and return status. [Check output](check_output.txt) is a plain-text copy. No project checker or independent expert verdict is represented here.
