@@ -1,0 +1,9 @@
+# Technical record
+
+24 December 2026 UTC. Read PC-9505 and checked issue titles and bodies in both states and the project registry. The condition permits a finite outcome count depending on the input. The first construction uses an orthogonal ray pair per maximal allowed set. For each measurement include the pairs corresponding to the faces missing its label, together with the unused weight as an identity effect. A forbidden set forces a joint measurement to provide all pairs. The key check is disjointness after choosing just one witness per face.
+
+Replaced the initial remainder by filler pairs of equal weight. Matching unused pairs and randomizing their signs provides a product-space parent for each allowed subset. Since a support argument alone is lost with noise, derived a linear score for each forbidden subset. Pairwise sums of the tests are nonpositive, so every parent scores at most two. The explicit white noise fraction leaves a gap of 1/(m-1). A uniform component in the allowed parent pays for independent small perturbations of every effect.
+
+Ran python3 -I -B check.py from the solution directory or the equivalent command with the directory prefix. Across one to five labels the enumeration covers 7020 labeled families and 222514 subsets. Explicit perturbed joint effects and marginals were checked for nontrivial allowed sets through three labels. Rational checks of the rays, pair inequalities and noisy scores covered two through 32 facets.
+
+Checked Conjecture 4 in arXiv:2003.00785, the dimension-varying construction in arXiv:1311.5948 and the additional references in proof.md. Searches covered joint measurability structures, qubit POVMs and compatibility hypergraphs. The catalogue and issue searches located no earlier submission under this number. The literature search does not establish priority.
