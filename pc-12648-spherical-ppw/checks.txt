@@ -1,0 +1,4 @@
+8 holes at radius 1/1000. First eigenvalue below 875000/70312499 < 13/1000
+Cap trial mass exceeds 1/5. (cap second eigenvalue minus 3)/a is bounded by 64082811588600000000000/3128185461486818304687491 < 1/7
+Control at radius 1/100: this certificate is inconclusive
+384 signed permutations: linear square and gradient averages agree exactly

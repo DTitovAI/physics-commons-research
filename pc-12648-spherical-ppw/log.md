@@ -1,0 +1,13 @@
+# Work log, 24 December 2026 UTC
+
+The PC-12648 catalogue entry suggests holes spanning the ambient space. Its question is a comparison at fixed first eigenvalue on the sphere. The hemisphere theorem is not being challenged. The search of submissions under both number formats returned no issue. I read the introduction of Ashbaugh and Benguria, arXiv:math/0008088, in particular the discussion after their hemisphere results. The recent arXiv:2612.32641 concerns Euclidean domains.
+
+The first route was to control the cost of suppressing a linear mode on a hole in dimension three by a Sobolev inequality. This requires quantitative capacity estimates and does not deal directly with dimension two. Replace it by averaging the product of a zero-mean trial function and its linear part over the signed permutation group. This gives a scalar trial for the first eigenvalue of the *same* domain. The mean is the squared linear norm. All gradient terms from the product of the linear parts cancel.
+
+For the cap use the radial first mode times a transverse coordinate. Its excess above n is controlled by the gradient energy of the first mode weighted by the square of that coordinate. Away from the missing pole the radial equation bounds this contribution by a constant times the square of the first eigenvalue. Near that pole the coordinate is small. This compares the two domains at exactly equal first eigenvalues without first inverting the radius relation.
+
+For a fully specified scale take eight holes of radius 1/1000. In dimension three the radial formula inverts the first cap eigenvalue exactly. The boundary layer costs order rho cubed for a transverse trial. Running python3 -I -B check.py in this folder gives strict slack in the estimate using fractions. A radius ten times as large defeats this particular certificate.
+
+To identify the optimal slope, sum the first-mode variational inequalities with centred coordinate multipliers. Its barycentre is controlled by the first energy by testing the eigenvalue equation once more. The potential loss in the group estimate is the L2 mass of the remainder relative to the spectral excess. Normalizing by the square root of the excess and removing finitely many punctures eliminates that loss. The argument uses logarithmic cutoffs even in dimension two. Review clarified that the second eigenfunction alone is extended by zero before subtracting its global linear projection.
+
+The public catalogue, contribution index and open and closed issue searches under both number formats were checked again. No prior submission for this card was located. Searches included whole-sphere PPW, large spherical domains and Dirichlet puncture asymptotics. They do not establish priority.
