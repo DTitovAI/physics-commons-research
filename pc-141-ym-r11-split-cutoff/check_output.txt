@@ -1,0 +1,29 @@
+Local checks only. No official checker for this block.
+
+$ python3 -I -B check_geometry.py
+(((0, 1), 16), ((0, 2), 2), ((1, 0), 64), ((4, 0), 4)) 96
+(((0, 1), 18), ((0, 2), 1), ((1, 0), 64), ((4, 0), 4)) 576
+(((0, 1), 20), ((1, 0), 64), ((4, 0), 4)) 864
+1536 oriented torus checks passed. Weights in twelfths verified.
+slab length 4 integrated links 24 full faces 109
+slab length 5 integrated links 24 full faces 109
+
+$ python3 -I -B check_projector.py
+four-link average (1, 0, 0, 0) 5/16
+four-link average (1, 1, 1, 1) 5/16
+four-link average (1, 2, 2, 4) 5/16
+matched kernel minus 5/16 passed exact 25-point PSD test
+common-link trivial component with projection 0, without projection 2
+
+$ python3 -I -B check_threshold.py
+positive tail and 81 coefficient enclosures checked
+-6.249589864 < d_star < -6.249589863
+40 split optimizations passed
+m 81 (lower-h)/m, (upper-h)/m -6.427752 206.9655
+m 128 (lower-h)/m, (upper-h)/m -4.159203 137.8566
+m 512 (lower-h)/m, (upper-h)/m -1.110757 45.93796
+m 4096 (lower-h)/m, (upper-h)/m -0.1522686 15.30992
+m 1000000 (lower-h)/m, (upper-h)/m -0.0007693652 4.639218
+m 1000000000 (lower-h)/m, (upper-h)/m -9.524206e-07 1.462026
+m 1000000000000 (lower-h)/m, (upper-h)/m -1.135469e-09 0.4623278
+leading-bracket sign checks passed
