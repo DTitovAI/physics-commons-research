@@ -1,0 +1,10 @@
+Local checks only. No official checker for this block.
+
+$ python3 -I -B geometry.py
+{"R_square_edges_sum_squared_load": [[1, 16, 2], [2, 128, 28], [4, 1024, 512], [8, 8192, 9088], [16, 65536, 154112], [32, 524288, 2541568]], "two_sine_tests": 40960}
+
+$ python3 -I -B cut.py
+{"action_ring_lengths": [0, 1, 2], "exact_spatial_gram_terms": 324, "integrated_log_error_below": 1e-09}
+
+$ python3 -I -B moments.py
+{"length_nodes_equal_degree": [[0, 4, 2], [1, 6, 4], [2, 8, 6], [4, 12, 10], [8, 20, 18], [12, 28, 26]], "positive_polynomial_checks": 48}
