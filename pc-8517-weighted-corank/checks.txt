@@ -1,0 +1,11 @@
+labelled edge masks 1024 direct = edge expansion = grouped
+direct-edge formula checked for k=1..6
+two-pair incidence checks 4096
+disk candidate k 9 between integers 14 15
+disk candidate k 32 between integers 36 37
+disk candidate k 100 between integers 89 90
+disk candidate k 1000 between integers 622 623
+disk candidate k 10000 between integers 4728 4729
+disk equality tests 400
+real logarithm coefficient tests 648
+All checks passed.
