@@ -1,0 +1,10 @@
+Local checks only. No official checker for this block.
+
+$ python3 -I -B readout.py
+{"low_high": [138, 102], "deficit": "8/21", "multiplicity_cases": 4, "threshold_case": true}
+
+$ python3 -I -B trees.py
+{"shape_freeColumns_trees": [[[1, 1, 1, 1], 0, 1], [[1, 1, 1, 2], 3, 2], [[2, 1, 3, 1], 15, 294], [[1, 2, 2, 2], 21, 49152], [[1, 1, 3, 4], 33, 367500], [[2, 2, 2, 2], 45, 1391569403904], [[3, 2, 2, 2], 69, 6914954357640806400], [[2, 3, 1, 4], 69, 8234387773920000]]}
+
+$ python3 -I -B constants.py
+{"log_bounds": [43.86688, 134.18061], "four_chart_integrals": [9.86957454, 9.869602659, 9.869604294, 9.869604394], "expected": 9.869604401, "holonomy": 0.012665148}
