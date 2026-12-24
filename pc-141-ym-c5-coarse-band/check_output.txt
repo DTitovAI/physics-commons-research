@@ -1,0 +1,10 @@
+Local checks only. No official checker for this block.
+
+$ python3 -I -B paths.py
+{"columns": ["R", "square_edges", "fan_squared_counts", "connector_squared_counts"], "rows": [[1, 16, 0, 2], [2, 128, 18, 28], [4, 1024, 456, 512], [8, 8192, 8736, 9088], [16, 65536, 151680, 154112], [32, 524288, 2523648, 2541568]]}
+
+$ python3 -I -B frame.py
+{"noncommuting_faces": 30, "flat_gauge_vertices": 729, "refinements": 3, "spectra": 1681, "spectra_with_ties": 81}
+
+$ python3 -I -B band.py
+{"gaussian_gram_examples": 567, "projection_examples": 27, "common_noise_negative_control": true, "rank_one_hole_detected": true}
