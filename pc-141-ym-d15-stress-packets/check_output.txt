@@ -1,0 +1,13 @@
+Local diagnostics only. The project calls for expert review.
+
+$ python3 -I -B packet.py
+{"directions": 624, "wick_square": 48, "anomaly_coefficient_units": 12, "q_low": "6815744/48828125", "q_high": "524288/6561", "time_axis_kernel": "9/2"}
+
+$ python3 -I -B steps.py
+{"formal_steps": 108, "three_radius_ratio": "3/2", "oscillatory_subsequences": 3}
+
+$ python3 -I -B maxwell.py
+{"entries": 256, "wick_xy": 2, "operator_xy": 160, "wick_time": 3, "operator_time": 240}
+
+$ python3 -I -B symbol.py
+{"symbol_cases": 800, "polarizations": 3, "longitudinal": "-1/4", "transverse": "5/12", "schur_models": 31}
