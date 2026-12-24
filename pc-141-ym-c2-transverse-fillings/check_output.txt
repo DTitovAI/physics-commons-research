@@ -1,0 +1,13 @@
+Local diagnostics only. The project calls for expert review.
+
+$ python3 -I -B geometry.py
+{"half_weight_tilings": 18, "scalar_curl_ranks": [5, 28, 81, 176, 325, 540, 833, 1216, 1701], "shell_tests": 24, "skeleton_counts": 45, "slab_groups": [0, 0, 128, 58, 128, 270, 564, 270], "triangular_cell_minors": 9}
+
+$ python3 -I -B certificate.py
+{"coarse_edge_exponent": "-2/7", "cutoff_exponent": "2/7", "first_relative": "707281/839808", "gain_in_log_coefficient": "8/7", "induction_upper": "625/65536", "log_cost": "19/36", "spectra_tests": 192}
+
+$ python3 -I -B walk.py
+{"cells": 8, "highest_derivative": 4, "nonzero_cubic": 7, "plaquettes": 1668}
+
+$ python3 -I -B charge.py
+{"W": "14883/83605", "odd": "81/83605", "ordinary": 5350720, "projected_seam_identities": 3, "twisted": 5340352, "two_charge_ratio": "5256/83605"}
