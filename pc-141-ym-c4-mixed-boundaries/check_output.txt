@@ -1,0 +1,10 @@
+Local checks only. No official checker for this block.
+
+$ python3 -I -B geometry.py
+{"detour_tests": 1089, "face_trims": 177432, "interpolation_factor": 6.28521335, "transverse_extensions": 7392}
+
+$ python3 -I -B certificate.py
+{"composition": 0.1944637763018191, "degree": 36, "doubling_checks": 544, "quadratic_cost": 23.635100183477462, "rational_spectra": 1200, "small_b": "1/200000", "upper_p": "567/24433"}
+
+$ python3 -I -B walk.py
+{"charge_and_flow_cases": 4, "group_sizes": [2, 3], "lengths": [6, 10], "response_checks": 4, "second_derivatives": 80}
