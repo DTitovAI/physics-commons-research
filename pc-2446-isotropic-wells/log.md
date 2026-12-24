@@ -1,0 +1,7 @@
+# Development of the example
+
+* The motivation was the gap between an interior compactness estimate and the surface estimate needed for a Schwarzschild exterior. The energy localization idea comes from the public [Problem 86 contribution](https://github.com/OpenRSI-Foundation/physics-commons/issues/369). The surface estimate and placement of the orbits are derived here from scratch.
+* A floating point scan tested the dependence on central lapse. A preliminary enclosure with central squared lapse 1/2 lost its lower barrier at resolution 512. Finer grids suggested that a less compact example should also work.
+* With the squared lapse raised to 5/8, the trial barriers with 2048 and 4096 cells per unit length failed near the surface. The calculation at 8192 succeeded through radius 23/32. The remaining distance to the surface was bounded by analytic comparison. The discrete checks do not attempt to follow a vanishing density through its zero.
+* The small change in exterior potential near the last circular orbit requires two different cutoff tests. Both were checked with fractions. The final argument uses an actual positive-amplitude perturbation on a finite radial interval and vacuum beyond its crossing.
+* A second calculation propagated the squared lapse itself with logarithmic increment bounds. Both computations are included in check.py. The earlier exploratory code appears only in the selected technical record. Times in that record are UTC.
