@@ -1,0 +1,13 @@
+Local diagnostics only. The project calls for expert review.
+
+$ python3 -I -B transfer.py
+{"5": "95661/1054061", "6": "322851015/6367029809", "7": "12023397/424384997", "8": "235357952535/14868226726721", "11": "185302018891089/67112374588259089", "12": "281891363895/182726530200737"}
+
+$ python3 -I -B paths.py
+[{"widths": [1, 1], "length": 8, "paths": 1, "edges": 8, "sum_squared_counts": 8, "normalizer": 1, "fixed_residue_classes": 1}, {"widths": [8, 8], "length": 43, "paths": 64, "edges": 2118, "sum_squared_counts": 18432, "normalizer": 4096, "fixed_residue_classes": 16}, {"widths": [32, 1], "length": 163, "paths": 32, "edges": 4348, "sum_squared_counts": 15616, "normalizer": 1024, "fixed_residue_classes": 1}, {"widths": [32, 8], "length": 163, "paths": 256, "edges": 34374, "sum_squared_counts": 337920, "normalizer": 65536, "fixed_residue_classes": 16}, {"widths": [64, 16], "length": 323, "paths": 1024, "edges": 266822, "sum_squared_counts": 5316608, "normalizer": 1048576, "fixed_residue_classes": 64}, {"widths": [128, 32], "length": 643, "paths": 4096, "edges": 2101830, "sum_squared_counts": 84443136, "normalizer": 16777216, "fixed_residue_classes": 64}]
+
+$ python3 -I -B endpoint.py
+{"casimir": "8/3", "diagonal": ["1/6", "11/51", "68/297", "39635978/168587283", "12941070865267/54214123285326", "543725285065046753/2255443576435925820"], "faces": [648, 4500, 21168]}
+
+$ python3 -I -B sharp.py
+[{"m": 2, "lam": 1, "n": 24, "scale": 1, "scaled_error": 0.0078124958, "three_time": 0.080804106}, {"m": 2, "lam": 1, "n": 24, "scale": 0.5, "scaled_error": -3.7e-09, "three_time": 0.0}, {"m": 3, "lam": 1, "n": 24, "scale": 1, "scaled_error": 0.0078124972, "three_time": 0.093988817}, {"m": 3, "lam": 1, "n": 24, "scale": 0.5, "scaled_error": -3.7e-09, "three_time": 0.0}, {"m": 4, "lam": 1, "n": 24, "scale": 1, "scaled_error": 0.0078124972, "three_time": 0.104222644}, {"m": 4, "lam": 1, "n": 24, "scale": 0.5, "scaled_error": -3.7e-09, "three_time": 0.0}, {"m": 3, "lam": 0.5, "n": 36, "scale": 1, "scaled_error": 0.0032358646}, {"m": 3, "lam": 0.5, "n": 36, "scale": 0.5, "scaled_error": -2.384e-07}, {"m": 2, "lam": 0.75, "n": 28, "scale": 1, "scaled_error": 0.0053264841}, {"m": 2, "lam": 0.75, "n": 28, "scale": 0.5, "scaled_error": -2.98e-08}]
