@@ -1,0 +1,10 @@
+Local checks only. No official checker for this block.
+
+$ python3 -I -B charges.py
+{"test_counts": [0, 2, 1, 2, 6, 1, 3, 1], "fourier_rows": [[3, 0, -4], [0, -3, 2], [-3, 3, -1]], "vertices": 3, "exterior_points_rejected": 3, "charge_count": 26, "complex_samples": 112}
+
+$ python3 -I -B twists.py
+{"twists": 26, "shapes": 4, "normal_complex_checks": 24, "distinct_laplacians": 324, "single_site_determinants": [104976, 2125764, 15116544]}
+
+$ python3 -I -B local.py
+{"delayed_violations": 6, "exact_inequalities": 2160, "slope_bounds": 144, "log_rate_checks": 20, "rectangle_controls": 3}
