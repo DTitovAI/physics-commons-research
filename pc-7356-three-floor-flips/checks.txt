@@ -1,0 +1,8 @@
+1x4x3 no tiling
+2x2x3 tilings 5 components 1 radius from standard 1
+2x6x3 tilings 173 components 1 radius from standard 5
+3x4x3 no tiling
+4x5x3 no tiling
+4x4x3 tilings 1065 components 1 radius from standard 7
+4x6x3 tilings 41097 components 1 radius from standard 13
+14x14 nested rings, offsets from outside to inside [0, 1, 2, 3]
