@@ -1,0 +1,11 @@
+Small root between 3861/10000 and 38611/100000
+Excess area / pi strictly between 4351247/100000000 and 435665247/10000000000
+Cover, containment, separation and edge-angle inequalities passed.
+Minimum tested intercell squared spacing in lattice units: 19
+one unconditional variance of R: 0
+zero-or-two unconditional variance of R: 8/9
+difference variance per site: 0 single-input squared change: 0
+sum variance per site: 4 single-input squared change: 8
+product variance per site: 1 single-input squared change: 4
+mixed variance per site: 2 single-input squared change: 6
+Rational checks passed. Infinite-volume claims require the proof.
