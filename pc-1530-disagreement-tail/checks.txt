@@ -1,0 +1,3 @@
+ordered pairs, prefix tests, cycle tests: 484 4280 504
+torus samples, prefix tests, cycle tests, bad steps: 100 1636 424 1076
+exact diagonal-mixture domination: OK
