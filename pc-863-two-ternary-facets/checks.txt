@@ -1,0 +1,15 @@
+unique reduced non-positivity facets checked 114
+setting sizes [((2, 2), 1), ((2, 2, 2), 3), ((2, 2, 2, 2), 3), ((2, 2, 2, 2, 2), 2), ((2, 2, 2, 2, 3), 3), ((2, 2, 2, 3), 6), ((2, 2, 2, 3, 3), 10), ((2, 2, 2, 4), 1), ((2, 2, 3), 3), ((2, 2, 3, 3), 13), ((2, 2, 3, 3, 3), 7), ((2, 2, 3, 4), 3), ((2, 2, 4), 1), ((2, 3, 3), 7), ((2, 3, 3, 3), 15), ((2, 3, 3, 3, 3), 6), ((2, 3, 3, 4), 6), ((2, 3, 4), 3), ((2, 4, 4), 1), ((3, 3), 1), ((3, 3, 3), 5), ((3, 3, 3, 3), 6), ((3, 3, 3, 4), 2), ((3, 3, 4), 5), ((3, 4, 4), 1)]
+one-based IDs with omitted Bob words [92]
+Alice (2, 2) classes 2 labelled 96
+Alice (2, 2, 2) classes 5 labelled 1260
+Alice (2, 2, 2, 2) classes 8 labelled 21792
+Alice (2, 2, 2, 2, 2) classes 10 labelled 166380
+Alice (3, 3) classes 4 labelled 1116
+Alice (3, 3, 3) classes 38 labelled 793854
+Alice (3, 3, 3, 3) classes 161 labelled 70073496
+Alice (3, 3, 3, 3, 3) classes 290 labelled 1283024970
+Alice (2, 3, 4) classes 107 labelled 422622
+Alice (4, 4, 4) classes 342 labelled 145186992
+Alice (4, 4, 4, 4) classes 3104 labelled 41155569744
+Alice (4, 4, 4, 4, 4) classes 6711 labelled 1268105019240

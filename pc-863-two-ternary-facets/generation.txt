@@ -1,0 +1,18 @@
+mask 95 dimensions Counter({1: 1})
+mask 95 subspaces 2 lines 1 choices 2 valid 0 cumulative classes 0
+mask 119 dimensions Counter({1: 1})
+mask 119 subspaces 2 lines 1 choices 2 valid 0 cumulative classes 0
+mask 238 dimensions Counter({1: 1})
+mask 238 subspaces 2 lines 1 choices 32 valid 0 cumulative classes 0
+mask 127 dimensions Counter({1: 3, 2: 1})
+mask 127 subspaces 5 lines 7 choices 8 valid 0 cumulative classes 0
+mask 239 dimensions Counter({1: 3, 2: 1})
+mask 239 subspaces 5 lines 7 choices 20 valid 0 cumulative classes 0
+mask 255 dimensions Counter({2: 7, 1: 6, 3: 1})
+mask 255 subspaces 18 lines 88 choices 108 valid 1 cumulative classes 1
+mask 511 dimensions Counter({2: 53, 1: 15, 3: 15, 4: 1})
+mask 511 subspaces 109 lines 16634 choices 4699 valid 4699 cumulative classes 114
+reduced, without positivity 114
+settings [(2, 2), (3, 29), (4, 55), (5, 28)]
+missing [(0, 113), (1, 1)]
+largest row 4

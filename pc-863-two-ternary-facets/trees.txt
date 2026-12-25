@@ -1,0 +1,5 @@
+T size 6 full-rank sets 78 cumulative orbits 0
+T size 7 full-rank sets 36 cumulative orbits 0
+T size 8 full-rank sets 9 cumulative orbits 1
+T size 9 full-rank sets 1 cumulative orbits 114
+tree search and support search agree on every orbit
