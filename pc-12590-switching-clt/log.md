@@ -1,0 +1,11 @@
+# Technical work log · PC-12590
+
+All dates below are 2026-12-25 UTC. Recorded technical excerpts and file states are in trace.jsonl.
+
+* 17:10–17:12. Compared [Jing, Lam and Sen](https://arxiv.org/abs/2609.39219), [Lam and Sen](https://arxiv.org/abs/2511.18861) and the two papers of Kang and Liu cited in the proof. The exponential-law result does not by itself provide the proposed generality. A direct use of a theorem assuming an interval of support would leave singular continuous weights untreated. Compared issue titles and bodies and the catalogue. The complete-graph minimum problem in the earlier PC-12589 work is a different problem.
+* 17:11. Recorded the zero-atom comparison and the two-reflection step for a possibly disconnected support. To avoid needing quantitative correlation decay for a sum of many scores, switched to approximating an increment of the optimum, changing two pairs or one mark.
+* 17:14–17:15. Wrote the tree recursion and scale bounds, the local gain approximation, the coupling for transported proposals and the covariance telescope. Treated conditioning by forcing prescribed stub pairs and testing defects jointly with the standardized optimum. The proof file was saved in stages.
+* 17:15–17:16. Tested the finite pairing identities. The first run failed because degrees (3,3,1,1) have no simple realization. Kept that as a negative control and supplied the graphical sequence (3,2,2,1). The two graphical examples give equal multiplicities 16 and 24 respectively within each list. Checked 658 forced prescriptions on 105 pairings, 10,800 proposal transports, five covariance horizons and 768 gain calculations. The two-point test model is for finite identities only.
+* Reproduction from this folder with Python 3.9 or later: python3 -I -B check.py. The internal review checks the order of truncation limits, the transported proposal after a later update, graphicality, second-moment tails and the change in centering under conditioning.
+
+This is a partial selection of original technical operations, scientific notes and file states. Some searches, commands, edits and intermediate output are omitted. Local paths are excluded or redacted. The mathematical argument is in proof.md.

@@ -1,0 +1,7 @@
+pairings, forced prescriptions with equal preimage counts: 105 658
+simple graphs, pairing multiplicities: 3 16
+simple graphs, pairing multiplicities: 1 24
+nongraphical control has no simple graph: OK
+states, two-step transports, exact covariance horizons: 48 10800 5
+local insertion gain identities: 768
+two-support-point propagation arithmetic: OK
