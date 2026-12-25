@@ -1,4 +1,8 @@
-# Scope and attempts to disprove the criteria
+# Scope of the partial result and checks
+
+Theorem 2 quantifies over continuations. Convergence of $J$ does not decide the outcome for a specified full profile at a specified depth. In particular, Newtonian power profiles with exponent strictly between $3/2$ and $7/2$ have finite $J$ and finite radius at every positive depth. The general profile classification requested in PC-2447 remains open here. Section 4 distinguishes the physical radius in relativistic Vlasov–Poisson from a zero of the unshifted potential.
+
+[Alarcón, García-Melián and Quaas, Theorem 1.1, p. 131](https://journals.sns.it/index.php/annaliscienze/article/download/448/438#page=3) gives the exterior supersolution criterion. For $N=3$ and $f=4\pi g$ it rules out an everywhere positive solution for both Poisson models when the density integral in (5) diverges. Our derivation relates the density integral to the microscopic profile and also treats the Einstein equations directly. [Qingyun Qian’s revised proof for #7059](https://github.com/QingyunQian/OpenProblemHunter/blob/feeb457596e328e4c5714440285e1d0ab21ae273/problems/PC-002447-result/proof.md) also gives the divergent implication for all three systems and a different family of certificates. We claim no priority for those conclusions. The additional step relative to both works is the construction for every convergent cutoff profile at each prescribed depth, with both outcomes and a regular centre.
 
 | Risk | Resolution in proof.md |
 |---|---|
@@ -11,4 +15,4 @@
 | The two continuations might alter the central depth or the prescribed germ. | Only the core depth varies, with an exactly compensating translation. Final radial rescaling fixes the germ and preserves the total central depth. The matching uses one common exterior radius and a positive regularity margin. |
 | A configuration of infinite radius might be dismissed for having infinite mass. | Equation (7) bounds its mass uniformly, and §6 gives a separate explicit Newtonian control. |
 
-The only external prerequisites beyond the field equations are elementary analysis, local ODE continuation, compactness, the contraction principle and change of variables for a locally Lipschitz inverse. The finite example checks the scalar inequalities with rational arithmetic. It does not test arbitrary functions, prove the matching theorem by computation or establish novelty. Independent mathematical review is requested.
+The self-contained radial argument uses elementary analysis, local ODE continuation, compactness, the contraction principle and change of variables for a locally Lipschitz inverse. The finite example checks the scalar inequalities with rational arithmetic. It does not test arbitrary functions, prove the matching theorem by computation or establish novelty. Independent mathematical review is requested.

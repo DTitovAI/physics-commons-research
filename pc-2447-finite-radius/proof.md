@@ -1,15 +1,18 @@
-# Which microscopic profiles give finite mass and radius?
+# What the cutoff profile forces at fixed depth in three isotropic Vlasov models
 
 ## Results and scope
 
-For the three isotropic systems of [PC-2447](https://openrsi.foundation/openrsi-physics/#commons/p/PC-2447) we give two criteria.
+**Partial result.** Theorem 2 concerns Newtonian and relativistic Vlasov–Poisson and Einstein–Vlasov. For any prescribed physical depth $k>0$, the cutoff behaviour forces finite radius for every continuation exactly when
+$$
+J=\int_{0+}\phi(\eta)\eta^{-5/2}\,d\eta=\infty .
+$$
+When $J$ is finite, for each such $k$ we construct two profiles agreeing with the prescribed profile on a common neighbourhood of zero. One produces a finite radius, the other an infinite radius. Both have finite total mass and a regular centre at depth $k$. The construction matches a translated compact core to a finite-mass exterior, then rescales to restore the exact cutoff profile.
 
-1. **For a specified profile and depth**, a fixed countable family of finite, strict affine tests on the microscopic profile gives an exact answer. The accepted depths form an explicit union of rational intervals. A finite-cover condition on these intervals characterizes **all profiles that work for every positive depth**. Each successful test needs only a finite list of one-dimensional linear moments. There is no unknown solution in a test and no need to evaluate a field equation to test it. The search need not terminate on a negative input.
-2. **If only the behaviour arbitrarily close to the cutoff is specified**, the following integral diverges exactly when that behaviour forces compact support for every admissible continuation of the profile, even at one prescribed positive depth,
-$$
- J=\int_{0+}\phi(\eta)\eta^{-5/2}\,d\eta .
-$$
-If it converges, at *each* prescribed depth there are two continuations agreeing with the given profile on a neighbourhood of zero. One has finite radius, the other has infinite radius and finite mass. This explains why the first criterion uses moments away from the cutoff as well.
+Theorem 1 reformulates the positive cases by a countable search for finite certificates in linear moments. A successful certificate verifies a given pair. On a negative input the search need never terminate. Formula (4) restates the all-depth condition by countably many covering tests.
+
+Theorem 2 quantifies over continuations. Convergence of $J$ does not decide the outcome for a specified full profile at a specified depth. In particular, Newtonian power profiles with exponent strictly between $3/2$ and $7/2$ have finite $J$ and finite radius at every positive depth. The general profile classification requested in PC-2447 remains open here. Section 4 distinguishes the physical radius in relativistic Vlasov–Poisson from a zero of the unshifted potential.
+
+Qingyun Qian’s [#7059](https://github.com/OpenRSI-Foundation/physics-commons/issues/7059) uses nested quadratures in the [version compared before submission](https://github.com/QingyunQian/OpenProblemHunter/blob/c49409e3fdac2f8aa5f93e6294b9d606a73c66a5/problems/PC-002447-result/proof.md). The [revised version](https://github.com/QingyunQian/OpenProblemHunter/blob/feeb457596e328e4c5714440285e1d0ab21ae273/problems/PC-002447-result/proof.md) also uses polynomial certificates on boxes and proves sufficiency of the divergent microscopic integral for all three systems. Theorem 1 below uses rational bands instead. The distinct contribution of Theorem 2 is the matching argument for the convergent case with the same cutoff behaviour and central depth fixed in advance.
 
 Here and throughout, a finite-radius answer includes finite total mass. The question about necessary and sufficient conditions is discussed in [Rein (2023), just before Proposition 3.1](https://arxiv.org/pdf/2305.02098#page=15). For the radial reduction, power-law sufficient conditions and earlier limitations of purely local criteria see [Ramming and Rein, §§1–4](https://arxiv.org/abs/1203.2590). We do not claim an elementary closed formula or a finite decision procedure in both directions.
 
@@ -54,7 +57,7 @@ $$
 $$
 Then $y(r)=D_\sigma(M,r)-D_\sigma(M,R)$ outside. Fixing the potential to vanish at infinity or the lapse to tend to one fixes $E_0$. If no zero occurs, $y\downarrow0$ since a positive limit would imply cubic mass growth and an unbounded drop or a horizon. At every finite radius the density in that case is positive.
 
-## 2. Universal tests using only the input
+## 2. A countable certificate reformulation
 
 List once and for all every choice of rational numbers
 $$
@@ -80,12 +83,12 @@ $$
 $$
 All heights, nodes and coefficients are specified independently of the input. For a fixed list these are strict affine inequalities on $\phi$.
 
-**Theorem 1.** A configuration with depth $k$ has finite radius and finite mass if and only if $k$ belongs to the union of the kept intervals. The exact profile class for all positive depths is
+**Theorem 1.** A configuration with depth $k$ has finite radius and finite mass if and only if $k$ belongs to the union of the kept intervals. The requirement that every positive depth work can equivalently be written as
 $$
  \bigcap_{j\ge1}\quad\bigcup_{\mathcal L\ \mathrm{finite},\ [1/j,j]\subseteq\bigcup_{T\in\mathcal L}(l_0^T,u_0^T)}
  \quad\bigcap_{T\in\mathcal L} \{\phi:\ (2),(3)\ \text{hold for }T\}.       \tag{4}
 $$
-Only integer $j$ are needed. This is a countable intersection of unions of explicitly given open convex conditions, relative to the admissible class.
+Only integer $j$ are needed. This is a reformulation by positive witnesses. It gives no terminating negative test. This is a countable intersection of unions of explicitly given open convex conditions, relative to the admissible class.
 
 Equivalently, number the lists by $n'=1,2,\ldots$. Let $s_{n'}$ be the minimum of all their strict slacks including $k-l_0,u_0-k$. Then $\sum_{n'\ge1}2^{-n'}\max(0,\min(1,s_{n'}))>0$ is the single-depth criterion. The truncation error after $N$ terms is at most $2^{-N}$.
 
@@ -124,12 +127,26 @@ $$
 $$
 For EV use $\eta=1-e^{-t}$, a change of variable with derivative bounded above and below by positive constants there. No pointwise comparison of the two profile values is needed.
 
+**Relation to the exterior problem.** S. Alarcón, J. García-Melián and A. Quaas, [Optimal Liouville theorems for supersolutions of elliptic equations with the Laplacian](https://doi.org/10.2422/2036-2145.201402_007), Ann. Sc. Norm. Super. Pisa Cl. Sci. (5) 16 (2016), 129–158, Theorem 1.1, p. 131. In dimension three their exponent $2(N-1)/(N-2)$ equals $4$. In either Poisson system an everywhere positive radial solution would give a positive exterior solution of $-\Delta y=4\pi g(y)$, hence a supersolution. The function $4\pi g$ is continuous and strictly positive on the positive half-line by §1. Thus [Alarcón, García-Melián and Quaas, Theorem 1.1, p. 131](https://journals.sns.it/index.php/annaliscienze/article/download/448/438#page=3) requires $\int_0^a g(v)v^{-4}\,dv<\infty$ for some $a>0$. By (5) this already excludes such a solution for $J=\infty$. Their work also treats existence on exterior domains when the integral converges. This alone does not match the exterior to a regular centre at a prescribed $k$ while preserving a prescribed cutoff germ.
+
+The following direct estimate covers all three systems, including the nonlinear Einstein equations. The divergent implication for all three also appears in [Qingyun Qian’s revised proof for #7059](https://github.com/QingyunQian/OpenProblemHunter/blob/feeb457596e328e4c5714440285e1d0ab21ae273/problems/PC-002447-result/proof.md), under “A direct sufficient condition near the cutoff”. The matching construction below is the extra claim we ask to have reviewed.
+
 For a solution positive at every radius let $x=m/r$. Then $0<x\le y$ by integration to infinity, $x\to0$, and $x'\ge-x/r$. Hence
 $$
  \frac{m'}{m^3}=\frac{4\pi g(y)}{r x^3}
  \ge\frac{4\pi g(x)}{r x^3}\ge-4\pi g(x)\frac{x'}{x^4}.
 $$
 Integrate from any fixed positive radius to a large radius. The left integral is bounded by half the inverse squared initial mass. The right integral is a difference of primitive values, even if $x$ oscillates. Taking the limit gives (5) with finite integral. This proves the divergent case. For example a cutoff comparable to $\eta^{3/2}(\log(1/\eta))^{-p}$ forces compactness for $p\le1$.
+
+### Why a finite integral does not decide a given profile
+
+For the Newtonian profile $\phi(\eta)=\eta_+^\alpha$ with $3/2<\alpha<7/2$, $J$ converges. Nevertheless every positive depth gives finite radius. This check extends the power example $\alpha=5/2$ in [Qingyun Qian’s revised proof for #7059](https://github.com/QingyunQian/OpenProblemHunter/blob/feeb457596e328e4c5714440285e1d0ab21ae273/problems/PC-002447-result/proof.md) by the same Pohozaev identity. Put $p=\alpha+3/2\in(3,5)$. By scaling the density integral, $4\pi g(y)=C y^p$ for $y>0$ and $C>0$. If the solution stayed positive, monotonicity would imply $-y'=m/r^2\ge Cr y^p/3$. Hence $y=O(r^{-2/(p-1)})$ at infinity. Also $0\le -r y'=m/r\le y$. Differentiating and using the radial equation gives
+$$
+ \frac{d}{dr}\left[r^3\left(\frac{y'^2}{2}+\frac{C y^{p+1}}{p+1}\right)
+                 +\frac12 r^2yy'\right]
+ = C\left(\frac{3}{p+1}-\frac12\right)r^2 y^{p+1}>0 .
+$$
+The bracket vanishes at the regular centre. At infinity it is $O(r^{(p-5)/(p-1)})$ and also tends to zero, a contradiction. Compare the infinite-radius example at $\alpha=7/2$ in §6. The pair of continuations in Theorem 2 is stronger than a comparison of powers, since it keeps the entire germ fixed.
 
 ### A family of adjustable compact cores
 
