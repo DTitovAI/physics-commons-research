@@ -1,0 +1,4 @@
+Three-site suppression cases with fair sleep bits: 4096
+Reference contact and 12 mass-preserving alternating stages passed exactly.
+All 12 new grids changed at fixed count. All 66 earlier-grid comparisons passed.
+Illustrative rho=1/2. Test grids are not chosen by the visit probabilities.
