@@ -1,10 +1,14 @@
-# PC-11496 · A computable critical-density equation for symmetric ARW on the line with certified two-sided stopping
+# PC-11496 · A terminating algorithm for the critical density of symmetric activated random walk on the line
 
-**Proposed full solution.** The closed-equation alternative for the Poisson threshold at every finite positive sleep rate on the symmetric line, including a terminating procedure for arbitrary accuracy.
+**Partial result.** The requested explicit formula or closed equation remains open.
 
-Let C_n be the generating polynomial of the final sleeper count on a killed interval of n sites started with one active per site. The critical mean is both the supremum of C_n'(1)/(n+1) and the infimum over n,k >= 1 of log((n+1) C_n(1+1/k)) / (n log(1+1/k)), clipped above at 1. Equation (2) has this single root. Cutting a long interval into identical blocks and using Shmalo’s determinant comparison gives the upper certificate. The fixed upper deviation of Hoffman, Johnson and Junge proves termination without its unknown constants. Rational tests give rigorous enclosures, including a finite cover of the entire compactified curve for any tolerance.
+For a computable sleep rate $\lambda>0$ and any rational tolerance $\epsilon>0$, the algorithm terminates with rational bounds $L\le\zeta_c(\lambda)\le U$ satisfying $U-L<\epsilon$. Jumps are symmetric to the nearest neighbours at total rate one. The proof also gives a finite cover of the curve by certified intervals of the requested vertical width, using the parameter $p=\lambda/(1+\lambda)$.
 
-The equation uses explicit finite chains and can be very expensive. The four-site example at rate 1/10 certifies 0.125 < critical mean < 0.52. No sharp numerical record or elementary expression is claimed. Recent preprints are used. No frozen benchmark score is requested.
+The input for each bound is the law of the final sleeper count in a finite interval started with one active particle per site, with particles killed on exit. For the lower bound we use Forien's comparison with a separating site. For the upper bound we cut a long interval into equal blocks and apply Shmalo's determinant comparison to an exponential moment. The density and upper deviation results of Hoffman, Johnson and Junge ensure that the two bounds meet in the limit. The stopping rule uses only the certified width and requires no numerical value for the deviation constants.
+
+For $\lambda=1/10$ a four-site calculation gives $0.125<\zeta_c<0.52$. The algorithm may be very expensive. The finite checks illustrate the bounds and do not establish convergence. The argument uses recent preprints. No benchmark score is requested.
+
+The technical record preserves the original development steps. This revision supersedes the scope claimed in earlier drafts.
 
 [Proof](proof.md) · [Scope and checks](review.md) · [Work log](log.md) · [Technical record](trace.jsonl)
 

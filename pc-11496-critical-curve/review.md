@@ -2,6 +2,7 @@
 
 ## Scope and failure tests
 
+* The previous series encoded any real number with converging lower and upper bounds as a unique root. Such an encoding leaves the original evaluation problem in the bounds themselves. Equation (2) now displays the running bounds directly. The contribution is a certified stopping rule. The requested closed equation remains open.
 * The input is the critical Poisson mean on the symmetric line at unit jump rate. The auxiliary full finite sampler has a different start. The density theorem is what justifies its use for this question.
 * A sequence of increasingly accurate densities with unknown errors would leave a stopping problem. The upper certificate (3) is valid for **each** size and tilt. The lower one costs a separator. The convergence theorem and upper tail are used only to show the bracket can be closed. A fixed tilt for all tolerances has no such guarantee.
 * For two sites the determinant ratio after splitting is 4/3. Replacing it by its reciprocal fails even on the total event. The finite tests also check every atom, not just the total mass.

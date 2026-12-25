@@ -1,8 +1,8 @@
-# A solvable equation for the critical density on the line
+# A terminating algorithm for the critical density of symmetric activated random walk on the line
 
-## 1. Equation
+## 1. Finite bounds and stopping guarantee
 
-Take unit total jump rate, symmetric nearest-neighbour jumps, independent Poisson initial counts, and $0<\lambda<\infty$. Write $p=\lambda/(1+\lambda)$. All the coefficients below come from **finite** absorbing chains. The equation uses neither the speed of layer percolation nor unknown concentration constants.
+Take unit total jump rate, symmetric nearest-neighbour jumps, independent Poisson initial counts, and $0<\lambda<\infty$. Write $p=\lambda/(1+\lambda)$. All the coefficients below come from **finite** absorbing chains. The algorithm uses neither the speed of layer percolation nor unknown concentration constants.
 
 In the interval $[1,n]$ start one active per site and kill jumps out. Let $S_n$ be the final number of sleepers, $C_n(z)=\mathbb E z^{S_n}$. Define
 \[
@@ -13,12 +13,12 @@ Then the critical mean is
 \[
  \boxed{\quad\zeta_c(\lambda)=\sup_n l_n=\inf_{n,k}u_{nk}.\quad}       \tag{1}
 \]
-In particular it is the unique zero on $[0,1]$ of the explicit continuous nonincreasing function
+At each stage $m\ge1$ the running bounds are
 \[
- \sum_{n,k\ge1}2^{-n-k}
- \left((l_n-x)_+-(x-u_{nk})_+\right).                                 \tag{2}
+ L_m=\max_{1\le n\le m} l_n,\qquad U_m=\min_{1\le n,k\le m}u_{nk},
+ \qquad L_m\le\zeta_c(\lambda)\le U_m.                              \tag{2}
 \]
-Here $y_+=\max(y,0)$. The error on truncating the sum to $n,k\le m$ is at most $2^{1-m}$. More importantly, the root itself admits **certified, terminating enclosures of arbitrary accuracy**, even uniformly over the whole sleep parameter after compactification. A tail estimate on the value of a function by itself would not establish that claim.
+**Partial result.** For computable $\lambda>0$ and rational $\epsilon>0$, Section 4 gives a terminating algorithm returning rational endpoints $L,U$ with $L\le\zeta_c(\lambda)\le U$ and $U-L<\epsilon$. It also gives a finite enclosure for the whole compactified curve. The explicit formula or closed equation requested in PC-11496 remains open.
 
 A finite definition of the polynomials is as follows. A state has entries $-1$ for sleeping, $0$ for vacant, or a positive active count, with total absolute mass at most $n$. Use the leftmost active site. A singleton sleeps with probability $p$ and otherwise jumps. With company, skip ineffective sleeps and jump. Choose either direction with probability $1/2$, waking a sleeper on arrival. Write $T$ for transitions between active states and $R$ for transitions from them to stable states. If $e$ selects the all-ones start and $v_z(b)=z^{\sum|b_i|}$ on stable states, use
 \[
@@ -51,7 +51,7 @@ The lower bounds converge to $\rho$ by mean convergence. For the upper bounds ta
 \[
  C_n(z_k)\le z_k^{an}+A e^{-cn}z_k^n\le (1+A)z_k^{an}.
 \]
-For this fixed $k$, the right side of (3) has limsup at most $a$, so it is eventually below $b$. If $\rho=1$ the clipping already settles the upper side. This proves (1). In (2), below $\rho$ all negative terms vanish and some positive term survives. Above $\rho$ the signs reverse. At $\rho$ every term vanishes. The geometric majorant proves the stated uniform truncation bound.
+For this fixed $k$, the right side of (3) has limsup at most $a$, so it is eventually below $b$. If $\rho=1$ the clipping already settles the upper side. This proves (1). The finite bounds in (2) are nested, with $L_m\uparrow\rho$ and $U_m\downarrow\rho$. The individual estimates need not be monotone in the block length.
 
 ## 4. Exact stopping algorithm and the whole curve
 
@@ -59,7 +59,7 @@ For rational $p$ and positive rational tolerance $\epsilon$, start with $[0,1]$.
 \[
                      ((n+1)C_n(z_k))^h < z_k^{nj}.                   \tag{4}
 \]
-Use the same test for extra rational $z>1$ if desired. Stop once the endpoint difference is below $\epsilon$. Rational arithmetic suffices. By Section 3 every grid point strictly above $\rho$ and below 1 eventually succeeds. Equality at the root never needs to be decided. For computable real $p$ use outward rational bounds on the finitely many coefficients and strict inequalities with increasing precision, revisiting all earlier tests. Equivalently implement the following uniform version.
+Use the same test for extra rational $z>1$ if desired. Stop once the endpoint difference is below $\epsilon$. Rational arithmetic suffices. By Section 3 every grid point strictly above $\rho$ and below 1 eventually succeeds. If $\rho<1$, choose for the termination proof the first grid point strictly above $\rho$. Its distance to $\rho$ is at most one mesh. It is eventually certified or is the endpoint 1. Meanwhile $L_m$ eventually exceeds $\rho-\epsilon/3$. If $\rho=1$, the lower bound alone suffices. The algorithm never needs to decide equality at the critical density. For computable real $p$ use outward rational bounds on the finitely many coefficients and strict inequalities with increasing precision, revisiting all earlier tests. Equivalently implement the following uniform version.
 
 Couple all $p$ by the same jump arrows and a uniform random number in each gap just before a jump. With $j>0$ total inputs at a site the total number of emitted jumps after local stabilization is $j-\mathbf1\{U_j<p\}$, and with zero it is zero. This counts whether the gap before the $j$th jump contains a sleep. The response is nondecreasing in $j$ and nonincreasing in $p$. Iterating the arrival and response maps from zero gives the least jump counts: each round sends only legally possible jumps with the available inputs, and induction bounds the rounds by any stable counts. Thus the number lost at the sinks decreases weakly with $p$. Both $l_n$ and $u_{nk}$ increase weakly. At $p=0$ take $C_n=1$ and at $p=1$ take $C_n=z^n$. Continuity at 1 follows from the event that all $n$ sites sleep immediately, of probability $p^n$. At 0 the inverse exists. Formula (1) holds also at these endpoints with extended values 0 and 1.
 
@@ -76,8 +76,8 @@ Thus $0.125<\rho<0.52$ from just this example. The script checks these finite la
 
 ## References and scope
 
-* [Dickman, Rolla and Sidoravicius](https://arxiv.org/abs/0910.2725) for the early questions. The target here is the explicit equation alternative in [PC-11496](https://openrsi.foundation/openrsi-physics/commons/p/PC-011496/).
+* [Dickman, Rolla and Sidoravicius](https://arxiv.org/abs/0910.2725) for the early questions. The algorithm gives a partial answer to [PC-11496](https://openrsi.foundation/openrsi-physics/commons/p/PC-011496/).
 * [Levine and Liang](https://arxiv.org/abs/2110.14008), Theorem 1. [Hoffman, Johnson and Junge](https://arxiv.org/abs/2406.01731), Theorem 1.1 and Proposition 8.6. [Forien](https://arxiv.org/abs/2502.02579v2), Proposition 1.
 * Y. Shmalo, [determinant comparison](https://doi.org/10.5281/zenodo.24995811), Theorem 1.1, and [high sleep rate](https://raw.githubusercontent.com/yspennstate/critical-density-activated-random-walk-high-sleep-rate/7b6f42d61c9e8d01ee2b0618bf958ccccbb3400d/paper/main.pdf), Proposition 1.2 for the test. The argument uses recent preprints. No frozen benchmark score is claimed.
 * [Asselah, Rolla and Schapira](https://alea.impa.br/articles/v19/19-17.pdf) give small-rate bounds. [Taggi](https://arxiv.org/abs/2003.00932) already establishes continuity and slope control. Here compactness is used to produce terminating whole-curve enclosures.
-* Related submissions [#7470](https://github.com/OpenRSI-Foundation/physics-commons/issues/7470) and [#7518](https://github.com/OpenRSI-Foundation/physics-commons/issues/7518) concern finite edge diversion and large deviations of windows. The finite state elimination code is adapted from the latter. The contribution here is the computable upper certificate, the matching equation and the uniform stopping procedure. No new proof of the density theorem or determinant comparison is claimed.
+* Related submissions [#7470](https://github.com/OpenRSI-Foundation/physics-commons/issues/7470) and [#7518](https://github.com/OpenRSI-Foundation/physics-commons/issues/7518) concern finite edge diversion and large deviations of windows. The finite state elimination code is adapted from the latter. The contribution here is the upper certificate from finite blocks and the terminating enclosure procedure for the whole curve. No new proof of the density theorem or determinant comparison is claimed.

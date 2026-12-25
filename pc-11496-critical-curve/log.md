@@ -1,5 +1,11 @@
 # PC-11496 work log
 
+## Scope correction · 2026-12-25T20:17:39Z
+
+Following [the review](https://github.com/OpenRSI-Foundation/physics-commons/issues/7543#issuecomment-8075005724), the claim is now partial. The previous series has been removed and (2) records the running bounds. Section 4 spells out how the strict grid test terminates even if the threshold is a grid point. The original finite checks were rerun, with the same 20 absorption laws and 340 atom comparisons. Earlier entries and technical snapshots document the original version.
+
+## Original work
+
 25 December 2026, UTC. Selected steps at minute resolution.
 
 * 11:19–11:23. Matched the finite-rate question to the wired density theorem, the fixed upper deviation and determinant comparison. A bare large-volume limit gave no stopping certificate. Recorded the block tilt calculation. Switched to the lower bound with a spare site to minimize the dependencies.
