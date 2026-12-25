@@ -1,0 +1,5 @@
+no-exit cut factorizations 42
+conditional tables 804 bit assignments 86102 multisite blockers 54 strict last-bit bounds 271
+112 joint orthant inversions passed
+d 1 R 9 K 10 mean 1/1000 lone probability / mean: Bernoulli >= 236171/500000 piles <= 19/256
+d 2 R 16 K 17 mean 1/20000 lone probability / mean: Bernoulli >= 5266401/12500000 piles <= 1089/32768
