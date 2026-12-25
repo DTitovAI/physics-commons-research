@@ -1,0 +1,7 @@
+balanced counts: 4253 including zero colors. One-color control rejected
+M, vertices, color counts, column witnesses: 4 73 [36, 36] 4
+M, vertices, color counts, column witnesses: 12 705 [352, 352] 31
+M, vertices, color counts, column witnesses: 30 4421 [2210, 2210] 186
+h, J, illustrative exponent gain: 1 48 0.008004073
+h, J, illustrative exponent gain: 2 1500 0.000148944
+midpoint identity: 80 sample triples
