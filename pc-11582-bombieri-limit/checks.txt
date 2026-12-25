@@ -1,0 +1,6 @@
+560 exact sphere moments and 128 Gaussian point variances passed
+d_1 = 0.735758882343
+d_2 = 0.81201169942
+200 polynomial transplants, 36 scale comparisons and all four powers passed
+Circular mean including equal radii and 2401 scaled derivative samples passed
+Internal finite tests only. Convergence is a proof claim.
