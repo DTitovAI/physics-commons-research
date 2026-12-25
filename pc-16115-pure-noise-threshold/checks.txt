@@ -1,0 +1,7 @@
+Qubits 1 squared off-diagonal column 1
+Qubits 2 squared off-diagonal column 6
+Qubits 3 squared off-diagonal column 31
+Qubits 4 squared off-diagonal column 156
+Qubits 5 squared off-diagonal column 781
+Two-qubit product contact at 1/3 OK
+Integer base case m=48, growth, PPT comparison OK
