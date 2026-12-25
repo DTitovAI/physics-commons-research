@@ -1,0 +1,7 @@
+S3 with an extra trivial summand: 36 bond pairs and 216 assignments checked.
+disk 1 cross widths 1 and 2, supported inverse on 16 boundary words
+disk 2 cross widths 1 and 2, supported inverse on 256 boundary words
+disk 3 cross widths 1 and 2, supported inverse on 4096 boundary words
+Four winding sectors on sides 2,3,4.
+Phase, normalization, restricted support and transpose controls passed.
+Two invertible shear layers cancel on the interior on sides 6,7,8.
