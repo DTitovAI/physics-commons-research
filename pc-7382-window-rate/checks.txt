@@ -1,0 +1,6 @@
+Exact rational checks on wired paths of 2, 3, 4 sites and a 2x2 square
+Two legal schedules agree on 12 whole laws
+Pointwise determinant comparisons: 1512
+Total-mass tail comparisons: 402
+Full-window lower comparisons: 108 strict: 108
+No numerical check of an infinite-volume limit.
