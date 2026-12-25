@@ -1,0 +1,4 @@
+Three nonsinks, no loops, uniform on outgoing arcs, lambda=1.
+Accessible digraphs: 304 redirections: 1032 on cycles, exactly the strict top tails: 744
+Weighted loop tests, two orders, individual superharmonic inequalities: 216
+Exact finite-state checks passed. General graph result requires the proof.
