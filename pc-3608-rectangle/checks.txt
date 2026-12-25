@@ -1,0 +1,9 @@
+D=1, band [1,2], A=0.375
+k=0.6104141112 E=0.2121820110, endpoint mixture E=0.3000000000
+plateau on squared frequencies [1.1710900608, 2.5246487244]
+spectral recovery cases 297 max relative discrepancy 5e-11
+PASS: internal floating-point checks
+on-cut recovery, steps 256, max error 5.002e-06
+on-cut recovery, steps 1024, max error 3.127e-07
+on-cut recovery, steps 4096, max error 2.03e-08
+PASS: band endpoints, plateau and shoulders
