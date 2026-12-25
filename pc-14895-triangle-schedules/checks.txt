@@ -1,0 +1,5 @@
+K6 graphs 256 codegree tests 3465 nonzero joint corrections 1335
+reserved families 1580 double-hit cases 870 triple-hit cases 1580
+K7 graphs 4972 codegree tests 95571 nonzero joint corrections 37086
+reserved families 79450 double-hit cases 55125 triple-hit cases 79450
+degree budget tests 111 uncapped negative control passed
