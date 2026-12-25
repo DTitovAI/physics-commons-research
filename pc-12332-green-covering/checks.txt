@@ -1,0 +1,3 @@
+Circular means away from ties: 124 | contraction phases: 4096
+Weighted annular kernel tests: 84
+PASS radial Poisson bump identity at 12 parameter pairs and scalar estimates.
