@@ -1,0 +1,10 @@
+2730 direct comparisons, worst scaled discrepancy 3.8e-14
+N, sampled min |SH|, min |TH|, max normalized discrepancies from the two limits
+1000000 0.0497206 1.09012 0.094 0.023415
+1000000000000 45.4528 1.09932e+06 9.4e-05 2.2941e-05
+1000000000000000000 45448.5 1.09932e+12 9.4e-08 2.294e-08
+1000000000000000000000000 4.54485e+07 1.09932e+18 9.4e-11 2.294e-11
+At i, SH 68027.19, TH -1.18891e+12; static values -1, 1
+PASS: internal floating-point checks
+80 checks outside the driven linear subspace, max scaled error 5.47e-16
+PASS: third harmonic orthogonal contribution
