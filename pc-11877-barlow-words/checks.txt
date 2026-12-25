@@ -1,0 +1,11 @@
+base 12 24 54 [48, 144]
+mix 12 42 162 [36, 48]
+full 12 48 216 [36]
+strip 10 27 90 [18, 36, 42, 48, 54, 96, 144]
+strip 12 31 99 [18, 36, 42, 48, 54, 96, 144]
+strip 14 35 108 [18, 36, 42, 48, 54, 96, 144]
+strip 60 127 315 [18, 36, 42, 48, 54, 96, 144]
+all lateral forces, crossing loads, edge signs and six stress totals verified
+L=H, occupied, available 60 125840 216000
+L=H, occupied, available 120 937460 1728000
+L=H, occupied, available 240 7210100 13824000
