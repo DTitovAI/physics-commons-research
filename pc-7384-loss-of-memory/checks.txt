@@ -1,0 +1,6 @@
+cycle 3 particles 2 diameter 8/35
+cycle 3 particles 3 diameter 0
+cycle 4 particles 2 diameter 1457/4368
+cycle 4 particles 3 diameter 3/17
+cycle 4 particles 4 diameter 0
+Marked-location identities: 163 with repeated background sites: 89
