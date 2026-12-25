@@ -1,0 +1,21 @@
+# Internal review for PC-12331
+
+## Shared estimates and possible failure modes
+
+* **Sign of the variational inequality.** Rescale any competitor $f$ so that its $p$-mass under $\sigma$ equals one. Minimality of the energy then says that its geometric mean is at most that of $s$. Undoing the rescaling gives the logarithmic inequality in §1 with the displayed sign. A constant multiple of $s$ reduces (1) to $\log u\le u-1$. Multiplying both sides by $N$ puts the cost on the same scaled area as the local estimates.
+* **Dependence on the divisor.** The underlying bundle need not be a tensor power of a fixed bundle. Curvature fixes the frame norm locally up to a harmonic function. The integration by parts and the fixed partition on the base surface give a lower bound on the adjoint uniform over all possible twists. In particular the error from the partition is $O(N^{-1/2})$ in the estimate of the norm, while the curvature term stays bounded below. No global trivialization is used.
+* **Uniformity at the boundary of the cutoff.** Global Hölder applied directly to the mixed term would charge the whole $p$-mass $N$. A separate check uses Young's inequality with $d=|r-R|$. For $p>1$ write $|s|^{p-1}|u|=(|s|e^{-\alpha d/p})^{p-1}(|u|e^{\alpha(p-1)d/p})$. Its integral is at most a constant times $D_R$ by (7), since $\alpha(p-1)<\lambda$. For $p\le1$ the mixed term is unnecessary. The constants controlling the error are fixed before the ball radius is chosen.
+* **Existence of a radius.** For a unit atom at $r>5$, integrating the annular weight against $e^{-\delta R}$ over $R\ge5$ gives
+$$\frac{e^{-\delta r}-e^{-5\delta-\alpha(r-5)}}{\alpha-\delta}
++\frac{e^{-\delta r}}{\alpha+\delta}.$$
+For an atom at $r\le5$ the result is $e^{-5\delta-\alpha(5-r)}/(\alpha+\delta)$. Both are at most $(3/\alpha)e^{-\delta\max(5,r)}$ when $0<\delta<\alpha/2$. Integration against the mass gives the required estimate including the junction $r=5$. The cutoff is applied only for a bounded radius.
+* **Zeros and logarithms.** Negative moments are unnecessary for the maximum bound. At threshold $e^{-bj/2}$ the part of a shell where $s$ is tiny is bounded by (6). The random coefficient in §5 bounds the averaged log loss there by $\log 3$ pointwise away from the finite zero set. The worst possible tie in the scalar lower bound occurs at $h/s=4/3$. Exceptional phases have measure zero. No division at the zeros themselves is used.
+* **Order of limits.** The exponent is fixed first. All cutoffs and the lower threshold on $N$ may depend on this exponent. The maximum estimate would not follow from comparing powers and logarithms uniformly down to exponent zero.
+
+## Separation and scope
+
+The assertion includes all global minimizers and every fixed positive exponent. A logarithmic integral bound alone permits close pairs. An exponent one in the sublevel law would even allow the local model $F(z)=z^2$. In (12) the strict gap $\gamma-(l-p)\ge p/2$ avoids endpoint divergence at every step. The large-amplitude bound includes the circle passing through the origin. Once the exponent reaches two, using an entire small disk instead of the value at a single point gives a uniform positive derivative.
+
+A second way to check the last step is by contradiction. If the scaled zero separation approached zero in increasing degrees, the bounded second derivative of the centered component would force the first derivative at the first zero to approach zero by the Taylor formula at the second zero. For an exact double zero it vanishes from the outset. On a small fixed disk the area-to-squared-maximum ratio would then be arbitrarily large by first choosing the radius small and then the derivative small. This contradicts (11). Bounded degrees are covered separately by the no-collision theorem in the cited source. No covering assumption enters the argument.
+
+The tests of powers use rational arithmetic, while the scalar averages and toy local models use floating point. No bound uniform in the exponent, exact spacing constant or identification of the limiting lattice is claimed. The comparisons concern the two cited papers and the catalogue. No independent priority or expert confirmation is assumed.

@@ -1,0 +1,14 @@
+p = 1/1000 | iterations: 3998 | last power: 2
+p = 1/10 | iterations: 38 | last power: 2
+p = 1/3 | iterations: 10 | last power: 2
+p = 1 | iterations: 2 | last power: 2
+p = 19/10 | iterations: 1 | last power: 2
+p = 2 | iterations: 0 | last power: 2
+p = 7/2 | iterations: 0 | last power: 2
+Phase-average sample inequalities: 708
+local pair h = 1.0 | necessary K at r=0.001 >= 3.13532
+local pair h = 0.1 | necessary K at r=0.001 >= 307.969
+local pair h = 0.01 | necessary K at r=0.001 >= 25963.6
+local pair h = 0.001 | necessary K at r=0.001 >= 785398
+local pair h = 0.0 | necessary K at r=0.001 >= 3.14159e+06
+PASS sampled phase estimates, rational exponent steps and local degenerations.
