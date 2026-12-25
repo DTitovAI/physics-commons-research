@@ -1,0 +1,4 @@
+disk-cut and triple constraints checked on 1600 rational diameter pairs
+rigorous density enclosure: (0.85327608831, 0.85327608832)
+independent Lobachevsky-series comparison 0.853276088318
+tetrahedral refinement: all 289 interior sites have six unit neighbors
