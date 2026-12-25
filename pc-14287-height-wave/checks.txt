@@ -1,0 +1,4 @@
+exact integer comparisons of three inverse formulas: 240
+auxiliary six-site inverse response against exact covariances: 36 entries
+linear first-mode rectangle and higher modes: 3 radii, 81 phases each
+Checks are finite diagnostics only. They do not certify a radius of coexistence.
