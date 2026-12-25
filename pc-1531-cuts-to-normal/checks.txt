@@ -1,0 +1,3 @@
+window and exchange checks [('far cuts', 39535), ('middle cuts', 132506), ('path arrays', 29573), ('two-sided exchanges', 4368), ('unit-slope cuts', 81)]
+one-cost resampling 561 threshold pairs, strict 527 endpoint-only test misses change 1/2
+tail and fourth-moment checks 100, rare-edge checks 200, partitions 9745, smooth cutoff OK
