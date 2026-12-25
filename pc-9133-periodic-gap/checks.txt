@@ -1,0 +1,5 @@
+1200 pullback, cost and support tests passed, including zero inputs
+Omitting the phase is detected in 1107 tests
+15 mixed angular moment tests passed
+Multiplicity examples and 1080 inverse disk inclusions passed
+Internal checks only. Compactness and strict asymptotic gain require the proof.
