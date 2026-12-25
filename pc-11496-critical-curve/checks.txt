@@ -1,0 +1,8 @@
+lambda 1/10 n 4 lower 229349344825845385387/1826136366817620201265 upper, z (Fraction(13, 25), Fraction(8, 1))
+C4 ascending ['177224492345750691875/365227273363524040253', '149762976093285995625/365227273363524040253', '858833541703604125/8907982277159122933', '1050439000/130116635849', '12/55387']
+lambda 1/4 n 4 lower 2378096038114/9622765612405 upper, z (Fraction(18, 25), Fraction(8, 1))
+lambda 1/2 n 4 lower 1525226341/4076724295 upper, z (Fraction(22, 25), Fraction(8, 1))
+lambda 1 n 4 lower 63403555238/124125237005 upper, z (Fraction(99, 100), Fraction(16, 1))
+lambda 3 n 4 lower 782613678788857/1156283133379220 upper, z (1, None)
+20 absorption laws, reversed schedules, determinants and no-exit checks passed
+atom-by-atom split checks 340
