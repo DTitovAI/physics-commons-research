@@ -1,0 +1,3 @@
+Exact lazy-kernel tests: 16 cubes, dimensions 1 to 3
+Interior and exterior coefficient pairs: 1514
+Both balances, rim signs and surviving mass bounds passed.
