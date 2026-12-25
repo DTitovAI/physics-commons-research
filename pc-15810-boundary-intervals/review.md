@@ -1,0 +1,14 @@
+# Internal review of PC-15810
+
+## Attempts to break the example
+
+1. **Which parent?** A gap for some parent built from a circuit would leave the regional-image requirement in doubt. Section 2 computes the two-site projector for every boundary control. The mismatch subspaces are invariant since all controls are diagonal and the target projection is supported on matched signs. The comparison to the square parent has the needed direction, and the ground spaces agree. At $J=0$ the boundary obstruction vanishes, as expected.
+2. **Uniformity in boundary conditions.** The single-neighbour influence bound is independent of the fields. At a pinned boundary there are fewer update variables, which cannot increase the row or column sum. The distance estimate uses both the loss of one old disagreement and the number of neighbours it influences. The coupling rate is one per edge.
+3. **Could marginalizing the off-path signs remove the signal?** Conditional covariance alone does not suffice. The second term of total covariance has the right sign by association of the marginal and monotonicity of both conditional means. As a separate check, for opposite-leg coupling only, multiplying the elementary two-state kernels directly gives the exact signal $t^w$. The integer enumerations reproduce that value and its odds ratio on five finite rectangles.
+4. **Normalization and quantum decompositions.** A common rescaling of all four entries disappears from the mixed difference. An operator supported away from either marked port has cancelling diagonal entries regardless of off-diagonal elements. In the sector test all four vectors survive the projection unchanged.
+5. **Topology.** The two copies of a loop edge are flipped together. At each touched vertex exactly two bits change. This preserves the parity and copy constraints. The face and incidence ranks in the finite tests give the same multiplicity as the spanning-tree count. A projector onto a single chosen loop state would give a different parent.
+6. **Geometry.** The shorter distance through the bulk is of order $w$, and exponential decay in that metric is compatible with the lower bound. The required boundary metric is intrinsic. Both side lengths grow in the contradiction, so no fixed-width hypothesis is used. Bounded-aspect families deliberately fail to give a contradiction by this test.
+
+## Comparison
+
+The sufficient Gibbs and factorization directions in the cited papers use different hypotheses. The earlier cylinder witnesses and inner-ball trace-norm tests linked in Section 5 do not supply the combination of the regional-image gap, local invertibility, the intrinsic metric obstruction for growing rectangles and the projected extension proved here. This is a scope comparison, without a claim of exhaustive priority or external verification.
