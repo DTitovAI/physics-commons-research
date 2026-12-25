@@ -1,0 +1,6 @@
+boundary window and orbit, h = 1 reduced words: 750
+disjoint scales and end margins, h = 1
+boundary window and orbit, h = 2 reduced words: 750
+disjoint scales and end margins, h = 2
+24 diameter-tail comparisons and 3 depth-only failure controls
+strict factorial gains at two sample block sizes
