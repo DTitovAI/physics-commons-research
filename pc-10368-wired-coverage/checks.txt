@@ -1,0 +1,9 @@
+Exact target, input size, sleep probability and marking tests per order: 432
+side  16  Gcc 1.209352843  mean-exit 6.48316682  A/log(side) 1.933520
+side  32  Gcc 1.209386553  mean-exit 8.17490396  A/log(side) 1.950393
+side  64  Gcc 1.209388926  mean-exit 9.90183355  A/log(side) 1.968670
+side 128  Gcc 1.209389084  mean-exit 11.64744211  A/log(side) 1.984911
+side 256  Gcc 1.209389094  mean-exit 13.40268549  A/log(side) 1.998528
+side 512  Gcc 1.209389095  mean-exit 15.16282330  A/log(side) 2.009769
+last dyadic slope 2.099690   predicted 2.105591
+OK. Finite diagnostics only.
