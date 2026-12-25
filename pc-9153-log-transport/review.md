@@ -1,0 +1,18 @@
+# Scope and adversarial checks
+
+[PC-9153](https://openrsi.foundation/openrsi-physics/commons/p/PC-009153/) asks about every admissible prescribed density, an ordered sum, the square reference and a limit at order $N$. The proof uses [OpenAI's planar Gaussian theorem](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Universal-optimality-of-the-triangular-lattice-September-23-2026/paper.pdf) and [Lauritsen's uniform equality](https://arxiv.org/pdf/2103.07975#page=3). The same padded Gaussian comparison (P) is proved in the companion PC-2821 argument. No nonuniform-marginal theorem is assumed.
+
+## Tests of the lower bound
+
+* For the dilate $\rho_a(x)=a^{-2}\rho(x/a)$, $F_N$ shifts by $-N(N-1)\log a$ and $N^2I$ by $-N^2\log a$. Consequently $c_N$ shifts by $+\log a$, exactly as predicted by the entropy term. The unordered factor and an entropy sign reversal fail this check.
+* Square integrability can fail. In polar coordinates take $\rho(r)=\pi^{-1}r^{-2}(\log(1/r))^{-3}$ for $0<r<e^{-1}$ and zero elsewhere. With $u=\log(1/r)$ the radial mass is $2u^{-3}du$ on $[1,\infty)$, of integral one. The positive log of the density is $O(u)$, while any positive extra power of the density has an exponential factor in $u$. Thus this compactly supported example satisfies (1) but belongs to no $L^{1+\epsilon}$. Equation (5) takes the difference locally before integration. The upper envelope for the negative part at large $t$ uses only the entropy tail.
+* In obtaining (5) all Jensen steps precede the density limit. The radius sent to infinity last is the discarded boundary margin. Sending it to infinity at fixed window size would empty the inner square. No uniform estimate in $t$ for the padded period error is used.
+* The uniform constant has two independent normalization checks. The finite torus identity includes the regular self term, even for a one-point square. Numerically the heat integral is also compared with the derivative at zero of the full covolume-one triangular Epstein series $\sum_{v\ne0}|v|^{-s}$. For this control the factorization is $6a^{-s}\zeta(s/2)L(s/2,\chi_{-3})$ with $a^2=2/\sqrt3$. It gives $\log a-\tfrac12\log(2\pi)+\tfrac12\log 3-\tfrac32(\log\Gamma(1/3)-\log\Gamma(2/3))$. This comparison is diagnostic only. The limiting proof uses the Green function directly.
+
+## Tests of the upper bound
+
+* Replacing a coordinate with a sample from the full new density would generally give the wrong marginal. The fresh sample is from the normalized excess. Its $1/b_i$ is canceled by the probability of the replacement event. Conditional on that event the fresh sample is independent of all other final positions, even for an originally correlated sample.
+* The local count can jump at every integer mass in a region of positive measure. Keeping both possible values in (9) handles the jump, including zero when $m=1$. The limits send $N$ to infinity before taking large $L$. No convergence rate uniform in the local particle count is used.
+* Independent sampling of the whole first remainder could cost order $r_0\log N$ per particle. The multilevel construction uses (11) to sum the smaller diameter costs. Distant fractional masses on opposite sides of persistent grid boundaries need never meet. The final independent block has integer mass and is controlled using the original log moment. Exact total and each marginal follow before the passage to any limit.
+
+[check.py](check.py) tests finite identities. Its dyadic and marginal examples concern the count and probability bookkeeping. No finite check establishes the limit. The proof and priority remain subject to external review.

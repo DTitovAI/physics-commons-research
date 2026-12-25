@@ -1,0 +1,6 @@
+Green regular part versus independent full Epstein derivative: -1.3211174284
+6 density dilations passed. The unordered factor and reversed entropy sign fail.
+9 Gaussian convolution checks passed
+143 exact marginal tests passed
+8 dyadic mass ledgers passed, including the final integer remainder
+Convergence and the entropy extension still require mathematical review.
