@@ -1,0 +1,5 @@
+FK comparisons 672
+bundle comparisons 147
+missing series term detected 544
+outside conservative disc 336
+theta identities 140
