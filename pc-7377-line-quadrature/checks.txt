@@ -1,0 +1,4 @@
+Exact potential, current, tent and cumulative identities: 160 paths.
+Necessary last-bit checks at visited vacant sites: 408
+Signed excursion arrays checked: 16807
+Rational reference density 3/5 is illustrative. No asymptotic claim is simulated.

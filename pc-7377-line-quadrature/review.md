@@ -1,0 +1,18 @@
+# Scope and internal checks
+
+## What the proof must cover
+
+The source is any bounded open set with null boundary. The question involves the whole lattice, every vanishing mesh, bounded continuous tests, and the same constant as the visited point-source set. The line comparison is for a fixed deterministic input with a uniform bound on its mass and range. Its probabilities may be bounded uniformly in the input. A separate counting argument in Section 6 permits all the mesh inputs of one given set on the same stacks. Extending the estimate simultaneously over all spatial inputs of order n would require a different argument.
+
+The finite-volume convention is substantive. Without it, testing only integrable functions on an unrestricted open set need not even give the constant tests. In dimension one the whole line admits only the zero integrable concave function and would pass vacuously. It cannot represent the indicated finite weak limit. This issue is also discussed in Section 6 of Shmalo's aggregate preprint.
+
+## Checks designed to find failure
+
+1. **Wrong density.** The visited interval is distinct from the set of terminal sleepers. HJJ Corollary 8.9 bounds the visited interval. In higher dimensions it is the pair of ball inclusions in Shmalo's Theorem 2 that is used. Stationary density alone would not identify the requested constant.
+2. **Wrong replay law.** Conditioning the inside stacks on realized boundary deliveries is unjustified. For each pair of deterministic counts the coupled isolated event is bounded unconditionally. A union over counts covers the realized event. The stage in company uses only unused instructions after the deterministic-input legal filling procedure. No conditional independence from the original exterior is invoked.
+3. **Losing the current correction.** As a cross-check, any single right jump contributes +1 to the outgoing imbalance at its departure site and sends one unit of net current across its right edge. On the left edge their current contribution is zero. These two changes reproduce precisely the two changed first differences of the jump field. A single left jump reverses the roles of the two edges. The signed factor of two is essential.
+4. **Sampling across an interface.** For a unit atom at zero with density 3/5 the half-width is 5/6. The value of the potential at zero is 5/12. The tent average at zero is 7/12, strictly smaller than 3/5. Replacing it by a pointwise saturated value fails the second-difference test. At a genuine contact two components can touch. Section 7 only gives uniqueness modulo null sets.
+5. **Signs and tails.** The positive excursion uses a lower bound on the sum of second differences, followed by summation *to the exit*. For the negative excursion the saturated tent gives the upper bound instead. Both endpoint tails are constant after subtracting the fluctuation. The measurable case with infinitely many components uses a single supporting line on each interval and summation of the integrable tests. Empty input gives identically zero output.
+6. **Limits.** At a fixed requested accuracy take the interval fraction and the density slack small before taking the system size large. A union over inputs near a fixed null boundary costs subexponential entropy. The vanishing-cell replacement uses tightness, so no global uniform continuity assumption is added.
+
+The standard-library checks compute the exact current and potential identities, a suppression test and both signs of the discrete comparison on finite examples. The test density is illustrative. Neither the HJJ estimates nor either Shmalo preprint is verified by this computation. No claim of external validation or priority over related consequences of earlier work is made.
