@@ -1,0 +1,4 @@
+1080 translated polynomials, local scales and disk areas passed
+Exact one-point sphere values at 9 exponents passed
+1350 finite power-sum and distortion tests passed, including powers below one
+Disk normalization and rate balances passed. No infinite-size claim is tested numerically.
