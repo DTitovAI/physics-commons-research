@@ -1,0 +1,12 @@
+Bridge variance divided by its cubic equivalent
+t=0.1  0.997755111118
+t=0.01  0.999977500512
+t=0.001  0.999999775000
+t=0.0001  0.999999997750
+Constant drive. Expected gamma/T 2, drift -0.6, entropy rate 0.72
+s=10000  two gaps 2.000265040  one cut 2.000806705  drift -0.600030005  rate 0.720326434
+s=100000  two gaps 2.000026500  one cut 2.000080667  drift -0.600003000  rate 0.720032640
+s=1000000  two gaps 2.000002650  one cut 2.000008067  drift -0.600000300  rate 0.720003264
+s=10000000  two gaps 2.000000265  one cut 2.000000807  drift -0.600000030  rate 0.720000326
+36 cases, maximum absolute error at s=1e8 4.81404e-07
+PASS. Analytic diagnostics in exact-law examples, no trajectory data.
