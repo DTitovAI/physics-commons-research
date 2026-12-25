@@ -1,0 +1,6 @@
+side 3 mass 2 punctured tail 32/39
+side 3 mass 3 punctured tail 4/13
+side 4 mass 2 punctured tail 2259/2378
+side 4 mass 3 punctured tail 790/1189
+side 4 mass 4 punctured tail 6/29
+Exact pin comparisons: 162 bounds below one: 126
