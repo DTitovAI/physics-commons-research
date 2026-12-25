@@ -1,0 +1,4 @@
+t = -1.7 shift error at j = 12,16,20,24 4.93e-03 3.15e-04 1.97e-05 1.23e-06
+t = 0.5 shift error at j = 12,16,20,24 1.37e-03 8.83e-05 5.53e-06 3.45e-07
+t = 1.4 shift error at j = 12,16,20,24 3.78e-03 2.43e-04 1.52e-05 9.52e-07
+PASS finite Fourier identities and signed limits. The general proof is analytic.
