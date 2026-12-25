@@ -1,0 +1,4 @@
+16 angular means passed, including centers near the rim
+9 disk kernel quadratures passed and detected the wrong radial exponent
+800 disk covariance, translation, distance and moment tests passed
+Area, inner radius and rate checks passed. Limit and uniformity require the proof.
