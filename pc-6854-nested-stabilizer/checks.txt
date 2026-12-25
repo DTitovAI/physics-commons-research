@@ -1,0 +1,4 @@
+Volume, stage, ratio and distance checks: 257 stages
+Small prefix pullbacks against all one-generator codes: 378
+Outer edges after eight coronae: 257045
+Cycle routing truth-table entries: 3632
