@@ -1,0 +1,3 @@
+window and exchange checks [('far cuts', 39535), ('middle cuts', 132506), ('path arrays', 29573), ('two-sided exchanges', 4368), ('unit-slope cuts', 81)]
+two torus parities [('no full-only internal edge', 210), ('path endpoints checked', 145), ('paths', 331), ('torus comparisons', 320)]
+forced long path 64 internal full-only edges, 96 far cuts
