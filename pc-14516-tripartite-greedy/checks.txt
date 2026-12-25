@@ -1,0 +1,5 @@
+Strict power comparisons OK
+part size 2 blocks 16 max link-count change 2
+part size 3 blocks 512 max link-count change 2
+All final-set distributions agree for 16 six-vertex blocks
+All 43 five-proposal count probabilities agree exactly
