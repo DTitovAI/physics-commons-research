@@ -1,0 +1,6 @@
+Odd-count selectors including a central particle: 7896 exact tests passed.
+Negative powers, diagonal convention and coincident test passed.
+Exterior and boundary points at several scales passed.
+Shell scaling, balanced exterior powers and multiplier lower tests passed.
+Integer collar adjustment and nonsummable tree control passed.
+Finite consistency checks only. No test of the infinite-volume theorem.
