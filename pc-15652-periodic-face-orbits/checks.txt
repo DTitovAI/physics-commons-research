@@ -1,0 +1,4 @@
+Prefix sum and squared coordinate bounds through dimension 120: OK
+36 simplex contact systems including m=1 and d=1: full rank
+Indefinite Schur term, three labels, large independent shifts: OK
+Anisotropic nonvertex cases: OK
