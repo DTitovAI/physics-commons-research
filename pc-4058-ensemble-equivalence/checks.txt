@@ -1,0 +1,5 @@
+Exact fixed counts, marginals and all 765 inclusion inequalities passed.
+Long-scale point diagonal removed using actual n. Fixed-background substitution fails.
+Five exponent regimes including d-s>4. Dual scaling and corrected Gaussian norms passed.
+Poisson offset, chemical sign, canonical restriction and conditioning cost passed.
+Finite consistency checks only. No test of the infinite-volume theorem.
