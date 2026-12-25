@@ -1,0 +1,9 @@
+Exact height, joint clearance derivative and radius sign tests: 72 sizes
+Periodic contacts, six opened edges and upward triangles: N=12..50
+Normal simplex and strict satellite size bounds: k=2..40
+N=12, base orbits=88, upward triangles=63, joint gap 0.00145254
+N=17, base orbits=133, upward triangles=93, joint gap 0.00117322
+N=32, base orbits=268, upward triangles=183, joint gap 0.000711683
+N=51, base orbits=439, upward triangles=297, joint gap 0.000469971
+Numerical planar tangencies and periodic nonoverlap within 1e-11: OK
+Numerical satellite equations and interior tests: 15 cases passed

@@ -1,0 +1,18 @@
+# Scope and internal checks
+
+## What the statement requires
+
+[PC-9752](https://openrsi.foundation/openrsi-physics/commons/p/PC-009752/) asks for each fixed dimension at least four, permits unequal positive radii and tests motions in the specified periodic cell, including volume-nonincreasing changes of cell shape. The original [Dennis–Corwin paper](https://arxiv.org/abs/2006.11415), in particular its discussion immediately before the conclusion and Supplement III, motivates the dimension question. The present construction uses a different bridge and a normal simplex. It does not rely on a numerical rigidity conclusion from another paper.
+
+## Attempts to break the construction
+
+1. **Flat strips.** A flat outer site can move outward by itself to first order. Mere axial contact counts do not prove rigidity. Section 5 keeps the first variation of the slopes. The appendix checks the sign independently by a positive force on every preserved edge. Reversing the bend would destroy the downward resolvability of the loads. The stress proof and limit proof use the same geometry but distinct rigidity arguments.
+2. **Joining the strips.** Solving the spoke equations alone can leave gaps in the outer chain. Equation (3) enforces these contacts. Independently, for two base radii $a,b$, height $H$ and $T=a+b$, the tangent upper radius and horizontal increment are
+   $s=T(\sqrt{1+H^2/(ab)}-1)/2$ and $a+(a-b)s/T$. These expressions follow by subtracting the two squared spoke equations and then substituting. Their derivatives give the same tridiagonal equations including the two endpoint corrections. The adjacent sites belonging to different strips across a corner would cause overlaps if the sign in Section 4 were reversed.
+3. **Shearing the cell.** Plain perpendicular stacks allow relative slides. Root contacts at a largest column restrict the normal trace. Satellite contacts force $v_i+Mp_i$ constant on the entire planar lift. The plus sign matters. The velocity of the copy at $t_1-t_j$ has horizontal part $M^t(t_1-t_j)$. Subtracting it in (7) gives $+M(z-p_i)$ against $t_j$. Periodicity then gives $2Ma=0$, whereas subtracting one of those two period contributions would leave shear uncontrolled.
+4. **Overlaps among satellites.** Selecting both orientations would place some flat centroids only $1/\sqrt3$ apart. For $k=2$ this is already smaller than $2s_0$. One orientation preserves the entire connected carrier network while giving separation at least one.
+5. **Order of choices.** First fix $d$ and $N$. Take the bend small enough for this finite cell, then let $N$ increase. There is no claim of a uniform deformation radius. A more explicit selection, if desired, is to try positive dyadic bends in decreasing order and isolate the local tangent solutions near the flat one. With algebraic inputs, the distance, symmetry, positive-stress and containment conditions are finite real algebraic tests in a bounded neighborhood. The proof of existence uses the implicit function theorem directly.
+
+## Calculations and limits
+
+The script tests exact derivative signs, the periodic edge inventory, the finite quotient of the triangle graph and normal simplex identities. It also uses floating-point tangency equations, with a prescribed bend for four planar sizes and fifteen satellite test cases. These are diagnostics. Connectivity across the full cover and rigidity against every admissible motion are analytical conclusions in the proof. No uniform elastic modulus, equal-size result or all-supercell claim is submitted. There is no independent assessment of this proof here.
