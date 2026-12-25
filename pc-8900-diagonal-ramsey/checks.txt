@@ -1,0 +1,2 @@
+Mixed coefficient tests: 17304 with nonzero leading term: 652
+Exact summed rotation derivatives: 160 passed
