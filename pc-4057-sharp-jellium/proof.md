@@ -65,7 +65,12 @@ $$
 $$
 Indeed the finite free energy $-\beta^{-1}\log[(N!)^{-1}\int_{D_L^N}e^{-\beta H}\,dx_1\cdots dx_N]$ is the infimum of $\mathbb E H+\beta^{-1}(D_{\rm KL}(\mathcal Q\Vert\Pi_{D_L})-V)$ over laws $\mathcal Q$ supported on exactly $N$ points. This is the Gibbs variational formula including the Poisson factor $e^{-V}$.
 
-Both infima are finite. For a test law translate the grid of unit cubes by a uniform phase and put an independent uniform particle in every cube. Conditional on the grid, the intensity is exactly one, ordered pair density at most one, and the entropy on a cube of side $r$ is at most the number of intersected cells by restriction (cost one per cell). The variance of $X(f)$ is bounded by $\min(\|f\|_2^2,C_d\|\nabla f\|_2^2)$ by summing cell variances and using the cube Poincaré inequality. Applied to $g_t$, these two bounds are $O(t^d)$ and $O(t^{d-2})$, giving finite $A$. The opposite bounds follow from positivity in (2).
+Both infima are finite. For a test law translate the grid of unit cubes by a uniform phase and put an independent uniform particle in every cube. Conditional on the grid, the intensity is exactly one, ordered pair density at most one, and the entropy on a cube of side $r$ is at most the number of intersected cells by restriction (cost one per cell). The variance of $X(f)$ is bounded by $\min(\|f\|_2^2,C_d\|\nabla f\|_2^2)$ by summing cell variances and using the cube Poincaré inequality. For the even Gaussian $g_t$ we have $g_t*g_t=G_t$. Evaluation at zero and integration by parts give
+$$
+\|g_t\|_2^2=G_t(0)=1,\qquad
+\|\nabla g_t\|_2^2=-\Delta G_t(0)=2d/t^2 .
+$$
+Thus $\mathbb E|X(g_t)|^2\le C'_d\min(1,t^{-2})$. On $[1,\infty)$ the contribution to $A$ is bounded by a constant times $\int_1^\infty t^{-3-s}\,dt=1/(s+2)$ for $s>-2$. The interval $(0,1)$ occurs in $J$ only for $s<0$, when $\int_0^1 t^{-1-s}\,dt=-1/s$. Hence $A$ is finite. The opposite bounds follow from positivity in (2).
 
 For general density change variables to $y=\rho^{1/d}x$. The limits per original volume are
 $$
