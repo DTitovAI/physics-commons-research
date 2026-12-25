@@ -1,0 +1,5 @@
+254 polygon supports and 800 chord, area and bisector checks passed
+12 polar integrals passed. The half-area normalization fails all 12.
+7 direct versus reciprocal theta comparisons passed
+Tetrahedron ordered-pair convention and 16 empty-cap checks passed
+The local limit and energy comparison use the proof, not a finite sample.
