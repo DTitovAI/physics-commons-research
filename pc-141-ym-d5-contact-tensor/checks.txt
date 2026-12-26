@@ -1,0 +1,15 @@
+D5 Dirichlet side 2 linearized Gaussian, cross 0 traceless variance 7/4
+boundary ((0, 0, 1), 0) linear variance one color 61/288
+boundary ((0, 1, 0), 0) linear variance one color 61/288
+boundary ((0, 1, 1), 1) linear variance one color 61/288
+boundary ((1, 0, 1), 0) linear variance one color 61/288
+48 signed permutations x 3 shear entries, exact quaternion comparison passed
+9801 Fourier lift tests passed
+lag-six Poisson identity, exact near-pole and regular tests passed
+N=4 zero mode removed, position vs Fourier d, o, gamma: 0.7486458333333329 0.11786458333333323 0.40169270833333337
+midpoint illustration only, N, alpha, gamma, z: 16 0.6206398324369624 0.4355847678609488 1.6881011983396697
+midpoint illustration only, N, alpha, gamma, z: 32 0.6208708685107079 0.4352808229495422 1.6890047555684204
+midpoint illustration only, N, alpha, gamma, z: 64 0.6208994182260614 0.43524287589463345 1.6891172169739752
+N 1024 outward bounds on z squared: 1461646266978571452698/516083466927613752807 735224166442877875873/255806600392978940436
+z in units 1/10000: 16829 16954
+certified: 1.6829 < z_contact < 1.6954
