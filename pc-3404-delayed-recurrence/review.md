@@ -1,0 +1,13 @@
+# Internal review of PC-3404
+
+**Can the wrong estimate make the orthogonal face absorbing?** Yes, if the estimate is supported on the target while the true state is stationary on a different measurement eigenspace and the feedback vanishes. Such a pair fails (2). Matched orthogonal histories are allowed. After the first delay, failure to leave the small population region forces the actual drive close to the frozen drive. A strictly positive integrated observation forces a crossing. For $H_0=0$, $u_*=0$ the wrong pole makes the test singular in the qubit example.
+
+**What if measurement is inefficient or the record is atypical?** The unnormalized evolution includes the Itô correction even on a test record of slope zero. The remaining completely positive term is multiplied by $\kappa-a^2\ge0$. Both inputs are advanced along a single realized record and common control. Separate normalizations change only the comparison scalar. Validity for an open tube follows from the deterministic transformation and trace lower bound. The martingale change of measure is only over a finite interval with bounded integrand.
+
+**Does reaching a good instantaneous state suffice?** The prescribed path lasts a full delay beyond the entry bound and holds the population up throughout that delay. Its switch time is computed from the starting history. The probability estimate is uniform without compactness of the history space. The large slope is a witness in record space. It is never applied as a feedback pulse.
+
+**Could an old nonzero control invalidate the square root calculation at zero?** The smoothing error is uniformly small on each finite stopped interval. The delayed drift cancels against the moving integral before the smoothing limit. The exit estimate uses the true population. The full history error includes the observer via (8).
+
+**What happens after an exit?** A mere probability of staying would give no exponential rate. The weighted exit expectation in (6) is strictly below one on the smaller entrance set by (11). Multiplication by a geometric waiting moment remains below one after decreasing the exponent. All constants can depend on the fixed delay. The global exponent need not be close to the local one.
+
+**Numerical and analytic checks.** [The program](check.py) bounds exponentials by rational series tails and uses an integrated polynomial identity for the upper bound on pi. It checks the local drift, exit, observability and slope margins, sample generator identities and the dark-pole test. The stochastic and all-history conclusions rest on the proof. The tests do not certify a practical convergence time. No independent review is claimed.

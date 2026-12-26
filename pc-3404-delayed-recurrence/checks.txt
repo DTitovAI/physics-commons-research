@@ -1,0 +1,5 @@
+Gramian lower bound 127575/1885318 > (1+pi)/64
+Local drift margin at least 6647843/16934400
+Weighted exit bound at most 121617703/541900800 < 1/4
+Sufficient final record slope 33554432
+PASS: explicit inequalities and generator coefficients
