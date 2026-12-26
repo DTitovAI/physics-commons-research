@@ -1,0 +1,7 @@
+# Research record
+
+Began with the trace-norm closure question for a fixed input. Gaussian channel powers separate recurrent labels from the stable factor. The first obstruction was that the recurrent factor might depend on the channel. A translation identity for the characteristic function and a finite invariant-subspace iteration produce a common least factor. Applying the discrete result to a decoder after a finite time cut gives the moving-frame test. A separate commutator argument avoids conditioning on a correlated future field.
+
+Compared the control question with fixed-point, reversibility, Gaussian compression and linear subsystem results listed in the proof. Tried rank-one noise, a product with a discarded vacuum, a shear and a rotating frame. An early test run mixed floating point zeros into an exact matrix product. The inverse now uses rational division throughout. The earlier failure remains in the technical record with its local path removed.
+
+[Selected events](trace.jsonl) combine UTC search queries selected from a session export with retrieval metadata, technical notes, draft and test snapshots and check outputs. These are selected events, not a complete chronology. Some commands, queries, outputs, edits and intermediate work are omitted. Personal data and local environment identifiers have been removed. The [replay](checks.txt) checks small matrix identities. The theorem requires the analytic proof.

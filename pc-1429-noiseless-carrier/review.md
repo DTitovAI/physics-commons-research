@@ -1,0 +1,15 @@
+# Internal review of PC-1429
+
+## Requirements
+
+The [catalogue question](https://openrsi.foundation/openrsi-physics/commons/p/PC-001429/) fixes a normal plant state, finite Gaussian controller and inaccessible Markovian plant ports. Exact return is in trace norm of the unconditional plant. §§2–4 treat one fixed input without assuming purity, a nonzero cumulant, or even finite energy. §5 checks the specified return including displacement. §§6–7 exclude it for time-dependent linear dynamics whenever the required canonical factor is lost, regardless of stability. Regular independent-increment fields suffice. The commutator version in §6 also states the regularity needed for correlated Gaussian inputs.
+
+## Adversarial checks
+
+* Could a known mixed state require only a single commuting variable? In §2 the translation test can leave a single such direction, but invariance under the recovered bilinear form is essential. For an equal mixture displaced by plus or minus one in position, the characteristic function has a cosine factor. A translation preserving its zero set continuously must have zero position component. The momentum direction then maps out of the hyperplane. The rational test checks this example in two coordinate frames. Products with a lossy vacuum rule out requiring noise protection on every mode.
+* Could the powers of a fixing channel mix a stable part into a genuinely non-Gaussian marginal? For a peripheral vector the added noise vanishes by recurrence. A second way to check the splitting is to evaluate the cross symplectic form along the powers. It stays constant by complete positivity but tends to zero by stability of the other factor. No eigenbasis for the stable part is needed.
+* Could squeezing at unbounded gain or drift supply approximate recovery without exact recovery? Near the origin, modulus at least one half forces the preimage labels of an entire ball into a bounded set. A diverging displacement then reverses the sign on a sequence of labels going to zero. This excludes both escapes. The converse compactness step uses finite trace blocks, without a moment bound.
+* For a nonstationary moving frame the correct inverse transpose follows independently by differentiating the transported observable. The rational check rejects the plain inverse on a nontrivial rotation. A fixed plane can also pass at time zero and fail at first order. For constant coefficients either sign of drift in the exponential yields the same kernel by the individual power tests.
+* The lower error bound from a lost prefix uses a fixed finite prefix followed by arbitrary decoders for independent increments. With correlated resources one must instead pass to a returning subsequence and use fixed compact field tests. No assumption of a uniform squeezing bound at late times enters the latter argument.
+
+The comparison in §8 distinguishes homogeneous semigroups, no-broadcasting, and family reversibility. The known-state statement does not identify a controller for arbitrary constrained hardware. No external review or priority determination is claimed.

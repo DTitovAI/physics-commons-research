@@ -1,0 +1,3 @@
+least carrier of coherent mixture, with and without a symplectic shear: two dimensions
+rank-one diffusion fails the pair test, moving frame passes all four snapshots
+fixed initially dark plane exposed at first derivative
