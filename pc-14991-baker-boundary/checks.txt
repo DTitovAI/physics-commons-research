@@ -1,0 +1,2 @@
+PASS boundary conditional modes 432 missing conjugations detected 336
+PASS two affine fixed-coordinate exclusions and both parabolic directions
