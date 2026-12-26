@@ -1,0 +1,11 @@
+# Technical record
+
+Checked the first-all-ones protocol, including the no-message-zero branch, against the posing paper. Compared the noise statement in the second paper with the actual sum over fair bits here. Put p=2^(-k) and q=1-p. Conditioning on the requested bit changes both the matching-block probability and the probability that a message can be zero at all. The latter has half-difference p q^(N-1). Omitting it or charging the background on an empty string would give an incorrect noisy formula.
+
+A floating-point exploration using the positive power expansion at zero noise gave 1.0000000475 bits at N=757692 and k=18. Counting only positive certificates gives less than one there. Log-scale quadrature for infinitely many settings gave candidate tolerances near 3.76, 4.94 and 4.38 times 10^(-9) at k=18, 19 and 20. These initial estimates are not used as bounds.
+
+Separated the optimization into clean exclusions, uniform noisy brackets and a two-block comparison. A common noise bracket worked on broad intervals but became inconclusive near the switch. Estimated the two roots using quadrature with endpoint corrections. This located the change between consecutive sizes near 1712380. To certify the integer decision I used a common noise increment per step. Its cost exceeds the new-term gain at 18 bits but falls short at 19. The direct floating-point entropy check on the two neighboring sizes agreed with the interval signs.
+
+For the certificate, summed centered moments of a geometric progression in small blocks and bounded the Taylor remainder. Ran `python3 -I -B pc-3106/check.py` after adding the derivative and first noise tests. All interval comparisons and the direct enumeration passed. The remaining infinite range follows from the clean screen and a uniform square-sum bound. Expanding the fixed 19-bit score at its limiting root also determines the side of approach.
+
+The technical selection records search queries, source retrievals, some intermediate mathematical notes, named proof and program drafts and checks. Exploratory calculations are summarized here. The selection omits other activity and personal information. The tests are internal and concern the proof supplied here.
