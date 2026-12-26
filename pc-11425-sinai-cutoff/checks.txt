@@ -1,0 +1,3 @@
+PASS exact derivative, displacement, expansion and grazing tests 1152
+PASS normal shuttle geometry and transverse blocking
+PASS 80-step endpoint conversion
