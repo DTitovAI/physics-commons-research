@@ -1,0 +1,19 @@
+level size 2 possible differences []
+level size 15 possible differences []
+k, columns, rows, deficient 1 1 8 0
+k, columns, rows, deficient 2 1 40 0
+k, columns, rows, deficient 3 3 140 0
+remaining line (0, 1, 4, 5) (0, 1, 4, 5, 11) origin 11 frequency fiber [0, 1, 4, 5, 11] distinct opposite values 8
+k, columns, rows, deficient 4 11 364 1
+k, columns, rows, deficient 5 25 728 2
+k, columns, rows, deficient 6 49 1144 0
+k, columns, rows, deficient 7 75 1430 1
+k, columns, rows, deficient 8 95 1430 5
+k, columns, rows, deficient 9 95 1144 2
+k, columns, rows, deficient 10 75 728 0
+k, columns, rows, deficient 11 49 364 1
+k, columns, rows, deficient 12 25 140 1
+k, columns, rows, deficient 13 11 40 0
+k, columns, rows, deficient 14 3 8 0
+k, columns, rows, deficient 15 1 1 0
+blocks, deficient, origins, fibers, lines, survivors [506909, 13, 119, 963, 1, 0]
