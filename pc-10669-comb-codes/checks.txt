@@ -1,0 +1,5 @@
+N 4 k 1 qubits 36 squares 12 logical 1 four mixed generating lists OK
+N 8 k 1 qubits 84 squares 28 logical 1 four mixed generating lists OK
+N 4 k 2 qubits 288 squares 144 logical 2 four mixed generating lists OK
+N 8 k 2 qubits 1568 squares 784 logical 2 four mixed generating lists OK
+N 4 k 3 qubits 5184 squares 5184 logical 3 four mixed generating lists OK
