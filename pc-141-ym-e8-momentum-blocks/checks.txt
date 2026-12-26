@@ -1,0 +1,15 @@
+saturation on four doublets and exact costs 9, 25/9
+signed finite enclosure and ordered marked products verified
+positive-kernel cyclic projection, independent seams, missing offset checked
+outer smallness and alternating inner readings separated
+three blank lengths, noncommuting sandwiches and three marked orders
+exact equal moments imply equal ordered traces, next order separates
+floating moment check order 2 v 5 log dimension 9.852
+floating moment check order 4 v 12 log dimension 18.931
+floating moment check order 6 v 3 log dimension 11.148
+floating moment check order 10 v 10 log dimension 19.68
+floating moment check order 16 v 8 log dimension 19.09
+reciprocal shift average positive definite, inverse fails, odd/even padding
+all 81 placements with alternating adjoints and wrong-adjoint control
+nine shifted Laplace moments and wrong zero-energy control
+spatial Gram participation, concentrated and distributed momentum cases
