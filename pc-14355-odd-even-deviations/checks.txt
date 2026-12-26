@@ -1,0 +1,5 @@
+Ordered triples: 720 minimum doubled area: 2
+Contraction bound: 64000/49999999
+Admissible records through length 16, interruptions collapsed: 2291412023760
+27 threshold substitutions and 256 sample word-count checks passed.
+The illustrative cover size is not used in the theorem.
