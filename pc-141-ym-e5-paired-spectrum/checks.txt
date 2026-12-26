@@ -1,0 +1,22 @@
+order 1 signed 0 selected 1/17 squared residual 1/578
+order 2 signed 0 selected 1/37 squared residual 1/2738
+order 4 signed 0 selected 1/101 squared residual 1/20402
+order 8 signed 0 selected 1/325 squared residual 1/211250
+order 12 signed 0 selected 1/677 squared residual 1/916658
+order 32 signed 0 selected 1/4357 squared residual 1/37966898
+paired controls: exact projection 1/3, missed low mass 1/9, extra zero level detected
+signed rates after one cancellation 2.65051 2.8288 2.91391 2.95682 2.97837 2.98918
+triangular change: 11 coefficients checked against direct exponential
+two-phase and threshold checks passed
+stage log2(s) contact exponent bump squared-norm exponent
+1 4 0.405919 2.41704
+2 9 0.691431 2.35236
+3 16 0.774864 2.387484
+4 23 0.820994 2.410497
+5 31 0.851407 2.425703
+6 39 0.872983 2.436492
+7 48 0.889087 2.444544
+8 57 0.901567 2.450783
+9 66 0.911521 2.455761
+10 76 0.919647 2.459824
+All finite checks passed.
