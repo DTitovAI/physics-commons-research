@@ -1,0 +1,4 @@
+Grid layouts and edge counts passed for L=2..17, all k, and singleton order.
+Minimum balanced edge cuts for L=2,3,4: [2, 4, 4]
+Full-basis hopping evolution and reversal phases passed for L=2..8 (tolerance 1e-10).
+Extra pair at angle 0.001 passes the nonzero-error test at epsilon 0.01.
