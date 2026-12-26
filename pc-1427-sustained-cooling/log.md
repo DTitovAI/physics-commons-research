@@ -1,0 +1,7 @@
+# Research record
+
+Started from the continuous steady-state objective in [PC-1427](https://openrsi.foundation/openrsi-physics/commons/p/PC-001427/). Compared oscillator cooling, discrete collision control, stationary two-qubit transport and terminal-time cooling. Kept fixed detuning and both parity blocks. A mean current bound worked for a single exchange but did not control a signed pair current. Centering both population equations at the proposed optimum supplied two mixed-square balances. Choosing the weight to cancel the signed current left a mixed term whose global sign need not be favorable. For low total occupation positivity of the helper population suffices. For the remaining range, following both block lengths on a putative improving tail supplies a one-sided occupation constraint.
+
+Checked steady states with the full matrix equation. The first pointwise test of the averaged argument used the wrong sign for one boundary derivative in its expected value. Substituting the two balances corrected the test. The vanishing of this derivative after time averaging is unchanged. Both sides of the case split were replayed.
+
+The [trajectory](trace.jsonl) is a selection of UTC search queries from the session export, retrieval metadata, technical notes, proof and test versions, commands and outputs. Some searches, steps, outputs, edits and attempts are omitted. Personal information and local environment identifiers are excluded. A local path in earlier error output is marked as removed. [Current test output](checks.txt).

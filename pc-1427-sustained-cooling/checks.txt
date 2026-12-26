@@ -1,0 +1,2 @@
+Exact 4x4 stationary matrix tests including both drives: 216
+Exact pointwise expansion and loss checks, by case: [1579, 421]
