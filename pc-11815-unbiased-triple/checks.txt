@@ -1,0 +1,4 @@
+Fourier matrix reductions, both signs: 3 7 11 19 23 31
+Character, Gauss and discriminant checks: 14 primes through 103
+The excluded p=3 has a compatible vector in the phase equations.
+All exact checks passed. The general argument is in proof.md.
