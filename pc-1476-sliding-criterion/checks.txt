@@ -1,0 +1,5 @@
+Haah harmonic layers 1..8: dimension 2 each; all cubic tests remove layer 3
+Homogeneous boundary degree and exceptional two-constraint plane checked
+Mixed isolated point: 7 polynomials plus independent exponential
+Mixed heat curve: polynomial dimensions 1..9 through degrees 0..8
+PASS
