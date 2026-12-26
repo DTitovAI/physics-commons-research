@@ -1,0 +1,4 @@
+verified 8 domain vectors, 3 canonical pairs, both shifted ranges
+verified 8 domain vectors, 3 canonical pairs, both shifted ranges
+verified 8 domain vectors, 3 canonical pairs, both shifted ranges
+PASS: finite skew interpolation and two-level obstruction
