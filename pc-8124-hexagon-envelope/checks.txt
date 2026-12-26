@@ -1,0 +1,6 @@
+450 planar triples, ellipse support and endpoint checks OK
+132 exact two-component basis-vector checks and angle constant OK
+Exploratory vertical residual at 1, 1024, 1600: -0.57735 -0.006802 0.005599
+Nonlinear diagnostic, A = 1 scaled vertical residual -0.5774
+Nonlinear diagnostic, A = 1024 scaled vertical residual -0.0068
+Nonlinear diagnostic, A = 1600 scaled vertical residual 0.0056
