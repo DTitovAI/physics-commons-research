@@ -1,0 +1,10 @@
+k 0 length 8 columns 2 weight per eigenvalue >= 3/68
+k 1 length 16 columns 6 weight per eigenvalue >= 3/272
+k 2 length 32 columns 14 weight per eigenvalue >= 3/1088
+k 3 length 64 columns 30 weight per eigenvalue >= 3/4352
+k 4 length 128 columns 62 weight per eigenvalue >= 3/17408
+k 5 length 256 columns 126 weight per eigenvalue >= 3/69632
+k 6 length 512 columns 254 weight per eigenvalue >= 3/278528
+k 7 length 1024 columns 510 weight per eigenvalue >= 3/1114112
+k 8 length 2048 columns 1022 weight per eigenvalue >= 3/4456448
+row periods and odd-mode total lower bound 4/17 checked
