@@ -1,0 +1,3 @@
+PASS exact slope checks at jumps 684 excluded samples and 72 usable samples
+PASS exponential polynomial patches and translated image disks 12
+PASS variable prefix scales 243 sample paths
