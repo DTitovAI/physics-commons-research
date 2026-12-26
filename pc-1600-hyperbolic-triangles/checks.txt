@@ -1,0 +1,3 @@
+triangles checked, including repetitions 54834
+genus 2 upper bound 9.76984186 versus 10.57648304
+barycentric and radius checks 1984 and one negative control
