@@ -1,0 +1,8 @@
+order 8 quotient upper rounded up at 1e-8 47476445
+order 12 quotient upper rounded up at 1e-8 47405490
+order 16 quotient upper rounded up at 1e-8 47396113
+order 20 quotient upper rounded up at 1e-8 47393360
+energy 378309/2000000 vertical 126103/1000000 variance 37383/200000 negative excursion <= 63/100
+entropy lower 1544591797831268943838449924679779288380327538235457951472779738361133/3870031872000000000000000000000000000000000000000000000000000000000000
+strict below half gap up to h=83/100, certified
+five segment-deletion identities on all 36 points and energy bounds passed
