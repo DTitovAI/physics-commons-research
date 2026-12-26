@@ -1,0 +1,7 @@
+exact shifted Chebyshev checks through degree 35
+36 rational trials including scale changes, multiplicity, rank one, cap and noisy cancellation
+test bracket 0.1316307 0.3083052 true 0.2231436
+floating matching spectra for orders 2,5,12,24 and exact binomial tails
+L, stride, necessary and sufficient log precisions 4000000000 6 44642.85 398538095.12
+L, stride, necessary and sufficient log precisions 10000000000 38 17857.14 158362983.32
+L, stride, necessary and sufficient log precisions 100000000000 3906 1785.71 15619947.57
