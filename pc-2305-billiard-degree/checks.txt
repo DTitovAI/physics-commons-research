@@ -1,0 +1,3 @@
+d=3..64: full action and quotient agree, quartic verified at five arguments
+16 successive valuations per degree passed
+d=4, characteristic 3: repeated fiber without perturbation, separable with it
