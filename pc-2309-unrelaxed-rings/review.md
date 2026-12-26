@@ -1,0 +1,14 @@
+# Internal review of the locality argument
+
+**Quantifiers.** The proof uses every sufficiently large integer count, allows ties at the free minimum and legal repair choices, and stops before latitude relaxation. The asymptotic concerns the specified baseline even if the conjectured minimum asymptotics fail.
+
+**Attempts to break the proof**
+
+1. A minimum on a window edge could invalidate shifting an entire plateau. Section 2 instead starts from a free optimum. The split bound gives a limiting deviation coefficient below 0.60 for nondegenerate slopes. The zero and maximal latitude limits use different estimates. The linearization about the label has zero quadratic coefficient. A merely quadratic remainder there would allow a count bias larger than the repair budget used here.
+2. A fallback at a large latitude can create a jump of order $\sqrt N$. Multiplying this by all possible moves is too expensive. At the last peel with residual greater than $T$, all short runs have label one, or the unit move is available. The truncated weight is then sufficient up to the entire polar cost. With $L=\sqrt N$ the accumulated losses have exponents $1+2/5-1/5=6/5$ and $1+1/5=6/5$, both below $4/3$. Large label changes at one site count as many point edits, while a boundary can move only one ring per step.
+3. As a check on the singular midpoint argument, for an interval $[0,m]$ direct integration of $u\log u$ gives excess $m^2(\log2/2-1/4)$ over the midpoint. This has the required $O(m^3/t)$ size, even though the next Taylor derivative is unbounded at zero. In the bulk the summed $m^4/t^2$ error is at most a constant per ring.
+4. Equal labels separated by two short jumps can have a large interaction, and even unequal labels can have a large common divisor. The argument pays for the first set by a free-cost improvement and treats the second by the gcd bound after discarding large relative errors. The polar angular bound uses only positivity of masses and an integrable logarithmic singularity. The factor $L^{5/4}\sqrt{\log L}$ is strictly smaller than the target scale.
+5. A first-order change in the aspect evaluated at ideal latitudes could be too large. Only the **combined** shape function is stationary. The quadratic error sum from actual cumulative counts is $O(L)$ and its mixed term is $O(L^{7/6})$. As a separate curvature check, differentiating the convergent series at $\beta_0$ gives $2\beta_0^2 f_*''=1/2+6\pi^2\sum d^2(-q)^d/(1-(-q)^d)^2$ for $q=e^{-\pi\sqrt3}$, consistent with $1/4$.
+6. [The finite test](check.py) compares direct chords with the ring product, including populations one, common divisors, repeated labels, both signs of count repair, and a control deleting the gcd. The asymptotic residual is not assumed monotone. These checks do not prove a rate.
+
+No independent assessment is represented here.
