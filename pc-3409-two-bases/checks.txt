@@ -1,0 +1,7 @@
+Witness positive difference, positive leading minors: 32
+Lower strict separation at 1576026698737/1000000000000 witness crossing 63041067949548/40000000000039
+Upper decomposition at 1576026698743/1000000000000 positive leading minors: 32
+Width 3/500000000000
+r=3/2: matrix separation 6082135898979/10 exceeds error budget 160776573968745197061/312500000
+Qubit two-basis completion on four Bell directions: identity
+PASS
