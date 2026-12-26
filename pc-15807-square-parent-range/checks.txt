@@ -1,0 +1,6 @@
+Two-by-two block cover and incidence counts passed, including torus seams.
+Boundary columns checked: 123 for s=2,3 and four tile sets.
+Torus tests passed: every counter contraction is the single vacuum with coefficient 1.
+The periodic witnesses without counters satisfy each smaller local counter projector.
+Perturbative lower bound (reduced): 8335/166442 > 1/20.
+Two-projection sweep bounds passed for 101 angles including degeneracy.
