@@ -1,0 +1,3 @@
+Rational differential, slope, wedge and width checks: 1944
+Rational two-circle fixed-hit checks, both orientations: 228
+These finite checks do not verify the ergodic inputs or the general theorem.
