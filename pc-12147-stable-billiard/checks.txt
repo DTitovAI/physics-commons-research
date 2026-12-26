@@ -1,0 +1,3 @@
+valuation checks 280
+split cubic test (prime, t) (37, 18) all 8 paths passed
+critical controls rejected 76

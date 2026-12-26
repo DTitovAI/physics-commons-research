@@ -1,0 +1,13 @@
+# Internal attempt to disprove the claim
+
+**Target.** A single smooth model for each degree, at the geometric generic point over the complex coefficient space. The equality must hold on every numerical divisor class for every positive iterate. A numerical growth rate or having a different model at each depth would be insufficient.
+
+**Potential obstruction.** A reflected orbit may land at a simple point whose outgoing line has a critical point elsewhere. Testing the current point alone would miss this. The proof includes all next residual choices. If such an outgoing pair exists, the tangency itself occurs one step later and fails a closed test. Infinity is excluded by the leading coefficients on the two axes, after using W1 to classify all contraction images on the actual blowup.
+
+**Cross-check without divided differences.** On a line at the witness take the original monic polynomial $H(U)-(w+\delta)U+K$, with the known root $u$. For $v(w)=r,\ v(u)\ge mr$, its constant term $K=(w+\delta)u-H(u)$ has valuation at least $(1+m)r$, possibly infinite. The coefficient of $U$ has valuation $r$. The lower Newton boundary from $(1,r)$ to $(d,0)$ has all intermediate points strictly above it. It accounts for exactly $d-1$ roots of valuation $r/m$, leaving the known root outside that group. When $K=0$ factor the root zero first. This recovers the branch count directly. In characteristic zero the rescaled initial nonzero-root equation has form $V^{d-1}=c\ne0$, with simple roots. The other partial is dominated by the cross term. This argument would require modification if the characteristic divided $d-1$.
+
+**Projection check.** Nonvanishing at one mark would be insufficient if the marked parameter variety had multiple components, or if the endpoint test were only constructible. Solving for two coefficients gives one irreducible parameter space, and finite free incidence includes collisions. Its bad locus projects into smaller dimension even though forgetting the mark on the entire space need not be proper. Taking all finite lengths is valid at the geometric generic point.
+
+**Finite diagnostics.** The cubic at parameter 18 over the field of 37 elements has eight regular paths through the first three alternating steps after the initial residual point. The same test rejects the deliberately critical specialization at parameter minus one. These finite checks cannot establish stability by themselves.
+
+**Literature boundary.** W1 supplies the surface, its geometry and the conjectural use of alternating critical orbits. W2 supplies the iteration criterion and results for a special curve. The search did not locate a previous all-depth exclusion for the geometric generic case. This assessment is internal.
