@@ -1,0 +1,6 @@
+2x2x3 bases 504 cells 2 residual rank 6 active 2
+2x2x3 bases 504 cells 2 residual rank 6 active 3
+t 2 tight rank 8 mergers 1 expanded rank 6 min mass 1/8 merge radius 1/40 min deletion radius 1/40 quantum weight 1/80
+t 3 tight rank 15 mergers 3 expanded rank 20 min mass 1/24 merge radius 1/672 min deletion radius 1/192 quantum weight 1/1344
+t 4 tight rank 24 mergers 6 expanded rank 70 min mass 1/64 merge radius 1/5440 min deletion radius 1/832 quantum weight 1/10880
+t 5 tight rank 35 mergers 10 expanded rank 192 min mass 1/160 merge radius 1/38560 min deletion radius 1/3360 quantum weight 1/77120
