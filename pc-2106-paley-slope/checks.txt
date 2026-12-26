@@ -1,0 +1,11 @@
+p 5 weight slope 5/2 positive threshold False
+  full spin sum coefficient -12 two-site sum 6 both identities match
+p 11 weight slope 0 positive threshold True
+p 17 weight slope 17/722 positive threshold True
+  full spin sum coefficient -6156 two-site sum 162 both identities match
+p 23 weight slope 0 positive threshold True
+p 29 weight slope 29/2 positive threshold False
+p 41 weight slope 6929/1510322 positive threshold True
+p 47 weight slope 0 positive threshold True
+p 29 fixed-configuration sum -6 T mod 7 = 1
+p 53 fixed-configuration sum -6 T mod 13 = 7
