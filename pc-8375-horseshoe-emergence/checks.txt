@@ -1,0 +1,4 @@
+Prefix codes, error recursions and short-window controls 1280
+Euclidean recovery estimates 128
+Shared predictor fault: independent-tail shortcut rejected
+Gap interpolation vertices and missing-ratio controls 800
