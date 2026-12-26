@@ -1,0 +1,4 @@
+exact margins OK, theta^2 0.0028880714100917053 entropy floor 0.4128452154057869 bad-frequency cap 9/10
+10-symbol distortion products checked 1024
+96 finite secants, max absolute residual 9.2e-17
+zero-drift stress test, peak log product 500 in 250500 positions
