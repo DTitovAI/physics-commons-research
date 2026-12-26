@@ -1,0 +1,4 @@
+exact reflection and signed-jump checks 451
+near-null tangent identity OK
+regular spherical chambers 380 totient count OK
+round projection pairs 256
