@@ -1,0 +1,7 @@
+PASS rotating rank defect, varying support, diffuse costs and zero-time control
+PASS complex singular Gram factors and trace variation
+PASS exact trace quotient and marked powers, comparison degree 24
+PASS binomial windows and vacuum subtraction
+PASS temporal Fourier identities 648 and mixed polarization
+PASS star second and fourth moments and exponent
+Finite examples only. No continuum certification.

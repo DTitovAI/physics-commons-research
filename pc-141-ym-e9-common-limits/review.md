@@ -1,0 +1,18 @@
+# Internal review · common limits
+
+## Attempts to invalidate the argument
+
+- **Do time readings miss escaping mass?** Positive times alone miss the atom at zero in the compact coordinate. At $n=0$ it contributes to the norm. In §2 a sequence of positive step counts with vanishing physical time detects the discrepancy. A zero-energy level approaching the vacuum has coordinate one and is treated separately.
+- **Can one pass to a convenient mesh subsequence?** The upper construction uses all sufficiently large indices for each stage. The rank test takes a liminf over the entire sequence. A rotating defect (§4) has almost equal Gram measures and common support but forces a squared correction tending to one. Neither support alone nor pairwise weak matching is adequate.
+- **Can a bin boundary carry mass?** Bins are chosen to avoid atoms of the target only. In the upper bound use the limiting mass on each relative interior. The remaining old boundary mass contributes its trace, with no extra target fidelity. The lower bound can choose partitions separately for each cluster.
+- **Can there be too few directions for the factor alignment?** The required number is the rank of the target bin, even for noncommuting singular matrices. The polar isometry is extended on that support. In §7 the smaller permitted range is the range of the original square root and requires the additional density-rank comparison.
+- **Can one use a common weak filter for all clusters?** This is not assumed. At each finite tolerance there is a finite cover, and the filter can depend on the mesh. The alternating-support example rules out universal use of the original translates. The small-amplitude example precludes claiming necessity of (12) without additional coefficient control.
+- **Can infinitely many small transfer levels invalidate counting?** A constant error per level would be unusable. The designated-success estimate in §5 leaves a summable factor of the eigenvalue. It counts a level converging to the vacuum while subtracting only one vacuum. The top eigenvalue occurs in the comparison polynomial, but the finite quotient determining the actual reading uses only blank moments.
+- **Is the Wilson bound volume independent?** The ground-state transform removes the face factors from the row ratio. Integrating an independent set of stars uses independence within each star only. The resulting lower separation may be exponentially small in the spatial volume and coupling. It permits very long periods and arbitrarily precise data. This makes no physical-scale gap claim.
+- **Can the quick route give a nontrivial matched field?** The direct two-patch estimate charges both sums of absolute coefficients. On the bounded-coefficient plaquette class the norm itself tends to zero with separation. For dimension-four scaling (14) may grow. An increasing upper estimate does not prove that the actual error grows.
+
+## Comparison
+
+The finite-table construction in [#9844](https://github.com/OpenRSI-Foundation/physics-commons/issues/9844) uses two and four marked slabs and a purity-scaled variance criterion. The diffuse example in §4 separates that target class from the current one. The tradeoff involves much longer, regulator-dependent periods for (8). The upper bound on the number of marked slabs therefore does not contradict a fixed-period obstruction. The disintegration, field identification, spectral data on the actual normalized family, and vacuum properties remain to be proved.
+
+The independent arithmetic and limiting examples in [check.py](check.py) are controls for individual arguments. They give no experimental or expert confirmation.
