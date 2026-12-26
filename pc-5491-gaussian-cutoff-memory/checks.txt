@@ -1,0 +1,9 @@
+memory recursion: 20 exact cases agree, deliberate resets detected in 20
+d = 0 max powers 2 3 4 5 6 test (1, -1)
+d = 1 max powers 3 5 7 9 11 test (2, -3)
+d = 2 max powers 4 8 12 16 20 test (5, -8)
+d = 3 max powers 5 13 21 29 37 test (13, -21)
+d = 4 max powers 6 22 38 54 70 test (34, -55)
+d = 5 max powers 7 39 71 103 135 test (89, -144)
+d = 6 max powers 8 72 136 200 264 test (233, -377)
+quadratic norm check on [-80,80]^2, dominance check H=6 d=10..16
