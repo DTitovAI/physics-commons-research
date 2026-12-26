@@ -1,0 +1,4 @@
+PASS signed polynomial lift d=2..8 and kernel patch with exceptional m=2
+PASS core fixed, mixed palettes and repeated paths, direct counts for q=4..9
+PASS explicit ray, m=2..128, 10^10 and 10^30, counts at two: [20, 26, 80]
+PASS mixed cubic at m=2, blocked amplification certified by trace and rational isolation, R = 9 ell = 20
