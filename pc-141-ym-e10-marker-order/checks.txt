@@ -1,0 +1,16 @@
+rotating projections: coordinate variance 511/262144 total 511/512
+defect: mixed -11/64 selected 1/16 variance 15/4096
+two probes: mass 1/16 radius squared 0 selected matrix *256 [[16, 12], [12, 9]]
+noncentral marker: absolute accumulated train error <= 2123571/1073741824
+filters: degree parameter 4 regular radius^2 61/1483
+filters: degree parameter 8 regular radius^2 813886813/73964666411
+filters: degree parameter 16 regular radius^2 429570442618219216297/151200630070343246512063
+cancellation: m 3 d 1 u 1/96 core + exterior 27647/5306112 defect separation 147455/226492416
+cancellation: m 3 d 2 u 1/96 core + exterior 2633/48513024 defect separation 147455/226492416
+cancellation: m 5 d 1 u 1/160 core + exterior 2458240043/786186259200 defect separation 409599/1048576000
+cancellation: m 5 d 2 u 1/160 core + exterior 491635207/25157960294400 defect separation 409599/1048576000
+cancellation: m 7 d 1 u 1/224 core + exterior 13822542077027/6188427691733952 defect separation 802815/2877292544
+cancellation: m 7 d 2 u 1/224 core + exterior 31593437567989/3168474978167783424 defect separation 802815/2877292544
+cancellation: m 5 d 1 u 1/8 core + exterior 17003/216000 defect separation 1023/131072
+direct matrix strings matched 161 boundary failure at four markers detected
+arcsine: orthogonality degrees 1..13, false zero with target leakage 1/9
