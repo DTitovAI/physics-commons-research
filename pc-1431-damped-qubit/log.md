@@ -1,0 +1,7 @@
+# Research record
+
+Compared the damped-auxiliary problem with the original numerical example, reset results, a three-level ideal-helper construction, a field-mediated oscillator schedule and the opposite regime of slow control. Started from exchange populations and coherences. Pulling the final observable backwards produces equal lengths in two parity blocks and reduces exchange to a two-component damped transfer. Its first row controls every injection time up to the first zero. An unrestricted exchange-only guess for parity control required a sign check. The value derivative gives the exact criterion and an improving pulse when it fails.
+
+For the operator-norm interpretation without symmetry restrictions, cell averages and a control grid give certified finite brackets. A subsequence of primitives recovers an attaining control. The large-loss estimate isolates a residual driven thermal qubit. Replayed the pulse comparison on rational matrices, then checked it by evolving the density matrix forwards directly.
+
+The [technical record](trace.jsonl) contains selected UTC search queries from a session export, source retrieval metadata, technical notes, proof and test versions, commands and outputs. It omits some searches, commands, outputs, edits and intermediate attempts. Personal data and local environment identifiers are excluded. The final [test output](checks.txt) distinguishes the rigorous example from numerical diagnostics.

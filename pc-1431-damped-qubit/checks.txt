@@ -1,0 +1,9 @@
+T=1, g=1, gamma=1/10, p=1/3, kappa=1/100
+exchange and echo midpoints (rounded) 0.8909739812645977 0.8909806525988864
+advantage minus error (rounded) 6.671334288686406e-06
+certified strict improvement > 1/1000000
+diagnostic T, threshold, value at kappa=g 0.5 0.010072377 0.735915989
+diagnostic T, threshold, value at kappa=g 1 0.025142949 0.867051843
+diagnostic T, threshold, value at kappa=g 2 0.031633579 0.973022419
+diagnostic T, threshold, value at kappa=g 6 0.031633579 0.973022419
+rational degree-40 products match the forward 4 by 4 master equation exactly
