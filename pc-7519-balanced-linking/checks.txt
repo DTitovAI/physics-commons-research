@@ -1,0 +1,4 @@
+rank 0 draws 2 D 1 conditional weights and normalization passed
+rank 1 draws 9 D 1/2 conditional weights and normalization passed
+rank 2 draws 64 D 40/81 conditional weights and normalization passed
+rank 3 draws 625 D 22032/24389 conditional weights and normalization passed
