@@ -1,0 +1,3 @@
+nested witness: X variation 9, refractions 14
+rational slopes, good sections, edge crossings, nested intervals: 541 45618 213396 3816
+endpoint, elapsed length and refraction count agree exactly
