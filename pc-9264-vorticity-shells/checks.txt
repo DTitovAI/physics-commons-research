@@ -1,0 +1,4 @@
+PASS integer carrier and vertical margin checks in 30 endpoint pairs
+PASS unweighted amplitude ratios for q = 1, 2, 4, 8, infinity
+PASS endpoint tail charge on nine frequencies including exact powers
+PASS pre-tilt and carrier-margin controls
