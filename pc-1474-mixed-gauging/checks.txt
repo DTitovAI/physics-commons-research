@@ -1,0 +1,4 @@
+160 mixed gauge transformations through order 3, including 80 forced amplitude zeros
+Three covariants, source lift and exact finite divergence checked
+Nonzero global boundary variation and 15625 paired-phase identities checked
+PASS

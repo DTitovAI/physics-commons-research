@@ -1,0 +1,7 @@
+# Technical record
+
+Started from the charged-matter and boundary-variation questions in Gromov. Read the homogeneous logarithm construction, dipole and curved-space couplings, and phase Wess–Zumino examples. Clearing each order separately in a mixed derivative gives different charges. Using a common power removes that problem. For general densities, a right inverse on independent phase-jet tests removes only the part outside the symmetry.
+
+The boundary question required a different step. Radial interpolation of the full complex field commutes with position-dependent rotations. Moving the derivatives by parts gives a strict representative using the Euler derivative. This attempt does not apply when the field chart excludes zero. Evaluating a putative local completion in zero-phase gauge produced a necessary criterion. For the mixed group the two axes force incompatible coefficients for the phase gradient square.
+
+Ran `python3 -I -B check.py`. The test checked 160 transformations of matter and gauge data, 80 with a forced zero, a nonzero boundary change, and 15,625 identities for the extra phase. See [output](checks.txt) and the [selection of time-stamped technical events](trace.jsonl). It includes search terms, source retrieval attempts, working notes and versions of proof and checks. It omits some searches, commands and intermediate outputs. Personal details and local environment identifiers are excluded.
