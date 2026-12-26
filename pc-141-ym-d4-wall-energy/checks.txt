@@ -1,0 +1,10 @@
+side 1 Dirichlet rank 0 free rank 5 wall loops 5 rho 3
+side 2 Dirichlet rank 5 free rank 28 wall loops 23 rho 33/16
+side 3 Dirichlet rank 28 free rank 81 wall loops 53 rho 13/9
+side 4 Dirichlet rank 81 free rank 176 wall loops 95 rho 141/128
+side 5 Dirichlet rank 176 free rank 325 wall loops 149 rho 111/125
+side 6 Dirichlet rank 325 free rank 540 wall loops 215 rho 107/144
+side 7 Dirichlet rank 540 free rank 833 wall loops 293 rho 219/343
+side 8 Dirichlet rank 833 free rank 1216 wall loops 383 rho 573/1024
+nonconstant cyclic words checked 7368
+kernel coefficients, exponent margins and shared-sign example passed
