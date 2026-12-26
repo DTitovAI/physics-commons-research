@@ -1,0 +1,7 @@
+# Research record
+
+Started from [PC-1433](https://openrsi.foundation/openrsi-physics/commons/p/PC-001433/) and the comparison of a noisy controller with a perfect record. Chose two excitation exchange gates with a compulsory delay. The passive coherence calculation suggested a square in the survival amplitude. Checked whether extra coherent processing could increase the optimum. Contraction of transverse Pauli directions controls the memory signal, while positivity of a Choi minor prices its population. Additional attenuation realizes the clipped optimum. Tuning the first gate suffices in the absence of additional plant dephasing.
+
+On the measured side, optimizing the reply gives an eigenvalue for each outcome. Verified monotonicity up to the allowed read cap, then used a homogeneous concave function to optimize over all outcomes. Compared the two attainable formulas, varied the storage rate and checked the restricted phase-only model to test uniqueness. Replayed both policies by density matrices as well as exact comparisons at two transmission values.
+
+The [trajectory](trace.jsonl) is a selection of UTC search queries from the session export, retrieval metadata, technical notes, proof and test versions, commands and outputs. Some searches, steps, outputs, edits and attempts are omitted. Personal information and local environment identifiers are excluded. [Current test output](checks.txt).

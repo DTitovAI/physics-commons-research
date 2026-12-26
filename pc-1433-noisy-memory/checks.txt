@@ -1,0 +1,4 @@
+400 thermal two-qubit tests: two attaining policies, adaptive POVMs, interleaved controls
+200 of these include a unitary-only coherent realization with no added dissipation
+Exact differences at 1/10 and 1/8: -1/800 5/1536
+Fixed angles and phase-only memory: differences at amplitudes 0, 1/4, 1 have signs -, +, -
