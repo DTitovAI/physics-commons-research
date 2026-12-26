@@ -1,0 +1,5 @@
+Gram, probabilities and both orders verified on the preparation. Off-state witness verified.
+64 table histories, all two-port cylinders, all one-input exclusions verified.
+12 distinct ordered phase characters. Forbidden two-entry sign flip gives mass 117/68.
+exp(757693*(p+p^2/2)) > 18, so 18*(1-(1-p)^757693)/17 > 1.
+PASS
