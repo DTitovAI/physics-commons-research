@@ -1,0 +1,3 @@
+Exact path samples 96 wrong-order controls detected 72
+Actual first subdivision into 32 copies: return, last letter, growth passed
+Offset and integral inequality tests 96
