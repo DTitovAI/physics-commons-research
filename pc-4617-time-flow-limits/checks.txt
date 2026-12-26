@@ -1,0 +1,4 @@
+Feasible deficit polynomials, extremal paths and two rational bounds: 40 cases OK
+Two-unit latest-kick minors at cutoffs 0..6: determinant 1
+Moving-window product at lag 4 and depth 5, kicks 0..4, tolerance 1e-10: OK
+Joint exponent ordering for 36 finite windows: OK
