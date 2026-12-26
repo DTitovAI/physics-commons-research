@@ -1,0 +1,7 @@
+01 PASS  core, reference shells and lattice derivative margins
+02 PASS  all 1053 angular words at degrees 4-6, opposite types, chord multiplicity
+03 PASS  strain, defect budget, chart drift and coverage constants
+04 PASS  dyadic projection, reindexing, summation and absorption
+05 PASS  direct first variation = reflected sums at radii 1,2,5,9
+06 PASS  independent axial derivatives, angle cancellation, missing-factor guards
+07 PASS  analytic approximation weights, monomials 0-30
