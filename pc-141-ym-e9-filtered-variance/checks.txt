@@ -1,0 +1,12 @@
+Periodic two- and four-slab identities and bounds: 24 exact rational cases
+Full squared errors exceeding their diagonal in some direction: 24
+Two-level equality, missing factor and four relative phases: passed
+Rank and square-root checks: 60 exact cases, 13 rank-one tables
+k=4  N*p0=0.9961214  N*purity=0.9922179  cost / limit=1.0000277
+k=7  N*p0=0.9999875  N*purity=0.9998779  cost / limit=1.0000485
+k=12  N*p0=1.0000831  N*purity=0.9999999  cost / limit=1.0000832
+Distinct inner time ratios and alternating norms: passed
+Signed shifts, nonzero unshifted path, reverse response and rounding: passed
+Root intervals and exact matching through J=1,2,6,12,24,48; next powers differ
+Squared costs: 1/8 and (2-sqrt(2))/4
+Finite examples only. No Wilson trajectory verified.
