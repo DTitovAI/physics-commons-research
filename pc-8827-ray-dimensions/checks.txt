@@ -1,0 +1,4 @@
+PASS raw time endpoint identity, opening and count bound 5394
+PASS integrated square-root deficit at five shell starts
+PASS five orders, eight alternating scale intervals
+PASS determinant and stable-ray sampling error in 36 power tests
