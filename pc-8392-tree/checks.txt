@@ -1,0 +1,3 @@
+cyclic connected labeled graphs challenged: 5927
+ordered shapes, arc selections, finite and infinite component classes: 210 16632 244376 22064
+all finite lifts were trees, with no finite lift in the wide regime
