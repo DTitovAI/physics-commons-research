@@ -1,0 +1,3 @@
+Finite clock recursion and inverse on periodic meshes, depths 0..3: OK
+Neighbor covariance at alpha=1/5: 1/50. Circle quadrature sanity check: OK
+Time-two multiplicities at depths 0..8 and fresh tick labels at depths 0..7: OK
