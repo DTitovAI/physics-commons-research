@@ -1,0 +1,22 @@
+L=9, all 7 distances, both measures, powers 2 and 4: verified
+full L=15, D=9, m=6, d=1,4 bits 0.76132 0.73227
+full L=15, D=9, m=6, d=1,4 count 0.35874 0.58308
+limiting count cosine at d=4 781/4096
+analytic model L 15 d 1 bits 0.531250 count 0.531250
+analytic model L 15 d 4 bits 0.500008 count 0.588340
+analytic model L 100 d 1 bits 0.531250 count 0.531250
+analytic model L 100 d 4 bits 0.500008 count 0.595248
+D=18 L=100; mean |overlap|^2; B=4096 per entry
+initial law m d=1 and d=floor(n/2), n=99-m
+sector bits 0 0.8038 0.2300
+sector bits 8 0.8296 0.4300
+sector bits 32 0.8922 0.7320
+sector count 0 0.5790 0.2402
+sector count 8 0.5582 0.4755
+sector count 32 0.5491 0.6850
+eigen bits 0 0.6811 0.1779
+eigen bits 8 0.7111 0.3519
+eigen bits 32 0.7834 0.6326
+eigen count 0 0.2337 0.1784
+eigen count 8 0.2421 0.2921
+eigen count 32 0.2601 0.3733
