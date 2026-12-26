@@ -1,0 +1,2 @@
+81 endpoint pairs: signed cancellation, clipping and basis expansion passed
+5000 exponent pairs: strict band-summability test passed
