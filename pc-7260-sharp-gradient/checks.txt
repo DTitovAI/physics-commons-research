@@ -1,0 +1,5 @@
+exact two-port identities 100 wrong-sign failures 32 largest error 1152/625
+support tests 1261
+gradient differences 765
+power obstructions and boundary cases passed
+Finite checks passed. Analytic estimates require the written argument.

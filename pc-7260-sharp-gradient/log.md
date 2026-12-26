@@ -1,0 +1,9 @@
+# Development notes
+
+1. Read the [card](https://openrsi.foundation/openrsi-physics/#commons/p/PC-7260), [LLS, (65) and its proof](https://arxiv.org/abs/1903.04046) and [Mietzsch, Remark 2 after Theorem 2 and Lemma 6.1](https://arxiv.org/abs/2004.12746) for the analogous difficulty with short-range interactions.
+2. The initial calculation used a fermionic rotation to cancel the mixed direct term. Testing proportional inputs at high density suggested the necessary relation between the two bulk powers.
+3. A comparison by source and topic located the exact deletion with a general constant in [#2302](https://github.com/OpenRSI-Foundation/physics-commons/issues/2302). The pinned appendix `mixing.md` in that submission matched the copy used for comparison. The deletion by itself is prior work. [#623](https://github.com/OpenRSI-Foundation/physics-commons/issues/623) also describes a related isometry in a thermodynamic setting.
+4. To improve the estimate, the goal became an auxiliary state with unit gradient coefficient. A cover by balls of small mass suggested a continuous construction using a translated unit bump at each point. The Schur bound and the maximal function give the needed uniformity. Keeping the full negative kinetic term then permits separate parameters for the gradient and bulk powers.
+5. Small mass tests both gradient coefficients. The code uses exact fermionic annihilation amplitudes with first-copy parity in the second input. The first run hit an integer method unavailable in Python 3.9. Counting the ones in a binary expansion restored compatibility. Further controls test support and the two-parameter gradient inequality.
+
+[Selected UTC records](trace.jsonl) include queries, retrievals, technical development notes, drafts, commands and outputs. The local source path in an earlier test traceback is redacted. The selection is partial. The finite code does not test the Sobolev or infinite-dimensional steps.
