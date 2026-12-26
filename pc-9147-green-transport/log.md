@@ -1,0 +1,8 @@
+# Work record
+
+26 December 2026 UTC. [Selected events](trace.jsonl) include source retrievals, searches, intermediate derivations, drafts, test commands and outputs. Some commands and outputs are omitted. Personal details and environment identifiers are excluded. This is a partial technical record.
+
+1. Checked the kernel convention, pair order, real-mean and fixed-count versions of Theorem 1.1 and Remark 1.3(a) in [Cotar and Petrache](https://arxiv.org/abs/1706.06008). Checked the scope of the items on [flat tori](https://arxiv.org/abs/1511.01552) and [projective spaces](https://arxiv.org/abs/2204.04015). The previous calculations [#7326](https://github.com/OpenRSI-Foundation/physics-commons/issues/7326) and [#4425](https://github.com/OpenRSI-Foundation/physics-commons/issues/4425) suggested using variance and local shape control.
+2. A pointwise kernel comparison on a fixed chart would leave errors on the scale of the mean energy. Instead use the heat identity before taking a limit. Compare a stationary law with the Euclidean constant by masking it and controlling the spectral convolution at long times.
+3. Correct the marginal of each canonical block. Add a small extra probability of replacement to control the normalization even when the rejected mass would be tiny. Leave the remaining mass to a single independent sample with deterministic count.
+4. Ran `python3 -I -B check.py`. Four heat-time identities and the integrated form agree to within $10^{-11}$. Four rational replacement examples pass with correlated rejection. See [checks](checks.txt). The compact heat estimates and the other standard analytic inputs named in Section 1 were used without independent proof.

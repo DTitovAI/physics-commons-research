@@ -1,0 +1,4 @@
+4 semigroup comparisons and 1 integrated Green form within 1e-11
+all 4 omitted constant-mode controls fail as expected
+4 rational coupled-rejection controls preserve both marginals
+dimensions 3 to 30, exact exponents and integer residual tests
