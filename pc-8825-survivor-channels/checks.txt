@@ -1,0 +1,8 @@
+exact Jacobian identities for 1 through 25 flights
+geometric path [0, 1] relative derivative error 1.53e-08
+geometric path [0, 1, 2] relative derivative error 1.22e-08
+geometric path [0, 1, 2, 0] relative derivative error 3.27e-07
+geometric path [0, 1, 0, 1] relative derivative error 9.07e-07
+geometric path [1, 0, 3, 4] relative derivative error 2.05e-05
+162 paired endpoint samples on translated copies agree
+parallel, one-way and alternating path counts OK

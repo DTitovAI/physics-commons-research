@@ -1,0 +1,14 @@
+# PC-8825 · Internal review
+
+The answer addresses the conditions for convergence and the competing-region question. Distinguish the general statistical iff test, a sufficient spectral condition, and the constructive disk criterion for finite openings. The last is not asserted for an arbitrary table. The reference smooth volume is collision volume, time is collision number, and convergence is weak. The hole is in phase space, possibly with several pieces. There is no assertion of total variation convergence to a singular measure.
+
+## Attempts to break the criterion
+
+1. **A symbolic graph with incorrect weights.** Counting paths would miss the flight Jacobian. The tridiagonal diagonal has a factor of two from the two incidences. Eliminating the interior angles cancels just one of the two cosine factors at each interior vertex. One flight leaves the single mixed derivative. The finite difference test uses reflected geometry directly, independent of the continuant.
+2. **Grazing and visibility.** No logarithm is taken of endpoint weights. On each facing arc the terminal direction rotates with speed $2+O(a)$ as a function of endpoint polar angle, while directions tangent to another allowed disk have speed $O(a)$. The possible discontinuities have zero terminal mass. Grazing is excluded uniformly only at internal collisions.
+3. **More than one component with maximal pressure.** Parallel congruent triangles preserve two amplitudes. A single one-way edge leaves both pressures unchanged but replaces two terms by a leading convolution of order $n$. Retaining just a sum of independent equilibrium states fails here.
+4. **A cycle with a unique communicating class.** The bipartite example admits long-lived smooth inputs of either phase and refutes a criterion based solely on irreducibility. Comparing each residue separately without the common terminal factor could also miss oscillation.
+5. **Rank lost by observation.** Restrict the disk tests to the critical classes at each end. The corresponding columns or rows are disjoint and nonzero. Thus the restricted observations see the entire coefficient rank. An arbitrary coarse partition can fail this check. The right evaluation is independent of residue because the approximating suffix length is a multiple of the common period.
+6. **Vanishing input.** The access assumption is checked before division. A preparation starting on the downstream copy alone in the one-way example has lower polynomial order. Equation (7) gives no license to divide by zero. The copy alone is covered separately.
+
+The script checks 25 exact determinant identities, five independent numerical derivatives, 162 translated samples, and finite unweighted path counts as combinatorial controls. Floating residuals can vary by platform. Pressure equality in the examples follows by isometry. The checks do not replace the proof or external review.
