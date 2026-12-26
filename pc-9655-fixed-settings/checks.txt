@@ -1,0 +1,8 @@
+visibility 1 upper minus lower -1/2
+visibility 3/4 upper minus lower -1/4
+visibility 1/2 upper minus lower 0
+CHSH permutation sum: all 256 entries
+selector identity 130
+example amplification k 17 largest polynomial coefficient -4123605521/13107200
+copy cutoff 1 settings 8 restricted laws verified
+copy cutoff 2 settings 128 restricted laws verified
