@@ -1,0 +1,6 @@
+Hesse, sign 1 : exclusions per Alice word [(1, 72), (8, 9)]
+Hesse, sign -1 : exclusions per Alice word [(1, 72), (8, 9)]
+Peres: 33 rays / 16 triples / 24 extra pairs / 0 colorings
+4 phase pairs: each two by two commutator has determinant 6
+Strict phase experiment: 9 contexts / 19683 assignments / 0 solutions
+PASS boundary tie and missing-phase controls
