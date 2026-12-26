@@ -1,0 +1,7 @@
+matrix and dissipation tests 3211
+epsilon 0 optimal squared transport 0
+epsilon 1/200 optimal squared transport 108/67
+epsilon 1/81 optimal squared transport 162/41
+epsilon 1/40 optimal squared transport 160/41
+epsilon 1 optimal squared transport 2
+Gaussian covariance checks passed
