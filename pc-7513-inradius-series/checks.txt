@@ -1,0 +1,5 @@
+sublist 2 2 4 tables 80 max ratio 0.260974704
+sublist 2 4 inf tables 80 max ratio 0.376060309
+sublist 3 2 4 tables 255 max ratio 0.288675135
+sublist 3 4 inf tables 255 max ratio 0.397635364
+500 width coefficient tests OK. No full table enumeration.
