@@ -1,0 +1,6 @@
+10 endpoint tests and critical homogeneities passed
+radial power 6 D 245388/215441 G 27/2
+K=32768: sum of normalized D,G,B5,H bounds below 1/9
+radial power 12 D 219136927500/146078888479 G 243/11
+K=32768: sum of normalized D,G,B5,H bounds below 1/9
+Finite radial and scaling checks passed. No UEG limit is computed.

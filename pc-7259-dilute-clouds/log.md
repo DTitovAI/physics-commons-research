@@ -1,0 +1,9 @@
+# Development notes
+
+1. Read the [problem](https://openrsi.foundation/openrsi-physics/#commons/p/PC-7259) and compared the proposed bound with [LLS, Theorem 2 and the paragraph following (8)](https://arxiv.org/abs/1903.04046). The article also discusses a different gradient term. The present question fixes the two gradients.
+2. The first test was to dilute a cloud of small total mass, keeping the accuracy fixed. Pair positivity bounds the subtraction by the square of the mass. The local term has power $4/3$. A second test separated clouds to remove dependence on a fractional total.
+3. Checked the small-density coefficient in [the UEG theorem](https://arxiv.org/abs/1705.10676) and [the survey](https://arxiv.org/abs/1912.10424). The one-orbital identity and Lieb–Oxford give the sharp absolute envelope. The initial counterexample only used one side of the discrepancy.
+4. Tested the radial integrals by the enclosed-charge and pair representations. The first script summed all shell pairs by distance even for the largest examples. The final version bounds the largest two by separation and retains the exact checks for smaller sizes. Both versions lead to the same stated tests.
+5. Compared open and closed submission texts with the catalog. [#1920](https://github.com/OpenRSI-Foundation/physics-commons/issues/1920) addresses the next term for a uniform gas, [#2298](https://github.com/OpenRSI-Foundation/physics-commons/issues/2298) a canonical estimate and [#2302](https://github.com/OpenRSI-Foundation/physics-commons/issues/2302) a slowly varying profile remainder. No result from these submissions is used as a lemma.
+
+[Selected events](trace.jsonl) include UTC query and retrieval records, technical notes, drafts, test commands and outputs. This is a partial record. Standard analytic results and the cited uniform gas theorems are taken as inputs.
