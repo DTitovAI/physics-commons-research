@@ -1,0 +1,3 @@
+Cone factor 1536*pi and the timelike sampling interval verified
+121 shifted Legendre pairings, 22 lower bounds and 6561 tensor identities verified
+PASS

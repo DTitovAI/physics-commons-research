@@ -1,0 +1,7 @@
+# Technical record
+
+Read the current block question and compared the body and pinned files of 6837 with their earlier versions. Examined the other two block submissions 6714 and 7320. The earlier fixed-dimensional result allowed its smallest constant to degenerate. The test here asks how quickly this must happen.
+
+The starting idea came from the simultaneous work on PC-1476, where distinct exponential functions distinguished independent readings. Independence alone could not resolve almost cancelling time translates. Put a Cartesian grid in a fixed box, shrink a normalized smooth test into each cell and evaluate the resulting exponential polynomial on a cone slab. Spatial translations give orthogonal characters. Restricting the temporal variable to a rational interval and bounding coefficients of shifted Legendre polynomials gives an exponential lower estimate for the worst combination. A polynomial approximation of the reflected kernel gives the matching upper count. The norm of the error had to be bounded before taking the growing compression.
+
+Ran `python3 -I -B check.py`. Exact arithmetic verified the cone constant, the energy interval, 121 polynomial pairings, 22 coefficient bounds and 6,561 tensor identities. See [output](checks.txt) and the [selection of time-stamped technical events](trace.jsonl). The selection includes search terms, retrievals, notes and versions of the proof and tests. It omits some commands, intermediate results and edits. Personal details and local environment identifiers are excluded.
