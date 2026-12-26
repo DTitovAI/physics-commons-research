@@ -1,0 +1,14 @@
+# Internal review of the boundary law
+
+## What could fail
+
+1. **Counting separated cubes independently.** The form couples different cubes. Lower bounds on individual diagonal blocks could coexist with cancellation on the full span. In §3 one grid covers the spatial base. Integration over the full three-dimensional Fourier cube makes the spatial sum exactly diagonal, with a single bound on the time polynomial for each spatial index. The cutoff $q\ge6$ is larger than $\sqrt3\pi$. In particular the degeneration of a cone weight at the light cone is avoided.
+2. **A logarithm of the margin in the upper bound.** Approximating the kernel by a single polynomial over all separations loses uniformity. In §2 each output cell is at a distance at least its layer scale from every reflected input. The pointwise error is relative to the original kernel. Its operator error is summed by the row and column integral bounds. The number of cells is a geometric sum.
+3. **Normalization of the tensor tests.** The support scale is $\eta$. The bump has amplitude $\eta^{-1}$ and one derivative. The volume factor $\eta^4$ cancels its squared differentiated amplitude. In the cone estimate a factor $\eta^{-4}$ remains. After multiplying by $h^4$ this is $n^4$, which can be discarded for the lower bound.
+4. **Using different phases.** The dyadic comparison requires two descriptions of exactly the same two-point correlation. Scales from different reconstructions cannot be joined by this proof. Without radiality a time-axis estimate need not control almost tangential pairs. The transfer assumption (2) is explicit.
+5. **Testing the error order.** For the scalar mixture, differentiating $z^{-8}\log z$ twice at 3 gives $3^{-10}(72\log 3-17)>0$. This prevents cancellation by the divergence tests. Its small-scale coupling is only an example for the scalar class. No stress construction follows.
+6. **Domain.** All supports used at finite $h$ are separated. Reflection positivity of the scalar mixture follows from the positive cone density. Compactness is asserted separately for each positive $h$. Neither a trace on the boundary nor uniformity down to zero threshold at fixed physical scale is inferred.
+
+## Scope of comparison
+
+The fixed compact-domain results [#6837](https://github.com/OpenRSI-Foundation/physics-commons/issues/6837) and [#9036](https://github.com/OpenRSI-Foundation/physics-commons/issues/9036) are the direct predecessors. The [#9036 proof](https://github.com/DTitovAI/physics-commons-research/blob/6c6c223f06be7c812a01b6ea1745e233f1be72e5/pc-141-ym-d15-resolution/proof.md) supplies the cone and Legendre methods. Here the margin dependence and the annulus step are proved explicitly. The two-parameter count is for the specified class and normalization. The unrestricted reconstruction problem and the actual expansion are open. The [finite controls](checks.txt) check algebra and examples, not the hypotheses.
