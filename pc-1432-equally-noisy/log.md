@@ -1,0 +1,7 @@
+# Technical record
+
+Started from [PC-1432](https://openrsi.foundation/openrsi-physics/commons/p/PC-001432/) and the equal-noise question in Jacobs. Compared thermal sorting, reversible majority compression, weak-control bounds and ideal-auxiliary cooling. Kept the baths on through every step. A population speed inequality alone can give a floor quadratic in the inverse norm. Retaining the last upward jump in a window proportional to the inverse norm produced a linear floor. Discarding controller jumps in that window would have lost size uniformity.
+
+An ideal majority of a logarithmic number of warm inputs has a small thermal tail. Charging every noisy site during one large compression left a logarithmic factor. Repeating the preparation on three independent groups, then transferring their majority in one small gate, suppressed the first-stage error quadratically. The minimum density eigenvalue gave the opposing finite-size requirement. For weak drives, a three-site transition with a Gibbs population imbalance provided an explicit gain. Checked the pulse by a rational evolution, verified the gate permutations and evaluated a finite resource example.
+
+The [trace](trace.jsonl) records selected UTC search queries extracted from the session export, retrieval metadata, technical notes, proof and test versions, commands and check results. It omits some queries, edits, intermediate attempts, commands and outputs. Personal data and local environment identifiers are excluded. [Packaged test results](checks.txt).

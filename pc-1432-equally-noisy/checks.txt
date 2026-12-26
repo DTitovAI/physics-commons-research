@@ -1,0 +1,5 @@
+Majority permutations and tail bounds checked through 13 bits
+All 16 basis inputs to the last four-site gate checked
+At K=39, G=10000, theta=1, p=1/10: error below 1/1000
+Nine thermal pulse checks plus one gain certified in (21,23) times 10^-6
+PASS
