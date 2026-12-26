@@ -1,0 +1,7 @@
+# Technical record
+
+Started from [PC-1426](https://openrsi.foundation/openrsi-physics/commons/p/PC-001426/) and the irreversible-coupling question. Compared direct reset, continuous feedback and input-output network results. A passive phase joins two noncommuting contacts into a pumping jump. Testing whether controller entanglement beats this construction led to a closed family of joint moments. On the classical side the conditional state acquires variance before a bounded drive can rotate it into an unconditional signal. The variance estimate alone overcounts the available torque. Centering the torque gave a tighter scalar bound.
+
+For attainability an adaptive sign-flipping count preserved the transverse coordinate. The mixed input made the required displacement singular. Balanced displaced counting up to a first click removed the singular start with a controlled approximation error. Finally, projection onto the vacuum of each fresh time slice tested the length question without removing physical field records. Checked the series product by direct matrix multiplication and the entropy separation by rational enclosures.
+
+The [trace](trace.jsonl) records selected UTC search queries extracted from the session export, retrieval metadata, technical notes, proof and test versions, commands and check results. It omits some queries, edits, intermediate attempts, commands and outputs. Personal data and local environment identifiers are excluded. [Packaged test results](checks.txt).

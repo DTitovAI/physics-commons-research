@@ -1,0 +1,4 @@
+Joint Heisenberg equations from 9 scattering matrices including a passive pump
+Exact click sign, coherence, squared radius and balanced start checks
+Certified gap in nats, rounded outward to 1e-6: 46834 49138
+PASS
