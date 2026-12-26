@@ -1,0 +1,8 @@
+Exact: exterior and ordinary polynomial readings 96 including multiplicities and a zero level.
+Exact: two short powers can agree while the second levels differ.
+Exact: replica centering, unequal lag padding, band weights and signed matrix moments, 9 pair tests.
+Exact: common rotations, unilateral failure and degree bound on nearly centered plaquettes at three scales.
+Combinatorial: both tree orders on 49 rectangles, sides 2 through 8.
+Floating controls: five cosine-node displacements and elementary constants.
+Floating controls: Fourier comparison thresholds on nine choices of support and narrowing.
+Internal checks passed. No continuum or Wilson integral test is claimed.
