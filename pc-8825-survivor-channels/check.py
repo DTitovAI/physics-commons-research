@@ -82,3 +82,19 @@ for n in range(1,41):
         P=[2*P[1],2*P[0]]
     assert P[n%2]==2**n and P[1-n%2]==0
 print("parallel, one-way and alternating path counts OK")
+
+# Section 6, example 5. An edge deletion leaves a primitive graph.
+# The test checks combinatorics and an illustrative two-rate model only.
+from itertools import product
+edges={(i,j) for i in range(3) for j in range(3) if i!=j}
+small=edges-{(0,1)}
+for graph in (edges,small):
+    paths=graph.copy()
+    for j in range(4):
+        paths={(i,k) for i,m in paths for p,k in graph if m==p}
+    assert paths==set(product(range(3),repeat=2))
+assert small<edges
+for n in (1,5,10,20):
+    a,b=Q(1,2)**n,Q(1,3)**n
+    assert b/(a+b)<Q(2,3)**n and b/b==1
+print("both graph powers positive, one strict subshift, two-rate access check OK")

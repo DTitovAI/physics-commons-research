@@ -1,6 +1,6 @@
 # PC-8825 · Internal review
 
-The answer addresses the conditions for convergence and the competing-region question. Distinguish the general statistical iff test, a sufficient spectral condition, and the constructive disk criterion for finite openings. The last is not asserted for an arbitrary table. The reference smooth volume is collision volume, time is collision number, and convergence is weak. The hole is in phase space, possibly with several pieces. There is no assertion of total variation convergence to a singular measure.
+A partial result for the constructed openings of §2 only. They keep prescribed short flights between sufficiently small disks in a planar periodic dispersing billiard. The common-limit test concerns smooth preparations with leading access, $\liminf_n B_n(f,1)/Z_n>0$. Survival at each finite time alone does not suffice. Section 1 separates the reformulation of convergence from a sufficient spectral hypothesis. The last is not asserted for an arbitrary table. The reference smooth volume is collision volume, time is collision number, and convergence is weak. The hole is in phase space, possibly with several pieces. There is no assertion of total variation convergence to a singular measure.
 
 ## Attempts to break the criterion
 
@@ -11,4 +11,7 @@ The answer addresses the conditions for convergence and the competing-region que
 5. **Rank lost by observation.** Restrict the disk tests to the critical classes at each end. The corresponding columns or rows are disjoint and nonzero. Thus the restricted observations see the entire coefficient rank. An arbitrary coarse partition can fail this check. The right evaluation is independent of residue because the approximating suffix length is a multiple of the common period.
 6. **Vanishing input.** The access assumption is checked before division. A preparation starting on the downstream copy alone in the one-way example has lower polynomial order. Equation (7) gives no license to divide by zero. The copy alone is covered separately.
 
-The script checks 25 exact determinant identities, five independent numerical derivatives, 162 translated samples, and finite unweighted path counts as combinatorial controls. Floating residuals can vary by platform. Pressure equality in the examples follows by isometry. The checks do not replace the proof or external review.
+The script checks 25 exact determinant identities, five independent numerical derivatives, 162 translated samples, and finite unweighted path counts as combinatorial controls. Floating residuals can vary by platform. Pressure equality for complete translated copies follows by isometry. The new fifth example uses a proper subshift with a strictly smaller pressure by full support and uniqueness on the larger primitive shift. Testing the finite graphs only checks their combinatorics. The checks do not replace the proof or external review.
+
+
+**Scope of comparison.** Section 6 distinguishes the classical coding, earlier work on conditionally invariant billiard measures and reducible absorption from the actual free-boundary observation calculation. Only the publisher abstract was used for the comparison with Lopes and Markarian.

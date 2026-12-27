@@ -6,3 +6,4 @@ geometric path [0, 1, 0, 1] relative derivative error 9.07e-07
 geometric path [1, 0, 3, 4] relative derivative error 2.05e-05
 162 paired endpoint samples on translated copies agree
 parallel, one-way and alternating path counts OK
+both graph powers positive, one strict subshift, two-rate access check OK
