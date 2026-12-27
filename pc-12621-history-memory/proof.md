@@ -2,7 +2,7 @@
 
 ## 1. Result and interpretation
 
-We answer the conditional-distribution question in [PC-12621](https://openrsi.foundation/openrsi-physics/commons/p/PC-012621/). There are two different senses in which memory can be short. In a large class of fixed finite systems every fixed number of matched labels leaves a strictly detectable dependence on the fraction of earlier mismatches. Yet the effect is uniformly small once the matched suffix is sufficiently long. Even a monotone decay with distance at finite length depends on the sampling rule.
+**Partial result.** The asymptotic statements give neither a quantitative size of the early-distance effect nor a decay rate in the matched length $m$. They do not determine dependence on $D$, coupling or time step, or establish the more pronounced trend at larger $D$ in [Strasberg et al., Section V, Fig. 5](https://arxiv.org/abs/2601.19703). The finite conditional law and the asymptotic questions have different scopes in [PC-12621](https://openrsi.foundation/openrsi-physics/commons/p/PC-012621/). There are two different senses in which memory can be short. In a large class of fixed finite systems every fixed number of matched labels leaves a strictly detectable dependence on the fraction of earlier mismatches. Yet the effect is uniformly small once the matched suffix is sufficiently long. Even a monotone decay with distance at finite length depends on the sampling rule.
 
 Use one fixed unitary $U=e^{-iH\Delta t}$ throughout. List the $N=L-1$ prior labels in chronological order as $(x,s)$ with $x$ of length $n=N-m$ and $s$ of length $m$. Hold the final label $f$ fixed. Multiply the prescribed projected propagators, including the first projection after one step and the final one. Write $P_s(x)$ for the rank-one projector of the normalized final vector, and
 $$
@@ -175,4 +175,3 @@ For illustration at $L=100,D=18$, sample 4096 independent pairs **within** each 
 | eigenstate | count | 32 | .2601 | .3733 |
 
 Under ideal independent sampling and exact arithmetic a union bound with Hoeffding gives probability at most $48\exp(-2\cdot4096\cdot0.033^2)<0.007$ that any of the 24 means differs from its population value by more than .033. This addresses sampling noise only. These floating-point examples are illustrative, with no interval certification or inference to other draws. The distribution formulas, limit results and analytic reversal are independent of the experiments.
-

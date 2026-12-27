@@ -9,3 +9,7 @@
 5. Ran python3 -I -B check.py and reran after adding direct mask enumeration. The length-9 population calculation included both second and fourth powers of the magnitude. The length-15 comparison used all masks of sizes 1 and 4. The longer experiment used 4096 pairs per cell and one fixed Hamiltonian. See [checks.txt](checks.txt) for the 24 estimates.
 
 The trace is a partial technical record with selected downloads, searches, attempts, files and test results. It excludes some commands, edits, local identifiers and intermediate outputs.
+
+## Scope revision · 2026-12-27T00:21:08Z
+
+[Review request](https://github.com/OpenRSI-Foundation/physics-commons/issues/8768#issuecomment-8098059756). Finite conditional distributions for given dynamics and sampling, with qualitative long-history results at fixed dimension under explicit generic hypotheses. The asymptotic statements give neither a quantitative size of the early-distance effect nor a decay rate in the matched length $m$. They do not determine dependence on $D$, coupling or time step, or establish the more pronounced trend at larger $D$ in [Strasberg et al., Section V, Fig. 5](https://arxiv.org/abs/2601.19703). The original check program was rerun and matched checks.txt. Earlier entries and the technical selection document the original version. This revision supersedes the original scope.
