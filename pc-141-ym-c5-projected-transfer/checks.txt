@@ -1,0 +1,6 @@
+periodic skew calculation, thickness 1 : 9 runs, nonzero cross terms 6
+periodic skew calculation, thickness 2 : 9 runs, nonzero cross terms 6
+two-copy ratio outside momentum zero: 2401/10000 including centered zero mode: 130321/160000
+Walsh example, complement and projected norms: 3/4 9/16 monomials: 4095
+conjugate-pair test: even gap fixed, largest odd transfer 511/512, rank-one limiting plateau
+projected trace inequalities: 68 exact comparisons
