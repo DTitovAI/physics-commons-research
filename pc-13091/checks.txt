@@ -1,0 +1,22 @@
+n 10 core 0 skew nullity 0 invertible leading blocks 25
+n 10 core 4 skew nullity 1 invertible leading blocks 25
+n 10 core 5 skew nullity 3 invertible leading blocks 25
+n 34 core 0 skew nullity 0 invertible leading blocks 289
+n 34 core 4 skew nullity 1 invertible leading blocks 289
+n 34 core 5 skew nullity 3 invertible leading blocks 289
+n 44 core 0 skew nullity 0 invertible leading blocks 484
+n 44 core 4 skew nullity 1 invertible leading blocks 484
+n 44 core 5 skew nullity 3 invertible leading blocks 484
+n 70 core 0 skew nullity 0 invertible leading blocks 1225
+n 70 core 4 skew nullity 1 invertible leading blocks 1225
+n 70 core 5 skew nullity 3 invertible leading blocks 1225
+Cancellation test: leading block 3,0 is zero as expected.
+Dense obstruction n=12: constant branch, rank(B^6)=10, both moments vanish on stresses, corner algebra dimension 4.
+mod 101 n 10 core 0 degree 9 last two dimensions [96, 100]
+mod 101 n 10 core 4 degree 7 last two dimensions [82, 100]
+mod 101 n 10 core 6 degree 9 last two dimensions [96, 100]
+mod 101 n 10 core 7 degree 8 last two dimensions [95, 100]
+mod 101 n 34 core 0 degree 33 last two dimensions [1155, 1156]
+mod 101 n 34 core 4 degree 31 last two dimensions [1154, 1156]
+mod 101 n 34 core 6 degree 31 last two dimensions [1154, 1156]
+mod 101 n 34 core 7 degree 30 last two dimensions [1154, 1156]
