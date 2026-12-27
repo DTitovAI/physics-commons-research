@@ -1,0 +1,9 @@
+tiles N 3 face counts [3456, 3456, 864] tree constraints 1664 full labels 208
+tiles N 4 face counts [13824, 9216, 1536] tree constraints 4032 full labels 608
+tiles N 5 face counts [38400, 19200, 2400] tree constraints 7936 full labels 1232
+tiles N 7 face counts [169344, 56448, 4704] tree constraints 21888 full labels 3152
+transported Haar derivatives 216 both orientations tested, tolerance 2e-8, sign control detected
+Fourier grid 3 nonzero modes 80 Hodge, projector, filters OK
+Fourier grid 4 nonzero modes 255 Hodge, projector, filters OK
+Fourier grid 5 nonzero modes 624 Hodge, projector, filters OK
+normalization 2/3, rate powers and omitted-symmetry control OK
