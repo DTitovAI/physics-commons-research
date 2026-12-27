@@ -153,7 +153,7 @@ The angle test uses only individual pairs and incident triples. The constant in 
 
 To prove this put $q_e=I-P_e$. On the complement of the common good space the sum $P_e+P_f$ has norm at most $1+\alpha_{ef}$: the two restricted ranges have inner products bounded by $\alpha_{ef}$ on unit vectors, so the map adding the two range vectors has squared norm at most $1+\alpha_{ef}$. Hence $(q_e+q_f)^2\ge(1-\alpha_{ef})(q_e+q_f)$. Equivalently their anticommutator is bounded below by $-\alpha_{ef}(q_e+q_f)$. Disjoint pairs commute with nonnegative product. Summing gives $K^2\ge(1-\alpha)K$. Use the comparisons above.
 
-**Explicit family, with no bound on the condition numbers of the leg filters.** Take $r=\ell=1$ and equal virtual dimension $D_0>1$. Let $A_0$ send each virtual tuple to its own orthogonal physical symbol with positive weight factorized over its four legs. Take
+**Known gapped family, used as an illustration.** Take $r=\ell=1$ and equal virtual dimension $D_0>1$. Let $A_0$ send each virtual tuple to its own orthogonal physical symbol with positive weight factorized over its four legs. Take
 $$
  A=(I+E)A_0,\qquad \|E\|\le 1/64.
 $$
@@ -163,7 +163,9 @@ On a triple of blocks the two ranges and their intersection are each transformed
 $$
  \gamma\ge\tfrac12(1-18\delta/(1-\delta))=25005/499326>1/20.
 $$
-Size one fails since its image has dimension $D_0^4>1$. This illustrates a directly checkable family without a global contraction.
+Size one fails since its image has dimension $D_0^4>1$. The gap of the example in Section 6 is already covered by [Schuch, Pérez-García and Cirac, Section III.2 and Appendix E](https://arxiv.org/abs/1010.3732). It is included only to illustrate the test.
+
+For clarity, the reference square projectors commute because they test the on-site spaces and the fixed internal edge pairs on separate registers. In the polar decomposition of $I+E$ the unitary can be dropped by conjugation. Normalize the positive part to norm one. Its eigenvalue ratio is at least $63/65$. With $\mu=(65/63)^2$, Appendix E, equation (E2) and the square-lattice average give the deformed-Hamiltonian gap bound $g=1+4\mu^2(1+\mu-2\mu^2)$ at this worst ratio. The expression decreases for $\mu\ge1$. Each deformed term has the required kernel and norm at most $\mu^4$ by the four inverse factors on each side. Comparing to the orthogonal projector onto the complement of that kernel gives a projector gap at least $g/\mu^4>0.066$. Thus our angle calculation does not improve the known gap.
 
 ## 7. Scope relative to the sources
 

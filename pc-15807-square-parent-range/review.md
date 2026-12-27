@@ -14,3 +14,7 @@
 ## Scope
 
 The nearest-neighbour open-boundary obstruction of Scarpa et al. and the known normal uniqueness result are separated from the periodic reductions and the range comparison in Section 7. The results do not decide the algorithmic status restricted to normal tensors, fixed low dimensions or a fixed gauge-minimal representation. The perturbative test is sufficient. The need to verify uniformity in the exact variance test remains. No independent review is claimed.
+
+## Revision check
+
+The decision problem for unrestricted tensors, even with a promised upper bound. The normal-tensor results are a separate range reduction and conditional criteria. Dimensions in the reductions are finite and can vary with the input. The undecidability proof concerns unrestricted tensors. It makes no such claim for normal tensors. The scalar criterion involves a large-volume limit. The finite angle test is only sufficient. The checks are internal. Expert review of the proof and scope is requested.
