@@ -1,0 +1,11 @@
+17 diagonal excess 107929/15
+eliminate x leaves, depth (38, 7)
+eliminate y leaves, depth (636, 25)
+18 diagonal excess 38258/5
+eliminate x leaves, depth (41, 9)
+eliminate y leaves, depth (43, 9)
+Direct tensor identities: 38
+17 swap 0 second grid 22 x 5, reverse split leaves 72
+17 swap 1 second grid 22 x 5, reverse split leaves 1234
+18 swap 0 second grid 22 x 5, reverse split leaves 69
+18 swap 1 second grid 22 x 5, reverse split leaves 73
