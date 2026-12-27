@@ -1,0 +1,5 @@
+Fourier identities 15552 coefficients in 576 real profiles
+Omitting squared mean changes 432 profiles. Omitting pressure changes 574
+Exact winding comparisons 288 including nonzero mean 288
+Reversing the crossing test fails 288 times
+Riccati comparison equality checks 196
