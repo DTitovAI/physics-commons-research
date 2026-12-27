@@ -11,3 +11,7 @@
 | Did integration by parts change the answer? | Section 6 tests the action itself. The full Hessian example separates the two conventions. There is no inference of a finite global charge without boundary data. |
 
 The common-zero principle was already suggested by the card, and the constant-coefficient PDE criterion is prior work. The group tests, dimension thresholds, sharp stopping degree and examples are presented for review. This is an internal check only.
+
+## Revision check
+
+A conditional criterion for strict invariance of specified derivative readings. The polynomial space and the chosen cutoff are inputs. The choice of a physical leading action remains open. The group alone is not used to select the derivative orders. No assertion about global conserved integrals without boundary data is made.

@@ -1,4 +1,4 @@
-# When does a multipole group acquire sliding symmetries?
+# Strict multipole shifts at a specified derivative cutoff (partial result)
 
 ## 1. Input and scope
 
@@ -9,7 +9,7 @@ Here is a distinction needed for a test from the group alone.
 * For the symmetry of the **leading derivatives**, retain the full allowed space in the specified derivative order or orders, without deleting coefficients by tuning. A positive definite quadratic form on a basis of those derivative readings has exactly their common kernel as strict shifts. Indeed the density at the zero field would otherwise change. This is the sliding criterion used below. It also guarantees invariance of any function of those readings.
 * For symmetry of the **action modulo divergences**, the Euler operator matters. Section 6 gives the test for that convention. The two kernels need not coincide.
 
-We return the answer at **every** derivative cutoff. Thus the input need not specify which order first constrains a previously free direction. In particular one can take the very first nonempty layer, keep several layers as in the Haah example, or use all operators of total order at most a cutoff, including mixed ones. Taking only a special subset of allowed terms can add symmetries. The group does not determine such a choice.
+A conditional criterion for strict invariance of specified derivative readings. The polynomial space and the chosen cutoff are inputs. The choice of a physical leading action remains open. The family of answers is indexed by the cutoff. In particular the two choices in the Haah example below have different outcomes.
 
 ## 2. The pure-power criterion and a sharp stopping degree
 
@@ -105,7 +105,12 @@ Here $D$ is a column of symbols. An arbitrary shift independent of time also lea
 
 Since $K(0)=0$, for $d\ge2$ this **always** gives infinitely many shifts locally, even polynomial ones, by the single-equation height bound at zero and the pairing in Theorem 3. In one dimension a nonzero $K$ gives only finitely many solutions by ordinary differential equations. The zero operator gives all shifts. For positive definite $G$ and nonzero $D$, $K$ cannot vanish identically since $K(ip)$ is positive at some real $p$. A singular positive form can be treated for strict symmetry by retaining its active rows after factorization.
 
-For example the group of all affine shifts permits every Hessian component. Requiring all readings to be unchanged leaves just affine functions. The sum of squares of all Hessian entries has Euler operator $\Delta^2$, permitting even biharmonic shifts modulo divergences. Imposing a vanishing flux at a boundary, using a dissipative constitutive relation, or keeping only a trace measurement can give a different space. The harmonic charges studied by [Hart, Lucas and Nandkishore](https://arxiv.org/abs/2110.08292) are a linear-response phenomenon. The local shift tests do not assert that each such transformation yields a finite nonzero conserved integral under arbitrary boundary conditions.
+**Isotropic dipole check.** For $V=\operatorname{span}(1,x_1,\ldots,x_d)$ all Hessian components are allowed. Holding those readings fixed requires $\operatorname{Hess} f=0$, hence $f$ is affine. For the spatial action built quadratically from second derivatives, rotational invariance makes the homogeneous fourth-degree scalar Euler symbol a multiple of $|\xi|^4$, by constancy on the unit sphere. For example
+$$
+ \sum_{ij}(\partial_i\partial_j\phi)^2-(\Delta\phi)^2
+ =\sum_i\partial_i\left(\sum_j\partial_j\phi\,\partial_i\partial_j\phi-\partial_i\phi\,\Delta\phi\right).
+$$
+Thus every harmonic $f$ is allowed modulo divergences. The real parts of $(x_1+i x_2)^m$ already give infinitely many. For a nonzero multiple the full Euler test permits all biharmonic shifts. The rotational assumption and the choice of second derivatives are explicit inputs here. The local symmetry test alone does not establish finiteness or conservation of global charges for arbitrary boundaries. See also [Hart, Lucas and Nandkishore](https://arxiv.org/abs/2110.08292) on the linear-response setting.
 
 ## 7. Relation to existing results
 
