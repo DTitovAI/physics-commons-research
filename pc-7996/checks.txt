@@ -1,0 +1,5 @@
+a 10000 e 0.08 scaled omega^2 0.9996250, a^2 I/e^3 1.4007434
+a 1000000 e 0.08 scaled omega^2 0.9999962, a^2 I/e^3 1.3305431
+Vacuum signs on sampled orbits verified numerically.
+Two Kepler first variations 4/3 4/3 reversed phase rejected.
+Weighted skew pairing verified. Reversed current sign rejected.
