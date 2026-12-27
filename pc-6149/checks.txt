@@ -1,0 +1,7 @@
+Scale inequalities, exact rational instances 1315
+One-dimensional exceptional power instances 9
+Lost decay without the mean-zero gain 9
+Flat-wall step has zero same-side increments but a unit jump
+Discrete self subtraction and localization cases 17
+Cases detecting omission of the commutator 12
+Frequency sign tests 152 detecting the opposite sign 124
