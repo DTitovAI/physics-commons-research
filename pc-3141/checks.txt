@@ -1,0 +1,7 @@
+Pure triples in the coupled flux 686 sign reversals 92
+Geometric drift at endpoint speeds, both orders 776
+Weighted drift corners 32 large-shift control 6/25
+Exact auxiliary clock distributions and charging identities 78
+Mixed signed differences in both orders 1458
+Weighted kernel shifts during 16 mixed updates 4224
+Integrated spatial differences compared with jump formula 33
