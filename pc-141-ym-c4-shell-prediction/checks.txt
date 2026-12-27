@@ -1,0 +1,12 @@
+Cube: 6 of 720 orders cancel. Signed reflection offsets and negative controls passed.
+Nine circle integrations passed. Omitting the differentiated score failed each time.
+SU(2) coefficient for A in units of 1/pi^2: 3/8
+SU(3) coefficient for A in units of 1/pi^2: 1
+Gaussian ball R=3, 110 vertices, scaled linear prediction variance in [21885078,21885079]/10^8
+Gaussian ball R=6, 884 vertices, scaled linear prediction variance in [18612745,18612746]/10^8
+Gaussian ball R=12, 7224 vertices, scaled linear prediction variance in [16872578,16872579]/10^8
+Gaussian ball R=18, 24364 vertices, scaled linear prediction variance in [16575564,16575565]/10^8
+Lattice Maxwell quadrature t=8, t^3 K(t) = 0.16617
+Lattice Maxwell quadrature t=16, t^3 K(t) = 0.16075
+Lattice Maxwell quadrature t=32, t^3 K(t) = 0.15955
+Lattice Maxwell quadrature t=64, t^3 K(t) = 0.15925
