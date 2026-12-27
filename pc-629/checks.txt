@@ -1,0 +1,13 @@
+Core, contacts, centre wave and energy margins: PASS
+Orbital rectangle and fixed angle windows: PASS
+Initial contrast margins, speed exclusion and 1000 grid examples: PASS
+512-particle initial C, S, F: 0.167549 0.999883 0.472690
+Direct pair forces, shell energy, Hessian and finite differences at 6 times: PASS
+Removing the counterterm creates force errors above 0.005 at every sample: PASS
+One finite illustration, rescaled smooth input bumps, 131072 particles
+time    contrast    horizontal share    force balance
+    0    0.170345    0.999919            0.476358
+    1    0.068274    0.355934           -0.169560
+  100    0.111278    0.758182            0.069826
+ 1000    0.000062    0.499681            0.002110
+10000    0.000050    0.500523            0.000518
