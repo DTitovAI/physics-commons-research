@@ -1,0 +1,9 @@
+Fixed classes: 3 ordered opposite-meridian products tested: 972
+Control, identical centre: True
+Shortest lattice vectors: [(-1, -1), (-1, 0), (0, -1), (0, 1), (1, 0), (1, 1)]
+pi times torus area: 9/4 pi times quotient area: 3/4
+Sharp constant and previous bound: 2.046653415893 2.170803763675
+Slope identity tested on 5100 samples. Control a=1/r gives zero.
+Tangent and dual hexagon areas: 4 9/4
+Sheared support orbits: 73. Minimum area 9/4 at t=-1/2.
+Diamond symmetry control passed.
