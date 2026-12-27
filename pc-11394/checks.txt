@@ -1,0 +1,3 @@
+Shared-action determinant tests 343 finite separator identities 13
+Gap-ratio tests 301 handoff weights 5
+Both sides of the frequency switch and their equal-weight tie pass.
