@@ -1,0 +1,4 @@
+Nonzero ternary patterns: 265708
+Antipodal counts separate on all tested faces. Equal-weight control fails as expected.
+Jet dimensions, resonance, taper exclusion and scaled supports OK
+Parameter flatness exponent checks through orders m,q = 20 OK
