@@ -1,6 +1,8 @@
 # Internal review of PC-1431
 
-The [catalogue question](https://openrsi.foundation/openrsi-physics/commons/p/PC-001431/) asks for a specified preparation, local controls, thermal generator, auxiliary damping, norm resource, best overlap by a given deadline, an attaining protocol and damping dependence with unchanged resources. §1 fixes the data. §§2–4 cover all times, all bounded detunings and all admissible drives of the stated symmetry classes. §5 covers the plain operator-norm constraint even without these symmetries. Its limit construction is much less practical than the exchange pulse. The wider program of optimizing every possible plant, target and controller dimension is outside the question answered.
+The [catalogue question](https://openrsi.foundation/openrsi-physics/commons/p/PC-001431/) requires an optimum and an attaining protocol. §§1–4 provide both for exchange and for parity control satisfying (3). The improving pair pulse below threshold need not be optimal. §5 gives finite approximations and existence for this remaining parity case and unrestricted norm-bounded interactions. An effective exact optimizer remains open there. This limits the claim to a partial result.
+
+[Fischer, Basilewitsch, Koch and Sugny, Phys. Rev. A 99, 033410 (2019), Eq. (22)](https://arxiv.org/abs/1901.05756) supplies the noiseless benchmark. With the helper rate identified separately from the plant rate, the half-angle identity in §6 recovers their Eq. (22). The threshold $\kappa_c(T)$ concerns an additional interaction block. It is distinct from the loss of a finite first zero at $\kappa=4g$ for a noiseless plant.
 
 ## Attempts to invalidate the comparison
 

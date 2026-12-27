@@ -1,4 +1,6 @@
-# Optimal finite-time cooling with a damped qubit and a sharp test for extra pair control
+# Finite-time cooling by excitation-preserving exchange and its parity threshold (partial result)
+
+**Partial result.** We give an explicit optimum and protocol for excitation-preserving coupling, and for parity-preserving coupling when $\kappa\ge\kappa_c(T)$, including equality. Below that threshold we prove a strict improvement over exchange without identifying the best parity protocol. In that regime and in the unrestricted norm ball, Theorem 3 supplies certified finite approximations. Its limit argument establishes existence but does not compute an exact optimal waveform.
 
 ## 1. Control resources and answer
 
@@ -39,7 +41,7 @@ Use $g(|01\rangle\langle10|+|10\rangle\langle01|)$ with zero detunings for durat
 $$
  D(T)=\kappa-\gamma p+(\gamma-\kappa)p j(T)\ge0. \tag{3}
 $$
-Equivalently $\kappa\ge\kappa_c(T)$ with a unique threshold in $(0,\gamma p)$. This includes all damping comparable to $g$, e.g. $\kappa=g$. Below the threshold even a short pair pulse in addition to exchange gives a **strict** improvement. For both the remaining parity case and arbitrary norm-bounded Hermitian interactions, §5 gives a convergent finite formula with a guaranteed error, an attaining limit control, and the high-damping limit.
+Equivalently $\kappa\ge\kappa_c(T)$ with a unique threshold in $(0,\gamma p)$. This includes all damping comparable to $g$, e.g. $\kappa=g$. Below the threshold even a short pair pulse in addition to exchange gives a **strict** improvement. For both remaining cases §5 gives an error bound for finite searches, a non-effective existence argument and the high-damping limit.
 
 ## 2. Backward propagation of the objective
 
@@ -189,6 +191,13 @@ Its ground probability is at most $1-p$ from the given input. Integrating the re
 ## 6. A check and the scope relative to earlier work
 
 The included [exact rational check](check.py) compares a simple rectangular echo against the **optimal** exchange probability using bounded exponential-series tails in the Bloch equations. It is a separate example with positive auxiliary damping. The proof for all parameters does not rely on a time grid or on the numerical search for an optimal pulse.
+
+[Fischer, Basilewitsch, Koch and Sugny, Phys. Rev. A 99, 033410 (2019), Eq. (22)](https://arxiv.org/abs/1901.05756) showed that resonant control is time-optimal for purification with detuning control and a damped two-level partner. For their initially uncorrelated case put $J=g$ and identify their total partner rate with our $\kappa$. Set the plant rate $\gamma=0$ solely for this comparison. For $0\le\kappa<4g$ put $z=\kappa/(4g)$. Then $\cos(\omega\tau)=-z$ with $0<\omega\tau<\pi$, so the half-angle identity gives
+$$
+ \tau=\frac{\arccos(-z)}{g\sqrt{1-z^2}}
+ =\frac{8\arctan\sqrt{(4g+\kappa)/(4g-\kappa)}}{\sqrt{(4g+\kappa)(4g-\kappa)}}.
+$$
+This is their Eq. (22) before applying our deadline. The first zero recedes to infinity at $\kappa=4g$ and is absent above it. We give them credit for resonance and this stopping time. Theorems 1 and 2 address a positive thermal plant rate, optimize the target overlap at a finite budget over variable bounded excitation-preserving interactions and detunings, and decide when simultaneous control of the second parity block changes the answer. Strict decrease after an early stop uses the positive plant rate.
 
 [Wang, Vinjanampathy, Strauch and Jacobs, Fig. 2(b) and closing discussion](https://arxiv.org/pdf/1205.3456) discuss numerical optimization at $\kappa=g$. Our answer fixes a two-level auxiliary, symmetry class and finite budget and proves a bound for all controls in the class. [Basilewitsch et al.](https://arxiv.org/pdf/2001.09107) analyze the unitary qubit and ancilla reset and resonance. Their [reservoir-engineering study](https://arxiv.org/pdf/1903.05059) considers tunable dissipative rates. Here the two local generators are fixed throughout the pulse.
 
