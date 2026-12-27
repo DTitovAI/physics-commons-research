@@ -1,0 +1,5 @@
+Laguerre exclusions: 12
+Parameter cells (real, chart 1, chart 2): 145 32 32
+Cells using Descartes counts: 1
+First-visit choices excluded: 4598
+Second lift enumeration with decimal trigonometry and sorted tuples: 4598
