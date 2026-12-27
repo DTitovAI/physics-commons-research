@@ -1,0 +1,5 @@
+PC-15167 strict interval certificate
+p=3, q=12: price obstruction and normalization guards passed
+Finite rectangle: [('angles', 195), ('polygon', 1029)]
+Infinite strips, closed subintervals: [('angles', 14948), ('polygon', 2413)]
+OK. q=3 and n,q >= 32 are analytical cases in the proof.
