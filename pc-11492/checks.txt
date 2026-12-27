@@ -1,0 +1,5 @@
+873 ordered-parent trees and 17203 ancestor comparisons checked.
+Split factors, time powers and a cancellation missed by endpoint velocities verified.
+Both weighted interaction bounds checked for 1000 adjacent levels.
+One-sided Gaussian returns verified in 6 cases. Factor-of-two mutation rejected.
+One-age norm divided by limiting mass 0.80902 0.977826 0.997747
