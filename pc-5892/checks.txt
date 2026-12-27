@@ -1,0 +1,6 @@
+Ordered unequal pairs with centered sixth-moment checks: 1332
+Free velocity sign and equality at 200 rational separations: OK
+Energy and travel powers: 1/4 1/4
+Log correction per p: -3/5
+Growth and log-scale dominance checked at 12 h values.
+Disk harmonic weight and Fourier selection: OK
