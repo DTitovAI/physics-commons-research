@@ -1,0 +1,17 @@
+Gap secants and both update directions: 14641
+n 3 mean transfer 1/3 limiting conductivity 1
+n 5 mean transfer 2/5 limiting conductivity 3/4
+n 7 mean transfer 3/7 limiting conductivity 2/3
+n 9 mean transfer 4/9 limiting conductivity 5/8
+n 11 mean transfer 5/11 limiting conductivity 3/5
+n 13 mean transfer 6/13 limiting conductivity 7/12
+n 15 mean transfer 7/15 limiting conductivity 4/7
+Rank balance and endpoint bounds: 378
+Exact checks passed.
+L 6 complete flights 168 meetings 480
+L 7 complete flights 196 meetings 672
+L 8 complete flights 224 meetings 896
+L 11 complete flights 308 meetings 1760
+L 16 complete flights 448 meetings 3841
+L 23 complete flights 644 meetings 8096
+All four marker patterns passed at every length.
