@@ -1,0 +1,6 @@
+Exact orientation Laplacians: 4, eigenvalues 0 1 1 3 3 4. Absorption OK.
+Tilted seams checked. Exact reflected difference supports: 432
+Finite transfer Fourier differences incl. endpoints (floating point): 360
+Time and frequency loss samples (floating point): 1040
+Exact dyadic telescoping samples: 128
+Even-index filtering with arbitrary odd coefficients (exact): 156
