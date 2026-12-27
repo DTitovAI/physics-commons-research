@@ -1,0 +1,10 @@
+coefficient of e = 18 squared bound in millionths: 2394054176 2394054177
+coefficient of e = 12 squared bound in millionths: 1064024078 1064024079
+coefficient of e = 648/67 squared bound in millionths: 691177146 691177147
+window coefficients -63/1024 -847/16384
+exact arithmetic checks passed
+L=1 peak sJ1/J=0.16667 s^2 J2/J=0.13221 flux identity passed, deleted term 0.09692
+L=2.7 peak sJ1/J=0.16667 s^2 J2/J=0.12001 flux identity passed, deleted term 0.12216
+L=23 peak sJ1/J=0.16667 s^2 J2/J=0.11935 flux identity passed, deleted term 0.08660
+window identity passed, deleted term 0.00005
+defects normalized by the sum of absolute direct terms
