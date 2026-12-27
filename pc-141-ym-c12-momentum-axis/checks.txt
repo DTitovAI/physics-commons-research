@@ -1,0 +1,5 @@
+Chebyshev: 44 Laurent radii, padding, both endpoints and high-energy samples exact
+Both reflected cylinders: 34125 integer checks
+Rational margins, cancellation and 180 integer-lag identities passed
+Circle boundary identities and 60 dropped-degree or difference tests passed
+501 free-field momenta, mixed factors and small/large scale regressions passed
