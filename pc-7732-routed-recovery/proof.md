@@ -2,7 +2,9 @@
 
 [Physics Commons PC-7732](https://openrsi.foundation/openrsi-physics/#commons/p/PC-7732)
 
-## 1. The spectral test
+## 1. The spectral test (partial result)
+
+A sufficient criterion for a given routed layout with small conditional mutual informations. The applications to linear-time dynamics have explicit exact PEPS representations.
 
 Use an open square grid with $L^2$ sites, physical dimension $d$ fixed, $0<\varepsilon\le1$, and a normalized pure target $\psi$. For every set below, let $s(X)$ be the Shannon entropy in nats of its **squared** Schmidt coefficients. Set $s(\varnothing)=s(V)=0$. All the data in the test, apart from a layout on the grid, are these spectra.
 
@@ -65,6 +67,10 @@ Thus each row carries a pure factor on the first and last $k$ sites, with exactl
 
 Make one step per row for its $2k$ endpoint sites, top to bottom, rooted at the leftmost site. For these steps use as helpers their already added grid neighbours in the preceding row. Then add the remaining sites individually in any order, using all their already added grid neighbours. Every Bell port paired to a new site from the past has its partner in $B_j$. Every row transport factor is introduced in full in one step. Entropies add over independent factors, even when several factors use different registers of the same site. For each port pair the conditional mutual information is zero since it never directly joins $A$ to $C$. For every row factor its nontrivial support belongs entirely to the past, to the new set, or to the future. Thus $h_j=0$ throughout.
 
+**Cost and independent construction.** Every helper set satisfies $2|B_j|+|C_j|-1\le4w$ by counting the paths entering its root. Thus logarithmic load permits only $O(\log(L/\varepsilon))$ helpers per step and the aggregate error budget forces small conditional mutual informations. The Section 4 states already have exact PEPS of bond dimension $2^{k+1}$ (four for $k=1$). Indeed all helper paths and all nonroot output paths must use a last edge into the root. For $J$ steps, concavity of $1-e^{-h}$ on $[0,1]$ and monotonicity thereafter give $\sum_j\min(1,\sqrt{h_j})\le u/\sqrt{1-e^{-1}}$. In particular, when all $h_j$ have a common value at most one, it is at most of order $\varepsilon^2/J^2$.
+
+For an exact representation, carry the $k$-bit input string along the row, require the reference bits on the left and the reflected transported bits on the right to match it, and put the string-dependent amplitude and phase at one site. This is a sum over $2^k$ products per row. Each nearest-neighbour pair needs just one additional two-dimensional bond. The vertical bonds can be padded. This direct representation does not require the recovery theorem.
+
 Route the row steps along their own row, with a single vertical hop first for each helper. Each horizontal edge carries weight at most $2k+4k$ from the row step and each vertical edge at most two. Individual later steps use a grid edge at most once, with weight two. Consequently $w\le 6k+2$. Both $k=1$ and $k=\lfloor\log_2 L\rfloor$ satisfy the polynomial budget. With $k=1$ one can also add sites singly in row order using the earlier endpoint as an extra helper at the last site of each row. Each edge then has weight at most four.
 
 For $k=1$ every region crossing $b$ grid edges has entropy between $b\log 2$ and $2b\log 2$. A separated pair of row endpoints forces at least one horizontal cut edge in that row. All nonzero squared Schmidt coefficients are equal. In any ordering take the prefix of $\lfloor L^2/2\rfloor$ sites. If at least $L/2$ rows are mixed then $b\ge L/2$. Otherwise there is both a full and an empty row by the two cardinalities, so every column is mixed. For any state of Schmidt rank at most $R$ across this prefix, squared approximation error is at least $1-R/2^b$ by projecting onto the complement of its left Schmidt space. Hence an open-chain MPS in **any** site order requires bond dimension at least $(1-\varepsilon^2)2^{L/2}$. Even allowing two cut bonds on a ring still gives exponential cost for fixed $\varepsilon<1$.
@@ -73,7 +79,7 @@ For general $k$, a central vertical cut has flat rank $2^{(k+1)L}$ from port pai
 
 ## 5. Nonzero-error regime
 
-For an explicit noisy-cut example use the singleton order at $k=1$, $L\ge4$. An idle outward port at each of two top-row sites 1 and 3 can be coupled by a single extra range-two term of the same pair-rotation form with coefficient $\theta/T$. These sites are not helpers of one another. The two ports contribute $2H_2(\sin^2\theta)$ to $h_j$ at site 3 only, with $H_2$ binary entropy in nats. In all other steps the factor has no new register or has no past register. Choosing any sufficiently small fixed nonzero angle for a given tolerance satisfies (1), uniformly in $L$. This modification keeps bounded local terms and length-law scaling.
+For an explicit noisy-cut example use the singleton order at $k=1$, $L\ge4$. An idle outward port at each of two top-row sites 1 and 3 can be coupled by a single extra range-two term of the same pair-rotation form with coefficient $\theta/T$. These sites are not helpers of one another. The two ports contribute $2H_2(\sin^2\theta)$ to $h_j$ at site 3 only, with $H_2$ binary entropy in nats. In all other steps the factor has no new register or has no past register. Choosing any sufficiently small fixed nonzero angle for a given tolerance satisfies (1), uniformly in $L$. This modification keeps bounded local terms and length-law scaling. A further bond of dimension two can carry this pair along the two top edges. The extra pair of Section 5 also has a short exact representation. I have not established another family of evolved states beyond the constructed examples that meets the test. Efficient discovery of a layout is open.
 
 ## 6. Relation to earlier work
 
