@@ -1,0 +1,7 @@
+K 2 diagonal 51/112 < 1/2 < 577/1100
+K 3 diagonal 24863/51480 < 1/2 < 232285/453908
+corrected path differential on a framed flat array OK
+reverse divergence and two-site mixed term OK in 12 frames
+pi R_eff(128) - log(128) 1.616931
+scaled rate differences at R=1,64,4096 0.340141 0.473792 0.477406
+odd bond covariance, lags 1 through 7 -1/16 -1/32 -1/64 -1/128 -1/256 -1/512 -1/1024
