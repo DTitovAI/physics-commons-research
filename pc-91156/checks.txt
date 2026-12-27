@@ -1,0 +1,6 @@
+Stationary Hessians, positive / indefinite / singular 539 298 0
+Cases detecting a missing squared factor 786
+Separate exact far-side zero-eigenvalue control passed
+Strict convexity tests 99 and the zero determinant at power 2
+Directional curvature tests 5390 detecting failure with t squared 730
+Three-center obstruction verified
