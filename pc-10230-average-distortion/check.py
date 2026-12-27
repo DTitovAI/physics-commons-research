@@ -17,7 +17,7 @@ assert Q(68,45)**10>Q(10,9)**9*10
 assert theta**20<bad**9*good
 print("exact margins OK, theta^2",float(theta**2),
       "entropy floor",log(68/45),"bad-frequency cap 9/10")
-# Finite words can lose the pointwise test and keep the end-to-end test.
+# Compare certificates made from the displayed loose constants.
 count=0
 for word in product((bad,good),repeat=10):
     value=Q(1)
@@ -54,7 +54,7 @@ for word in product((-1,1),repeat=5):
         worst=max(worst,err)
 assert worst < 2e-15
 print("96 finite secants, max absolute residual",format(worst,".3g"))
-# Equality in a zero-mean log budget need not give uniform Lipschitz bounds.
+# A zero drift sequence can have unbounded peaks. This alone says nothing about holonomy.
 # +1,-1 in blocks of increasing equal lengths gives peak sum j in j^2 steps.
 total=0
 peak=0
@@ -64,3 +64,12 @@ for j in range(1,501):
     total-=j
 assert total==0 and peak==500
 print("zero-drift stress test, peak log product",peak,"in",500*501,"positions")
+
+# Section 6. Graph denominators lie between 34 and 45.
+base_low,base_high=Q(1,45),Q(1,34)
+for w in (Q(27,10000),Q(3,100)):
+    norm_product=max(base_high,w)*max(base_high,Q(1,20))
+    assert norm_product<=Q(3,2000)<min(base_low,w,Q(1,20))
+assert Q(3,2000)/Q(27,10000)==Q(5,9)
+assert Q(3,2000)/base_low==Q(27,400)
+print("actual graph norm product <= 3/2000, ratios <= 5/9 and 27/400")

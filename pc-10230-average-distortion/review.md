@@ -1,6 +1,6 @@
 # PC-10230 · Internal review
 
-The question asks for precise typicality **or perturbation hypotheses**. The answer is a sufficient perturbation theorem. The perturbations are of the diffeomorphism, with the escape box fixed. The two signs of the quadratic crossing and the extra contracting and expanding coordinates give strict examples in every requested dimension. One may perturb both factors together. The result does not prove that such maps have full measure or are dense among transient systems.
+**Partial result.** Sufficient conditions only, for the separated full-branch $C^2$ horseshoes in §1. All four partial derivative norms on each branch in boundary coordinates must be below $1/3$. We require the segment conorm bounds, escape and both mean log distortion budgets (1). Typicality and more general maps remain open. The perturbations are of the diffeomorphism, with the escape box fixed. The two signs of the quadratic crossing and the extra contracting and expanding coordinates give strict examples in every requested dimension. One may perturb both factors together. The result does not prove that such maps have full measure or are dense among transient systems.
 
 ## Checks against failure
 
@@ -11,3 +11,6 @@ The question asks for precise typicality **or perturbation hypotheses**. The ans
 5. **Existence.** In Section 7 the right-boundary half-orbit is solved backwards for positions, but its slopes still come from the past. Reversing the slope recursion there would change the weight. Three-time mixing is derived using two successive operator powers.
 
 The program checks the strict example by rational inequalities, all 1,024 ten-step choices of bounds, a zero-drift stress case and 96 nonlinear boundary comparisons. Finite arithmetic and floating-point tests do not verify the geometric measure-theoretic limit. This is internal review only.
+
+
+**Classical comparison.** Section 6 separates two tests on chosen numerical bounds only. Its extra contracting coordinate vanishes on the saddle. Necessity, genericity, general chaotic saddles and Kaplan–Yorke predictions are outside the conclusion. Section 4.1 gives strict ratios in both directions under the branchwise bounds and explains what the direct secant comparison does. The example check uses actual graph factors independently of the common upper certificate.

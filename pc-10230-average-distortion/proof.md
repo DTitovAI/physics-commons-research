@@ -1,11 +1,13 @@
 # Information dimensions from two transverse distortion budgets
 
-**PC-10230. A sufficient perturbation theorem.** In a full-strip horseshoe the three volume-conditioned measures in the question obey
+**PC-10230 · Partial result.** Sufficient conditions only, for the separated full-branch $C^2$ horseshoes in §1. All four partial derivative norms on each branch in boundary coordinates must be below $1/3$. We require the segment conorm bounds, escape and both mean log distortion budgets (1). Typicality and more general maps remain open.
+
+Under these assumptions the three volume-conditioned measures obey
 $$
         D_S=s+d_u,\qquad D_U=u+d_s,\qquad
         D_\Lambda=d_u+d_s=D_S+D_U-(u+s).
 $$
-Here $u,s$ are the unstable and stable dimensions of the phase space and $d_u,d_s$ are the dimensions of the corresponding conditionals of the *same* equilibrium state. We give explicit hypotheses below. They include open sets of smooth maps in every dimension greater than two, with nonlinear coupling allowed. An averaged version permits bad strips and even zero average margin. No ambient genericity or necessity assertion is made.
+Here $u,s$ are the unstable and stable dimensions of the phase space and $d_u,d_s$ are the dimensions of the corresponding conditionals of the *same* equilibrium state. We give explicit hypotheses below. They include open sets of smooth maps in every dimension greater than two, with nonlinear coupling allowed. Both log budgets allow equality. No enlargement of the class beyond classical pointwise bunching is claimed. No ambient genericity or necessity assertion is made.
 
 ## 1. Hypotheses
 
@@ -27,7 +29,7 @@ Here is the final test. For each $j=u,s$ require
 $$
      \sum_e \nu[e]\log(\theta_e^2/b_e^j)\le 0.                     \tag{1}
 $$
-The weights are the equilibrium frequencies of the inverse unstable Jacobian potential defined in Section 3, specified by the map alone. In particular, testing $\theta_e^2\le\min(b_e^u,b_e^s)$ on each branch dispenses with equilibrium computations. Strict tests with margins and persistent crossings are open in $C^2$. Section 6 gives examples in which even the actual contraction on a branch violates the corresponding worst-branch test with the indicated common bound.
+The weights are the equilibrium frequencies of the inverse unstable Jacobian potential defined in Section 3, specified by the map alone. In particular, testing $\theta_e^2\le\min(b_e^u,b_e^s)$ on each branch dispenses with equilibrium computations. Strict tests with margins and persistent crossings are open in $C^2$. Section 6 compares conservative certificates. Its derivative cocycle is strictly bunched.
 
 ## 2. Boundary coordinates and secants
 
@@ -91,6 +93,23 @@ $$
 $$
 All constants are independent of the second future and both slices. For $\nu^+$-almost every center $\alpha$, (1) and Birkhoff make the logarithm on the right $o(n)$. Indeed all sufficiently long prefix log products are at most $\varepsilon i$ for any $\varepsilon>0$. Also $|d_0|,|\widetilde d_0|\le C\Theta^n$, and small distances require long common words by separation. The ratios of logarithms of the two distances therefore tend uniformly to one as the second future approaches the first. Balls in one slice are squeezed between balls of radii $r^{1+\varepsilon}$ and $r^{1-\varepsilon}$ in the other for small $r$. This transfers a pointwise dimension at this center between *all* slices. The same argument applies backwards to pasts using $b^s$.
 
+### 4.1. Bunching comparison
+
+For background on holonomy estimates see [Pugh, Shub and Wilkinson](https://arxiv.org/abs/1112.2646) and [Brown, Theorem 2.2](https://arxiv.org/abs/1608.05886). Brown proves regularity of stable holonomy between suitable transversals under bunching and regularity hypotheses in a nonautonomous setting. Bi-Lipschitz holonomies transfer pointwise dimensions of corresponding measures by inclusions between balls with radii differing by a fixed factor. Thus this transfer in the uniformly bunched regime is classical. We give a direct computation on the local sets without appealing to a global extension of those foliations.
+
+Write $S_e=Df|_{E^s}$ at a saddle point and $U_e=Df^{-1}|_{E^u}$ at its image. The product maximum norm identifies the unstable graph isometrically with its $x$ coordinate and the stable graph with its $y$ coordinate. Their slopes $V$ and $W'$ (the latter at the image) have norm at most $\Theta$ by the two graph recursions. In these coordinates
+$$
+ U_e=(I-G_y V)^{-1}G_x,\qquad S_e=(I-H_x W')^{-1}H_y .
+$$
+Both norms are at most $q_e=c_e/(1-c_e\Theta)<\theta_e$. Their respective conorms are at least $(1+c_e)b_e^j/(1+c_e\Theta)> b_e^j$ for $j=u,s$ since $m(B^{-1}D)\ge m(D)/\|B\|$. Under the branchwise test $\theta_e^2\le\min(b_e^s,b_e^u)$ the two strict ratios are
+$$
+ \frac{\|S_e\|\|U_e\|}{m(U_e)}<1,\qquad
+ \frac{\|S_e\|\|U_e\|}{m(S_e)}<1 .
+$$
+Margins are uniform over finitely many branches. These ratios control contraction times the transverse condition number in the two time directions. The same improvement to $q_e$ works for the finite secants in (2), whose slope starts at zero, and for the reverse recursion controlling movement of a slice. In (4) one may replace the $\theta_i$ by $q_i$ and retain the old $b_i^j$. Indeed the slope recursion contracts in the slope variable by at most $q_i^2$ on the ball of radius $\Theta$, by (2). The resulting sum is bounded by a geometric series in the branchwise case.
+
+With (1) alone the argument uses only sublinear log loss at almost every centre. It gives the dimension comparison from the selected bounds, including equality of a mean budget. It establishes no counterexample to derivative bunching or new general regularity theorem for holonomies. The invariant dimension identity alone leaves the endpoint laws to be identified.
+
 ## 5. From invariant conditionals to entropy slopes
 
 By Proposition 2 and the Main Theorem of [Barreira, Pesin and Schmeling](https://arxiv.org/abs/math/9905205), the hyperbolic ergodic measure $\pi_*\nu$ has exact stable and unstable conditional dimensions $d_s,d_u$ and pointwise dimension $d_s+d_u$. The hypotheses follow from Sections 1–3. Fixing the past gives local unstable conditionals, up to restriction to plaques, comparable to $\nu^+$ by the bounded density on the symbolic product. Indeed one can subdivide by a fixed finite central word to use small plaques, which changes no local dimensions. Fixing the future works in reverse.
@@ -105,7 +124,7 @@ with possibly different fixed $c$ on the two sides. This follows by integrating 
 
 For clarity these give the requested grid entropies. For a compactly supported exact-dimensional probability of dimension $D$, take a set of mass $>1-\varepsilon$ on which $r^{D+\varepsilon}\le\mu B(x,r)\le r^{D-\varepsilon}$ uniformly for small $r$. Cells meeting this set have mass at most $(Cr)^{D-\varepsilon}$, giving the lower entropy slope after letting $\varepsilon$ decrease. A maximal $r$-separated subset has at most $(r/2)^{-D-\varepsilon}$ points by disjoint balls. Its covering meets $O(r^{-D-\varepsilon})$ cells. Split by membership of the good set, paying at most $\log 2$ plus at most $\varepsilon\log O(r^{-M})$ for the complement. This gives the upper slope. Adding the endpoint dimensions and subtracting $M$ proves the claim.
 
-## 6. A strict example with an exceptional strip
+## 6. Conservative numerical bounds on a uniformly bunched example
 
 On $[-1,1]^4$ in coordinates $(x,z;y,w)$ take the global diffeomorphism
 $$
@@ -118,6 +137,8 @@ $$
  h_\nu\ge \log 2-\log(45/34)> H_2(0.9),
 $$
 where $H_2$ is binary entropy in nats. Since $h_\nu\le H_2(\nu[+])$, the positive frequency is below $0.9$. Now $\theta^{20}<(0.0025)^9(0.020)$ proves (1) strictly. This is a check of the averaged hypothesis without needing the exact frequencies.
+
+The positive crossing fails the branchwise test only **with the displayed loose constants**. On a bounded two-sided orbit $z=w=0$ by forward and backward expansion respectively. Neither extra coordinate contributes to the stable or unstable conditional dimensions of the saddle. The smooth ambient endpoint factors contribute their fixed dimensions. In the scalar base the forward stable and backward unstable factors have moduli in $[1/45,1/34]$ by the two graph recursions with slope bounded by one. The extra factors are $\eta$ and $1/20$. Hence $\|S_e\|\le 0.03$, $\|U_e\|\le 1/20$, $m(S_e)\ge0.0027$ and $m(U_e)\ge1/45$. Their norm product is at most $0.0015$, strictly below both conorms on both branches. This example does not exhibit failure of pointwise bunching.
 
 The crossings persist under small $C^2$ perturbations. Uniform implicit inversion in the horizontal coordinates extends each branch over the same compact parameter box. Interior margins and compactness exclude additional crossings (otherwise pass to a convergent sequence of extra graph points). The segment estimates persist by uniform derivative control. The potential changes uniformly by the contraction arguments for states and slopes. Equilibrium probabilities vary weakly continuously by uniqueness, continuity of pressure and upper semicontinuity of entropy on the finite full shift (entropy is an infimum of continuous normalized block entropies). Thus strict averaged tests persist, including for coupled perturbations. For any other $u,s\ge1$ simply add $u-1$ expanding coordinates with factor 20 and $s-1$ stable ones with factor $1/20$ to the scalar base, omitting the variable multiplier. The same $c$ and both $b=0.020$ work pointwise.
 
