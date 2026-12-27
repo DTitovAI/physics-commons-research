@@ -1,0 +1,10 @@
+# Research record · PC-8113
+
+Dates and times are UTC on 2026-12-27. The accompanying JSON lines give event times. Only selected technical activity is included.
+
+- The catalogue and issue-title/body screen found no same-ID submission. Read Elskens and Kiessling, arXiv:1910.11951, especially (1.17), section 5.1 and (5.1), and Kiessling's 2026 discussion after (47). Literature queries included “zero Bopp length limit unfiltered kinetic Vlasov Maxwell BLTP” and “Vlasov-Maxwell-Bopp-Podolsky limit”. For Cheverry and Ibrahim, checked the publisher abstract and the catalogue summary. The HAL request returned an HTML page instead of the paper.
+- A direct time-frequency division would meet a zero on the massive shell. Start in the time domain with the difference between an ordinary Maxwell field and a massive correction. At first the high norm estimate looked to lose a derivative through the current. The wave sine propagator recovers exactly that spatial derivative.
+- Choosing both massive data zero generally breaks Faraday propagation. Computing the initial auxiliary magnetic field from the prescribed electric derivative yields a local correction to both massive data. Test against nonzero transverse current and longitudinal charge.
+- Estimate the massive source with one derivative less than the field. Integrating the sine representation once gives a second power of the length, and a second integration identifies the initial fast oscillation. A spatially flat charged plateau supplies a source of fixed nonzero size.
+- Ran `python3 -I -B check.py` and `python3 -I -B crosscheck.py`. All 30 jet comparisons agreed. The half-period normalized deviations were below 4e-6 at the smallest tested length. The resonance example loses one power with only a uniform forcing bound. See [output](checks.txt).
+- Rechecked the catalogue and open and closed submission texts. No same-ID predecessor found. The selected event file omits unrelated topic matches and includes proof drafts, test inputs and results. No external proof check is asserted.
