@@ -1,0 +1,12 @@
+a,b,c = 1 1 0 D1 = 0 zero periods through 3 = [1, 2, 3]
+a,b,c = 1 1 -1 D1 = -4 zero periods through 3 = [2]
+a,b,c = 2/5 -8/5 -8/5 D1 = -40/3 zero periods through 3 = [3]
+a,b,c = 1 5/16 1/32 D1 = 8/9 zero periods through 3 = []
+a,b,c = 3 2 1 D1 = 8/5 zero periods through 3 = []
+Fixed-divisor norms and critical periods agree, including the double root.
+degree 2 depth 2 subsets 8 block sizes [1, 2, 4]
+degree 2 depth 3 subsets 128 block sizes [1, 2, 4, 8]
+degree 2 depth 4 subsets 32768 block sizes [1, 2, 4, 8, 16]
+degree 3 depth 2 subsets 256 block sizes [1, 3, 9]
+degree 4 depth 2 subsets 32768 block sizes [1, 4, 16]
+Control: a cyclic four-leaf action admits the non-prefix block {0,2}.
