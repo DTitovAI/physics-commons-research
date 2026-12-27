@@ -1,0 +1,3 @@
+Shear transport, phase periodicity and mixed-form checks: 4080
+Signed cyclic blocks checked: 224
+Bad even line removed. Degree recursion passed for k=1 through 40.
