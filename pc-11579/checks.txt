@@ -1,0 +1,5 @@
+w = 201/100 verified 1554 intervals and all consecutive equal-depth gaps
+w = 5/2 verified 1554 intervals and all consecutive equal-depth gaps
+w = 4 verified 1554 intervals and all consecutive equal-depth gaps
+Noncommuting first-crossing decomposition verified through depth 5
+Strict exponent margins verified for 12 parameter combinations
