@@ -1,0 +1,8 @@
+endpoint / single midpoint bound <= 6561/1048576
+speed envelope checks 1681
+future majorant series 1/49999999999999999999
+linear weight negative control: dyadic exponent zero
+dyadic growth and summable control: 17 blocks. Modulus pairs: 1326
+polar samples 9600 shifts / r and endpoint values of G/r 6.1895e-06 3.12978e-09 -0.999662 1.00033
+polar samples 38400 shifts / r and endpoint values of G/r 6.17703e-06 3.12345e-09 -0.999662 1.00033
+two quadratures agree within 2 percent on both shifts
