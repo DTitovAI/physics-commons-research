@@ -1,6 +1,8 @@
-# Computing the sharp logarithmic Sobolev constant of any flat torus
+# Certified finite-list approximations to the sharp logarithmic Sobolev constant of a flat torus
 
-## 1. Answer
+## 1. Partial result
+
+Arbitrary-precision enclosures for computable metric data. Evaluating the general construction at a useful resolution remains impractical. The general list gives no new evaluated numerical interval for a particular torus. The special half-gap branch and the small triangular check are separate from that enumeration.
 
 Let $B$ have as columns a basis of the period lattice. Use coordinates $x$ modulo $\mathbb Z^n$ with normalized volume and set
 $$
@@ -46,6 +48,8 @@ $$
  \boxed{\displaystyle \alpha(T)=\lim_{m\to\infty}\frac1{M_m}}.
 $$
 Invert the endpoints of (1) in reverse order for a certified interval. For fixed data its width is $O((1+\log m)/m^2)$ since $g\ge16w$ as shown below. For example, the dyadic differences of the reciprocals starting at $m=2$ give an absolutely convergent series. All entries involve finite sums, elementary functions, integer ranges and extrema of finite lists. The list can be very large. No efficiency or finite elementary closed form in all metrics is claimed.
+
+**Scale check.** In dimension two with $m=1000$, $N=10^6$ and $K=10^{30}$. Even fixing one entry to $K$ and a second to zero leaves $(K+1)^{N-2}$ choices. This gives more than $10^{29999940}$ arrays before any symmetry reduction.
 
 ## 2. Continuous and discrete preliminaries
 
@@ -130,9 +134,11 @@ $$
 $$
 The first gap is $4\pi^2$ since $(p-q/2)^2+hq^2\ge1$ for every nonzero integer pair. For $h\ge1$ the shortest dual pair is uniquely $\pm(1,0)$ and an orthogonal integer complement would have second coordinate even. Thus there is no orthogonal lattice basis (an orthogonal dual basis would have to contain a shortest vector). Yet $\alpha=2\pi^2$ on this whole branch.
 
-At $h=3/4$, in angular coordinates the matrix is the one in [Colbrook, Sections 1–3](https://raw.githubusercontent.com/MColbrook/AIM/main/research/solutions/1019-flat-torus-log-sobolev/aim1019.pdf). His trial gives $\alpha(A_{3/4})/(4\pi^2)\le1296/2669$. Since $A_h\le (4h/3) A_{3/4}$, the half-gap identity fails for $3/4\le h<2669/3456$. Moreover $\alpha(A_h)$ is increasing in the weak sense and concave as an infimum of affine energy quotients, hence continuous for $h>0$. The half-gap regime on $[3/4,\infty)$ is a closed ray starting at some $h_*\in[2669/3456,1]$. The formula (1) gives the value throughout. We can narrow the range of the transition as follows.
+At $h=3/4$, in angular coordinates the matrix is the one in [Colbrook, Sections 1–3](https://raw.githubusercontent.com/MColbrook/AIM/main/research/solutions/1019-flat-torus-log-sobolev/aim1019.pdf). His trial gives $\alpha(A_{3/4})/(4\pi^2)\le1296/2669$. Since $A_h\le (4h/3) A_{3/4}$, the half-gap identity fails for $3/4\le h<2669/3456$. Moreover $\alpha(A_h)$ is increasing in the weak sense and concave as an infimum of affine energy quotients, hence continuous for $h>0$. The half-gap regime on $[3/4,\infty)$ is a closed ray starting at some $h_*\in[2669/3456,1]$. The formula (1) gives the value throughout. The next section records an independent certificate for an already available bound.
 
-## 7. A small rational certificate for the triangular torus
+## 7. Independent confirmation on the triangular torus
+
+The triangular bound $\alpha/\lambda_1<237/500=0.474$ was obtained earlier in [AIM 1019, pull request 223 by gianmukhtar369-CV](https://github.com/MColbrook/AIM/pull/223) with the same three Fourier shells. Section 7 independently confirms that bound with different weights. No priority is claimed for the bound or for $h_*>0.83$. The earlier cosine weights $7/20,1/40,1/100$ correspond to exponential coefficients $(350,25,10)/2000$. Compare $(352,25,9)/2000$ below. Both use the same quadratic form and gap normalization. On each of these shells the sum of $j^2$ equals $2/3$ of the sum of $P(i,j)$ by direct enumeration. Thus for the earlier trial the quotient at $h=0.83$ is below $(237/500)(1+(2/3)(0.83-0.75))<1/2$ as well.
 
 In angular coordinates define $P(i,j)=i^2-ij+j^2$ and take $f=1+z$ with
 $$

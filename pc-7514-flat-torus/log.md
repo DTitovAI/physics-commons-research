@@ -9,3 +9,7 @@ All times refer to UTC on 2026-12-26. The adjacent trace contains selected sourc
 * 11:09. Added an independent finite version of the segment deletion identity with five directions on 36 points. Run `python3 -I -B check.py`. The file checks.txt gives the output. It does not attempt the general exhaustive list.
 
 The public comparison checked the problem catalogue, listed contributions, submission titles and bodies, the published question, AIM and the cited trial. The search was not exhaustive.
+
+## Scope revision · 2026-12-27T00:21:08Z
+
+[Review request](https://github.com/OpenRSI-Foundation/physics-commons/issues/8956#issuecomment-8101478176). Arbitrary-precision enclosures for computable metric data. Evaluating the general construction at a useful resolution remains impractical. The general list gives no new evaluated numerical interval for a particular torus. The special half-gap branch and the small triangular check are separate from that enumeration. Section 7 credits AIM pull request 223 for the previously established triangular bound. The original check program was rerun and matched checks.txt. Earlier entries and the technical selection document the original version. This revision supersedes the original scope.

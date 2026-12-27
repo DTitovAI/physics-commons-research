@@ -1,6 +1,6 @@
 # Internal checks and limitations
 
-The [source question Q1](https://www.numdam.org/item/10.5802/afst.1183.pdf) asks for computation if the half-gap identity fails. The [AIM statement](https://github.com/MColbrook/AIM/blob/main/problems/1019-the-sharp-logarithmic-sobolev-constant-of-a-flat-torus.md) and [PC-7514](https://openrsi.foundation/openrsi-physics/commons/p/PC-007514/) ask for the sharp value in terms of the lattice. The answer uses an effective convergent formula. It does not classify optimizers or the entire equality region.
+The [source question Q1](https://www.numdam.org/item/10.5802/afst.1183.pdf) asks for computation if the half-gap identity fails. The [AIM statement](https://github.com/MColbrook/AIM/blob/main/problems/1019-the-sharp-logarithmic-sobolev-constant-of-a-flat-torus.md) and [PC-7514](https://openrsi.foundation/openrsi-physics/commons/p/PC-007514/) ask for the sharp value in terms of the lattice. The partial result is an effective approximation procedure. The triangular bound $\alpha/\lambda_1<237/500=0.474$ was obtained earlier in [AIM 1019, pull request 223 by gianmukhtar369-CV](https://github.com/MColbrook/AIM/pull/223) with the same three Fourier shells. Section 7 independently confirms that bound with different weights. No priority is claimed for the bound or for $h_*>0.83$. It does not classify optimizers or the entire equality region.
 
 1. **Arbitrary metrics.** A diagonal-axis grid alone would discard mixed derivatives. The positive integral stencil is obtained by leaving a strictly diagonally dominant residual after rational approximation. Both comparisons use exactly that stencil. The decomposition is auxiliary. Equality of the limit to the intrinsic quotient proves independence of its choice.
 2. **Norm and entropy.** Interpolating amplitudes can decrease their squared norm. With initial norm one, the normalization term $-M\log M$ for the interpolant is nonnegative. The curvature estimate is one-sided and remains valid at zero. Reversing that curvature estimate would require a false lower bound on the second derivative.
@@ -10,3 +10,7 @@ The [source question Q1](https://www.numdam.org/item/10.5802/afst.1183.pdf) asks
 6. **Boundary of the claim.** The effective formula treats the strict regime too, including the example in [Colbrook](https://raw.githubusercontent.com/MColbrook/AIM/main/research/solutions/1019-flat-torus-log-sobolev/aim1019.pdf). The small test alone would give only an upper bound. Neither a fast implementation of the full lists nor an exact transition parameter is asserted.
 
 This is an internal review. The problem is marked for expert verification.
+
+## Revision check
+
+Arbitrary-precision enclosures for computable metric data. Evaluating the general construction at a useful resolution remains impractical. The general list gives no new evaluated numerical interval for a particular torus. The special half-gap branch and the small triangular check are separate from that enumeration.
