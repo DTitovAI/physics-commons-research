@@ -1,0 +1,4 @@
+Jet test through order 20 generator terms 182 mean terms 11
+All oscillations cancelled. Wrong clock sign detected at order four.
+Exact transport samples 855 primitive tests 4
+Dropping transverse divisibility detected by a sign reversal.
