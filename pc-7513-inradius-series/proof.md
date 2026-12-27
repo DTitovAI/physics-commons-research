@@ -1,6 +1,10 @@
-# A series for the sharp convex inradius constant with a uniform error bound
+# PC-7513 · Effective two-sided approximation of the sharp inradius constant
 
-## 1. Value stated in terms of finite sums
+**Partial result.** Effective two-sided approximation of the sharp constant for $d\ge 2$, $1<p<q\le\infty$ and $s=1-d/p+d/q>0$, with a truncation bound uniform over bounded open convex domains of arbitrary eccentricity.
+
+For the infimum $I(d,p,q)$, exhaustive finite maximizations yield $u_n^{-p}\le I\le l_n^{-p}$ with explicit width bound $F(d,p,q)2^{-ns}$ in (3). Translation and piecewise affine recovery give uniform control. This is a partial result. No numerical value, improved numerical bound, usable characterization of the sharp constant or extremal shape is obtained for any triple. The scheme is not computationally practical. Already for $(d,p,q)=(2,2,4)$ the first grid has $76801^{1089}-1$ nonzero arrays before the hull test, about $10^{5320}$, and (3) first beats the elementary interval width at $n=32$.
+
+## 1. Two-sided approximations and their cost
 
 Use $d\ge2$, $1<p<q\le\infty$, $a=1/p-1/q$, $s=1-da>0$, with $1/\infty=0$. This covers exactly the requested range. We give a series for [PC-7513](https://openrsi.foundation/openrsi-physics/commons/p/PC-007513/) involving only finite integer tables and real powers at each order. The geometric truncation estimate is uniform over **all** bounded convex domains, even with no bound on their diameter divided by their inradius. The size of the tables is very large.
 
@@ -37,7 +41,7 @@ $$
             \big((1+G\delta)T_n+H\delta^s\big)\right).
 \end{split} \tag{1}
 $$
-The requested infimum is the following absolutely convergent series with nonnegative terms:
+The upper bounds on the embedding norm give the following telescoping identity for the infimum.
 $$
  \boxed{\displaystyle I(d,p,q)=C^{-p}+\sum_{n\ge1}(u_n^{-p}-u_{n-1}^{-p}).} \tag{2}
 $$
@@ -46,7 +50,9 @@ $$
  p c^{-p-1} 2^{-ns}
  \left[(A+G+AG+3\sqrt d)((1+3\sqrt d)C+D)+(1+A)H+D\right]. \tag{3}
 $$
-There is no domain, PDE or variational oracle in (1)–(3). For computable real inputs within the range, powers and finite maxima may be evaluated to arbitrary absolute precision without deciding ties. An outward rounding allowance may be added to (3). This determines the number by a series, without identifying an extremal shape or asserting a simple closed form.
+There is no domain, PDE or variational oracle in (1)–(3). For computable real inputs within the range, powers and finite maxima may be evaluated to arbitrary absolute precision without deciding ties. An outward rounding allowance may be added to (3). The series simply rewrites the limit of the running bounds.
+
+**Cost.** For $(d,p,q)=(2,2,4)$ and $n=1$, $L=2$, $h=1/4$ and $\eta=1/1600$. Each coordinate of a site index ranges from $-16$ to $16$, giving $33^2=1089$ sites. Each entry has $3\cdot16\cdot1600+1=76801$ choices. Excluding the zero array gives the count above before testing the hull. For these parameters $s=1/2$, $c=1/8$ and $C=3+2\sqrt2$. The factor $F$ multiplying $2^{-n/2}$ in (3) is between $4075300$ and $4075500$. The width $c^{-2}-C^{-2}$ lies between $63$ and $64$. At $n=31$ the a priori width bound exceeds $87$ and at $n=32$ it is below $63$. Thus $32$ is the first order at which this particular estimate improves on the initial width. The actual widths could be smaller. This is a cost check, with no evaluation of $T_n$.
 
 ## 2. Bounds and localization
 
@@ -105,4 +111,4 @@ Finally $T_n\le(1+3\sqrt d)C+D$. Subtract the two untrimmed bounds in (1), use $
 
 ## Context
 
-[Brasco, Open problem 1 following Proposition 6.3](https://arxiv.org/abs/1808.09684) asks for the sharp number in this inequality. [Colbrook, AIM 1016](https://raw.githubusercontent.com/MColbrook/AIM/main/research/solutions/1016-inradius-critical-asymptotics/aim1016.pdf) gives a large-$q$ asymptotic in the critical case and a bound in a supremum-norm regime. The additional result here is a two-sided, explicitly convergent formula at each fixed admissible triple. The localization and uniform recovery estimates are essential. Listing more and more trial shapes alone would only give one side.
+[Brasco, Open problem 1 following Proposition 6.3](https://arxiv.org/abs/1808.09684) asks for the sharp number in this inequality. [Colbrook, AIM 1016](https://raw.githubusercontent.com/MColbrook/AIM/main/research/solutions/1016-inradius-critical-asymptotics/aim1016.pdf) gives a large-$q$ asymptotic in the critical case and a bound in a supremum-norm regime. The additional result here is a uniform two-sided error estimate for the finite approximation at each fixed admissible triple. The localization and uniform recovery estimates are essential. Listing more and more trial shapes alone would only give one side.

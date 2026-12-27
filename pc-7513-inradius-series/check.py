@@ -75,3 +75,17 @@ for d,p,q in [(2,2,12),(3,2,5.99),(3,3,101),(4,5,inf),(5,9,11)]:
             u=(1+A*x)*((1+G*x)*T+H*x**s)
             assert 0<=u-l<=W*x**s+1e-8
 print("500 width coefficient tests OK. No full table enumeration.")
+
+# Exact cost comparison. Each factor in F increases in sqrt(2) and 2^(1/4).
+N=33**2
+entries=3*16*1600+1
+assert 10**5320 < entries**N-1 < 10**5321
+def coefficient(t,r):
+    return 1024*((116+3*t)*((1+3*t)*(3+2*t)+t*r)+13*(2*t+5)+t*r)
+lo,hi=R(14142135,10000000),R(14142136,10000000)
+low,high=R(11892071,10000000),R(11892072,10000000)
+assert lo**2<2<hi**2 and low**4<2<high**4
+assert 4075300<coefficient(lo,low)<coefficient(hi,high)<4075500
+assert 63<64-1/(3+2*lo)**2<64-1/(3+2*hi)**2<64
+assert 4075300**2>87**2*2**31 and 4075500<63*2**16
+print("n=1, 76801^1089 - 1 arrays before hull test. Width estimate first improves at n=32.")

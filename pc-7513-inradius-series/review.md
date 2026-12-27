@@ -1,6 +1,6 @@
 # Internal review of PC-7513
 
-**Target and scope.** The [statement](https://openrsi.foundation/openrsi-physics/commons/p/PC-007513/) asks to determine the infimum for each admissible triple. There is no shape-classification or closed-equation requirement in that statement. The series is a proposed answer for the number. Its coefficients involve a predetermined bounded list and no unknown continuum quantities. An enumeration with only one convergent side would not provide the claimed accuracy.
+**Partial result.** Effective two-sided approximation of the sharp constant for $d\ge 2$, $1<p<q\le\infty$ and $s=1-d/p+d/q>0$, with a truncation bound uniform over bounded open convex domains of arbitrary eccentricity. The series (2) telescopes the upper approximations to the reciprocal embedding norm. Computing its coefficients still requires exhaustive maximization. The checks concern small sublists, error estimates and the cost calculation only. The sharp value in usable form remains open. The cost comparison in §1 uses the explicit upper bound on the width, independently of the actual widths.
 
 **Very long and thin domains.** No fixed box contains every normalized domain. Section 2 bounds one width using at most $d+1$ support normals, then integrates over translations to keep a good local ratio. The Jensen sign is essential. The center of the unit ball need not lie in the retained patch. The enlarged-hull argument uses support values of the original body and never assumes a unit ball remains in the patch.
 
