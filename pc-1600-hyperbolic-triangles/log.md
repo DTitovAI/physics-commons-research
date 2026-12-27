@@ -7,3 +7,7 @@
 5. Checked the perimeter formula and the factor three independently. For genus two the upper bound from the full available area is about 9.769842, compared to 10.576483 from substituting the same radius into $6r$. See [output](checks.txt).
 
 The technical record is selective. It omits some searches, commands, revisions and intermediate output. Personal information and local environment identifiers are excluded.
+
+## Scope revision · 2026-12-27T00:21:08Z
+
+[Review request](https://github.com/OpenRSI-Foundation/physics-commons/issues/8650#issuecomment-8095315890). The quantitative length estimate for the prescribed wall approximation on an embedded table of curvature minus one. The proposed contribution is the smaller hyperbolic length bound. Optimality and control of bounce count are not claimed. The original check program was rerun and matched checks.txt. Earlier entries and the technical selection document the original version. This revision supersedes the original scope.

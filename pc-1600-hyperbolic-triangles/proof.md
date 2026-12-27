@@ -1,6 +1,6 @@
 # A hyperbolic triangle bound for the prescribed wall limit
 
-**PC-1600.** The answer is **no**. Write $r$ for the inradius of a table in the question, with curvature normalized to $-1$, and $g_0$ for the genus of the ambient surface. There is an admissible closed orbit of length at most
+**PC-1600. Partial result.** [Kei Irie, Sections 2.1 and 3, Proposition 3.1(ii) and Corollary 1.6](https://arxiv.org/abs/1403.1953) already supplies the qualitative negative answer and the periodic bound $6r$ in dimension two via the admissible wall approximation. We refine this bound. Write $r$ for the inradius of a table in the question, with curvature normalized to $-1$, and $g_0$ for the genus of the ambient surface. There is an admissible closed orbit of length at most
 $$
  P(r)=6\,\operatorname{arsinh}\left(\tfrac{\sqrt3}2\sinh r\right)<6r,
  \qquad r\le \operatorname{arcosh}(2g_0-1).                         \tag{1}
@@ -13,7 +13,7 @@ This addresses the embedded-table question of [J. Bimmermann, pp. 4–5](https:/
 
 The qualitative obstruction can already be deduced by combining known results. Bimmermann and Sohn's Theorem 10 gives $s_g(\Omega)\le c_{HZ}(D^*\Omega)$. In the ambient $T^*N$, a convex symplectic four-manifold (fiberwise radial Liouville field), [Usher, Corollary 1.2](https://arxiv.org/abs/0808.1592) bounds this ordinary capacity by displacement energy. Compactly supported displacements in $T^*\Omega$ extend by identity to $T^*N$ with the same cost. Thus [Irie, Theorem 1.1](https://arxiv.org/abs/1106.2199), applied to the open base, gives a dimensional constant times the inradius. The distance to the boundary is at most the ambient diameter by first exit along a shortest path to a point of the complement.
 
-[Irie, Theorem 1.4, Corollary 1.6 and §5.2](https://arxiv.org/abs/1403.1953) gives the $6r$ estimate for ordinary periodic billiards in dimension two and uses a colored simplicial construction of short loops. The improvement here is to connect three truncated escape points **directly inside a hyperbolic ball**. We prove (1) for the actual fixed wall by a degree argument on loops. The proof below is independent of the capacity inequalities. No claim of a sharp constant or of a bound on the number of bounces is needed.
+Irie uses $U_\delta=h_\delta^{-2}-(2\delta)^{-2}$ with a fixed smooth distance cutoff. The additive constant leaves the orbit equations unchanged. Section 3 gives the compactness argument for the nonconstant limit in $H^1$, applied to loops in Proposition 3.1(ii). In unit-period variables, using the unshifted penalty, the constant energies $e_\varepsilon$ tend along the convergent subsequence to a positive value $e$ as the penalty contribution vanishes. Normalizing to energy $1/2$ rescales the period by $\sqrt{2e_\varepsilon}$ and the penalty coefficient to $\varepsilon/(2e_\varepsilon)$, which tends to zero. Thus the approximation itself supplies admissibility. The separate capacity route above is optional. We adapt [Irie's loop construction, Section 5.2](https://arxiv.org/abs/1403.1953) by joining three truncated escape points directly inside a hyperbolic ball. The gain is the strict inequality in (1).
 
 ## 2. Geometry
 
