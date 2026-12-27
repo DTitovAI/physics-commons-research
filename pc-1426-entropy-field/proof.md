@@ -1,4 +1,6 @@
-# Entropy separation at two vacuum contacts with bounded feedback
+# Entropy bounds for a coherent field link versus a pointwise-capped measured drive (partial result)
+
+**Partial result for one asymmetric feedback budget.** The coherent connection transmits the noisy field itself. The measured circuit has a fresh vacuum at the second port and can act on the plant only through a drive with a fixed pointwise cap. The bounds depend on this restriction. A finite-length geometric explanation of their size remains open.
 
 ## 1. Task and answer
 
@@ -13,6 +15,8 @@ They have operator norm $\sqrt{k}$. The controllable plant drive is $uY/2$, $|u|
 **Coherent connection.** Route the first output immediately to the second input through a unitary scattering matrix $S(t)$ acting on an independent controller qubit, initially $|0\rangle$. Allow arbitrary measurable unitary $S$ and any local Hamiltonian of norm at most $U/2$ on this qubit. No ancillary radiation source or direct joint Hamiltonian is provided. The drive is preprogrammed. This is a Markov cascade with an algebraic scattering component, not a freely tunable direct interaction. The optimum will use just a passive phase.
 
 **Measured connection.** Destructively monitor the first output, feed the second contact fresh vacuum, and use any predictable bounded $u$ as above based on the classical record. Allow adaptive homodyne phases and photon counting with adaptive detector displacements, including finite splittings with vacuum, inefficiency and causal mixtures. Reference beams act at the detector only, with a finite bound for each individual policy and no common cap in the optimization. The controller qubit, if present, is disconnected. Instantaneous kicks and drive proportional to white noise are excluded by the common pointwise drive bound. Thus the plant contacts and actuator are fixed and the means of returning information differ.
+
+**Physical meaning of the cap.** A separate classical actuator with finite peak Rabi frequency can supply at most $U\,dt$ radians during a time step $dt$. A passive optical link routes the incoming field, including vacuum fluctuations, without synthesizing a classical pulse. An ideal current-driven rotation has random increments of order $\sqrt{dt}$, which no such actuator can reproduce at fixed $U$. We compare these two hardware choices. Matching the plant ports and the explicit drive bound does not equate total bandwidth, power or noise resources. Section 5 checks what happens if the measured arm acquires an ideal instantaneous current drive.
 
 Define
 $$
@@ -35,7 +39,7 @@ $$
  S_{\rm meas}^*(T)-S_{\rm coh}^*(T)
  =8k^2T^2-(8ak^2+8kU^2/9)T^3+O(T^4). \tag{3}
 $$
-On the physical pure-state dilation with the Fubini-Study metric, the outgoing field makes the paths nonrectifiable already at the beginning. No finite-length geodesic accounts for (2) in that metric. We explain the different conclusion one could draw from looking only at reduced states in §6.
+Section 6 records a limitation of the Fubini–Study metric on the physical pure-state dilation. Emission into fresh vacuum gives infinite length here for both architectures. This observation gives no quantitative explanation of (2).
 
 ## 2. Exact coherent optimum
 
@@ -43,7 +47,7 @@ For the series connection, the jump is $L=L_2+S L_1$ and the extra Hamiltonian i
 $$
  L_1^\dagger S^\dagger[O,L_2]+[L_2^\dagger,O]S L_1,
 $$
-in addition to the two dissipators with jumps $S L_1,L_2$. This follows by expanding the single dissipator and commutator. We use $\mathcal D[L](\rho)=L\rho L^\dagger-\{L^\dagger L,\rho\}/2$.
+in addition to the two dissipators with jumps $S L_1,L_2$. This follows by expanding the single dissipator and commutator. We use $\mathcal D[L]\,(\rho)=L\rho L^\dagger-\{L^\dagger L,\rho\}/2$.
 
 All expectations of $Y\otimes F$ vanish for every controller matrix $F$. Indeed the cross term vanishes on these observables, and the first dissipator sends $Y\otimes F$ to $-kY\otimes(S^\dagger F S+F)$. All other terms preserve the span. The linear system starts at zero. For plant means $x=\langle X\rangle,z=\langle Z\rangle$ one gets
 $$
@@ -131,6 +135,24 @@ in nats. It encloses the exponentials by alternating sums and $\log 2-s(r)=\sum_
 
 At any fixed finite drive cap the two measurement bounds give the same leading polarization $\frac43 U\sqrt k\,T^{3/2}$ with error $O(T^{5/2})$. Expanding $s(r)=\log 2-r^2/2+O(r^4)$ gives (3). For $U=0$ the measured mean is zero exactly. We do not assert equality of the two curves in (2) for general $U,T$ or strict advantage wherever these bounds overlap.
 
+### Dependence on the feedback budget
+
+We verify [Schuture’s current-feedback example](https://github.com/OpenRSI-Foundation/physics-commons/issues/8999#issuecomment-8102870584) outside the admissible class in §1. Leave port 2 in vacuum and use a unit-efficiency homodyne measurement of port 1. Write $x,y,z$ for the pre-increment conditional Bloch coordinates. The measured increment is $dJ=2\sqrt{k}z\,dt+dW$, with $dW^2=dt$. Immediately after measurement apply $\exp(-i f Y\,dJ)$, with no separate bounded drive. In the measurement step the noise coefficients of $x,z$ are $-2\sqrt{k}zx$ and $2\sqrt{k}(1-z^2)$ by the homodyne filter. Their drifts are $-a x$ and $-d z$ from the two independent ports and the bath.
+
+The rotation adds $2fz\,dJ-2f^2x\,dt$ to $x$ and a cross term $4f\sqrt{k}(1-z^2)\,dt$ from the just-updated $z$. The signal drift $4f\sqrt{k}z^2\,dt$ completes the latter term to a constant. For $z$, the signal drift $-4f\sqrt{k}xz\,dt$ cancels the cross term from the updated $x$. The rotation leaves $y$ unchanged. Thus the means of $y,z$ remain zero from the mixed initial state and the unconditional polarization along $X$ satisfies
+$$
+ \bar x_f'=-(a+2f^2)\bar x_f+4f\sqrt{k},\qquad
+ \bar x_f(t)=\frac{4f\sqrt{k}}{a+2f^2}(1-e^{-(a+2f^2)t}).
+$$
+For $f=\sqrt{k}$, $C(T)-\bar x_f(T)=4k^2T^2+O(T^3)$. This single policy gives $s(\bar x_f(T))-s(C(T))=16k^3T^3+O(T^4)$. It supplies an upper bound on the optimized difference in any enlarged measured class containing it, with the coherent class held fixed.
+
+For $k=\lambda=1$ and $T=1/10$ the two policy differences in nats obey
+$$
+ 0.00842803<s(\bar x_1)-s(C)<0.00842804,\qquad
+ -0.05345959<s(\bar x_2)-s(C)<-0.05345958.
+$$
+To reproduce the intervals use $C=4(1-e^{-1/2})/5$, $\bar x_1=4(1-e^{-7/10})/7$, $\bar x_2=8(1-e^{-13/10})/13$. Bound each exponential between its Taylor polynomials of degrees 25 and 24. In the series for $\log 2-s(r)$ above, use 16 terms with remaining error at most $r^{34}/(34\cdot33(1-r^2))$. The second gain reverses the ordering. Neither gain implements a bounded angular speed, so neither is admissible in (1)–(3). The optimum under a different shared resource constraint remains open.
+
 ## 6. Length in a physical dilation
 
 Fix the Markov input-output realization above and the ordinary Fubini-Study angle
@@ -148,7 +170,7 @@ For the coherent circuit the total jump has $L^\dagger L=2k(I+X\otimes\operatorn
 
 In the measured circuit the second port has fresh vacuum, with $L_2^\dagger L_2=kI$. Its vacuum probability is $e^{-kh}$ by the same trace equation, independently of the adaptive drive. The returned classical signal acts by the specified Hamiltonian. The outgoing second port never acts again, so this projection is also available in a purification of the measurement protocol.
 
-Either way $m$ equal subdivisions of a short interval give a sum bounded below by a positive constant times $\sqrt m$. Both paths have infinite length, whereas the endpoint distance is at most $\pi/2$. Thus the finite direct-Hamiltonian geodesic speed argument cannot explain this gap in the specified dilation. Even at the reduced level the coherent optimum and the symmetric counting construction project onto the same radial line of commuting states. The leading separation comes from the available drift at zero polarization versus a bounded torque on a randomly developing conditional state. This does not exclude other geometries or a different control cost.
+Either way $m$ equal subdivisions of a short interval give a sum bounded below by a positive constant times $\sqrt m$. Both paths have infinite length, whereas the endpoint distance is at most $\pi/2$. This mechanism requires only a positive lower bound on the emission rate over an interval with fresh vacuum slices. It does not distinguish the two optimal entropies or measure the size of their difference. Finding a physically specified metric with finite lengths and a quantitative shortest-path explanation of (2) remains open. Even at the reduced level the coherent optimum and the symmetric counting construction project onto the same radial line of commuting states. The leading separation comes from the available drift at zero polarization versus a bounded torque on a randomly developing conditional state. This does not exclude other geometries or a different control cost.
 
 ## 7. Prior work and scope
 
