@@ -1,0 +1,5 @@
+Exact fixed-divisor checks 20 including infinity and a multiple parabolic root.
+Unstratified product loses information as expected.
+Exact-period inversion checks 729 cycle patterns.
+Cubic collision detected. One cycle, two distinct critical points at b=2.
+Varying nonzero factors allowed.
