@@ -1,0 +1,10 @@
+k 3 order-preserving 1692 wrapped gaps 2982 increases 2037 max increase 2
+k 4 order-preserving 4076 wrapped gaps 7696 increases 2872 max increase 3
+k 5 order-preserving 5965 wrapped gaps 10715 increases 2160 max increase 4
+k 6 order-preserving 6246 wrapped gaps 9666 increases 1032 max increase 5
+Collision control excluded as required.
+k 3 Q 17 pairs 4368 admissible thresholds 2250 nested 18 initial nested 18
+k 4 Q 19 pairs 31824 admissible thresholds 20814 nested 0 initial nested 0
+k 5 Q 21 pairs 167960 admissible thresholds 119384 nested 0 initial nested 0
+k 6 Q 22 pairs 352716 admissible thresholds 224053 nested 0 initial nested 0
+Overshoot control through k=14: a nested jump requires multiple marks.
