@@ -1,10 +1,10 @@
-# One linearly repetitive tiling with a dense set of IDS jumps
+# Dense IDS jumps in one linearly repetitive tiling under whole-side adjacency only (partial result)
 
 ## Statement and conventions
 
-Consider the polygonal tilings of Damanik, Embree, Fillman and Mei [1, Definitions 2.1 and 2.2, Question 8.5]. Read an edge of a convex polygon in the usual geometric sense of a one-dimensional face. Sharing an edge means having a common such edge. The definitions require coverage and disjoint interiors and do not require face-to-face incidence. The distinction matters. The example has T-junctions. The contacts that must be excluded on its active tiles are **half of a side of each**. We use the geometric IDS, per tile in growing plane patches with negligible geometric boundary, as detailed below.
+A restricted graph model. Two tiles are neighbours only when the same segment is an entire polygon side of each tile. This is an extra hypothesis. The usual positive-length contact question remains open. We use geometric van Hove windows and normalize the density of states per tile. We make no assertion that this extra convention is required by [1].
 
-**Theorem.** Under these conventions the answer to PC-7504 is yes. There exists a single linearly repetitive tiling of the plane by a finite list of convex polygons up to translation, with a connected common-edge graph of maximum degree four, such that the density of states measure satisfies
+**Partial theorem (common entire side of both polygons required).** There exists a single linearly repetitive tiling of the plane by a finite list of convex polygons up to translation, with a connected common-edge graph of maximum degree four, such that the density of states measure satisfies
 
 $$
 \nu\ \ge\ \sum_{k\ge0}\frac{3}{68\,4^k}
@@ -47,6 +47,8 @@ $$
 $$
 
 The lower row gives the negative. Consequently $u_i=\sin(\pi\ell i/(m+1))$ gives the energies in (1). Distinct intervals have disjoint active tiles. Within an interval the $m$ sine vectors are orthogonal by symmetry of the tridiagonal matrix and distinct eigenvalues. This also counts multiplicities when energies repeat across scales.
+
+**Failure with the usual contact rule.** For any one of the modes above, the zero belt tile over $[1,3]$ sees only one tile with a nonzero value, via $[2,3]$. Its Laplacian becomes $-\sin(\pi\ell/(m+1))\ne0$ for every $1\le\ell\le m$. This contradicts the eigenvalue equation there. This calculation only rules out these displayed modes for that graph.
 
 ## 3. Linear repetitivity by translation
 

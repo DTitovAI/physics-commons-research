@@ -1,8 +1,8 @@
-# PC-7504 · A single tiling with infinitely many jumps
+# PC-7504 · Dense IDS jumps in one linearly repetitive tiling under whole-side adjacency only (partial result)
 
-**Answer under common-side adjacency.** There is a linearly repetitive tiling with connected graph and jumps dense in $[2,6]$. The displayed modes account for at least $4/17$ of the total spectral mass. They live on paired finite chains, cancel at the ends, and occur with positive frequency on each of infinitely many scales.
+**Partial result under whole-side adjacency only.** There is a linearly repetitive tiling with connected graph and jumps dense in $[2,6]$. The displayed modes account for at least $4/17$ of the total spectral mass. They live on paired finite chains, cancel at the ends, and occur with positive frequency on each of infinitely many scales.
 
-A polygon edge is a full side. The tiling has T-junctions and uses the common-edge rule of [Definitions 2.1–2.2](https://arxiv.org/abs/2209.01443). Contacts along half of each side are excluded. We use geometric van Hove windows in the plane. No face-to-face or all-positive-contacts result is claimed. Please evaluate this convention explicitly.
+A restricted graph model. Two tiles are neighbours only when the same segment is an entire polygon side of each tile. This is an extra hypothesis. The usual positive-length contact question remains open. The construction has T-junctions. Under positive-length adjacency the belt tile over $[1,3]$ sees the first upper rail tile along $[2,3]$. Its Laplacian is nonzero for every displayed mode although its value is zero. The construction also leaves the edge-to-edge case open. We use geometric van Hove windows.
 
 [Proof, construction and references](proof.md) · [Internal scope check](review.md) · [Log](log.md) · [Finite tests](check.py) · [Expected output](checks.txt)
 
