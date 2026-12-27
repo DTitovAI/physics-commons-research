@@ -1,0 +1,5 @@
+Packing: angle, split and opposite-site inequalities passed
+Covering: sign split, angle polynomial, cone and cutoff inequalities passed
+Additional samples: 37,828 packing locations and 9,953 covering orders
+Control p=7: the two adjacent neighbors count, the third and opposite do not
+Control valence 5: an adjacent old disk covers the short radial step
