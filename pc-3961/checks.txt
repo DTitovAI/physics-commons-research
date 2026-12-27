@@ -1,0 +1,15 @@
+opening      1 deg   sampled 0.0174422149   bound 0.7979019016
+opening     10 deg   sampled 0.1691382483   bound 0.7996124395
+opening     30 deg   sampled 0.4463171211   bound 0.8129954686
+opening     60 deg   sampled 0.7132327310   bound 0.8529154878
+opening     90 deg   sampled 0.8629961048   bound 0.9046048232
+opening    120 deg   sampled 0.9456213527   bound 0.9534961684
+opening    150 deg   sampled 0.9872741087   bound 0.9877540890
+opening    175 deg   sampled 0.9996538640   bound 0.9996542474
+opening 179.99 deg   sampled 0.9999999962   bound 0.9999999986
+Straight-line control has no strict deficit
+h 0.125 sampled square peak 0.862994207
+h 0.03125 sampled square peak 0.862996071
+h 0.0078125 sampled square peak 0.862996071
+h 0.0009765625 sampled square peak 0.862996071
+Weighted cutoff powers and opposite-angle controls passed
