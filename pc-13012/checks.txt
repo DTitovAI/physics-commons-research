@@ -1,0 +1,6 @@
+symbol and mixed trace OK
+6561 symmetrized diagonal mode pairs OK
+borderline volume exponents OK
+1215 rotation image terms OK
+K3 normalization OK
+collapsed model scalings OK
