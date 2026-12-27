@@ -1,0 +1,7 @@
+Exact density vs normalized jets: 480 passed
+Exact directional cubic and fourth differences: 96 96 passed
+Real-line degeneracy and complex-direction control: passed
+Joint first component, unrestricted higher jets and added fields: 12 passed
+Free transverse Gaussian: quadrature through focus and lens phases on both sides, 36 samples, errors below 1e-10
+Post-caustic clock and epsilon normalization: 6 passed
+Two plane waves: density vs conserved-current formula, 320 passed including the equal-amplitude failure control
