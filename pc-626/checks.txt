@@ -1,0 +1,9 @@
+Exact moving-average separations checked: 200
+Eight-spin ring, aligned = True W4 = 1340/3281
+Eight-spin ring, aligned = False W4 = 485/3281
+Exact projected probe comparisons: 240
+Zero-Q and signed probes: OK
+Direct complex probes and compositions: 240 within 2e-12
+Removing the divisor changes a coordinate by more than 0.1
+One-sided tangent probes: 20 final weighted error below 2e-6
+Worst weighted error decreases by a factor exceeding 200
