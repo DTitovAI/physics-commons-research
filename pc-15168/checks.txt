@@ -1,0 +1,6 @@
+Exact scalar checks passed for every integer p >= 10000.
+Counting lemma: 17+1, polar cross-check: 17+1.
+Endpoint p = 10000: > 62 packing pairs required per new center, <= 36 on average.
+Coverage per removed center at p = 10000: 10000 required, < 9020 on average.
+Six sample geometries checked, including odd p. Five-valent negative control detected.
+404 half-plane samples checked. These samples are diagnostics only.

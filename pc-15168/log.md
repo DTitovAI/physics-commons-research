@@ -1,0 +1,9 @@
+# PC-15168 · Technical record
+
+1. Read the two separate assertions in the public catalogue. A test of a single displacement or of continuous motions alone does not exclude arbitrary finite replacements. Looked for one family in which both arrangements would be solid.
+2. Used many-sided regular polygons with four at each vertex. Compared the number of old centers that a new disk conflicts with to a height-ordered count of possible incidences. For coverings, replaced the missing separation of new centers with an angular union bound. Used points tending to a vertex to certify the coverage obligation.
+3. The preliminary estimate used 32 higher neighbors and a proposed sufficient threshold of one million sides. Bounding horizontal coordinates in the half-plane improved the neighbor bound to 18. A polar split at twice the circumradius minus log 16 independently reproduced 18. The final theorem uses the sufficient threshold 10,000.
+4. Compared the question and the exact distinction between solidity and stability with the sources listed in proof.md. Searched for earlier contributions by problem number and subject, including terms for higher valence and solid hyperbolic packings. No matching answer was located in the records checked. A related [preprint on the tiling with three heptagons per vertex](https://hexagonmath.org/pdf/2611.01143v1) treats the one-vacancy problem and other results. Its proof is not used here.
+5. Ran the standard-library checks with Python 3 using the flags -I -B. The step-by-step mathematical argument is in proof.md. See review.md for the second calculation, boundary cases and limits of the tests.
+
+[Selected technical events](trace.jsonl) record data retrieval, the problem comparison, technical progress, evolving proofs, test code, commands and results. Timestamps use UTC. Some searches, intermediate attempts, edits, commands and outputs are omitted. The final copies in this directory supersede earlier snapshots.
