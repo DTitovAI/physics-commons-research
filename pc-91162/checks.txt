@@ -1,0 +1,6 @@
+Local vertices 12. Two endpoint controls, ties and toy allocation passed.
+Exact slack checks 15 parameter pairs.
+Finite threshold and error inequalities passed for 42 mesh pairs.
+Variable-budget slack and 33 exact toy LP values checked for monotonicity and convexity.
+Five-facet parabolic examples and zero-drift negative control passed.
+Scaled transport errors below 6/N for N = 100, 1000, 10000.
