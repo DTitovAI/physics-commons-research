@@ -1,0 +1,4 @@
+Q strictly between 68 and 70 in thousandths
+Q strictly between 102 and 103 in thousandths
+Vertical sampling confirms Q in (68, 70) thousandths, including alias and rounding errors
+Vertical sampling confirms Q in (102, 103) thousandths, including alias and rounding errors
