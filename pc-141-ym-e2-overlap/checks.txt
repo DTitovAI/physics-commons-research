@@ -1,0 +1,27 @@
+squared quartic remainder 5/384
+light fraction, marker degree 0 1/2 1/2
+light fraction, marker degree 1 0 0
+light fraction, marker degree 2 1/4 1/4
+light fraction, marker degree 3 0 0
+light fraction, marker degree 4 5/32 7/32
+12 powers x 4 marker degrees agree; selected light fractions 0 1
+two responses (2,11) (1,3), projected Gram entries 7/8 9/2 73/3
+lambda, contact x, b, optimal slope
+1.50 2.814634 0.557264 0.230947
+2.00 1.597593 1.272369 0.051794
+3.00 0.902952 3.206015 0.008332
+900 mixtures on the envelope test
+switch, mass ratio, adjacent deficit, overlapping deficit
+1 0.500000 0.125506 0.376012
+2 0.500000 0.062563 0.354406
+3 0.500000 0.031258 0.343808
+4 0.500000 0.015626 0.338556
+5 0.500000 0.007813 0.335941
+6 0.500000 0.003906 0.334636
+7 0.500000 0.001953 0.333985
+8 0.500000 0.000977 0.333659
+lambda=2, energy and shell optima 0.058652 0.051794
+relative reduction 11.692 percent
+large-lambda coefficient, energy and shell 0.781467 0.578727
+integer bounds: 0.05179 < C_2 < 0.05187, A_2 > 0.05865, reduction > 11.5 percent
+diagnostics passed
