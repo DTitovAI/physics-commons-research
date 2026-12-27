@@ -1,0 +1,11 @@
+boxes tested / retained: 17478 141
+offset enclosure: [0.13748912, 0.22567694]
+offset enclosure: [0.13748912, 0.22563819]
+cost lower bound on pattern edges: [0.30817392406, 0.30817392407]
+witness first, last: [0.009817149999, 0.009817150000] [0.486464455629, 0.486464455630]
+optimal cost: [0.30813521691, 0.30813521699]
+all optimizers (-1,0,1), first, last: [0.00981713883, 0.00981713919] [0.48646444920, 0.48646444968]
+Jacobian determinant enclosure: [-0.953580, -0.953540]
+Exact switch-shift second derivatives: 52
+Full lab-frame tests of fidelity, heat and entropy production: 7 within 2e-11
+Replacing the coherence by the population amplitude fails by more than 0.03 in fidelity.
