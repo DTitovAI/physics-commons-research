@@ -1,6 +1,10 @@
 # Pressure derivatives, single wells and free crystals · PC-6135
 
-A proposed written solution of the [sufficient-family problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-006135/). The proof asks for no prescribed density, contact graph, lattice or boundary conditions.
+**Scope and attribution.** We propose a partial result for Morse interactions. In the plane, for $\alpha>\log 8$ the resulting order is triangular. In three dimensions for sufficiently large fixed $\alpha$ it is relaxed HCP. The planar inverse-power family and the pressure-normalized Gaussian comparison have prior work by Sun and Sun–Hu and are included for context and verification.
+
+[Xulei Sun, v1](https://doi.org/10.5281/zenodo.25592138) and [Xulei Sun and Ruiyang Hu, v2](https://doi.org/10.5281/zenodo.25620121) already treat all planar Mie exponent pairs $p>q>2$, including local order. See Theorems 1.2–1.4, the [description of the Gaussian construction](https://github.com/feixukeji/lennard-jones-crystallization/blob/a150616d6f52def189735c6cf5b103e5a0f261b0/anc/lean/STATUS.md#L45-L64) and [the representation code](https://github.com/feixukeji/lennard-jones-crystallization/blob/a150616d6f52def189735c6cf5b103e5a0f261b0/anc/lean/LJ/Gen/Rep.lean#L286-L318). The pressure-normalized Gaussian comparison is already present there. We claim no priority for those results or that method.
+
+A partial result on the [sufficient-family problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-006135/). The proof asks for no prescribed density, contact graph, lattice or boundary conditions.
 
 * [Part I](proof.md) gives a planar comparison for one sign change in the Gaussian density at zero lattice pressure. It includes every Mie pair $A r^{-p}-B r^{-q}$ with $A,B>0$ and $p>q>2$, and every Morse well $e^{-2a(r-1)}-2e^{-a(r-1)}$ with $a>\log 8$. Free sequences of sublinear energy excess have triangular order at a typical particle, in the local weak sense modulo orientation.
 * [Part II](certificate.md) supplies the computer-assisted lemma for Part I. Two explicit polynomial Gaussians suffice for the whole parameter range. Only the finite inequalities use a program. The extension to infinitely many contacts and the selection of a particle-centered limit are analytic.

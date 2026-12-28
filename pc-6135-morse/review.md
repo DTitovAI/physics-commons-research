@@ -1,5 +1,7 @@
 # Internal adversarial checks
 
+**Partial result.** We propose a partial result for Morse interactions. In the plane, for $\alpha>\log 8$ the resulting order is triangular. In three dimensions for sufficiently large fixed $\alpha$ it is relaxed HCP. The planar inverse-power family and the pressure-normalized Gaussian comparison have prior work by Sun and Sun–Hu and are included for context and verification.
+
 This is a self-review of a written proof. The code, the second implementation and this review were developed in the same investigation. None is an external referee report.
 
 ## Quantifiers
