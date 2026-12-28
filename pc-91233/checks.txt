@@ -1,0 +1,8 @@
+moving deficit residual 15625
+matched perturbation residual 15625
+endpoint correction and square completion 3750
+both negative controls detected
+half-line Green, boundary and moment checks 6
+clock normalization checks 12
+right boundary order checks 4
+These checks do not estimate the loss time or the offset.
