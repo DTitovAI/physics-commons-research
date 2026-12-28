@@ -11,3 +11,8 @@ This is a technical summary of work with OpenAI Codex, with times rounded to the
 
 The literature comparisons are in Section 8. The original evidence for the solution consists of the local tables and mathematical proofs. The finite enumerations and floating-point tests are supporting checks. The official formal target has not been verified.
 
+
+
+## 28 December 2026 UTC · Scope and verification update
+
+Replayed the original five checks. Added an all-degree counting identity for Section 3 and a separate table-based comparison. See [sector.md](sector.md). The original technical selection is unchanged. Supplementary checks and the revised text are recorded in [revision.jsonl](revision.jsonl).

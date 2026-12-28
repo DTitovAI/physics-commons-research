@@ -1,5 +1,9 @@
 # PC-664 · A deterministic spin chain with charge-resolved strong diagonal ETH
 
+This theorem is confined to a single-head sector. Head density tends to zero as the size increases. There are nonthermal eigenstates outside this sector. The claim is the written concrete-model existence alternative with the specified four charge values.
+
+[Supplement to §3](sector.md) · [count program](exhaustion.py) · [output](exhaustion.txt). An independent count of all compatible words equals the length of the enumerating tour at each weight. The unit shift is needed for labelled sites. The original theorem and proof file are unchanged.
+
 **Proposed full answer to the written concrete-model alternative, within the specified charge resolution.** This is a mathematical submission for review. It does not solve the registered tilted-field Ising instance.
 
 [The proof](proof.md) gives one fixed translation-invariant interaction on a ring, 35 levels per site, range at most five sites. The sector fixes the numbers of two delimiters and of a moving head, and the number of incompatible bonds, all equal to one. These four charges are sums of one-site or two-site densities. No location, orbit, weight, energy eigenstate or momentum is selected. The local rule realizes a reversible counter with two registers. One register sets an extensive band centre. The other turns the binary carries into phases which suppress coherences even for a weight-preserving exchange in the first register.

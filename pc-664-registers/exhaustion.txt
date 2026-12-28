@@ -1,0 +1,6 @@
+proof sha256 4f45c9663930412f006b8a871625faf4e56909286ffc9a12c44d0db77435da37
+tested all 946 coefficients through degree 42
+n=6 sizes [1199, 7100, 17693, 23578, 17707, 7114, 1205]
+one omitted pivot tick detected at n=2, weight=1
+seam control: stationary origin fails, lengths 5 through 100
+PASS, see the note for the rational degree bound and cycle argument
