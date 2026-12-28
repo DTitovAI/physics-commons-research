@@ -1,0 +1,3 @@
+Nested layers: 48 time without variation < 3/4: True variation contribution: 48 total added mass < 3: True
+Finite clock tests: 3873 nonempty confinement: 2842 confined starts outside the late layers: 575
+First such example (early, added, time, start): ((1, 1), (0, 3), 4, 0)
