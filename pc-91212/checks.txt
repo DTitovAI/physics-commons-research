@@ -1,0 +1,8 @@
+exact Schur identities 40
+aligned-row tests 24
+unrestricted rows failing the sign test 15
+sample updates with positive / negative residual determinant 168 25
+even phase pencils with residual below 1e-10 45
+odd obstruction: sampled absolute determinant 1/4
+direct atom replacements 1000
+rational scalar tests 600
