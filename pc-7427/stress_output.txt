@@ -1,0 +1,4 @@
+circle kernel, sharp edges, covariance, dilation and missing-factor control PASS
+skew drift, dissipative sign, two-component Ito factor PASS
+integral cross-check above 1.3 PASS
+integral cross-check above 2.4 PASS

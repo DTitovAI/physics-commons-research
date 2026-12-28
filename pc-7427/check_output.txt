@@ -1,0 +1,11 @@
+q = 11/20 p = 27/1000 v = sigma^2 = 1/1000
+E|error| upper (rounded up to 1e-9): 61089155 / 1000000000
+entropy ratio lower (rounded down to 1e-6): 5269773 / 1000000
+strict bit target: 13/10 PASS
+q = 7/10 p = 1/125 v = sigma^2 = 1/10000
+E|error| upper (rounded up to 1e-9): 22970366 / 1000000000
+entropy ratio lower (rounded down to 1e-6): 10974789 / 1000000
+strict bit target: 12/5 PASS
+energy upper bounds PASS
+unit-power letter spacing 5/2 overlap > 47/250 bit rate > 13/1000 PASS
+unit-power letter spacing 4 overlap > 167/500 bit rate > 13/500 PASS
