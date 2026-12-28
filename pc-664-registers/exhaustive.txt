@@ -1,0 +1,6 @@
+site dimension 35 forward rules 52
+n 2 linear words 232 ring words 1160 cycles 3 sizes 59 112 61
+n 3 linear words 943 ring words 5658 cycles 4 sizes 122 347 349 125
+n 4 linear words 3980 ring words 27860 cycles 5 sizes 257 990 1477 995 261
+n 5 linear words 17251 ring words 138008 cycles 6 sizes 552 2697 5367 5372 2706 557
+n 6 linear words 75596 ring words 680364 cycles 7 sizes 1199 7100 17693 23578 17707 7114 1205

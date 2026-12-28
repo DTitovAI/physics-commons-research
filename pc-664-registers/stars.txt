@@ -1,0 +1,3 @@
+without a completion 3857
+tested windows 18742 exceptional windows 0
+distinct in/out rules 52 52

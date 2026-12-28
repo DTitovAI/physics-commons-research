@@ -1,0 +1,7 @@
+orbit n,w 2 1 ring words 560 wave and translation checks pass
+orbit n,w 3 1 ring words 2082 wave and translation checks pass
+orbit n,w 4 2 ring words 10339 wave and translation checks pass
+orbit n,w 5 2 ring words 42936 wave and translation checks pass
+high-bit factorizations 120 agreement < 1e-11
+dropping the carry phase eliminates the high-bit cancellation for the exchange 10 to 01
+five packet lengths pass the linear and quadratic residual scalings

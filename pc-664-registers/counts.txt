@@ -1,0 +1,10 @@
+guard allowed 59100 blocked 4600
+mobile defect ('F', 'F', 'D00', 'F') [1, 0, 0] -> ('F', 'D00', 'F', 'F') [0, 0, 1]
+extra wall motion True
+n 2 middle sector linear words 112
+n 6 middle sector linear words 23578
+n 10 middle sector linear words 6718201
+n 16 middle sector linear words 32051653933
+n 32 middle sector linear words 180713443260554073389
+n 64 middle sector linear words 4529997100510151858530846162908666588205
+band counts agree 2142
