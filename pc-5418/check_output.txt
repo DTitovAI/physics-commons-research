@@ -1,0 +1,4 @@
+Exact exponent, sign and order-three obstruction checks, d=1..100
+Cell frequency and two-translate coefficient checks passed
+Gaussian pairs tested for phase, integrated inversion and sample defects 21
+Floating-point diagnostics only. The proof is analytic.
