@@ -1,0 +1,8 @@
+degree 12 boxes 400 smallest lower numerator 176580150121 over 1000000000000 at cell 0 19
+PASS: (J0-J) / (e^2 delta) >= 1/10
+PASS: chord integral, odd bound, and mean constants
+PASS: direct transfer samples including repeated and disparate rates
+time-domain diagnostic A 0.016000 B 4.008000 gap 0.00023110 bound 0.00002485
+time-domain diagnostic A 1.000000 B 4.000000 gap 0.01591239 bound 0.00151585
+time-domain diagnostic A 1.941176 B 10.235294 gap 0.00350997 bound 0.00017787
+time-domain diagnostic A 4.059406 B 0.905941 gap 0.08755178 bound 0.00090594
