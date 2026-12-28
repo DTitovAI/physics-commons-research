@@ -1,0 +1,16 @@
+shape tests and leaf count 76 428
+short-pair tests and leaf count 38 38
+delta 0 L lower 258932039056303/5000000000000000 lattice upper 556900967816877/10000000000000000
+delta 1/4 L lower 259469406454949/5000000000000000 lattice upper 69711560607583/1250000000000000
+delta 3/4 L lower 263819902405257/5000000000000000 lattice upper 283399381576543/5000000000000000
+uniform error upper 1223790720577/312500000000000
+relative error upper 117100469112813/38329297096549369
+Coulomb lower -7240528593545051/5000000000000000
+PASS exact shape, packing and range checks
+positive weights, origin normalized, ordered short mass > 5
+witness upper endpoints 105545637756663/2000000000000000 268951084085903/5000000000000000
+uniform forced gap lower vs both lattices 1835813948093677/640000000000000000
+PASS finite Fourier obstruction
+PASS Fourier transform from radial Laplacian and all 18 basis jets
+positive weights, origin normalized, ordered short mass > 5
+PASS all 680 direct character sums and upper weights via the seventh Chebyshev polynomial
