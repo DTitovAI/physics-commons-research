@@ -1,0 +1,8 @@
+# Sources and attribution
+
+* [Official card](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91277) and X. Zhang and Z. Cui, [problem submission 11198](https://github.com/OpenRSI-Foundation/physics-commons/issues/11198). The question explicitly permits a characterization by converging enclosures with arbitrarily small gap.
+* Zhang and Cui, [fixed proof](https://github.com/DelicateNorman/dipolar-echo-overhead/blob/37968a0b8d591e712e735bb4a5c83ad0262bd55d/proof.md), especially (4), §§2–3 and §6. The earlier asymptotic bounds on the scaled cost are $(337/900)^{1/3}$ and $(32/(2-2^{3/5}))^{1/3}$. We use their path interpretation, choice of the four-spin minor rows and pulse pattern. We recompute the minors and use the pattern with an added dwell as a regular identity. The 14-coordinate differential, the finite program reduction, the exact recovery argument and the two-profile upper bound are the contributions proposed here.
+* S. Blanes, F. Casas and A. Murua, [Splitting methods for differential equations](https://arxiv.org/pdf/2401.01722), background on BCH and free Lie order conditions. The coordinate and rank checks needed here are given directly.
+* S. Basu, [Algorithms in Real Algebraic Geometry, a Survey](https://arxiv.org/pdf/1409.1534), §§2.1 and 2.5, for effective real quantifier elimination. The only operations required of the general algorithm are decisions on finite systems and projections to one real variable. Algebraic constants may equivalently be specified by isolating intervals and rational polynomials.
+
+The bounded comparison of issue titles and bodies and public sources found the original proposal and no earlier solution of the stated limit problem. No completeness of the literature search is asserted.

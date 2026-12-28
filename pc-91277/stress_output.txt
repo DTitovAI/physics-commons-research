@@ -1,0 +1,13 @@
+identity count 829 absolute length 2400
+identity verified for all 62 words. Independent columns (1-based) [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 18]
+inverse norm below 2894668267746424
+largest shuffle mass 24
+first allowed degree 1 length bound 2000000000000000000000000000000000000
+first allowed degree 3 length bound 2000000000000
+first allowed degree 5 length bound 40000000
+box 1/1000000000000000000000000000000000000 contraction checked
+independent path integrations: full reset, cycle costs and triangle areas OK
+48 exact signed-area brackets checked
+Vandermonde row norms 21,35,15
+32 paths: all fourteen shuffle coordinates checked against exact quadrature
+14 differential columns checked by rational centered differences of degree five
