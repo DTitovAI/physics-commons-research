@@ -1,0 +1,15 @@
+beta, C, Hstar(nu=0), slope offset Hstar-beta 4 1.858279777437277e+22 -47.269462497402884 -51.269462497402884
+tilt, ratio to predicted constant 100.0 1.033961427488925
+tilt, ratio to predicted constant 1000.0 1.003280128513962
+tilt, ratio to predicted constant 10000.0 1.0003268806799732
+nu and predicted relative cost at A=1 0.0 0.0
+nu and predicted relative cost at A=1 0.005 0.007898416464762192
+nu and predicted relative cost at A=1 0.2 0.3002927275266458
+beta, C, Hstar(nu=0), slope offset Hstar-beta 8 1.2235271260763656e+47 -98.52442535308661 -106.52442535308661
+tilt, ratio to predicted constant 100.0 1.100583332496093
+tilt, ratio to predicted constant 1000.0 1.0093411472480724
+tilt, ratio to predicted constant 10000.0 1.0009275133595157
+nu and predicted relative cost at A=1 0.0 0.0
+nu and predicted relative cost at A=1 0.005 0.007898416464755087
+nu and predicted relative cost at A=1 0.2 0.3002927275266387
+OK
