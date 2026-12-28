@@ -1,0 +1,31 @@
+bits 43, order 8, steps per chart 40
+PASS sign -1   leaves 9   depths 6 0 0   min signed lower numerator 12064298025
+PASS sign  1   leaves 12   depths 7 0 1   min signed lower numerator 11003300400
+PASS sign  1   leaves 5   depths 3 0 0   min signed lower numerator 8419669515
+PASS sign -1   leaves 11   depths 5 0 2   min signed lower numerator 5509094981
+PASS sign  0   leaves 133   depths 5 5 0
+PASS sign  0   leaves 24   depths 2 3 0
+PASS R=72631/100000, sign -1, signed lower numerator 24333084
+PASS R=72635/100000, sign  1, signed lower numerator 30788436
+PASS R=100612/100000, sign  1, signed lower numerator 10542297
+PASS R=100616/100000, sign -1, signed lower numerator 6549144
+PASS R=114053/100000, sign -1, signed lower numerator 11415626
+PASS R=114057/100000, sign  1, signed lower numerator 10498096
+All covers and example signs certified.
+bits 46, order 10, steps per chart 48
+PASS sign -1   leaves 9   depths 6 0 0   min signed lower numerator 117929115704
+PASS sign  1   leaves 12   depths 7 0 1   min signed lower numerator 102993954126
+PASS sign  1   leaves 5   depths 3 0 0   min signed lower numerator 76240051381
+PASS sign -1   leaves 11   depths 5 0 2   min signed lower numerator 45182669424
+PASS sign  0   leaves 133   depths 5 5 0
+PASS sign  0   leaves 24   depths 2 3 0
+PASS R=72631/100000, sign -1, signed lower numerator 224145045
+PASS R=72635/100000, sign  1, signed lower numerator 275750737
+PASS R=100612/100000, sign  1, signed lower numerator 88542031
+PASS R=100616/100000, sign -1, signed lower numerator 56599415
+PASS R=114053/100000, sign -1, signed lower numerator 108465863
+PASS R=114057/100000, sign  1, signed lower numerator 101133921
+All covers and example signs certified.
+Nonvalidated Cartesian checks: 72 signs. Step-halving change < 1e-7
+s = 0.16025, mu = 0.000008, n = 128 approximate R: 0.7263279 1.0061444 1.1405507
+s = 0.16025, mu = 0.000008, n = 256 approximate R: 0.7263279 1.0061444 1.1405507
