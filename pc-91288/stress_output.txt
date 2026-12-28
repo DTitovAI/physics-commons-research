@@ -1,0 +1,7 @@
+1 modes: 5 pure, 5 mixed, exact positive definite gaps for all response vectors
+2 modes: 5 pure, 5 mixed, exact positive definite gaps for all response vectors
+3 modes: 5 pure, 5 mixed, exact positive definite gaps for all response vectors
+4 modes: 5 pure, 5 mixed, exact positive definite gaps for all response vectors
+5 modes: 5 pure, 5 mixed, exact positive definite gaps for all response vectors
+8 modes: 5 pure, 5 mixed, exact positive definite gaps for all response vectors
+negative control: unphysical noiseless joint readout fails the comparison as expected

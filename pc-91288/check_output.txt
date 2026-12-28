@@ -1,0 +1,7 @@
+pair inequality max on 784 probes = 2. Bell ratio = 4 + (-2) sqrt(2)
+2401 two-by-two block tests passed
+s=1e-1 ratio approx 1.087868342662799
+s=1e-2 ratio approx 1.161500659224096
+s=1e-4 ratio approx 1.171469954123612
+s=1e-8 ratio approx 1.171572864959437
+s=1e-16 ratio approx 1.17157287525381
