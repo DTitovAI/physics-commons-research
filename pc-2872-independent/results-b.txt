@@ -1,0 +1,19 @@
+row 0 task -1 leaves 3 skip 0 depth 2 steps 267 domain 0.303424 sign 0.0020235 splits 30=2
+row 0 task 1 leaves 4 skip 0 depth 3 steps 356 domain 0.327888 sign 0.134507 splits 30=3
+row 0 task 0 leaves 2 skip 0 depth 1 steps 178 domain 0.0850692 splits 15=1
+row 1 task -1 leaves 80 skip 0 depth 10 steps 4650 domain 0.67241 sign 0.000906277 hit 0.667871 splits 17=5 30=74
+row 1 task 1 leaves 96 skip 0 depth 10 steps 5410 domain 0.731291 sign 0.000664601 hit 0.898743 splits 17=5 30=90
+row 1 task 0 leaves 168 skip 0 depth 10 steps 10118 domain 0.0317535 hit 0.401367 splits 17=167
+row 2 task -1 leaves 37 skip 12 depth 9 steps 2466 domain 0.415813 sign 0.000939323 hit 0.379275 splits 17=4 30=44
+row 2 task 1 leaves 31 skip 4 depth 8 steps 1875 domain 0.649276 sign 0.000458228 hit 0.785484 splits 17=1 30=33
+row 2 task 0 leaves 230 skip 31 depth 12 steps 15069 domain 0.000185391 hit 0.20464 splits 17=260
+row 3 task -1 leaves 29 skip 22 depth 10 steps 1993 domain 0.409658 sign 7.72009e-05 hit 0.379379 splits 17=1 30=49
+row 3 task 1 leaves 13 skip 4 depth 7 steps 785 domain 0.689387 sign 0.000358097 hit 0.768593 splits 30=16
+row 3 task 0 leaves 57 skip 10 depth 9 steps 3871 domain 0.008845 hit 0.202087 splits 17=66
+row 4 task -1 leaves 0 skip 1 depth 0 steps 0 splits
+row 4 task 1 leaves 0 skip 1 depth 0 steps 0 splits
+row 4 task 0 leaves 0 skip 1 depth 0 steps 0 splits
+row 5 task -1 leaves 14 skip 6 depth 5 steps 848 domain 0.666077 sign 0.00127819 hit 0.711893 splits 30=19
+row 5 task 1 leaves 9 skip 3 depth 4 steps 532 domain 0.709139 sign 0.00130559 hit 0.901037 splits 30=11
+row 5 task 0 leaves 41 skip 5 depth 7 steps 2561 domain 0.13214 hit 0.451135 splits 17=45
+PASS all rectangles

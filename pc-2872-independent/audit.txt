@@ -1,0 +1,15 @@
+PASS pi, saddle band, omitted row, start, seams and corners
+order 10 angular 72 per unit 26 complete trees 18
+left 164 right 155 domain 502 excluded 101 integrations 821 steps 43198
+angular lower bound 1259825191/10000000000
+flight lower bound 98591/2000000000
+reg lower bound 656733/2500000000
+transverse lower bound 1996540189/10000000000
+PASS all split trees and energy exclusions
+order 12 angular 89 per unit 31 complete trees 18
+left 163 right 153 domain 498 excluded 100 integrations 814 steps 50979
+angular lower bound 5058759/2500000000
+flight lower bound 96501/1250000000
+reg lower bound 1853913/10000000000
+transverse lower bound 252608197/1250000000
+PASS all split trees and energy exclusions

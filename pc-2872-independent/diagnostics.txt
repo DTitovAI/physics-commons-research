@@ -1,0 +1,4 @@
+PASS exact arithmetic tests 12800 initial states 320 ODE series 12 rational coefficients 378
+PASS detected omitted field terms 12
+PASS rejected missing, duplicate, negative-margin and false-exclusion leaves
+PASS rejected oversized reciprocal slope
