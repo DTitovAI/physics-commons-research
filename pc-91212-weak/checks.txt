@@ -1,0 +1,3 @@
+Real precision vs exact loss and mean: 125 cases passed
+Exact relaxed excess coefficient: -1761/1024 + 1249/1024 * sqrt(2) > 0
+Saturation, reflection and centered curvature diagnostics: 15 directions passed
