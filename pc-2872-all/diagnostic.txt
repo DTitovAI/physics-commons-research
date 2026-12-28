@@ -1,0 +1,5 @@
+Nonvalidated cross-check in Cartesian coordinates
+mu=8e-06, x=0.55669216, estimated R=0.3828955
+mu=0.0121505856, x=0.54273754, estimated R=0.4373757
+mu=0.5, x=0.55408884, estimated R=0.9401273
+PASS 298 signed section returns at two time resolutions

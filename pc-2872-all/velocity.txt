@@ -1,0 +1,21 @@
+bits 44, order 9, steps per unit regularized time 28
+Rectangle 1
+PASS sign -1   leaves 82 excluded 0 depths 6 0 4   min signed lower numerator 2207301653
+PASS sign  1   leaves 117 excluded 0 depths 6 0 4   min signed lower numerator 607550521
+PASS sign  0   leaves 111 excluded 0 depths 4 4 2
+Rectangle 2
+PASS sign -1   leaves 39 excluded 13 depths 3 0 5   min signed lower numerator 7065918286
+PASS sign  1   leaves 43 excluded 6 depths 3 0 5   min signed lower numerator 198541878
+PASS sign  0   leaves 177 excluded 16 depths 1 6 3
+Rectangle 3
+PASS sign -1   leaves 30 excluded 23 depths 4 0 6   min signed lower numerator 872528252
+PASS sign  1   leaves 17 excluded 5 depths 3 0 4   min signed lower numerator 3794355088
+PASS sign  0   leaves 42 excluded 30 depths 1 5 2
+Rectangle 4
+PASS sign -1   leaves 0 excluded 2 depths 0 0 0
+PASS sign  1   leaves 0 excluded 2 depths 0 0 0
+PASS sign  0   leaves 0 excluded 64 depths 0 0 0
+Rectangle 5
+PASS sign -1   leaves 14 excluded 6 depths 3 0 2   min signed lower numerator 23000781384
+PASS sign  1   leaves 10 excluded 3 depths 2 0 2   min signed lower numerator 94849883957
+PASS sign  0   leaves 32 excluded 8 depths 1 4 1

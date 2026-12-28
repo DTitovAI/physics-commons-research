@@ -1,0 +1,54 @@
+angular
+bits 43, order 8, steps per chart 40
+PASS sign -1   leaves 4 excluded 0 depths 2 0 1   min signed lower numerator 650567552192
+PASS sign  1   leaves 4 excluded 0 depths 2 0 1   min signed lower numerator 318512217836
+PASS sign  0   leaves 5 excluded 0 depths 0 3 0
+flight
+bits 43, order 8, steps per unit regularized time 20
+Rectangle 1
+PASS sign -1   leaves 73 excluded 0 depths 6 0 4   min signed lower numerator 8556793774
+PASS sign  1   leaves 88 excluded 0 depths 5 0 4   min signed lower numerator 286135742
+PASS sign  0   leaves 112 excluded 0 depths 4 3 3
+Rectangle 2
+PASS sign -1   leaves 34 excluded 13 depths 3 0 5   min signed lower numerator 3444075457
+PASS sign  1   leaves 29 excluded 5 depths 3 0 5   min signed lower numerator 351101466
+PASS sign  0   leaves 179 excluded 17 depths 1 6 3
+Rectangle 3
+PASS sign -1   leaves 31 excluded 25 depths 4 0 6   min signed lower numerator 2650297338
+PASS sign  1   leaves 13 excluded 5 depths 3 0 4   min signed lower numerator 1880881543
+PASS sign  0   leaves 63 excluded 23 depths 1 5 3
+Rectangle 4
+PASS sign -1   leaves 0 excluded 2 depths 0 0 0
+PASS sign  1   leaves 0 excluded 2 depths 0 0 0
+PASS sign  0   leaves 0 excluded 32 depths 0 0 0
+Rectangle 5
+PASS sign -1   leaves 14 excluded 6 depths 3 0 2   min signed lower numerator 846063214
+PASS sign  1   leaves 9 excluded 3 depths 2 0 2   min signed lower numerator 30412979650
+PASS sign  0   leaves 30 excluded 8 depths 2 3 1
+angular
+bits 46, order 10, steps per chart 48
+PASS sign -1   leaves 4 excluded 0 depths 2 0 1   min signed lower numerator 5356065869120
+PASS sign  1   leaves 4 excluded 0 depths 2 0 1   min signed lower numerator 2753417208306
+PASS sign  0   leaves 5 excluded 0 depths 0 3 0
+flight
+bits 46, order 10, steps per unit regularized time 24
+Rectangle 1
+PASS sign -1   leaves 69 excluded 0 depths 6 0 4   min signed lower numerator 17262384967
+PASS sign  1   leaves 88 excluded 0 depths 5 0 4   min signed lower numerator 27149221072
+PASS sign  0   leaves 110 excluded 0 depths 4 3 3
+Rectangle 2
+PASS sign -1   leaves 32 excluded 13 depths 3 0 5   min signed lower numerator 43742355533
+PASS sign  1   leaves 28 excluded 4 depths 3 0 5   min signed lower numerator 59922384886
+PASS sign  0   leaves 176 excluded 19 depths 1 6 3
+Rectangle 3
+PASS sign -1   leaves 29 excluded 22 depths 4 0 6   min signed lower numerator 608104140
+PASS sign  1   leaves 14 excluded 5 depths 3 0 4   min signed lower numerator 23848286204
+PASS sign  0   leaves 62 excluded 22 depths 1 5 3
+Rectangle 4
+PASS sign -1   leaves 0 excluded 2 depths 0 0 0
+PASS sign  1   leaves 0 excluded 2 depths 0 0 0
+PASS sign  0   leaves 0 excluded 32 depths 0 0 0
+Rectangle 5
+PASS sign -1   leaves 13 excluded 6 depths 3 0 2   min signed lower numerator 97421888348
+PASS sign  1   leaves 9 excluded 3 depths 2 0 2   min signed lower numerator 253841774495
+PASS sign  0   leaves 29 excluded 8 depths 2 3 1
