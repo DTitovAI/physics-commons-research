@@ -1,0 +1,40 @@
+(3, 3, 3) () boxes 713 upper 16
+(3, 3, 3) ((3, 3, -2),) boxes 263 upper 11
+(3, 3, 3) ((3, -2, 3),) boxes 263 upper 11
+(3, 3, 3) ((-2, 3, 3),) boxes 263 upper 11
+(3, 3, 3) ((-2, -5, -5),) boxes 112 upper 11
+(3, 3, 3) ((-5, -2, -5),) boxes 112 upper 11
+(3, 3, 3) ((-5, -5, -2),) boxes 112 upper 11
+(3, 3, 3) ((-2, -5, -5), (-5, -2, -5)) boxes 16 upper 7
+(3, 3, 3) ((-2, -5, -5), (-5, -5, -2)) boxes 16 upper 7
+(3, 3, 3) ((-5, -2, -5), (-5, -5, -2)) boxes 16 upper 7
+(3, 3, -2) () boxes 284 upper 16
+(3, 3, -2) ((3, 3, 3),) boxes 221 upper 11
+(3, -2, -2) () boxes 131 upper 16
+(3, -2, -5) () boxes 97 upper 16
+(3, -2, -5) ((3, 3, -5),) boxes 46 upper 11
+(3, -2, -5) ((-5, -2, 3),) boxes 27 upper 11
+(3, -2, -5) ((-5, -5, 3),) boxes 9 upper 11
+(3, -2, -5) ((3, 3, -5), (-5, -2, 3)) boxes 13 upper 7
+(3, -2, -5) ((3, 3, -5), (-5, -5, 3)) boxes 5 upper 7
+(3, -2, -5) ((-5, -2, 3), (-5, -5, 3)) boxes 6 upper 7
+(3, -2, -5) ((3, 3, -5), (-5, -2, 3), (-5, -5, 3)) boxes 4 upper 2
+(3, -5, -5) () boxes 49 upper 16
+(3, -5, -5) ((3, 3, -2),) boxes 46 upper 11
+(3, -5, -5) ((-2, -5, 3),) boxes 14 upper 11
+(3, -5, -5) ((-5, -2, 3),) boxes 14 upper 11
+(3, -5, -5) ((3, 3, -2), (-2, -5, 3)) boxes 14 upper 7
+(3, -5, -5) ((3, 3, -2), (-5, -2, 3)) boxes 14 upper 7
+(3, -5, -5) ((-2, -5, 3), (-5, -2, 3)) boxes 8 upper 7
+(-2, -2, -2) () boxes 63 upper 16
+cases [(3, 6), (4, 13), (5, 9), (6, 1)]
+angular and rounding inequalities OK
+two cosets, four shells, 24 symmetries, four stabilizers OK
+force signs, missing-chord control, weight endpoints and punctured patch OK 864 410
+basis 3 3 3 boxes 1143 cases 11
+basis 3 3 -2 boxes 416 cases 2
+basis 3 -2 -2 boxes 173 cases 1
+basis 3 -2 -5 boxes 123 cases 8
+basis 3 -5 -5 boxes 65 cases 8
+basis -2 -2 -2 boxes 90 cases 1
+independent counts including all six-contact bases [(3, 6), (4, 13), (5, 9), (6, 3)]
