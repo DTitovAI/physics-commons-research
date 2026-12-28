@@ -1,0 +1,7 @@
+PASS  exact projector replacement and logistic identities 5625
+PASS  exact chord versus norm loss samples 5915
+PASS  exact two-line induction samples 6970
+PASS  variation constant < 6 and squared-ratio sum factor <= 1/127
+PASS  120 complex or imaginary propagations including near crossed axes
+PASS  2048 thin plates, commuting and separately perturbed blocks
+PASS  orthogonal-junction control gives identity
