@@ -1,0 +1,5 @@
+Polarization {'sets': 20475, 'special': 470, 'paired': 245}
+Triangle identity, optimizer, mixed zero, determinant signs +++++++-+ verified
+Squared ratios, triangle and cut 20051509603/5463956002 668651024471133997481998465141395749281873/182204730745936531698195488651728177279472
+Direct rational polygon projection tests 1320
+Second reconstruction by integer interpolation, multisets and paired terms 20475 245
