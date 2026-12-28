@@ -1,0 +1,9 @@
+# Technical log · PC-91250
+
+All dates are 2026-12-28 UTC. See the [selected technical events](trace.jsonl). They include proof snapshots, test code, failed auxiliary checks, corrected commands and results. Parts of discovery, local setup, revisions and outputs are omitted. Local path redactions are marked.
+
+1. Read the [proposal](https://github.com/OpenRSI-Foundation/physics-commons/issues/11204) and the [fixed proof](https://github.com/DelicateNorman/laplacian-finger-fans/blob/b2f6a9ebc4f74ddcb51b1974f2fb99e8d1c31511/proof.md). Near-uniformity alone permits arbitrarily close competitors. A general derivative bound from the force equation alone also loses control when gaps shrink.
+2. Combined the differentiated nearest-gap identity with two Laurent coefficients. This controls the relative gap speeds even at the outer edge for small comparable weights. Differentiation above a moving pole, with the square-root reference subtracted, gives a derivative tending to zero. Track constants through the prior bounds to obtain one explicit cutoff.
+3. For ordering, restrict to an adjacent tie in the symmetric monotone cone. At a tie, the inverse derivative comparison has strict sign on the entire positive half-axis. Use the Euclidean projection and an inward step to construct a strictly ordered solution at every size.
+4. **python3 -I -B check.py** tested 110 ties and 72 pole and velocity data sets. **python3 -I -B crosscheck.py** initially lost excessive factors by using $1/100$ for $m^{2/3}$ and then $3$ for $\exp(1)$. Replaced these by $1/400$ and $11/4$ with exact checks. All constants tests and ten explicit three-pole comparisons then passed. [Output](checks.txt).
+5. Compared the statement with the catalogue, solution register and submission texts. Local certificates of uniqueness do not cover arbitrary competitors. The small and intermediate size obstruction remains, as recorded in the [scope review](review.md).

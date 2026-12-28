@@ -1,0 +1,4 @@
+Symmetric nondecreasing adjacent tie tests: 110
+Arbitrary positive weights, Laurent identities and pole velocities: 72
+Edge, strain, vertical integral and contraction constants: passed
+Moving vertical integral versus explicit three-pole lengths: 10
