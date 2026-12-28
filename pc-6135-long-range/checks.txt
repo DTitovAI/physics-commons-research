@@ -1,0 +1,4 @@
+Local geometry and arithmetic margins: passed
+Directed segments: 360
+Squared radii with exactly equal three edge coefficients: 35
+Tests detecting omission of gradient variance: 360
