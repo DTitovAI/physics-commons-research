@@ -1,4 +1,6 @@
-# When a prepared molecular hand survives, and how to falsify storage with two coherence scans
+# Conditional handedness retention and limits of two molecular coherence scans
+
+**Revised scope.** Partial result for a two-state model. The bias and dephasing rate of 3-fluorobenzyl alcohol in the neon expansion remain undetermined. The pump phase sets the initial phase. No environmental control such as collision rate was varied, so the persistence conditions remain untested. See the [review that prompted this revision](https://github.com/OpenRSI-Foundation/physics-commons/issues/10682#issuecomment-8135702086).
 
 Denis Titov · [Physics Commons PC-1275](https://openrsi.foundation/openrsi-physics/commons/p/PC-001275/)
 
@@ -6,9 +8,9 @@ Denis Titov · [Physics Commons PC-1275](https://openrsi.foundation/openrsi-phys
 
 Take the tunnelling pair in the $1_{01}$ rotational level of 3-fluorobenzyl alcohol, prepared by phase-controlled microwave paths in a neon expansion. Examine the field-free interval between pump and probe. The experiment of [Sun, Tikhonov and Schnell, pp. 5–11, particularly Fig. 4](https://arxiv.org/pdf/2412.06682v2#page=10) reports a 3 bar **backing** pressure, about $10^{-6}$ mbar chamber background and approximately 1 K rotational temperature. Neither pressure alone fixes a distinguishing collision rate in the interaction region. Use the independently determined splitting frequency quoted there, $\nu=0.818(12)$ MHz, hence $\Omega=2\pi\nu$ and $P=1/\nu\simeq1.223$ microseconds. Throughout, frequencies denoted by $\nu$ are in cycles per unit time.
 
-Here is a solution for this specified doublet and a specified noise law. We give a preparation rule, the entire time course, a test of retention **at all intervening times**, a uniform error bound for its slow approximation and a check against the measured complex coherences as the pump phase and delay vary. We also derive the minimum readout error required for near-perfect storage to be compatible with the scans, conditional on a gain bound. This last test can use an unknown, even singular, real-linear response.
+We study this doublet under a specified noise law. We give a preparation rule, the entire time course, a test of retention **at all intervening times**, a uniform error bound for its slow approximation and a check against the measured complex coherences as the pump phase and delay vary. We also derive the minimum readout error required for near-perfect storage to be compatible with the scans, conditional on a gain bound. This last test can use an unknown, even singular, real-linear response.
 
-The prediction for the beam is the weak-perturbation, oscillatory regime. The reference calculation uses zero bias and zero dephasing over the short observation window. We give a neighbourhood of that prediction and the full parameter dependence. We do not assign a measured parity-violating splitting or dephasing rate to this molecule. The long-storage regime is a prediction of the model. The data cover about 1.06 periods. We use the problem’s coherence option with the second pump phase as the varied control. There is no collision sweep, long-duration storage experiment or test of an interpretation of state reduction.
+The scans cover only about 1.06 tunnelling periods.
 
 ## 2. Preparation and prediction
 
@@ -108,11 +110,11 @@ At the nominal frequency, $T=100P=122.2494$ microseconds and $\epsilon=0.01$ giv
 
 The last number is a formal extrapolation in the two-state law. At such rates the isolated-pair and elastic approximations would themselves require justification. No such natural weak bias or experimentally accessible pressure is inferred. If independent scattering data give a constant $\chi<1$ in this law, divide the required $\gamma$ by $1-\chi$ to obtain the required Poisson rate.
 
-## 4. Test under phase and delay control
+## 4. Sensitivity to a phase convention
 
 We used the measured plus markers in [Sun et al., Fig. 4](https://arxiv.org/pdf/2412.06682v2#page=10), without tracing the authors' lines. Each of two channels G and V (6385.55 and 6387.18 MHz) has fourteen delays $t_j=0.1j$ microseconds and twelve distinct plotted pump phases $\phi_j=j\pi/6$, starting at zero. We did not add a duplicate endpoint at $2\pi$. The experiment varies $\phi_2$ at zero delay and varies the delay at fixed pump settings. These are scans of the phase of a coherence via the two opposite listen cycles, not direct counts of hands. [points.csv](points.csv) and [digitize.py](digitize.py) give our coordinate estimates and extraction method. Only the plotted averages are available to this analysis.
 
-**Prediction.** For a single ideal cycle the phase of $C$ advances by $\Omega t-\phi_2$ relative to a fixed origin. With the two opposite readouts the phases in G and V have coefficients $+1,-1$ on $\phi_2$ and $-1,+1$ on $\Omega t$. Use the plotted continuous phase branches. Fit separate affine slopes $m_G,m_V$ against the twelve pump settings. In a second, empirical calibration allow a constant local phase scale on each unwrapped channel, using the same scale for the time scan. This is an approximation over the observed interval. The unit-slope rule is the periodic physical reference. Use the zero-delay point of each time scan as its origin. For $j=1,\ldots,13$ the empirical forecasts are
+**Phase diagnostic.** For a single ideal cycle the phase of $C$ advances by $\Omega t-\phi_2$ relative to a fixed origin. With the two opposite readouts the phases in G and V have coefficients $+1,-1$ on $\phi_2$ and $-1,+1$ on $\Omega t$. Use the plotted continuous phase branches. Fit separate affine slopes $m_G,m_V$ against the twelve pump settings. In a second, empirical calibration allow a constant local phase scale on each unwrapped channel, using the same scale for the time scan. This is an approximation over the observed interval. The unit-slope rule is the periodic physical reference. Use the zero-delay point of each time scan as its origin. For $j=1,\ldots,13$ the empirical shifts are
 
 $$
 \Delta\psi_i(t_j)=-m_i\,2\pi\nu t_j,\qquad
@@ -120,17 +122,19 @@ D(t_j)=\frac{\Delta\psi_V(t_j)-\Delta\psi_G(t_j)}2
 =\frac{m_G-m_V}2\,2\pi\nu t_j. \tag{5}
 $$
 
-A phase drift common to the two receivers cancels in $D$. Neither $\nu$ nor an intercept nor the direction of rotation is estimated using nonzero delays. This is a retrospective cross-scan check on an already published figure. It is not a blinded replication.
+A phase drift common to the two receivers cancels in $D$. In the first comparison the origins are fixed at the first delay and the other thirteen delays are used for scoring. The sensitivity tests below also use the delay data to vary or fit the origin.
 
 We find $m_G=1.0640,\ m_V=-1.0256$. With slopes constrained to their unit values and intercepts fitted, the pump $R^2$ values are 0.9858 and 0.9925. The table reports RMS errors **in radians** over the 13 nonzero delays in each case.
 
-| Forecast | G | V | Half difference |
+| Phase convention | G | V | Half difference |
 |---|---:|---:|---:|
 | Unit slopes | 0.225 | 0.323 | 0.184 |
 | Pump slopes | 0.348 | 0.243 | 0.138 |
 | Fixed initial phase | 4.081 | 4.350 | 4.213 |
 
 The empirical rule is worse on G alone. Its largest absolute differential error is 0.293 rad. The flat comparator uses the same unwrapped branches. It is descriptive only, since a general storing model need not have constant receiver phases. Taking 0.806 and 0.830 MHz changes the differential empirical RMS to 0.129 and 0.172 rad. A separate diagnostic fit of the delays gives $-0.7791$ and $+0.8731$ cycles per microsecond, mean magnitude 0.8261 MHz, close to the authors' 0.827(15). The two single-channel frequencies differ appreciably, consistent with the caution in the paper about the other pump cycle. We do not ascribe the residuals to weak interactions.
+
+**Sensitivity to the origin.** We withdraw the 0.138 rad comparison as prediction evidence. There is no physical basis established here for multiplying the delay frequency by the pump slope. The comparison uses delay zero as origin and the empirical rule is worse on G alone. For multiplier $k$ put $r_j=(\psi_{V,j}-\psi_{G,j})/2-k\Omega t_j$. For origin $i$ take the RMS of $r_j-r_i$ on the other thirteen points. Unit slope beats $k=(m_G-m_V)/2$ for ten of the fourteen choices. Using all fourteen points and fitting only the intercept gives $\mathrm{rms}(r_j-\bar r)=0.113$ rad at unit slope and $0.133$ rad at the pump slope. This is an in-sample diagnostic.
 
 For sensitivity, four pixels of total effective vertical displacement including tick registration amount to at most 0.015 rad and 0.020 nV under our scales. A phase perturbation of 0.015 changes a pump slope by at most $0.015\sum|\phi_j-\bar\phi|/\sum(\phi_j-\bar\phi)^2<0.0073$ and any differential residual in (5) by less than 0.079 rad. This is a digitization allowance, not a confidence interval or an experimental noise bound.
 
@@ -175,10 +179,20 @@ Thus every signal $(M_j v)_z$ is within $\sqrt{1-c^2}$ of the **same** number $c
 
 For example the G line excludes 99% storage through the scan under those budgets. V alone does not by this bound. This does **not** assert a measured noise ceiling. The gain assumption permits a ten percent increase, with any decrease. A sufficiently weakly calibrated pair of scans cannot exclude storage this way. With the four-pixel perturbation above, using $I<4$ nV, the complex displacement is at most $0.020+4(0.015)=0.080$ nV. Centring cannot increase normalized Frobenius norm. Even enlarging the 0.75 allowance to 0.84 for reading error still excludes 99% on G.
 
-**Feasibility check.** To check that the illustrative error class is nonempty, use free evolution from $v=e_z$, with separate affine responses fitted by least squares on the cosine and sine of $\phi_j$ or $2\pi\nu t_j$, including intercepts. In G and V respectively the fitted gain ratios are 0.845 and 0.827. The pump residual operator norms are 0.435 and 0.343 nV, and the delay ones are 0.583 and 0.490 nV. Thus even 0.60 nV admits a free model on the digitized table. This feasibility construction uses the delay data, unlike (5). It is a witness, not a calibration of the true errors. Without an external bound on errors and gain, (6) remains a tradeoff. The controlled phase result (5) does not use these assumptions.
+**Feasibility check.** To check that the illustrative error class is nonempty, use free evolution from $v=e_z$, with separate affine responses fitted by least squares on the cosine and sine of $\phi_j$ or $2\pi\nu t_j$, including intercepts. In G and V respectively the fitted gain ratios are 0.845 and 0.827. The pump residual operator norms are 0.435 and 0.343 nV, and the delay ones are 0.583 and 0.490 nV. Thus even 0.60 nV admits a free model on the digitized table. This feasibility calculation fits the delay data and does not calibrate the true errors. Without an external bound on errors and gain, (6) remains a tradeoff.
+
+**Non-identification at this precision.** Refit the two responses by least squares with separate offsets for the alternatives suggested in the review. Start from $e_z$ and use microseconds. For $b=0$ and $w^2=\Omega^2-\gamma^2/4>0$, the delay regressors are $e^{-\gamma t/2}(\cos wt+(\gamma/2w)\sin wt,(\Omega/w)\sin wt)$. For $\gamma=0$, $w^2=\Omega^2+b^2$, they are $((b^2+\Omega^2\cos wt)/w^2,(\Omega/w)\sin wt)$. These follow by substitution in the two-state system. The pump regressors are unchanged. Below are the ratio of fitted operator gains and the directional delay residual in nV, i.e. the operator norm of the residual divided by $\sqrt{14}$.
+
+| $(b,\gamma)$ | G ratio | G error | V ratio | V error |
+|---|---:|---:|---:|---:|
+| $(0,0)$ | 0.8452 | 0.5830 | 0.8272 | 0.4901 |
+| $(0,0.5)$ | 1.0060 | 0.4947 | 1.0037 | 0.5040 |
+| $(1,0)$ | 0.8640 | 0.5825 | 0.8608 | 0.4444 |
+
+Both alternatives fit at about the same level or better. All six fits pass the same 1.10 gain cap and a 0.60 nV illustrative error budget. See [revision.py](revision.py) and [revision.txt](revision.txt) for the origin checks, gains, norm and ordinary RMS errors. The two alternatives illustrate ambiguity at this error level. The dephasing rate, the bias and the instrument uncertainty remain undetermined. A second calculation in [refit_cross.py](refit_cross.py) propagates (1) directly by a matrix series and fits both real outputs by QR factorization. It reproduces every table entry to the displayed precision using the same observations.
 
 ## 6. What is added
 
 The splitting, the experiment, its observed oscillation, its fitted frequencies and its pump phase law belong to the cited experimental work. The two-state dynamics and collisional suppression are established physics. [Trost and Hornberger](https://arxiv.org/abs/0811.2140) study collisional stabilization, [Bahrami, Shafiee and Bassi](https://arxiv.org/abs/1202.0201) estimate scattering decoherence, and [Coles, Gheorghiu and Griffiths, Eq. (7)](https://arxiv.org/pdf/1205.6188#page=4) give the unbiased generator up to axes and a factor of two in the damping convention. [Darquié et al., abstract](https://doi.org/10.1002/chir.20911) and [Quack, Seyfang and Wichmann](https://pmc.ncbi.nlm.nih.gov/articles/PMC9491092/) discuss the separate spectroscopic challenge of parity violation. [Martínez-Gil, Bargueño and Miret-Artés](https://arxiv.org/abs/2504.03344) treat an interacting chiral environment with a different, nonlinear model.
 
-The contributions proposed here are the uniform finite-horizon bounds including joint bias and dephasing, the control-to-delay error test on the plotted points, and the contraction inequality translating the two scans into a necessary readout budget for storage. Equations (1)–(3) specify or derive the model inputs to these contributions. Equation (6) needs neither a semigroup nor the exponential approximation. All claims of applicability concern the stated experiment, doublet assumptions and control test. Identifying all microscopic environmental couplings or validating storage over 100 periods would require additional information.
+The contributions proposed here are the uniform finite-horizon bounds including joint bias and dephasing, a sensitivity check of the plotted points, and the contraction inequality translating the two scans into a necessary readout budget for storage. Equations (1)–(3) specify or derive the model inputs to these contributions. Equation (6) needs neither a semigroup nor the exponential approximation. All claims of applicability concern the stated experiment, doublet assumptions and observation law. Identifying all microscopic environmental couplings or validating storage over 100 periods would require additional information.
