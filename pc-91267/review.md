@@ -1,0 +1,10 @@
+# Internal scope audit
+
+The quantifier covers two arbitrary admissible smooth motions. The proof only uses finiteness per regular fiber. No joint bound on all fibers, analyticity of the trajectories, separation of actions or persistent order of crossings is assumed.
+
+1. **Collisions and rational ratios.** At a fixed good level, equal action differences can be grouped by their derivatives. The exceptional sets are countable for each finite list and countably many possible rational ratios. The derivative inference applies to the smooth ratio through that point regardless of how the matching changes elsewhere. No stochastic independence or differentiation of noisy data is used.
+2. **Ratio switch.** On the lower face the first violating height approached from the left cannot exceed its final endpoint. Approaching from the right gives the reverse inequality at the opposite endpoint. Together with the corresponding bounds on the upper face they squeeze the two fractions in §5 to the same value. This is the step that eliminates all interior points on those faces. Even then total weights alone would allow a swap. The time coordinate is used before projecting the two middle products to their total masses. Coincident differences of interior times do not affect the unique largest time difference.
+3. **Gap sign.** Independently rearranging the equality gives $G(1/a+1/b)=m(1/A-1/a)+H(1/b-1/B)$. It yields (4) including the sign of $m$. Once $c$ is constant the extrema range over fixed supports, including through simultaneous changes. The argument does not divide by a gap that could vanish at a switch.
+4. **Collinear case.** If both rays agree, reconstructing multiplicities is unnecessary. Formula (1) uses the same positive-part factor on that entire level. Short increments identify its coefficient as a density up to a null set, sufficient for integration. Stationary plateaus have zero flux almost everywhere.
+
+Expert scrutiny is especially useful for §§4–5 and the independent observable in §7. All checks here are internal.

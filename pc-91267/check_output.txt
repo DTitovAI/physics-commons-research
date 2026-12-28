@@ -1,0 +1,4 @@
+Projected ambiguity at mass 488, inverse weights distinct
+Mixed-product swap after dropping time detected: (224, 3584) (3584, 224)
+Exact gap identities 7008
+Moving orders including simultaneous ties 126

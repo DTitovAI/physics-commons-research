@@ -1,0 +1,3 @@
+Nine centered moment coefficients; wrong factor rejected on even tests
+Exact homometric arrangements of 16 disjoint pulses
+496 direct signed flux/Jacobian tests, both crossing signs

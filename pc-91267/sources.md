@@ -1,0 +1,8 @@
+# Sources and scope
+
+1. [PC-91267](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91267), [original proposal #11387](https://github.com/OpenRSI-Foundation/physics-commons/issues/11387) and [the proposal's proof](https://github.com/DelicateNorman/mirror-flux-without-phase/blob/8380ea26cc2b38c929058cc7cd112d8ae200e705/proof.md), Xinglang Zhang and Zhiqing Cui. The stationary action reduction, separation of crossing directions and the signed-flux substitution come from this work. It gives the six-visit guarantee and other sufficient conditions.
+2. [Submission #12356](https://github.com/OpenRSI-Foundation/physics-commons/issues/12356), [pinned proof](https://github.com/DavetheSlayer/physics-commons-solutions/blob/f2770a1447673df73b296d805bbd2e8ec3ac3846/pc-91267/proof.md). Sections 2–6 address extremal pairs, repeated layers, up to ten visits and finite projection obstructions. Its four-height example provides a negative control. Our proof uses the variation of inverse slopes with the velocity level and does not require arbitrary fixed-level histograms to be unique.
+3. E. Bianchi and M. Smerlak, [Entanglement entropy and negative energy in two dimensions](https://arxiv.org/abs/1404.0602). Physical context for negative flux in a two-dimensional conformal vacuum.
+4. [Signatures of energy flux in particle production](https://arxiv.org/abs/1506.08072). Physical context for time-dependent particle counts and energy flux in a particular mirror model. Neither context citation is used to infer identifiability.
+
+The comparison covered the catalogue and open and closed submission titles and bodies, as well as the pinned proofs above and a targeted literature search. It is not a priority certificate.
