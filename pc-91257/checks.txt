@@ -1,0 +1,6 @@
+128/128 exact energy and angular recoveries from independently generated left/right jets
+Unbalanced moment factor 3 exact, both charge constraints exact and 50/50 potential comparisons passed
+Scale powers verified. Tests do not certify the asymptotic theorem.
+One-sided Taylor systems, largest row l1 norms: 576 576
+40/40 rational core vectors and 200/200 uncompensated path checks passed
+Weighted estimate at s=100 checked. No finite-size test of the nonlinear flow.
