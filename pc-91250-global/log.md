@@ -1,0 +1,12 @@
+# Technical record · PC-91250
+
+All dates below are 2026-12-28 UTC. See [the selected events](trace.jsonl) for derivation notes, sources and code snapshots.
+
+- 16:22–16:25. Opened [Zhang and Cui's proof](https://github.com/DelicateNorman/laplacian-finger-fans/blob/b2f6a9ebc4f74ddcb51b1974f2fb99e8d1c31511/proof.md) and [my earlier argument](https://github.com/DTitovAI/physics-commons-research/blob/27a470ce7f57f9b286f2415c175ac8f6be063fff/pc-91250/proof.md). Tested the log-length derivative through an arrow matrix and log divided differences with NumPy. An all-size quadratic comparison remains conjectural. A direct sup-norm contraction encounters very unequal weights.
+- 17:37–17:40. Switched to squared distances. Combining the external Cauchy bound with the real part of the pole-square identity gave a two-point comparison. Exploited the exact logarithmic moment to test the entire weight domain without solving for the zeros on each box.
+- 17:40–17:45. The first Cartesian Jacobian enclosure was too wide at the required half-width. Preconditioning each distance difference before taking magnitudes and controlling the quadratic remainder bridged this gap. Recompiled the global search with extra outward rounding before the last subtractions. It visited 13,673,499 boxes for size 6. The large-size bootstrap followed by using the weight floor twice with the estimate in Section 3 of the earlier argument.
+- 17:45–17:49. Checked positivity of the Taylor denominators explicitly and verified strict interval inclusion for sizes 3 to 6. Checked sample transforms by separate bisection of all interlaced roots. [Reproduction commands](README.md) and [output](check_output.txt).
+
+## Internal review
+
+Tried to evade the coverage by placing the maximum in the other half, choosing a tie, or concentrating weights near a face. Reflection carries the first case to an enumerated face, ties are covered multiply, and a vanishing relative weight would violate the analytic bound. The global code uses maximum-one weights and rescales the length. It compares only ratios before returning to normalized weights. The initial local radius is extracted from the first subsystem independently of the log residuals. The interlaced order applies along each comparison. The twice-used pole-square identity is independent of the cubic speed law. No local-only calculation is counted as global exclusion. The large-size improvement uses the cited derivative estimate and does not imply a transition at either cutoff.

@@ -1,0 +1,26 @@
+n=3 max index=1 cumulative boxes=1173 inside=21
+n=3 max index=2 cumulative boxes=1418 inside=21
+n=4 max index=1 cumulative boxes=19745 inside=200
+n=4 max index=2 cumulative boxes=22986 inside=200
+n=5 max index=1 cumulative boxes=396735 inside=2293
+n=5 max index=2 cumulative boxes=464336 inside=2293
+n=5 max index=3 cumulative boxes=513143 inside=2293
+n=6 max index=1 cumulative boxes=10437293 inside=41360
+n=6 max index=2 cumulative boxes=12570448 inside=41360
+n=6 max index=3 cumulative boxes=13673499 inside=41360
+3 max relative gap 0.001243469530739
+Taylor [2.60548e-05,2.60548e-05] [2.34521e-05,2.34521e-05] [2.94917e-05,2.94917e-05]
+n 3 outer pole/zero radius numerator 3353456444014 strict containment step 0 scale 1000000000000000
+4 max relative gap 0.001796368388272
+Taylor [4.61516e-05,4.61516e-05] [4.02646e-05,4.02646e-05] [5.69273e-05,5.69273e-05]
+n 4 outer pole/zero radius numerator 5180098540768 strict containment step 0 scale 1000000000000000
+5 max relative gap 0.002421857715889
+Taylor [6.91456e-05,6.91456e-05] [6.05491e-05,6.05491e-05] [9.15791e-05,9.15791e-05]
+n 5 outer pole/zero radius numerator 6814315131320 strict containment step 0 scale 1000000000000000
+6 max relative gap 0.003141899884817
+Taylor [9.44708e-05,9.44708e-05] [8.34697e-05,8.34697e-05] [0.00013296,0.00013296]
+n 6 outer pole/zero radius numerator 8757448562704 strict containment step 0 scale 1000000000000000
+direct diagnostics n=3 min R^4/d=1.00001 max log2 quadrature error=0.00001036
+direct diagnostics n=4 min R^4/d=1.00005 max log2 quadrature error=0.00000922
+direct diagnostics n=5 min R^4/d=1.00021 max log2 quadrature error=0.00000959
+direct diagnostics n=6 min R^4/d=1.00364 max log2 quadrature error=0.00000978
