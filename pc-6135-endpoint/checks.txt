@@ -1,0 +1,4 @@
+Exact segment weights and second moments: 1458 vectors, 122 shells
+Two-radius pressure cancellation and single-radius negative control passed
+dimension 2 ordered sum at and across threshold, Morse exp(alpha) = 8
+dimension 3 ordered sum at and across threshold, Morse exp(alpha) = 16
