@@ -1,0 +1,4 @@
+Pauli four-product: 81 cases. Skew connection and trace-free shear checks passed.
+ADM first jet: 54 metric-derivative / normal cases.
+Bondi shift dipoles: 315 exact cancellations. Omitting Z fails 54 tests.
+Boundary square, boosts, flat normalization, trapped and marginal round examples passed.

@@ -1,0 +1,15 @@
+Finite Ritz tests. Each column gives a rounded midpoint for tau=+1 or -1.
+Exact bracketing width before rounding = 1/2199023255552
+Minkowski round zero enclosed at d=1,3,6 in both sectors.
+Quadrupole d=1 0.5000000000 0.5000000000
+Quadrupole d=3 0.4997902909 0.4997902909
+Quadrupole d=6 0.4997902861 0.4997902861
+Connection t=1/32 0.5104891045 0.4896555702 slope 0.333336548
+Connection t=1/256 0.5013032138 0.4986990468 slope 0.333333384
+Connection t=1/2048 0.5001627781 0.4998372572 slope 0.333333334
+Cut r=100 1.7125453779 2.1111411459 dropped Z 1.4167108192 2.4153197346
+Cut r=1000 1.7907823801 2.1907671975 dropped Z 1.4912199228 2.4912048800
+Cut r=10000 1.7990732269 2.1990730739 dropped Z 1.4991172022 2.4991170506
+Cut r=100000 1.7999072723 2.1999072707 dropped Z 1.4999116720 2.4999116705
+Expected limits (1.8, 2.2), dropped Z (1.5, 2.5).
+These brackets concern finite subspaces, without a continuum truncation estimate.
