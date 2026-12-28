@@ -1,6 +1,8 @@
-# PC-1179 · Species packing with block-structured cross-feeding
+# PC-1179 · Sparse 0/1 uptake with probability mu/M and a random empty input (partial result, dense half threshold open)
 
-**Proposed full answer to the question about convergence in probability.** For the independent Bernoulli entries of size one and probability $\mu/M$ in the [problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-001179/), the survivor fraction has no deterministic limit in probability. This holds throughout the specified relaxation regime, for the whole range of exchange fractions. There is consequently no deterministic limiting fraction above one half.
+Partial result for independent zero-or-one entries with probability $\mu/M$. In the dense source regime both the limiting law and the question of when $S^*/M$ exceeds one half remain open.
+
+ For the independent Bernoulli entries of size one and probability $\mu/M$ in the [problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-001179/), the survivor fraction has no deterministic limit in probability. This holds throughout the specified relaxation regime, for the whole range of exchange fractions. There is consequently no deterministic limiting fraction above one half.
 
 The input has no user with limiting probability $\exp(-a\mu)$, where $a=\lim S/M$. That event forces extinction. On the complementary event, with conditional probability tending to one, at least a fixed positive fraction persists. The proof uses the constraint on the supplied concentration and counts rows with exclusive access to a fixed number of unsupplied columns. It includes a persistence argument for the same equations without a relaxation hypothesis.
 

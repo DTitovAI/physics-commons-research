@@ -1,5 +1,9 @@
 # Internal audit of the claim
 
+**Revised scope.** Partial result for independent zero-or-one entries with probability $\mu/M$. In the dense source regime both the limiting law and the question of when $S^*/M$ exceeds one half remain open. See the [review that prompted this revision](https://github.com/OpenRSI-Foundation/physics-commons/issues/10611#issuecomment-8133522686).
+
+I have narrowed the claim to the sparse 0/1 law with probability $\mu/M$. Section 7 shows why the empty-input event vanishes in the cited dense regime. I leave its packing limit and half threshold open.
+
 This file records attempts to disprove the separation in [Theorem 1](proof.md), including a check of the stronger statement about persistence. These checks were performed within the same research effort.
 
 ## What could invalidate the negative answer?

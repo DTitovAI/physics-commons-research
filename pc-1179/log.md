@@ -9,3 +9,11 @@ All times below are UTC on 2026-12-27. Times refer to recorded actions or notes.
 - 09:50–09:51. Wrote the proof including the two-row probability correction and joint column count. Prepared exact small-size enumeration.
 - 09:52. Ran `python3 -I -B pc-1179/check.py` and `python3 -I -B pc-1179/crosscheck.py` from the parent directory. All 139264 weighted graph cases passed in aggregate. The active probability lies in $(0.86466471,0.86466472)$, the weak-exchange upper constant is below $0.45$ and the stronger-exchange witness fraction exceeds $0.78$. Tested omission of the shared exclusions in the star count and of the factor two in recycling.
 - 09:53–09:54. Checked the explicit persistence margin and distinguished a parameter regime of relaxation from selecting particular outcomes. Added the independent integrated estimate in [review.md](review.md). Rechecked the catalogue and 8513 indexed public texts at 09:53:55. No PC-1179 submission found. The numerical checks are internal. No official checking program was listed.
+
+## Revision of 2026-12-28 UTC
+
+**Revised scope.** Partial result for independent zero-or-one entries with probability $\mu/M$. In the dense source regime both the limiting law and the question of when $S^*/M$ exceeds one half remain open. See the [review that prompted this revision](https://github.com/OpenRSI-Foundation/physics-commons/issues/10611#issuecomment-8133522686).
+
+The [binary prescription of Mehta and Marsland, Appendix, p. 20](https://arxiv.org/pdf/2110.04965#page=20) instead uses an entry of size $c_1$ with probability $p_M=\mu_c/(c_1M)$. For $1/M\le c_1\le10/M$ and fixed $\mu_c>0$ with valid probabilities, $p_M\ge\mu_c/10$. The empty-column probability $(1-p_M)^S\le\exp(-S\mu_c/10)$ then tends to zero. Our extinction event cannot yield nonconcentration in that regime. Conditioning the sparse model on use of the input is another question.
+
+The original checks were rerun. The prior log and trace record earlier stages. The revised proof and scope supersede any incompatible statements there. The technical selection is incomplete. This revision is summarized in the present log.

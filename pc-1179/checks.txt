@@ -3,3 +3,8 @@ M 4 S 4 p 2/5 n 2 k 2 graphs 65536 PASS
 M 6 S 2 p 1/4 n 2 k 1 graphs 4096 PASS
 M 8 S 2 p 1/5 n 4 k 2 graphs 65536 PASS
 All weighted graph enumerations: 139264
+empty probability in (0.13533528, 0.13533529)
+active probability in (0.86466471, 0.86466472)
+weak upper constant < 0.45, stronger witness fraction > 0.78
+at r=1/2 and M>=144: strict persistence floor > 1/16 for clean columns with occupied input
+PASS
