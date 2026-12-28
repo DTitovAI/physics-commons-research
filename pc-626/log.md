@@ -1,5 +1,7 @@
 # PC-626 · Technical work log
 
+**Revision notice.** The entries before the revision heading document the original investigation. Please use the [revised proof](proof.md) and the correction at the end of this log for the current claims.
+
 27 December 2026. All times UTC. This edited summary and the selected [technical events](trace.jsonl) describe the mathematical work. Local environment identifiers and personal data have been excluded. Some commands, intermediate edits, attempts and search results are omitted.
 
 * 11:31. Read the formulation and compared submission titles, bodies and listed solutions by number and subject. The identifier led to [#3106](https://github.com/OpenRSI-Foundation/physics-commons/issues/3106). The development target was an operator on all joint laws with a physical perturbation test.
@@ -7,3 +9,15 @@
 * 11:34–11:37. Derived a projective update, then tested whether its large ambient derivative can act on actual laws. Common noise leaves the decaying class. Instead use two overlapping Gaussian averages, at lengths equal to and six times the block size. The output correlations differ by at least two to the power minus the dimension. Integrated Riesz covariances supply individual eigendirections. For the cubic family the temperature argument uses the logarithm of the normalization and comparison of two off-critical regimes.
 * 11:37–11:39. Ran `python3 -I -B check.py` and `python3 -I -B crosscheck.py` from the materials directory or with its path prefixed. The exact tests include 200 separation cases and 240 probe comparisons. For the eight-spin example the block mean squares are 1340/3281 and 485/3281. The 240 complex probe comparisons agree within 2e-12. Omitting the divisor changes a coordinate by more than 0.1. Twenty finite difference tests give a final weighted error below 2e-6. Kept a zero-variance boundary example outside the forward domain and clarified the coverage of nonstationary input phases.
 * Internal review checked the norm remainder, stability at equality, the upper and lower gain estimates, and the scope of the thermal application. See [review](review.md). The finite tests are supplementary. No formal verification or external referee decision is claimed.
+
+## Revision of 2026-12-28 UTC
+
+**Revised scope.** Partial result on law-space amplification and temperature dependence for the normalized block sums already used by [Qingyun Qian in #3106](https://github.com/OpenRSI-Foundation/physics-commons/issues/3106). Stability in these spaces does not distinguish the critical model from the high-temperature iid Gaussian limit. No fixed law is identified as the scaling limit of the critical cubic model. See the [review that prompted this revision](https://github.com/OpenRSI-Foundation/physics-commons/issues/10660#issuecomment-8134903879).
+
+**What the ambient radius detects.** The following construction was pointed out in the review of this submission. For any complex $|\mu|\le1$ put $p=(\delta_0+\delta_{2e_1})/2$. Define $h(a,t)=\mu^k$ if $a$ is a translate of $P_b^k p$, $k\ge0$, and zero otherwise, taking $\mu^0=1$. The two separated cubes of side $b^k$ determine $k$. The array is bounded by one and hence belongs to both §3 spaces, with $eh=0$. A replicated probe $P_ba$ cannot equal a translate of the seed because it is constant on whole blocks. If it equals a translate of $P_b^k p$ for $k>0$, the minimum corner of the support is on the block grid. Undoing replication gives precisely a translate of $P_b^{k-1}p$. Conversely replication takes any translate to a translate at the next level. Thus $U_bh=\mu h$ and $eU_bh=0$. By (6), $DF_b(H)h=(\mu/W_b)h$ at any fixed law. The entire closed disk of radius $1/W_b$ consists of eigenvalues of the ambient differential on $\ker e$. This argument uses only the encoding. There is no spectral gap separating growing and contracting directions when $W_b<1$. These arrays need not be tangents of actual laws. The realizable perturbations of §4 and the temperature test of §6 are separate statements. Even the iid standard Gaussian fixed law has $W_b=b^{-d}$ and is unstable in the decaying subclass.
+
+The original checks were rerun. The prior log and trace record earlier stages. The revised proof and scope supersede any incompatible statements there. The technical selection is incomplete. This revision is summarized in the present log.
+
+### Additional checks on the revision
+
+Checked the support argument for translations of the two cubes and their inverse replication. Tested 6,258 finite one-dimensional cases with block sides 2 to 4. The argument for arbitrary dimension uses the minimum corner of the support and the block grid. The fixed-law upper bound also follows directly by iterating the ambient derivative.

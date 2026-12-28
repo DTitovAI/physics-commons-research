@@ -1,6 +1,6 @@
 # PC-626 · Renormalization on complete spin laws
 
-**Proposed full solution to the formulation on measures.** The [question](https://openrsi.foundation/openrsi-physics/#commons/p/PC-626) asks for a rigorous block map that works through criticality and supports a study of fixed points and stability. In three dimensions it does not require convergence to a non-Gaussian law.
+Partial result on law-space amplification and temperature dependence for the normalized block sums already used by [Qingyun Qian in #3106](https://github.com/OpenRSI-Foundation/physics-commons/issues/3106). Stability in these spaces does not distinguish the critical model from the high-temperature iid Gaussian limit. No fixed law is identified as the scaling limit of the critical cubic model. The full eigenvalue disk in §5 is a property of the coordinates, without a spectral gap between shrinking and growing directions for $W_b<1$.
 
 The square of a block average, in expectation, sets the size of the worst linear response to perturbations of the input law. To see it, encode every finite linear probe by its characteristic function with a second-moment weight. The exact update replicates coefficients and divides by a single scalar. This controls all finite marginals in one space. Gaussian additions with finite correlation range witness the lower bound. On the actual cubic Ising temperature curve a separate test at a single block size detects the failure of equicontinuity at the transition.
 
