@@ -1,0 +1,20 @@
+A 3.6276 min sampled slacks 6.228e-05 6.347e-05
+A 4 min sampled slacks 6.1e-05 6.21e-05
+A 5 min sampled slacks 5.973e-05 6.074e-05
+A 8 min sampled slacks 5.943e-05 6.04e-05
+A 16 min sampled slacks 5.943e-05 6.04e-05
+A 23.99 min sampled slacks 5.943e-05 6.04e-05
+A 24 min sampled slacks 5.943e-05 6.04e-05
+A 64 min sampled slacks 5.943e-05 6.04e-05
+A 128 min sampled slacks 5.943e-05 6.04e-05
+B 3.6276 min sampled slacks 6.414e-06 5.705e-06
+B 4 min sampled slacks 1.079e-05 1.067e-05
+B 5 min sampled slacks 2.355e-05 2.378e-05
+B 8 min sampled slacks 4.679e-05 4.693e-05
+B 16 min sampled slacks 5.131e-05 5.151e-05
+B 23.99 min sampled slacks 5.268e-05 5.291e-05
+B 24 min sampled slacks 5.269e-05 5.292e-05
+B 64 min sampled slacks 5.433e-05 5.458e-05
+B 128 min sampled slacks 5.48e-05 5.507e-05
+Barlow five-layer counts by vertical returns [(0, 4), (1, 8), (2, 4)]
+PASS diagnostics only

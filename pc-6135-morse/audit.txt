@@ -1,0 +1,22 @@
+decimal places 60 Taylor grid 32
+inverse 1-norms [[0,49.79232], [0,74.51256]]
+finite products, double zeros and exponential envelopes verified
+Taylor centers 736 order 12
+near-zero error bounds 6.01138195665172e-06 8.458489396711559e-05 0.001396769283372386
+initial boxes 0 13
+progress 0 0 [13, 13]
+progress 0 4 [4168, 3363]
+progress 0 8 [7804, 6707]
+progress 0 12 [11132, 10035]
+progress 0 16 [14460, 13363]
+progress 0 20 [17788, 16691]
+verified family 0 [20271, 19174]
+initial boxes 1 14
+progress 1 0 [372, 14]
+progress 1 4 [12491, 4506]
+progress 1 8 [17194, 9017]
+progress 1 12 [20778, 12601]
+progress 1 16 [24362, 16185]
+progress 1 20 [27946, 19769]
+verified family 1 [30620, 22443]
+PASS: both profiles, both parameter families
