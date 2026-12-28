@@ -1,0 +1,4 @@
+Bootstrap and polar slope OK
+Coordinate curvature bounds [(73, 177), (103, 256), (45, 38)]
+Certified boxes 2649 outside triangle 62 vertices 4576
+Both strict scalar bounds verified.

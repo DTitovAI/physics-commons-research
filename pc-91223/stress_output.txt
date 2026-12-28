@@ -1,0 +1,2 @@
+Noncommuting complex pairs in the target band 691 omitted-defect failures 690
+72 benchmark distances pass; mixing two basis columns breaks equality

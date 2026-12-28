@@ -1,0 +1,7 @@
+# Sources and comparison
+
+* [PC-91223](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91223), [proposal #10946](https://github.com/OpenRSI-Foundation/physics-commons/issues/10946) and [proposal text](https://github.com/hmyuuu/OP/blob/ec544964d348d13b931f713cd49e96a213f0f860/proposals/op-0046-two-qutrit-ejm/proposal.md). We adopt the same distance for all pairs on both sides.
+* J. Czartowski and K. Życzkowski, [Bipartite quantum measurements with optimal single-sided distinguishability](https://doi.org/10.22331/q-2021-04-26-442), Quantum 5, 442 (2021). See [Eq. (6), Theorem 2 and Conjecture 3](https://arxiv.org/pdf/2010.14868). The attaining basis and the candidate value are prior work.
+* H.-M. Yu, [submission #11630](https://github.com/OpenRSI-Foundation/physics-commons/issues/11630) and [fixed proof](https://github.com/hmyuuu/OP/blob/2b7d4de5adf720f77fe3c7d942dd14aae47bd9ab/problems/pc-091223-two-qutrit-ejm/proof.md). The purity constraints and polar estimate in §§1 and 4 are the starting point. Theorem 3 gives $L<0.82$. The examples in §§5–6 motivate retaining the equality constraints and both families. We derive a joint bound on adjugate defects, constrain overlaps using both spectral extremes and give a separate sharp result for three cyclic triples.
+
+The comparison used the card, open and closed issue titles and bodies, the linked proof and the literature above. This is a targeted comparison with no guarantee of bibliographic priority.
