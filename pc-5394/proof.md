@@ -1,10 +1,16 @@
-# Entropy-only thresholds on the boundary of the three-variable Shannon cone
+# Three-dimensional faces containing the parity ray of the three-variable Shannon cone
 
 Denis Titov · Independent researcher · assisted by OpenAI Codex
 
-[PC-5394](https://openrsi.foundation/openrsi-physics/commons/p/PC-005394/) · Proposed full characterization by a countable union. All entropies and logarithms below are in bits, except $\ln$.
+[PC-5394](https://openrsi.foundation/openrsi-physics/commons/p/PC-005394/) · Partial result for the three-dimensional faces containing the parity ray in §§6–8. A general explicit characterization of the entropic boundary remains open. All entropies and logarithms below are in bits, except $\ln$.
 
-## 1. What the characterization gives
+[Scope comparison suggested in review](https://github.com/OpenRSI-Foundation/physics-commons/issues/10630#issuecomment-8134302634)
+
+The main results are the face tests in §§6–8. For instance, on the face in §7, (9) bounds the number of integer size pairs for a given input, and (11) gives the exact threshold when the parity coefficient is between zero and one bit. A finite list of size pairs can still require exact real comparisons. In §8 the list of rectangles can be infinite.
+
+## 1. Status of the general reformulation
+
+To see the limitation of §§3–5, use the reviewer's comparison $D_N(h)=\min_{p\ \mathrm{on}\ [N]^3}\max_J |H_J(p)-h_J|$. Continuity on the compact simplex makes the minimum attainable. Padding alphabets gives the exact equivalence between finite entropicity and $D_N(h)=0$ for some $N$. Simplex grids with the continuity bound in §7 approximate each minimum with vanishing known error. Differences of successive grid minima therefore give a series representation as well. A countable union with exact comparisons alone need not identify which finite support or which equality to test. The analytic presentation here is a reformulation. We make no general completeness claim for it.
 
 Given the seven entries of $h$, the tests below use only those entries, integer indices and specified real functions. In the general test a term of the union has the form
 
@@ -202,7 +208,7 @@ $$
  m<2^k,\qquad 2^B<n,\qquad
  \log n \ \le\ B\,\frac{L-\log m}{k-\log m}.                 \tag{9}
 $$
-For each pair let $p$ to the unique solution in $(0,n/(m+n))$ of
+For each pair let $p$ be the unique solution in $(0,n/(m+n))$ of
 $$
        h_2(p)+(1-p)\log m+p\log n=B.                         \tag{10}
 $$
@@ -269,11 +275,11 @@ For sufficiency interpolate the first maximizing marginal to a most probable ato
 
 ## 9. Relationship to earlier work
 
-1. L. Csirmaz, [Exploring the entropic region](https://arxiv.org/abs/2509.12439), Problem 1, asks about the boundary for three and more variables. The result above addresses the three-variable set specified in PC-5394.
+1. L. Csirmaz, [Exploring the entropic region](https://arxiv.org/abs/2509.12439), Problem 1, asks about the boundary for three and more variables. Our partial result in §§6–8 concerns three-dimensional faces of the three-variable cone.
 2. H. Tiwari and S. Thakor, [On Characterization of Entropic Vectors at the Boundary of Almost Entropic Cones](https://arxiv.org/abs/2005.10526), Sections II–III, give the face taxonomy used in Sections 6–8, earlier results of Matúš, Chen–Yeung and Ho–Chan–Grant, and additional bounds including the equal-laws constraint. We use their notation only for the ray labels, with $u$ the parity ray.
 3. K. He and Q. Chen, [Entropy Functions on Two-Dimensional Faces of Polymatroid Region Spanned by a Matroid and a Rank-One Matroid](https://arxiv.org/abs/2602.03363).
-4. K. He and Q. Chen, [Entropy Functions on Two-Dimensional Matroidal Faces of the Polymatroidal Region](https://arxiv.org/abs/2612.38333). The two-dimensional integer-log and rounding tests here are background. Our general criterion deals also with simultaneous nonzero budgets on higher-dimensional faces.
+4. K. He and Q. Chen, [Entropy Functions on Two-Dimensional Matroidal Faces of the Polymatroidal Region](https://arxiv.org/abs/2612.38333). The two-dimensional integer-log and rounding tests here are background. Section 7 studies the joint private and opposite-pair budgets on one three-dimensional face.
 5. G. S. Kopp and J. D. Wiltshire-Gordon, [Robust Coin Flipping](https://arxiv.org/pdf/1009.4188), Proposition 8 and Corollary 9. Apply the two-source argument to each color event in Section 6.1. The entropy-budget part of (7) uses simultaneous color constraints and two independent vertex minimizations.
 6. S. Basu, [Algorithms in Real Algebraic Geometry: A Survey](https://arxiv.org/abs/1409.1534), for effective real quantifier elimination on the polynomial prefix in Section 4.2. No elimination theorem for unrestricted logarithms or exponentials is assumed.
 
-The scope of the general result is an exact countable description by analytic thresholds. In particular its comparisons include equality of computable real constants. Compactness at a fixed support and the tests of attained thresholds are essential to the claim.
+The general charts of §§3–5 require exact comparisons and have no proved rule for selecting the relevant indices. We retain them as a reformulation only. The partial claim concerns §§6–8, in particular the finite list of integer pairs in (9) and the explicit threshold in (11).
