@@ -1,0 +1,9 @@
+exact rod identities 16384
+interval multiplicities 1098
+insertion, distance and displacement margins verified at h >= 1000
+ignoring the shortened bond leaves exactly the center at offset +3
+six-step radial margin corners 64
+cap normalization: polar integral vs primitive, 4 scales, tolerance 1e-4
+64 dependent states: all six projection identities, nonzero cross terms, strict dual bound
+mixed differences at positive and zero screening 36
+screened tangent tests 900 and five saturated-range coefficient checks
