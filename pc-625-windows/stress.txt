@@ -1,0 +1,26 @@
+exact pointwise residual tests 930
+ring transfer checks passed, max sampled scaled m difference 0.629266
+L=3 at K=5, L times the exact periodic pressure bias 0.69301099
+limiting constants 0.39900759 (ordered), 0.34154178 (disordered, chi=1)
+alpha 0.000000 | N, S_N-P, N^(1+alpha) D_N
+  1 1.151292546 0.671587319
+  4 0.218608525 0.456876498
+ 16 0.051017817 0.412745111
+ 32 0.025221247 0.405814923
+ 64 0.012539531 0.402395890
+alpha 0.333333 | N, S_N-P, N^(1+alpha) D_N
+  1 0.828654741 0.534388262
+  4 0.105041818 0.417044169
+ 16 0.015164410 0.372379653
+ 32 0.005928225 0.365060222
+ 64 0.002334888 0.361419908
+alpha 1.000000 | N, S_N-P, N^(1+alpha) D_N
+  1 0.458145366 0.300940723
+  4 0.034753686 0.429051773
+ 16 0.001882817 0.364819474
+ 32 0.000457741 0.353211652
+ 64 0.000112808 0.347379378
+unsmoothed j^2 E_j at the alternating atom
+100 1.1383774 predicted parity limit 1.1384726
+101 0.6830276 predicted parity limit 0.6830836
+all stress tests passed

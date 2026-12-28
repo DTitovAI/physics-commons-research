@@ -1,0 +1,15 @@
+g 0 in increasing powers of y: 1
+g 1 in increasing powers of y: 0 0 0 -1
+g 2 in increasing powers of y: 0 0 0 0 0 -6 7
+g 3 in increasing powers of y: 0 0 0 0 0 0 0 -45 108 -64
+g 4 in increasing powers of y: 0 0 0 0 0 0 0 0 -12 -332 1314 -1620 651
+g 5 in increasing powers of y: 0 0 0 0 0 0 0 0 0 0 -240 -2130 14020 -27660 23040 -7031
+g 6 in increasing powers of y: 0 0 0 0 0 0 0 0 0 0 0 -108 -2976 -9450 132867 -387444 508428 -320220 78904
+g 7 in increasing powers of y: 0 0 0 0 0 0 0 0 0 0 0 0 -56 -2646 -27216 9520 1101660 -4722564 8833328 -8680245 4397652 -909434
+g 8 in increasing powers of y: 0 0 0 0 0 0 0 0 0 0 0 0 -8 0 -2448 -36976 -179172 848904 7580660 -51142152 130897242 -180175480 141493404 -59974296 10690323
+g 9 in increasing powers of y: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -216 -1143 -49896 -360450 -547236 12320586 35804700 -492777576 1714659840 -3138326289 3417181524 -2234651490 814327452 -127579807
+g 10 in increasing powers of y: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -240 -3960 -41310 -672670 -2368080 6147840 124127630 -28396560 -4149429780 20182752700 -47931403806 68358824850 -61569007660 34492970640 -11024444280 1540944687
+periodic 3 matched through 2 winding detected at 3
+periodic 4 matched through 3 winding detected at 4
+periodic 5 matched through 4 higher orders untested
+all exact checks passed
