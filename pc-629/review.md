@@ -1,10 +1,14 @@
 # Internal audit of PC-629
 
+**Revised scope.** Partial result on selected observables in a specially prepared sector. Approach to equilibrium of the general gas and the dominant ergodic component question remain open. See the [review that prompted this revision](https://github.com/OpenRSI-Foundation/physics-commons/issues/10651#issuecomment-8134761758).
+
+I have reclassified the result as partial. The summary now identifies the exact decoupling, phase dispersion and spatial averaging. I also added a bound on the persistent density mode, including the freely drifting centre of mass. General equilibration and the dominant ergodic component remain open.
+
 This is an adversarial check by the same research workflow. No third-party validation is represented.
 
 ## Scope compared with the card
 
-The [catalogue question](https://openrsi.foundation/openrsi-physics/commons/p/PC-000629/) permits a specified-ensemble construction as an alternative to establishing a large ergodic component. The proof uses that option literally. The card specifies neither a dimension nor hard reflecting walls. The example uses two dimensions and periodic boundary conditions. If one requires a typical three-dimensional fluid, a positive limiting equilibrium weight of the preparations or convergence of the entire velocity law, the result does not meet those stronger requirements.
+The [catalogue question](https://openrsi.foundation/openrsi-physics/commons/p/PC-000629/) permits a specified-ensemble construction as an alternative to establishing a large ergodic component. The prepared sector gives only an example of phase dispersion and spatial averaging for selected observables. The card specifies neither a dimension nor hard reflecting walls. The example uses two dimensions and periodic boundary conditions. A typical three-dimensional fluid, the limiting equilibrium weight of the preparations and convergence of the entire velocity law remain outside this result.
 
 | Requirement | Where checked |
 |---|---|
@@ -12,7 +16,7 @@ The [catalogue question](https://openrsi.foundation/openrsi-physics/commons/p/PC
 | Fixed positive density, fixed specific energy on an interval | $N=2m^2$, $L=40m$, (5), (7) |
 | Genuine preparation on the same energy surface | Full set of free coordinates in Section 4, including the collective modes and the block sums |
 | Macroscopic deviation already present throughout the sample | (8) and Section 5, with three order-one separations |
-| Actual equilibrium of the Hamiltonian | Full-shell concentration in Section 2 and the beta law in Section 7 |
+| Comparison values on the equilibrium shell | Full-shell concentration in Section 2 and the beta law in Section 7 |
 | Late time and large volume | (2) and the final fixed-time argument in Section 7 |
 | Persistent obstruction to global relaxation | Section 8, a low-speed cutoff |
 

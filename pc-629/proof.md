@@ -1,10 +1,12 @@
 # Phase mixing of internal motions in a connected system with a stable attractive pair force
 
+**Revised scope.** Partial result on selected observables in a specially prepared sector. Approach to equilibrium of the general gas and the dominant ergodic component question remain open. See the [review that prompted this revision](https://github.com/OpenRSI-Foundation/physics-commons/issues/10651#issuecomment-8134761758).
+
 Denis Titov · Independent researcher · assisted by OpenAI Codex
 
 ## 1. Statement
 
-We address the **specified-ensemble alternative** in [PC-629](https://openrsi.foundation/openrsi-physics/commons/p/PC-000629/). Simon's [Problem 2B, p. 428](https://math.caltech.edu/SimonPapers/R27.pdf#page=4) allows a different scenario from a dominant ergodic component. The precise observable-based formulation used here is the one on the card.
+We study selected observables for a particular ensemble in [PC-629](https://openrsi.foundation/openrsi-physics/commons/p/PC-000629/). Simon's [Problem 2B, p. 428](https://math.caltech.edu/SimonPapers/R27.pdf#page=4) allows a different scenario from a dominant ergodic component. In this sector each internal energy is conserved. The result concerns dephasing and spatial averaging, with a persistent density mode as shown in §3.
 
 Consider identical particles of mass one in a two-dimensional periodic square of side $L$. Write $q_i,p_i$ for position and velocity, $H=\sum |p_i|^2/2+U(q)$ for the Hamiltonian and $U=\sum_{i<j}u(|q_i-q_j|)$ with periodic distance. Use the single smooth finite-range stable potential in Section 2. Let
 
@@ -152,6 +154,14 @@ $$
 gives $\dot\psi=J/r^2$ and $\dot\theta=l/r^2$. Differentiation or the radial energy equation gives $\ddot r=J^2/r^3-1/r^2$. These are smooth coordinates even at turning points. Indeed $E,l$ are read from position and velocity, while $\cos u_0=(1-r/a_0)/\eta$ and $\sin u_0=r\dot r/(\sqrt{a_0}\eta)$ recover $u_0$ smoothly on the circle. This also recovers $s,\phi$.
 
 The frequency map $(E,l)\mapsto y=(\Omega,\lambda\Omega)$ is one-to-one with smooth inverse and nonsingular derivative uniformly on this rectangle. Its determinant is $\Omega'(E)\Omega/(4J^3)$.
+
+### Persistent lattice order
+
+Following the density-mode check proposed in the [review](https://github.com/OpenRSI-Foundation/physics-commons/issues/10651#issuecomment-8134761758), consider $D=N^{-1}\sum_i\exp(2\pi i q_{i,1}/40)$. The unrestricted microcanonical mean is zero by translation through 20 units in the first coordinate. On the prepared sector, remove the common phase of $\bar Y_1(t)$. Conservation of $H_c(Y)$ in (5) gives $\sum_{j\sim k}|Y_j-Y_k|^2<(1/65536)/(2\kappa)=1/256$. The periodic square graph has first positive Laplacian eigenvalue $4\sin^2(\pi/m)\ge16/m^2$, by Fourier diagonalization. Consequently $m^{-2}\sum_j |Y_j-\bar Y|^2 < (1/256)/16=1/4096$. Thus the root mean square of $Y_j-\bar Y$ over the $m^2$ sites is below $1/64$ for all times. By the triangle inequality in normalized Euclidean norm and the displacement bounds proved here, the rms displacement after removing the common drift is at most $1/8+1/64+1.42$. Using $\cos x\ge1-x^2/2$ on the rotated real part gives
+$$
+ |D|\ge 1-\tfrac12(2\pi/40)^2(1/8+1/64+1.42)^2>0.96 .
+$$
+This compares a complex mode with its mean. It does not estimate the equilibrium mean of its modulus.
 
 ## 4. An absolutely continuous energy-shell preparation
 
