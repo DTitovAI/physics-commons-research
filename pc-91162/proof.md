@@ -1,5 +1,7 @@
 # Convex delay and uniform finite-facet estimates for a segmented reflector
 
+**Revised scope.** The original question concerns $\lambda>0$. The endpoint used in the quantitative extension is corrected in §10. The point value previously imported from the proposal and its lower bound are withdrawn. See the [review that prompted this revision](https://github.com/OpenRSI-Foundation/physics-commons/issues/10727#issuecomment-8137293910).
+
 ## 1. Answer to PC-91162
 
 Set $T=\log 2$. For every $\lambda>0$ the limit exists. The following function determines it by finite operations to any prescribed absolute error. For integers $k\ge100$ set $q=1/k$. Let $P_k(\lambda)$ be the rational linear program value in §3, with mesh $h$ specified there. Then
@@ -14,7 +16,9 @@ We use the launch, graph and seam conventions of the [question](https://openrsi.
 
 **Scope and comparison.** Qingyun Qian's [submission 10724](https://github.com/OpenRSI-Foundation/physics-commons/issues/10724) and [pinned proof](https://github.com/QingyunQian/OpenProblemHunter/blob/b012c94bc280fdfd29bbd4004260cc477346e12a/problems/PC-091162-solution/proof.md) already give a solution by finite programs, with convergence, continuity and monotonicity. We found that submission after drafting §§1–7 and before posting. The existence result and the idea of blending patterns in viewing coordinates overlap. Our patterns use polytope vertices with two endpoint controls, and we complete the layout by selecting a cut and sorting the low pieces.
 
-**Additional conclusions.** Section 8 gives an explicit facet threshold at which (1) holds also for the finite optimum, hence a uniform error of order $N^{-1/5}$ on each bounded scaled-width interval. Section 9 proves convexity of $F$ by putting the parameter into a count constraint. Section 10 uses the estimates of Zhang and Cui to deduce strict decrease, a global Lipschitz constant and a uniform $O(N^{-1/8})$ estimate for the whole physical range $0\le b\le 1/4$. The rates are upper bounds on errors. Optimality of the powers is open.
+**Additional conclusions.** Section 8 gives an explicit facet threshold at which (1) holds also for the finite optimum, hence a uniform error of order $N^{-1/5}$ on each bounded scaled-width interval. Section 9 proves convexity of $F$ by putting the parameter into a count constraint. Define $F(0)=\lim_N J_N(0)$. The corrected §10 uses viewing ranges on each time prefix to prove $F(0)=\int_0^{\log 2}d(t)^2\,d[e^{-S(t)}(e^t-1)]\simeq0.19241309$ and $e^{-\lambda/2}F(0)\le F(\lambda)\le F(0)$. Hence the profile extends continuously to zero and is globally Lipschitz with constant $F(0)/2$. Strict decrease and the uniform $O(N^{-1/8})$ estimate on $0\le b\le1/4$ use the separate positive-width estimates from the end of §7 and §§8–13 of Zhang and Cui.
+
+The rates are upper bounds on errors. Optimality of the powers is open.
 
 ## 2. Optical identities
 
@@ -243,25 +247,81 @@ Here the floor loss vanishes as $R\to\infty$ for fixed $k$. Thus for large $k$ a
 
 A convex combination of two feasible weight vectors is feasible at the corresponding convex combination of budgets. All costs are linear. Hence $Q_k$ is convex and nonincreasing on $[a,A]$. Passing the convexity inequality to the limit in (13) proves convexity of $F$ throughout $(0,\infty)$. The argument needs no uniformity of the rounding limit in $R$ as $k$ varies.
 
-## 10. Consequences using the endpoint estimates
+## 10. Corrected zero-width limit and uniform control
 
-For clarity, the additional inputs here are the bounds in [Zhang and Cui, §3, proved in §§4–13](https://github.com/DelicateNorman/segmented-reflector-delay/blob/742fae283bc531d1ea87f4259255319f995fd213/proof.md). With
+**Correction.** We withdraw the value $7/[3(\sqrt{37}+6)]$ and the lower bound that used it. The review of this submission pointed out the incorrect rearrangement in §6 of the [Zhang–Cui note](https://github.com/DelicateNorman/segmented-reflector-delay/blob/742fae283bc531d1ea87f4259255319f995fd213/proof.md). With $s$ increasing, $d^2$ and $e^{-s}$ decrease together. This pairing maximizes their integral at fixed distributions. We need a lower bound instead. We use the upper wall at *every* earlier time. Define $F(0)=\lim_N J_N(0)$, whose existence also follows by nesting admissible classes with at most $N$ facets and nonnegativity. Section 8 includes this endpoint.
+
+**Prefix estimate.** Let
 $$
- J_*=\frac{7}{3(\sqrt{37}+6)},\qquad
- J_g=\int_1^2(\sqrt{36+d^2}-6)\,dd ,
+ B(t)=e^{-S(t)}(e^t-1),\qquad H=\int_0^T d(t)^2\,dB(t),
+ \qquad \delta=Nb/2+2bT.
 $$
-they give $J_N(0)\to J_*$, $J_N(b)\ge e^{-(N+2)bT}J_*$ and lower and upper bounds on $J_N(b)-J_g$ by $10^{-11}$ and $10^5$ times $\min(1,\max(N^{-1/2},1/(Nb)))$, respectively, for $b>0$. For fixed positive $\lambda$, passing to the limit and using inclusion of receivers gives
+For $0\le b\le1/4$, take any layout with at most $N$ facets. Fix a prefix $[0,t]$ and any level $z$. In each facet intersect that prefix with $\{s\ge z\}$. By (2), with $\lambda/N=b$, this gives one interval or the empty set. Its image in the viewing coordinate has length at least $(1-2b)$ times its time length. The image is contained in $[z,S(t)]$ whenever it is nonempty.
+
+On a pair of nonempty pieces in time order, an earlier ray can drift upwards by at most
+$\log[(1+uw(v))/(1+uw(v_0))]\le b/2$ between launch at $v_0$ and arrival at $v$, by (3) and $1/2\le w\le1$. If the earlier rays have smaller viewing coordinate than the later graph, the earlier maximum is at most the later minimum because the ray coordinate can only increase. In the opposite ordering the earlier minimum is at least the later maximum minus $b/2$. The sign is constant on the product of the two open facets by §2 and the no-contact condition. Zero-length pieces may be omitted. Extrema follow by taking one-sided limits. Cutting $b/2$ off the top of *each* range and discarding shorter ones therefore leaves disjoint interiors, regardless of the pairwise orderings. It follows that for $z\le S(t)$,
 $$
- 2^{-\lambda}J_*\le F(\lambda)\le J_*,
- \qquad
- 10^{-11}\min(1,1/\lambda)\le F(\lambda)-J_g\le 10^5\min(1,1/\lambda).
+ |\{v\le t:s(v)\ge z\}|
+ \le \min\{t,S(t)-z+Nb/2+2bt\}.
+$$
+Indeed, writing $m$ for the time measure in question gives $(1-2b)m-Nb/2\le S(t)-z$, and $m\le t$. For larger $z$ the left side is zero. Thus the tail mass on the prefix is bounded above by the tail of Lebesgue measure on $[S(t)-t+\delta,S(t)+\delta]$, of the same mass $t$. For $z\le S(t)$ the comparison tail equals $\min(t,S(t)-z+\delta)$. Integrating the complementary distribution against $e^{-z}\,dz$ for $z\ge0$ gives
+$$
+ A(t)=\int_0^t e^{-s(v)}\,dv\ \ge\ e^{-\delta}B(t).
+$$
+By §2 the true density is at least $d^2 e^{-s}$. As $(d^2)'<0$, integration by parts gives
+$$
+ J\ge d(T)^2 A(T)-\int_0^T (d^2)'A\,dt\ \ge\ e^{-\delta}H .
 $$
 
-Thus $F$ extends continuously and convexly to $F(0)=J_*$. Secant slopes of a convex function increase as either endpoint increases. The slope from zero to $y>0$ is at least $-TJ_*$ by the exponential lower bound. Therefore
+**Point layouts attaining the bound in the limit.** Divide $[0,T]$ into $m$ equal bins of length $h=T/m$. In each bin $[a,c]$ use two consecutive facets, each descending with $s'=-1$ from the top to the bottom of its respective interval
 $$
- 0\le F(x)-F(y)\le (\log 2)J_*(y-x)\qquad (0\le x<y).
+ [S(a),S(c)]-2h,\qquad [S(c)-c,S(a)-a]-2h.
 $$
-Equality at zero on the left for even one pair would force a constant right tail by convexity and monotonicity. This contradicts both convergence to $J_g$ and the strict lower bound above $J_g$ at every finite argument. Thus $F$ decreases strictly. In particular equal increases in scaled receiver width give nonincreasing savings in limiting delay.
+Since $0<S'=6/\sqrt{36+d^2}<1$, both lengths are positive and sum to $h$. The ranges in the first family partition an interval above $S(0)-2h$ and the second family does the same below that level. Their interiors are all disjoint. Both ranges lie strictly between zero and $S(a)$ for large $m$, using $S(T)>T$ and $S(c)-S(a)<h$. Section 2 realizes the graphs with $u=0$. A ray launched in an interior has constant viewing coordinate in the interior of just one range, so it also clears every other endpoint. The two ranges before translation form the parts added when $[S(a)-a,S(a)]$ expands to $[S(c)-c,S(c)]$. The integral of $e^{-s}$ on the bin is exactly $e^{2h}(B(c)-B(a))$ by integrating on these two intervals. The oscillation of $d^2$ on a bin is at most $8h$. Hence the costs tend to $H$, giving $F(0)=H$ (about $0.19241309$).
+
+As a strict check, $S(t)>S(T)-T+t$ for $t<T$, so $B(t)< e^{T-S(T)}(1-e^{-t})$ for $0<t<T$, with equality at both endpoints. Integration by parts with $d^2$ shows $H$ is strictly below the integral for this comparison prefix, namely $7/[3(\sqrt{37}+6)]$.
+
+**Evaluation and a finite check.** Write $x=d(t)$ and $R(x)=\sqrt{36+x^2}$. Then $B(t)=(2-x)/(R(x)+6)$. Integration by parts gives
+$$
+\begin{aligned}
+H&=\sqrt{37}-6+2\int_1^2\frac{x(2-x)}{R(x)+6}\,dx\\
+ &=\sqrt{37}-6+4\left[R(x)-6\log(R(x)+6)\right]_1^2
+       -2\int_1^2(R(x)-6)\,dx .
+\end{aligned}
+$$
+Here $\int R(x)\,dx=(xR(x)+36\operatorname{arsinh}(x/6))/2$ up to a constant. The file [finite.py](finite.py) encloses $H$ between $0.1924130897002$ and $0.1924130897003$ by rational bounds. Only the exact integral enters the proof.
+
+The following separate 256-facet example checks the direction of the correction without any large-$N$ extrapolation. It uses the reviewer's observation about disjoint ranges with a different choice of partition. Let $r=10031/10000$, $h=\log r$, $t_i=ih$ for $0\le i<224$ and $t_{224}=T$. The last step belongs to $(0,h)$ since $r^{223}<2<r^{224}$. Put $S_i=S(t_i)$ and $L_i=S_i-t_i$. The symbol $r$ here is local to this example.
+
+Group seven consecutive time steps, from index $i$ to $j=i+7$, for $i=0,7,\ldots,217$. Over $[t_i,t_j]$ use first the range $[L_j,L_i]$, then the seven ranges $[S_l,S_{l+1}]$ for $i\le l<j$ in order. Translate every range down by $h$. Traverse each at speed $s'=-1$, with point aim. The lengths add to $t_j-t_i$. All interiors are disjoint, and the lowest ordinate is $S(T)-T-h>0$. The lower facet starts strictly below $S_i$. The upper facet indexed by $l$ starts at
+$$
+  t_j+S_l-S_j\ge t_l,\qquad S_{l+1}-h<S_l .
+$$
+Thus it too is strictly below the ceiling throughout. The clearance argument above applies to all endpoints.
+
+For a range $[\log V,\log U]$ before translation and a start time $\log X$, its cost is
+$$
+ \int_0^{\log(U/V)}4X^{-2}e^{-2v}\,(r/U)e^v\,dv
+   =\frac{4r(U-V)}{X^2 U^2}.
+$$
+Use $X_i=e^{t_i}$, $Y_i=3X_i+\sqrt{9X_i^2+1}$ and $Z_i=Y_i/X_i$. The lower facet has $(X,U,V)=(X_i,Z_i,Z_j)$ and the upper ones use $(X_jY_l/Y_j,Y_{l+1},Y_l)$. The resulting cost is in $[0.1930384861274,0.1930384861275]$, strictly below the withdrawn $7/[3(\sqrt{37}+6)]>0.1931$. This is a feasible cost, with no claim of optimality at 256 facets.
+
+[The certificate](finite.txt) uses integer square roots with outward rounding for the layout and the endpoint. For the latter it bounds $\log x$ by summing $2\sum_{k=0}^{23} z^{2k+1}/(2k+1)$, $z=(x-1)/(x+1)$, for the two positive log ratios $1\le x\le 2$. The omitted tail is between zero and $2z^{49}/(49(1-z^2))$.
+
+**Continuity and Lipschitz bound.** Put $b=\lambda/N$ in the prefix estimate and use inclusion of the point layouts. Passing to the limit at fixed $\lambda$ yields
+$$
+ e^{-\lambda/2}F(0)\le F(\lambda)\le F(0).
+$$
+This proves continuity at zero and extends convexity from §9 to the closed half-line. Secant slopes increase as either endpoint increases. The slope from zero to any positive argument is at least $-F(0)/2$. Thus
+$$
+ 0\le F(x)-F(y)\le (F(0)/2)(y-x)\qquad (0\le x<y).
+$$
+
+**Positive-width comparisons.** For the next two consequences we use only the separate bounds on $J_N(b)-J_g$ for $b>0$ from the end of §7 and §§8–13 of the Zhang–Cui note. The lower estimate uses the excess above the geometric envelope and the upper estimate uses a layout with angular reuse. For the lower estimate, set $R_N=\min(1,\max(N^{-1/2},(Nb)^{-1}))$. The short-bin packing argument in their §8 uses the height and offset estimate at the end of §7. For the upper estimate, §§9–13 use intermediate foci when $R_N\le10^{-5}$. For larger $R_N$, the single facet $s=1.5-t$ has delay below one. This identifies a feasible fallback without any assertion about its optimality. These arguments are independent of the point rearrangement. With $J_g=\int_1^2(\sqrt{36+d^2}-6)\,dd$, those bounds at $b=\lambda/N$ yield
+$$
+ 10^{-11}\min(1,1/\lambda)\le F(\lambda)-J_g\le 10^5\min(1,1/\lambda)\qquad(\lambda>0).
+$$
+Equality $F(x)=F(y)$ for some $x<y$ would force a constant right tail by convexity and monotonicity, contradicting these two estimates. Thus the profile decreases strictly.
 
 Finally, let $k\ge100$ and $N\ge 8\cdot 10^9 k^8$. Take $\Lambda=k+1$. For $Nb\le k$ the bound (11) holds since $(k+1)^3\le8k^3$. For $Nb>k$ the two numbers $F(Nb)$ and $J_N(b)$ both belong to $[J_g,F(k)+101/k]$. Indeed inclusion gives $J_N(b)\le J_N(k/N)$ and $J_g$ is a pointwise integrated lower bound. Thus
 $$

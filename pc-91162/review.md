@@ -1,5 +1,11 @@
 # Internal review of the limit and recovery
 
+**Revised scope.** The original question concerns $\lambda>0$. The endpoint used in the quantitative extension is corrected in §10. The point value previously imported from the proposal and its lower bound are withdrawn. See the [review that prompted this revision](https://github.com/OpenRSI-Foundation/physics-commons/issues/10727#issuecomment-8137293910).
+
+The corrected §10 uses the available viewing range up to each launch time. It supplies a lower bound at every prefix and a sequence attaining its integrated value at zero width. The same argument with drift gives $F(\lambda)\ge e^{-\lambda/2}F(0)$. The convexity proof in §9 is independent of §10. The uniform rate uses the finite bound in §8, including zero, and the positive-width upper tail.
+
+Two checks serve different purposes. [revision.py](revision.py) illustrates convergence with two facets per bin. [finite.py](finite.py) groups seven upper ranges per lower range and certifies a 256-facet layout with cost below 0.1931. It also encloses the exact endpoint using an antiderivative. The admissibility and the passage to the limit are proved analytically in §10.
+
 The [problem](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91162) asks for convergence and the limiting function at every fixed positive parameter. The answer in [§1](proof.md) is a finite enclosure procedure. It does not give an elementary closed form. This internal review checks both directions.
 
 ## Stress tests
@@ -17,7 +23,7 @@ The [problem](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91162) as
 
 [check.py](check.py) exercises exact pattern inequalities, vertex enumeration, an allocation toy problem and slack calculations. [crosscheck.py](crosscheck.py) uses physical Cartesian parabolas and reflection slopes for a layout of five facets at three scales. The angular ranges of two pieces overlap. Suppressing the target drift creates a second contact. [Output](checks.txt). These finite checks neither evaluate a full precision program nor replace the proof of continuum clearance.
 
-The [Zhang–Cui proposal note](https://github.com/DelicateNorman/segmented-reflector-delay/blob/742fae283bc531d1ea87f4259255319f995fd213/proof.md) gives the point and geometric limits and two-sided order estimates in the transition. We use their angular geometry. [Qingyun Qian, submission 10724](https://github.com/OpenRSI-Foundation/physics-commons/issues/10724) gives convergence via another version of the finite pattern argument. See [Qian, A computable critical-width limit for segmented reflectors](https://github.com/QingyunQian/OpenProblemHunter/blob/b012c94bc280fdfd29bbd4004260cc477346e12a/problems/PC-091162-solution/proof.md) for comparison.
+The [Zhang–Cui proposal note](https://github.com/DelicateNorman/segmented-reflector-delay/blob/742fae283bc531d1ea87f4259255319f995fd213/proof.md) gives angular coordinates and estimates for positive widths. The claimed point value is withdrawn here. Ordering both decreasing factors together gives the wrong extremum for a lower bound. We use their angular geometry. [Qingyun Qian, submission 10724](https://github.com/OpenRSI-Foundation/physics-commons/issues/10724) gives convergence via another version of the finite pattern argument. See [Qian, A computable critical-width limit for segmented reflectors](https://github.com/QingyunQian/OpenProblemHunter/blob/b012c94bc280fdfd29bbd4004260cc477346e12a/problems/PC-091162-solution/proof.md) for comparison.
 
 ## Separate checks of the quantitative extension
 

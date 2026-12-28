@@ -1,0 +1,6 @@
+prefix integral, by parts, withdrawn value 0.19241308969694865 0.19241308970313792 0.19311257069584595
+facets 256 point delay 0.19449906358919522 difference from prefix integral 0.002085973892246573
+facets 1024 point delay 0.1929327978039825 difference from prefix integral 0.0005197081070338616
+facets 20000 point delay 0.19243966990906308 difference from prefix integral 2.6580212114435398e-05
+facets 80000 point delay 0.19241973446072133 difference from prefix integral 6.644763772684081e-06
+These floating-point checks illustrate the analytic argument only.

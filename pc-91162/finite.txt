@@ -1,0 +1,4 @@
+point limit [0.1924130897002, 0.1924130897003]
+256 facets [0.1930384861274, 0.1930384861275]
+withdrawn [0.1931125706958, 0.1931125706959]
+Strict comparison verified with rational bounds.
