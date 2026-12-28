@@ -1,0 +1,30 @@
+q patterns max_m retained hom bits injective_orbit_coefficients
+5 1 5 0 0 0 []
+6 3 9 3 1 1 []
+7 6 12 8 2 1 []
+8 16 17 482 6 2 []
+9 30 19 2493 12 4 [((3, (7, 7, 7)), 8), ((4, (7, 11, 13, 14)), 8)]
+  hom (3, (7, 7, 7, 7)) 10
+  hom (4, (7, 11, 13, 14)) 7
+  hom (4, (7, 11, 13, 15)) 8
+  hom (4, (7, 11, 15, 15)) 4
+  hom (4, (15, 15, 15, 15)) 10
+  hom (5, (7, 7, 11, 19, 28, 28)) 8
+  hom (5, (7, 7, 25, 25, 30)) 14
+  hom (5, (7, 7, 25, 25, 30, 30)) 8
+  hom (5, (7, 7, 25, 26, 28)) 12
+  hom (5, (7, 7, 25, 26, 29)) 8
+  hom (5, (7, 11, 21, 25, 30)) 12
+  hom (5, (7, 11, 21, 26, 28)) 8
+type coefficients E, F [1592, 4472, 4040, 1152] [787, 2682, 3232, 1580, 240]
+transpose E, F [1484, 4428, 4304, 1360] [611, 2402, 3416, 1956, 392]
+order E F invariant 256 625992 1296109 1
+order E F invariant 512 4865672 18250717 1
+order E F invariant 1024 38341896 271904701 1
+order E F invariant 2048 304372232 4188782461 1
+order E F invariant 4096 2425467912 65723629309 1
+order 1024 Gram and independent count matched b149919676a105a67c2e8a729259d17e4d1d3c3e578487a55a47bc05ce981873
+small direct permanent 4 8
+small direct permanent 8 384
+small direct permanent 16 50692096
+All finite seed checks passed.
