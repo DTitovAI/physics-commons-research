@@ -1,0 +1,11 @@
+stopping 2 3 reference runs 49152 winner first hits 65024 paid probes 156594 prefix checks 53328 positive tight caps 15872
+stopping 4 2 reference runs 9216 winner first hits 22736 paid probes 89096 prefix checks 18944 positive tight caps 3792
+depth 12 all-win lower fraction exceeds 10/11, recurrence verified
+depth 32 all-win lower fraction exceeds 10/11, recurrence verified
+depth 64 all-win lower fraction exceeds 10/11, recurrence verified
+coupled paths 16382
+suffix ratios through height 12 verified, K^2 would fail
+wrapped Gaussian: 20 image/Fourier comparisons, tolerance 2e-14
+OU curvature identity: 54 tests, tolerance 1e-11
+periodic product: Gaussian normalizers from Fourier expansion 20
+auxiliary gate inequalities, exactly common mass and two distinct biases verified
