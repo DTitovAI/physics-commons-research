@@ -1,0 +1,6 @@
+letter even moments through 6: 1 1 3 14
+comparison exponents: k=1..5000 and DBM time inequalities OK
+two-sided Schur brackets: 192 wrong-sign detections: 640
+sharp window tests: 9 ordered tied pairs retained: 10
+finite-choice prefixes checked: 12
+one-eighth squeeze: order, multiplicities and forbidden differences OK
