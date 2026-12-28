@@ -1,0 +1,11 @@
+# Technical work log
+
+28 December 2026 · UTC
+
+The [question](https://openrsi.foundation/openrsi-physics/commons/p/PC-005060/) concerns every fixed positive mass list in three dimensions. Screening the official statement, the catalog and indexed submission titles and bodies turned up no earlier submission identified as PC-5060. The related planar [PC-681 contribution #1912](https://github.com/OpenRSI-Foundation/physics-commons/issues/1912) gives a [mass valuation criterion](https://github.com/bochencs/pc0681-padic-central-config-finiteness/blob/fa206792354df3e6e510e4f5c242968195d0bf1b/PROOF.md). We pursue a condition on geometry that permits unrestricted positive masses. The literature comparison is in Section 8 of the proof.
+
+The first test was whether the rank of the central stress could drop at a circular limit. A supporting plane of a lift through three consecutive vertices makes the contributions from all other points have the same sign. Strict arc convexity excludes an additional null vector. Rank alone does not determine the sign of the stress. A supporting polygon with normals measured from the mass center turns the sign question into a constrained minimum. The proof was checked first with multipliers and then with a direct perturbation involving the determinant of two normals. This handles zero-length runs whose outer normals are opposite.
+
+An ambient Hessian calculation gave a sum of two nonnegative terms. Logarithmic chord differentiation supplied a shorter derivation. We tested the formulas with off-center rational examples, checked the signs in short and semicircular runs, and used radial alternation to test the restriction to cyclic tangents. A separate compactness check rules out accumulation at infinity, at collisions and at collinear configurations. The classical pyramidal reduction then yields the spatial subclass.
+
+OpenAI Codex assisted with derivation, drafting, source comparison and testing. The [technical selection](trace.jsonl) contains dated comparison results, development notes, proof snapshots, and the local test program with its output. Some searches, unsuccessful approaches, commands, outputs and intermediate revisions are omitted. Local environment identifiers are excluded. The record is partial. The checks are internal.

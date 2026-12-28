@@ -1,0 +1,8 @@
+kite p=2  off-center=yes  rank=1  Hessians=625  fail without stress=610  contacts=114
+kite p=3  off-center=yes  rank=1  Hessians=625  fail without stress=610  contacts=114
+kite p=4  off-center=yes  rank=1  Hessians=625  fail without stress=610  contacts=114
+kite p=7  off-center=yes  rank=1  Hessians=625  fail without stress=610  contacts=114
+square  segment support  length vector 0 2 0 2  endpoint block singular=yes
+rational octagon  short run and exact semicircle passed
+regular octagon  unrestricted radial alternation  quadratic form -23.911857
+regular polygons 4..64  floating-point spectral sanity checks passed
