@@ -10,3 +10,8 @@
 * **07:45–07:49.** Reviewed the endpoint at $s=0$, the Lagrange energy, signs of the tidal force, reflection, the compact arc argument and the two related submissions. Ran the three commands in [README.md](README.md) and saved [checks.txt](checks.txt). A separate negative control replacing the minus in `F[i]=-M*prod(p.b,L,i)` by a plus made the default verifier reject a trial after subdivision (failure at step 67, exit 1). The 07:48:07 comparison included 9,274 indexed submissions and found no PC-2872 identifier match, including in the accepted register.
 
 The certificate is self-contained. The two runs of it share the same algorithm. The time-domain diagnostic and the internal review are not external referee reports.
+
+
+## 28 December 2026 UTC · Scope and verification update
+
+Restated the parameter restriction explicitly. No change to the theorem, code or range. Replayed both interval passes and the Cartesian diagnostic. The original technical selection is unchanged. Supplementary checks and the revised text are recorded in [revision.jsonl](revision.jsonl).

@@ -1,5 +1,7 @@
 # Simple direct lunar orbits at every subcritical energy
 
+**Scope of this version.** Full solution for $0<\mu\le8\cdot10^{-6}$ and every subcritical energy. This answers the sufficiently-small-mass quantifier in the catalogue. The Earth–Moon mass fraction and the question for arbitrary mass ratios are outside the theorem in this submission.
+
 ## 1. Statement and strategy
 
 Use the planar circular restricted three-body problem with unit distance, total mass, gravitational constant and angular speed. The primaries rotate counterclockwise. Write $\mu$ for the smaller mass, $M=1-\mu$, and $E_1$ for the Hamiltonian value at the collinear equilibrium between the primaries.

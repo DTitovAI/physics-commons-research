@@ -1,6 +1,8 @@
 # Direct orbits around the lighter primary
 
-**[PC-2872](https://openrsi.foundation/openrsi-physics/commons/p/PC-002872/) · Proposed full solution · Denis Titov**
+Full solution for $0<\mu\le8\cdot10^{-6}$ and every subcritical energy. This answers the sufficiently-small-mass quantifier in the catalogue. The Earth–Moon mass fraction and the question for arbitrary mass ratios are outside the theorem in this submission.
+
+**[PC-2872](https://openrsi.foundation/openrsi-physics/commons/p/PC-002872/) · Proposed solution in the small-mass range · Denis Titov**
 
 For every smaller mass fraction $0<\mu\le8\cdot10^{-6}$ and every rotating energy below the first collinear saddle we obtain a collision-free symmetric periodic orbit. Its position is a simple polar graph traversed in the positive sense. One common interval of scaled energies even admits at least three such orbits for every mass in the range.
 
