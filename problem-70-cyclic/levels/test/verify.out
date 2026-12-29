@@ -1,0 +1,4 @@
+Input rays, domains, nonempty, root vertices 561 840 667 310271
+{'base': 1762, 'vertices': 906554}
+{'plain': 625, 'vertices': 447330, 'half': 285, 'quarter': 158, 'bias': 20}
+Exact replay passed

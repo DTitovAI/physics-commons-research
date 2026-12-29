@@ -1,0 +1,2 @@
+'PhasePrice.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhasePrice.spectra' depends on axioms: [propext, Classical.choice, Quot.sound]

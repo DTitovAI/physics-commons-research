@@ -1,0 +1,6 @@
+Broken NN marginal, third-row residual in doubled construction 0.5
+504 placements of the original spectrum, all normalized residuals < 2e-13
+13/5 arrangement: normalized residual < 2e-13
+Simple spectrum outside purity ball: normalized residual < 2e-13
+200 additional reconstructions including rank 8, all normalized residuals < 2e-13
+All 30 product and diagonal generators checked on 8 phase tables.

@@ -1,0 +1,7 @@
+Increasing PT test spectrum (-3, 0, 0, 0, 0, 0, 1, 3, 9)
+Increasing PT test spectrum (-6, -3, -2, 1, 2, 3, 4, 6, 9)
+Orders, active sets, distinct rays 280 129360 134
+Sorted rays SHA256 8292372f91d00188c9b91524e6662e9f576645a31e07a19a13b05c5cd8d3d3db
+Angular cases 288
+Positive definite at reserve trace/300 38592
+Insufficient angular resolution detected by mutation test

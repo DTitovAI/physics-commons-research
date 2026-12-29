@@ -1,0 +1,15 @@
+Cell vertices [8, 4] distinct 9
+0 0 0 prefix check OK 0 684
+1/2 0 0 prefix check OK 0 114
+3/4 1/2 1/2 prefix check OK 34 34
+1 0 0 prefix check OK 0 114
+1 1/6 1/6 prefix check OK 0 34
+1 1/3 0 prefix check OK 0 34
+1 1/2 1/2 prefix check OK 10 34
+1 2/3 0 prefix check OK 0 34
+1 2/3 1/3 prefix check OK 0 34
+APPT [3, 2, 2, 2, 2, 2, 1, 1, 1] leading minors [(2, 4, 12), (2, 0, 0)] 8*square - trace^2 0
+APPT [13, 13, 13, 13, 13, 5, 5, 5, 5] leading minors [(10, 36, 296), (10, 36, 296)] 8*square - trace^2 335
+APPT [1304, 1303, 1302, 1301, 1300, 504, 503, 502, 501] leading minors [(1002, 366812, 306754416), (1002, 364808, 304431810)] 8*square - trace^2 3298080
+APPT [1, 1, 1, 1, 1, 1, 1, 1, 0] leading minors [(0, 0, 0), (0, 0, 0)] 8*square - trace^2 0
+NN and PN, omitted-rectangle obstruction, broken independent coupling OK

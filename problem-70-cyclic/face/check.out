@@ -1,0 +1,31 @@
+--- slice.py ---
+Exact two-plane frame spectrum {5/8: 1, 1/2: 8, 7/20: 20, 17/40: 8, 133/360: 27, 0: 17}
+Seed and partial transpose checked
+Fixed-kernel residual on the three pairs checked exactly
+Radius 9/50 g < 33448191/200000000 strict margin > 19542663/4000000000
+Moving-kernel completion identity passed
+--- slack.py ---
+Bernstein slack 1 40 positive coefficients on twelve charts {'G': 5940, 'F': 51300}
+--- limits.py ---
+Both moving-row intervals and singular perturbations verified
+Polynomial margin, Schmidt defect, angular gain and two-row budget verified
+Schmidt-rank-two band at 1/2 minus 1/10000000000000
+Negative control: unrotated balanced allocation exceeds one at T
+--- edge.py ---
+pair 1 2 off g (1, 9, 0) F (1, 42, 0)
+pair 1 2 diag g (1, 9, 0) F (1, 42, 0)
+pair 1 3 off g (1, 9, 0) F (1, 42, 0)
+pair 1 3 diag g (1, 9, 0) F (13, 546, 3)
+pair 2 3 off g (1, 9, 0) F (4, 168, 1)
+pair 2 3 diag g (1, 9, 0) F (13, 546, 3)
+Edge test all coefficients on leaves positive: 1440
+--- crosscheck.py ---
+Three projected entries, six weight caps and all margin scales agree symbolically
+Three full pairs of polynomials agree over the exact number field
+Balanced equality at the endpoint checked
+Scope control: marginals, spectrum and rank-two witness passed
+--- stress.py ---
+600 stationary perturbations. Largest sampled linear ratio, nonstationary control 0.0483477 0.7191517
+500 angular tests, both transposes, two row costs and full matrix reconstruction passed
+301 shifted spectral tests passed
+Larger coefficient fails the PPT test at the reference as expected

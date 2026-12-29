@@ -1,0 +1,6 @@
+APPT [13, 13, 13, 9, 9, 9, 5, 5, 5] [(10, 36, 72), (10, 116, 264)]
+APPT [9, 9, 9, 9, 9, 9, 3, 3, 3] [(6, 0, 0), (6, 72, 648)]
+APPT [74, 67, 66, 66, 66, 56, 38, 38, 9] [(18, 72, 308), (18, 720, 848)]
+Scattered comparison test -4
+Scope controls OK
+All 27 centres, 270 heterogeneous trials, worked example and zero-edge control OK

@@ -1,0 +1,9 @@
+Rational certificates OK. Path Schur slack > 5.306e-06
+Projector radii: uniform path 0.0047, flat 0.1210316562, signs 0.0028156707, positive-margin 0.0781384373
+Strict example, exact orbit margins, tested relative orderings: 54
+Path diagnostics OK
+Singular PPT complex cycle: min comparison -0.4142135624, reconstruction error 2.28e-16
+One-pivot negative control: 1.50 exceeds 1.25. Averaging restores the fit.
+Random PPT exchange reconstructions 875, including 254 failing comparison. Worst error 8.26e-16
+Comparison, central selections 1 to 3: [719, 732, 270]
+Moving zero eigenvector, 150 complex trials, max distance 2.144e-06, max observed ratio 1.063 (bound 79)

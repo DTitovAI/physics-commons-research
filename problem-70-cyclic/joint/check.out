@@ -1,0 +1,3 @@
+Scattered: 81/81 entries exact, 114 versus 118, exact maximum scalar subtraction 9/480.
+Cyclic: APPT minors at 10x scale [(66, 875, 136500), (66, 7739, 671892)]
+Cyclic: reserve >= 2/315 normalized; spread 249/50 ; outside both individual LU neighbourhoods.
