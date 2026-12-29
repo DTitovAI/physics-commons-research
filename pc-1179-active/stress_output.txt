@@ -1,0 +1,3 @@
+finite instances 36 deleted-row tests 350 positive 117
+false negatives without deletion 117
+mirror bound, erased-neighbor comparison and response inequality passed

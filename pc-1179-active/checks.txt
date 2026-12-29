@@ -1,0 +1,7 @@
+0.085 lower dx [416805,416806] e-9 dy [731119,731120] e-9 N [445228753,445228754] e-9
+0.085 upper dx [-271132,-271131] e-9 dy [-163039,-163038] e-9 N [495017242,495017243] e-9
+0.090 lower dx [271173,271174] e-9 dy [32004,32005] e-9 N [502163659,502163660] e-9
+0.090 upper dx [-608855,-608854] e-9 dy [-122048,-122047] e-9 N [545846296,545846297] e-9
+lower slope at upper test endpoint [6026030196,6026030197] e-9
+error coefficient upper bound 347069/312500
+endpoint signs, fractions, crossing inequalities and 0.81 sufficient bound verified
