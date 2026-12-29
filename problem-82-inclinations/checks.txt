@@ -1,0 +1,56 @@
+$ python3 -IB audit.py
+eta 33/50 rational lower margin 44810600946671/20030704742400000
+eta 2/3 rational lower margin 4000415211951949/5170727766672000000
+unfunded transfer at R=1 133/1180
+twice available rare singles 68/165 strictly below both component costs
+
+$ python3 -IB verify.py
+Schmidt cells 2000 threshold width 1/2000 upward scale 100000000
+33/50 [ 0 57/100 ] mix 18030303/20000000 lower bounds in millionths / cell [(3220, 669), (60788, 74)]
+33/50 [ 13/50 3/5 ] mix 11670297/12500000 lower bounds in millionths / cell [(1299, 716), (46113, 94)]
+33/50 [ 11/25 13/20 ] mix 1 lower bounds in millionths / cell [(2832, 787), (17389, 115)]
+33/50 [ 13/20 7/10 ] mix 1 lower bounds in millionths / cell [(232, 873), (18705, 11)]
+33/50 [ 69/100 71/100 ] mix 1 lower bounds in millionths / cell [(4904, 909), (24117, 1)]
+33/50 [ 18/25 73/100 ] mix 1 lower bounds in millionths / cell [(1269, 956), (26539, 0)]
+2/3 [ 0 53/100 ] mix 7/8 lower bounds in millionths / cell [(689, 592), (60474, 37)]
+2/3 [ 2/5 3/5 ] mix 47735163/50000000 lower bounds in millionths / cell [(941, 706), (25781, 94)]
+2/3 [ 11/20 13/20 ] mix 1 lower bounds in millionths / cell [(1762, 757), (4045, 61)]
+2/3 [ 69/100 7/10 ] mix 1 lower bounds in millionths / cell [(1275, 874), (11115, 1)]
+PASS: all single and total budgets strictly within the target
+
+$ python3 -IB reconstruct.py
+Deficit ignoring simultaneous responses 0.1127118644067796
+33/50 0.0 0.57 241 max full table error 4.441e-16
+33/50 0.26 0.6 241 max full table error 2.22e-15
+33/50 0.44 0.65 241 max full table error 3.497e-15
+33/50 0.65 0.7 241 max full table error 3.109e-15
+33/50 0.69 0.71 241 max full table error 5.107e-15
+33/50 0.72 0.73 241 max full table error 1.149e-14
+2/3 0.0 0.53 241 max full table error 2.609e-15
+2/3 0.4 0.6 241 max full table error 5.052e-15
+2/3 0.55 0.65 241 max full table error 2.054e-15
+2/3 0.69 0.7 241 max full table error 2.054e-15
+
+$ python3 -IB mixed_check.py
+151 pairs of local strategies, exchanged with equal weight
+entries verified: 576 exact zeros: 4 max absolute difference: 0
+efficiency 2/3. Independent thinning by 99/100 gives 33/50.
+
+$ python3 -IB reserve_check.py
+151 pairs of local strategies, exchanged with equal weight
+entries verified: 576 exact zeros: 4 max absolute difference: 0
+efficiency 2/3. Independent thinning by 99/100 gives 33/50.
+residual mass 562/625 reserved 63/625 radius 1/2500
+extra in units tau per positive cell <= 8009/11250 per zero cell <= 256/9375
+fixed total and both single-sign budgets pass
+
+$ python3 -IB caps_test.py
+Exact diagnostics, two choices per group on each arm: 2304 cells; all nine entries agree
+Unused mass: 88669/23437500 ; four one-sign blocks in range
+
+$ python3 -IB calibration.py
+eta 0 value 12 gap 0
+eta 33/50 value 67773/6250 gap -7227/6250
+eta 2/3 value 2452/225 gap -248/225
+eta 1 value 382/25 gap 82/25
+All eight inputs on each side used. Local bound: 12
