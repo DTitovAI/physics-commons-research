@@ -1,0 +1,5 @@
+swirl: exact coefficient tests for diffusion and slope 225
+rotated pressure and head tests 1000
+nonempty reversal products, including unit magnitude 9840
+negative controls: smaller inner speeds evade the sign argument
+drag in weak curl test 4092

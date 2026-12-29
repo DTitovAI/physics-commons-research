@@ -1,0 +1,15 @@
+div-curl sign: 4913 exact integer substitutions
+steady equation and head identity: 81270 component checks, max residual 4.44e-16
+line sign: 3125 exact checks
+local squared increment divided by h, illustrative quadrature
+d/h             D(h,d)       |change on mesh doubling|
+  0.000244141   3.999220816    0
+   0.00195312   3.993766527    0
+     0.015625   3.950132215    0
+        0.125   3.601057720    0
+            1   1.474985504    5.15e-08
+            8   0.199211817    2.27e-09
+           64   0.024933385    3.69e-11
+          512   0.003116736    5.79e-13
+         4096   0.000389592    9.05e-15
+exact limiting step on Q: 4; opposite iterated limit: 0

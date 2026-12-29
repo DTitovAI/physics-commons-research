@@ -1,0 +1,9 @@
+First-pass integrals: 98 max relative discrepancy 7.013370550978948e-09
+Poisson series and log derivatives: 228 max absolute discrepancy 4.5130565951012613e-14
+Conformal tests (ellipses, not vortex patches): 24 min ratio 1.2759696866982742
+Swapping the long axis gives 0.7799061841050714 and halving the first pass gives 0.6379848433491371
+Radius tests: 1501 small-gap ratio 1.273239548873443 limit 1.2732395447351628
+Finite graph (rational arithmetic), exact balance and reflection: 49
+Equal thresholds in order, sums of the two means: [0.0366036, 0.0515225, 0.0557863, 0.0, -0.0557863, -0.0515225, -0.0366036]
+Checks complete. No claim of numerical validation of the continuum limit.
+Axis velocity and logarithmic potential checks: 10 max error 4.465011693710608e-12

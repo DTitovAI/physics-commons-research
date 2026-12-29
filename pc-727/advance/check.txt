@@ -1,0 +1,13 @@
+Independent exact test jets including transverse drift and wall-source sign: 900
+T 0.015625    T peak 0.1209853622    T^1.5 half L2^2 0.0249338925    first moment -1.0000000000
+T 0.125    T peak 0.1209853622    T^1.5 half L2^2 0.0249338925    first moment -1.0000000000
+T 1    T peak 0.1209853622    T^1.5 half L2^2 0.0249338925    first moment -1.0000000000
+T 2    T peak 0.1209853622    T^1.5 half L2^2 0.0249338925    first moment -1.0000000000
+T 14    T peak 0.1209853622    T^1.5 half L2^2 0.0249338925    first moment -1.0000000000
+weak source check xi=0.3 relative error 2.72e-11
+weak source check xi=1 relative error 3.1e-10
+weak source check xi=2 relative error 2.34e-09
+weak source check xi=6 relative error 1.41e-07
+pointwise kernel checks: 14400
+flow coefficient 8.2654627082, independent energy coefficient 12.5663706144, ratio 1.5203469011
+Checks cover formulas and constants, not the analytic limiting arguments.

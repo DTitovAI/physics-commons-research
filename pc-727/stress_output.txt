@@ -1,0 +1,10 @@
+Controls only: the log ramp is divergence free and is not an NS solution.
+L=16  energy=0.95168168  maximum step=0.09399414  net change=1
+L=64  energy=0.23576326  maximum step=0.02344131  net change=1
+L=256  energy=0.05890711  maximum step=0.00585943  net change=1
+L=1024  energy=0.01472625  maximum step=0.00146484  net change=1
+Compact Euler swirl: head at r^2=1/2 is 0.012500, exterior head 0.
+R=64  bump support area fraction=0.01562500  center axial velocity=-1
+R=1024  bump support area fraction=0.00097656  center axial velocity=-1
+R=16384  bump support area fraction=0.00006104  center axial velocity=-1
+The swirl is Euler only. The shifted bump tests geometry only.

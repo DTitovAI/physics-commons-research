@@ -1,0 +1,3 @@
+Exact solenoidal jets, head, angular current, pullback, boundary: 4096
+Interior block indices with correct compensator clearance: 9870
+No analytic existence or limiting claim is tested here.
