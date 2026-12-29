@@ -1,0 +1,30 @@
+(12, 12, 12) u > 476 / 1000
+(12, 12, 50) u > 517 / 1000
+(14, 14, 14) u > 517 / 1000
+(14, 14, 80) u > 537 / 1000
+P 476 through 31, derivative leaves 146 max upper numerator 3561485353880767598 over 10000000000000000000000
+P 517 through 31, derivative leaves 80 max upper numerator -3651522887655873992 over 10000000000000000000000
+C 517 through 31, derivative leaves 186 max upper numerator 3214583280590792994 over 10000000000000000000000
+C 537 through 31, derivative leaves 124 max upper numerator -69214989296187383 over 10000000000000000000000
+P (4,6,24) incompatible slopes I(59088161741494500597,59088161741494502033) I(24909982672545455749,24909982672545466485)
+C (4,6,24) incompatible slopes I(120764933122727479993,120764933122727480786) I(48532618482585294959,48532618482585304897)
+(13,n,n) integer slopes for even 14 through 298 passed
+(13,n,n) boundary estimate for all n >= 300, intervals 128
+distinct 4 (6, 6) 14 83
+distinct 4 (8, 8) 10 52
+distinct 4 (10, 0) 12 589
+distinct 6 (8, 0) 10 334
+distinct 8 (10, 0) 12 304
+distinct 10 (12, 0) 14 274
+singleton first 4 10 36
+singleton first 5 8 35
+singleton first 6 8 30
+singleton first 7 8 30
+singleton first 8 10 29
+singleton first 9 10 29
+singleton first 10 12 28
+singleton first 11 12 28
+repeated first 6 7 46
+repeated first 8 9 42
+repeated first 10 11 43
+PASS
