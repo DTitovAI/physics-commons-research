@@ -4,7 +4,7 @@ This is an internal mathematical review. No external verdict is asserted.
 
 ## What is being claimed
 
-A candidate full answer to the **stated-class construction** in [PC-5923](https://openrsi.foundation/openrsi-physics/#commons/p/PC-5923). The class is a magnetized, externally and randomly stirred, longitudinal kinetic system with active charge, continuous exchange, and weak elastic deflection. The result would be partial for a requirement of self-generated electromagnetic turbulence in closed material. In particular there is no claim of a universal velocity exponent or of collision-independent entropy production by the elastic collision operator.
+A partial result for the driven open class in [PC-5923](https://openrsi.foundation/openrsi-physics/#commons/p/PC-5923). The class is a magnetized, externally and randomly stirred, longitudinal kinetic system with active charge, continuous exchange, and weak elastic deflection. Condition (5) requires fast replacement relative to the plasma frequency. No conclusion on self-generated electromagnetic turbulence in closed material follows. In particular there is no claim of a universal velocity exponent or of collision-independent entropy production by the elastic collision operator.
 
 | Requested feature | Check in the [manuscript](proof.md) | Restriction |
 |---|---|---|
@@ -30,3 +30,7 @@ A candidate full answer to the **stated-class construction** in [PC-5923](https:
 9. **Normalization of charge and field energy.** A draft paired a kernel integrated against $dx/L$ with a differential equation written for $dx$. The integrated coupling is $\lambda$, while the local coupling in (2) and the energy denominator is $\kappa=\lambda/L$. Correcting this changed the linear-response diagnostic and the raw field energy, leaving the particle acceleration, bulk results and speed-tail argument unchanged. The prior small pointwise estimate on field energy was invalid. The bound in §7 now uses stationary current, density control and the transverse energy floor. A manufactured harmonic checks the grid normalization against Gauss. A paired thermal ensemble measures the small self-work balance, with residual sampling and discretization errors.
 
 Priority for specialist checking is (11)–(13) in the moving angular region, followed by the physical scope of the reservoir and the entropy identity (19).
+
+## Revision of the coarse entropy balance
+
+The original (19) had a plus sign. With the minus sign, concavity of entropy by itself does not suffice. The revised argument uses two convexity gaps and excludes equality in the first using positive drive work. The controls in [entropy.py](entropy.py) check both contributions on discrete laws and distinguish the two signs. They do not test stationarity or prove the continuum assertion. The earlier technical records refer to the original derivation. For the revised derivation see [§6.2](proof.md) and [log](log.md).

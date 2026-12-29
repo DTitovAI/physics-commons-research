@@ -1,0 +1,10 @@
+# Technical log · 29 December 2026 UTC
+
+- 08:21–08:26. Reviewed the stated problem, published model and its analytic assumptions. Checked the sign in the stationary entropy equation and used the fine balance to obtain convexity gaps. Combined the density-weighted field identity with the kinetic lower bound for the old regime. Looked for a stability argument retaining cancellation between field and density.
+- 08:26–08:29. Compared the problem entry, related submissions and the pinned earlier work. Checked the previous calculation and isolated a small-drive expansion with a polynomial correction to the energy weight. Compared the short-pulse oscillator to a slowly varying field. Developed a direct projection estimate at fixed drive.
+- 08:29–08:33. Wrote the finite-amplitude estimate, stability proof and linear response. Checked parameter margins in fractions. Set up a rational Lyapunov solve at three cutoffs and an independent full-matrix numerical comparison.
+- 08:33–08:35. Derived the kernel bound and equality test. Included a streaming remainder covering omitted Hermite modes. Checked the order of limits and finite-pulse normalization.
+- 08:35–08:38. Improved the pressure estimate using entropy, then tested a lower bound from the mixture drift. It lost a factor of two. Resolved the ages in the kinetic equation, first with a clipped weight, then with a bounded exponential weight satisfying a closed derivative equation. Verified weighted identities and the equality of the limiting energy budget.
+- 08:38–08:40. Updated the exposition and cross-checked the short-duration example by scalar Volterra quadrature. Rechecked scope, source comparisons and reproduction instructions.
+
+[Selected technical extracts](trace.jsonl) are a partial record with timestamps in UTC. They include intermediate versions superseded by the final proof. Source selection is restricted to technical work on this problem. Personal data and local paths are omitted. Some searches, operations, intermediate drafts and outputs are omitted. The trace is not a complete session export.

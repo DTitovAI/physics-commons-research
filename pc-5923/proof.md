@@ -2,7 +2,7 @@
 
 ## 1. Scope and results
 
-[PC-5923](https://openrsi.foundation/openrsi-physics/#commons/p/PC-5923) asks for a construction and a test for a stated class. We take externally stirred **longitudinal electrostatic turbulence in a magnetized open plasma**. We retain a fluctuating self-consistent field. There is one mobile species, a neutralizing background and a separately accounted particle and charge reservoir. The source of turbulence is a random sequence of electric wave packets. There is no assumption of a self-excited instability, an inertial-range cascade, or a white noise limit.
+[PC-5923](https://openrsi.foundation/openrsi-physics/#commons/p/PC-5923) asks for a construction and a test for a stated class. **Partial result for a solvable, externally driven open model.** The stability hypothesis (5) implies $r>2\sqrt{10}\sqrt{\kappa}$ because $D\ge1$ and the two positive costs in (5) have sum at least $2\sqrt{\kappa(2+8D)+A\ell}$. Thus replacement is fast even in units of the plasma frequency. The stationary self-field energy drain is a small part of the mean input in this regime. The weakly collisional closed-system relaxation problem remains open. We take externally stirred **longitudinal electrostatic turbulence in a magnetized open plasma**. We retain a fluctuating self-consistent field. There is one mobile species, a neutralizing background and a separately accounted particle and charge reservoir. The source of turbulence is a random sequence of electric wave packets. There is no assumption of a self-excited instability, an inertial-range cascade, or a white noise limit.
 
 All quantities below are dimensionless. The pulse period is the time unit. In a nonrelativistic kinetic model large speed means the mathematical tail of that model. The results concern the space and ensemble mean, with a uniform cycle phase for stationarity. They concern neither the fine distribution of one realization at one instant nor arbitrarily large physical speeds in a relativistic plasma.
 
@@ -275,12 +275,34 @@ $$
 $$
 For example one may take the local mean at each instant and in each realization. This proves heating beyond a collection of cold drifts in the sense of a strictly positive mean internal-energy excess.
 
-The electric contribution to the entropy of the **coarse** law obeys
+The electric contribution to the entropy of the **coarse** law requires a sign correction to (19) of the initial version.
+
+Let $\mathcal A$ average over $dx/L$, the stationary field history and the uniform cycle phase, so $G=\mathcal A f$. In $\overline{D_s(f,M)}$ the fine divergence already includes spatial averaging. The Maxwellian $M$ is independent of space and history. The angular average $P$ commutes with $\mathcal A$.
+
+At stationarity (16) gives
 $$
- \Pi_F=\int \log G\,\nabla_v\cdot\overline{\mathcal J}\,dv
-  = r[S(G)-S(M)+D_{\rm KL}(M\Vert G)]-\nu D_s(G,PG).                \tag{19}
+\Pi_F=\int \log G\,\nabla_v\cdot\overline{\mathcal J}\,dv
+=r[S(G)-S(M)-D_{\rm KL}(M\Vert G)]-\nu D_s(G,PG). \tag{19}
 $$
-Use (16), the divergence-free gyro motion and the spherical averaging identity. Concavity gives $S(G)\ge\overline{S(f)}$. At zero collisions $\Pi_F>0$ and the same positive limit holds as $\nu\downarrow0$. Indeed the uniform Lipschitz bound and weak convergence imply local uniform convergence by compactness, and the envelopes give convergence of the entropy integrals. Collisionless Vlasov advection itself preserves fine entropy. Coarse entropic heating and dissipative exchange are the relevant irreversible features here.
+Indeed, $\int M\log G=-S(M)-D_{\rm KL}(M\Vert G)$. The gyro term has zero integral by rotation invariance of velocity volume, and $\int(PG-G)\log PG=0$ by spherical averaging.
+
+**Strict positivity.**
+
+The Maxwellian satisfies $\log M=\mathrm{const}-|v|^2/(2\sigma^2)$. Since $K_G=\overline K_f$,
+$$
+S(G)-S(M)-D_{\rm KL}(M\Vert G)
+=\frac{K_G-K_M}{\sigma^2}-D_s(G,M).
+$$
+To check (18) separately, pair the fine equation (2) with $\log(f/M)$ and take its stationary mean. The time derivative averages to zero. Volume-preserving transport contributes the mean electric work divided by $\sigma^2$, which equals $r(\overline K_f-K_M)/\sigma^2$ by (15). Replacement contributes $-r\overline{D_s(f,M)}$. Scattering contributes $-\nu\overline{D_s(f,Pf)}$ since both $\log M$ and $\log Pf$ are radial. This gives (18). Substitution in (19) yields
+$$
+\Pi_F=r\left[\overline{D_s(f,M)}-D_s(G,M)\right]
++\nu\left[\overline{D_s(f,Pf)}-D_s(G,PG)\right].
+$$
+Both brackets are nonnegative. The function $(a,b)\mapsto(a-b)\log(a/b)$ is jointly convex for positive arguments, as the sum of two perspectives of $u\log u$. Apply Jensen pointwise in velocity before integration. In the first bracket $b=M(v)>0$ is fixed, and the second derivative in $a$ is $1/a+b/a^2>0$. Equality there would force $f=G$ for almost every space point, history, phase and velocity.
+
+If equality held, the fine current would be spatially constant, so $\langle jF\rangle=0$ almost surely. But (15), $\overline W>0$ and $\overline K_f\ge K_M$ give $P_{\rm in}>0$. This proves strict positivity without using a tail asymptotic or strictness of the second bracket. At $\nu=0$ only the first bracket is needed.
+
+For the limit $\nu\downarrow0$, §3.2 gives weak convergence and the uniform local Lipschitz bounds of §6.2 give local uniform convergence of $G_\nu$ to $G_0$. The same holds for $PG_\nu$. The uniform Gaussian lower and exponential upper envelopes give integrable domination for all terms of (19), since the absolute logarithms grow at most quadratically. Hence $\Pi_F(\nu)\to\Pi_F(0)>0$. Fine Vlasov advection preserves fine entropy. The positive input here refers to the averaged velocity law with continuous exchange.
 
 ### 6.3. Entropy and prediction
 
