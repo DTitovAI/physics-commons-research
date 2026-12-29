@@ -8,3 +8,9 @@
 - 22:01. Checked the dipole directly from the squared chiral term and compared the frame signs on a boosted mass aspect. Reviewed the degeneracies, calibration and the domain. Rechecked submission titles and bodies, the problem card and form.
 
 The [selected technical record](trace.jsonl) consists of UTC-stamped catalogue metadata, source notes, checks of prior material, proof drafts, test sources and outputs, and comparison records. The official statement is represented by a hash with the source identified separately. Search and execution details are selective. Some searches, commands, attempts, edits and intermediate outputs are omitted. The latest files at the top level of this folder are the versions to evaluate. See [reproduction instructions](tests.md).
+
+## Scope revision · 2026-12-29 UTC
+
+Restricted the claim to the one-component theorem on B strictly positive. Compared the equator and the path-dependent limits (C3) in #13531. No mathematical change to the earlier prescription. Replayed check.py and stress.py with matching archived outputs.
+
+This entry covers the revision. The linked technical trace covers selected work on the previous version.

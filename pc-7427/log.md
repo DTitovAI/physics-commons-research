@@ -10,3 +10,8 @@
 
 The [selected technical record](trace.jsonl) contains timed notes, earlier drafts, tests and selected source metadata. Old entries include exploratory calculations superseded by the final proof. Some searches, commands, outputs and edits are omitted. Personal identifiers have been removed from draft headers. The record is partial. The final manuscript and scripts govern the claim.
 
+## Scope revision · 2026-12-29 UTC
+
+Integrated the correction of the radius after (11) and checked both exponential factors. Narrowed the scope to positive filtering with the stated optical and detector noise. Compared the hypotheses to #13428. Replayed check.py and stress.py with matching archived outputs.
+
+This entry covers the revision. The linked technical trace covers selected work on the previous version.

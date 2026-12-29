@@ -1,10 +1,10 @@
 # Quasi-local four-momentum from the index of the full spinor boundary operator
 
-**Partial result for [PC-976](https://openrsi.foundation/openrsi-physics/#commons/p/PC-976).** The [earlier one-component rule, #12352](https://github.com/OpenRSI-Foundation/physics-commons/issues/12352), needs a strictly positive inward convergence $B$. A two-component observable avoids division by either expansion. Its values change even on the common domain. The [comparison theorem](comparison.md) recovers the earlier rule in a singular limit and explains why a continuous extension preserving all its values is impossible.
+**Proposed full solution of the construction in [PC-976](https://openrsi.foundation/openrsi-physics/#commons/p/PC-976).** The [earlier one-component rule, #12352](https://github.com/OpenRSI-Foundation/physics-commons/issues/12352), needs a strictly positive inward convergence $B$. A two-component observable avoids division by either expansion. Its values change even on the common domain. The [comparison theorem](comparison.md) recovers the earlier rule in a singular limit and explains why a continuous extension preserving all its values is impossible.
 
-**Which prescription is tested here?** The primary construction is the signed pair in §§1–5, with the trace-based choice of observer in [the selection theorem](selection.md) for readings independent of the starting normal frame. The fixed-observer theorem comes first because the index argument applies to every smooth normal observer. The primary flat assertion uses achronality. Section 5 and [the selection theorem, §3](selection.md) describe separate upper bounds with broader flat tests and weaker rigidity. See the [scope and reading guide](README.md) for their distinct inputs. The [cylinder test](cylinder.md) supplies an additional physical criterion within one class. It leaves open the general choice of quasi-local energy.
+**Which prescription is tested here?** Use the residual-bounded rule (5) with the same observer convention and both complete second forms throughout. Its flat test needs no achronality. This choice can assign zero to a curved interior, as shown in §5. The proposal is for the stated existence problem with its listed checks. [Scope and controls](scope.md) trace the four tests. The signed pair before the upper bound supplies the intermediate index theorem and a separate observable. [Trace selection](selection.md) and the [cylinder test](cylinder.md) address a physical comparison within that separate class.
 
-**Summary.** The integral of the Nester–Witten form has two unbounded spectral tails on a closed surface. A reference split of its symbol fixes where to start counting. A boundary index estimate shows that two consecutive levels are nonnegative for every spin filling satisfying the dominant energy constraint. A second count on the complementary side of a flat graph locates the zero modes. This argument uses no sign of the null expansions. Here we first specify a normal observer and the spin structure when the latter is not unique. Sections 1–4 give the principal rule and its sign and flat theorems. Section 5 defines the frame and a separate version with a different flat-domain guarantee. Section 6 proves both four-vector limits. Sections 7–8 examine the strong-field domain, limitations and related work.
+**Summary.** The integral of the Nester–Witten form has two unbounded spectral tails on a closed surface. A reference split of its symbol fixes where to start counting. A boundary index estimate shows that two consecutive levels are nonnegative for every spin filling satisfying the dominant energy constraint. A second count on the complementary side of a flat graph locates the zero modes. This argument uses no sign of the null expansions. Here we first specify a normal observer and the spin structure when the latter is not unique. Sections 1–3 establish the index and sign. Section 4 concerns the signed alternative only. Section 5 defines (5) and the frame, and proves the unrestricted Minkowski test directly. Section 6 proves both four-vector limits. Sections 7–8 examine the strong-field domain, limitations and related work.
 
 ## 1. Statement
 
@@ -94,7 +94,7 @@ Meanwhile **each** boundary component has two independent zero modes from the re
 
 There is also a direct check on the exterior sign in §4. Cut the compact graph over the torus along $S$. For the full closed operator the index is zero by bounded perturbation of the skew-adjoint intrinsic operator. The [splitting theorem of Bär–Ballmann, Theorem 6.5](https://arxiv.org/pdf/1307.3021#page=22) gives this same index as the sum with boundary conditions $F<0$ on the inside and $F\ge0$ in the same identification on the outside. In particular zero must be assigned to only one side.
 
-## 5. Matrix, an optional upper bound, and an adverse example
+## 5. Matrix, the upper bound in (5), and an adverse example
 
 For the signed prescription set $e_j=\alpha_j$. For the residual-bounded prescription use
 $$
@@ -116,7 +116,7 @@ in the positive case. Spatial axes rotate by unitary conjugation. External Loren
 $$
  \operatorname{Scal}=2(1-(r')^2)/r^2-4r''/r
 $$
-is nonnegative and strictly positive somewhere. The outer boundary has $\kappa=-1/R$. The signed energy is $2R$. Yet the flat exterior collar in reversed radial coordinates carries two ambient parallel traces, and (5) gives zero. This disproves strict rigidity of the upper-test variant and explains the preference for the signed prescription on ordinary achronal domains. Even on positive-curvature round data the signed rule gives the Brown–York value $R(1-R\kappa)$ in the time-symmetric convex round case. It does not retain the Misner–Sharp equality of #12352 in general.
+is nonnegative and strictly positive somewhere. The outer boundary has $\kappa=-1/R$. The signed energy is $2R$. Yet the flat exterior collar in reversed radial coordinates carries two ambient parallel traces, and (5) gives zero. This disproves strict rigidity for (5). The signed alternative distinguishes this interior from an ordinary flat ball. Even on positive-curvature round data the signed rule gives the Brown–York value $R(1-R\kappa)$ in the time-symmetric convex round case. It does not retain the Misner–Sharp equality of #12352 in general.
 
 **Boundary of the statement.** The signed formula applies to all the indicated spin fillings for positivity under the energy constraint. Its flat assertion above uses an achronal Minkowski region. Formula (5) is the version with the unrestricted flat assertion and only the stated nonnegative-mass test.
 
@@ -169,7 +169,7 @@ near zero. At zero $8\pi\rho=3/L_0^2$, $8\pi p=1/L_0^2$ by the warped product cu
 $$
  \delta H=-(\Delta+2/L_0^2)Y=4Y/L_0^2.
 $$
-Both $A$ and $B$ change sign on the **same** deformed sphere. The original #12352 rule cannot be used in either time orientation there. Positivity of the signed rule now follows from §3. We do not assert holomorphic failure for every deformation.
+Both $A$ and $B$ change sign on the **same** deformed sphere. The original #12352 rule cannot be used in either time orientation there. The sign follows for the signed rule from §3 and for (5) from §5. The [strong-field checks](scope.md) show why (5) retains the stated values on both the undeformed equator and the evolving torus. We do not assert holomorphic failure for every deformation.
 
 **An open family with no holomorphic solution.** Take a solid torus, $0\le t\le t_0$, $x_0=\cos t_0=1/5$, both angles of period $2\pi$, and
 $$

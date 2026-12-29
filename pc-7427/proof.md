@@ -1,6 +1,6 @@
 # Finite-power capacity with quadratic dispersion, distributed spectral filtering and Kerr interaction
 
-Physics Commons · PC-7427 · Proposed theorem
+Physics Commons · PC-7427 · Partial result for fixed positive spectral filtering and the noise and observation model below. The achievable and converse limits coincide for this channel.
 
 ## 1. The physical channel and the answer
 
@@ -126,11 +126,11 @@ $$
 $$
  \mathbb E\|V\|_{L^2(I_i)}^2 \le C(M_i+M_i^\theta).             \tag{11}
 $$
-For $M_i\ge1$ this follows from (7). For $0<M_i<1$ put $l=\log(1/M_i)$ and $R=2\sqrt{C_0 l}$ when $l$ is large. Both the local squared discrepancy and the weighted initial energy for $J$ are at most $e^{R+1-l}$. Put $M=\eta l$ where $0<\eta\le1$ and $6|\gamma|B\eta\le1/8$. Then (9) at the indicated $\lambda$ bounds the good contribution by a constant times
+For $M_i\ge1$ this follows from (7). For $0<M_i<1$ put $l=\log(1/M_i)$ and $R=\sqrt{C_0 l}$ when $l$ is large. With $\lambda=R/(2C_0)$ this gives $C_0\lambda^2=l/4$ and $\lambda R=l/2$. Both the local squared discrepancy and the weighted initial energy for $J$ are at most $e^{R+1-l}$. Put $M=\eta l$ where $0<\eta\le1$ and $6|\gamma|B\eta\le1/8$. Then (9) at the indicated $\lambda$ bounds the good contribution by a constant times
 $$
  e^{l/4+l/8}\big[e^{R+1-l}+2 C_0\eta l e^{-l/2}\big].
 $$
-For example this is $O(e^{-l/16})$ once $R+1\le l/4$. By (7) the exceptional probability is at most $2e^{-\eta l/(8e^{c_*+1}(1+2v))}$ once $4e^{c_*+1}(1+v(2R+5))\le\eta l/2$. The single-cell fourth moment is bounded independently of $l$ by (7). Cauchy–Schwarz proves (11) with $\theta$ the smaller of $1/16$ and $\eta/(16e^{c_*+1}(1+2v))$, extending over the bounded gap by (7). All large-$l$ cutoffs here can be obtained by solving quadratic inequalities in $\sqrt l$ or bounding $l e^{-l/16}\le16$. Zero is exact.
+Once $R+1\le l/4$ this is at most $e^{-3l/8}+2C_0\eta l e^{-l/8}=O(e^{-l/16})$. By (7) the exceptional probability is at most $2e^{-\eta l/(8e^{c_*+1}(1+2v))}$ once $4e^{c_*+1}(1+v(2R+5))\le\eta l/2$. The single-cell fourth moment is bounded independently of $l$ by (7). Cauchy–Schwarz proves (11) with $\theta$ the smaller of $1/16$ and $\eta/(16e^{c_*+1}(1+2v))$, extending over the bounded gap by (7). All large-$l$ cutoffs here can be obtained by solving quadratic inequalities in $\sqrt l$ or bounding $l e^{-l/16}\le16$. Zero is exact.
 
 In sums of deterministic tests against $V$, a row bounded on $I_i$ by $C/(1+|i-j|)$ has a tail **outside** $[-Kn,(K+1)n]$ of root mean square at most
 $$

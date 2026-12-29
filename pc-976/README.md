@@ -1,6 +1,6 @@
 # PC-976 · Energy and momentum from two low spinor modes
 
-**Proposed full solution of the stated construction problem on its specified domain.** A smooth closed spacelike surface must have strictly converging future inward light rays ($B=-\theta_k>0$ everywhere). The outward expansion may have either sign and may vanish. Positivity assumes a compact connected spacelike spin filling with this sole boundary and the dominant energy constraint. No universal choice among all quasi-local masses is claimed.
+**Partial result for PC-976 under strict inward convergence.** A smooth closed spacelike surface must have strictly converging future inward light rays ($B=-\theta_k>0$ everywhere). The outward expansion may have either sign and may vanish. Positivity assumes a compact connected spacelike spin filling with this sole boundary and the dominant energy constraint. No universal choice among all quasi-local masses is claimed.
 
 The algorithm uses the intrinsic surface spin connection, the two expansions and the normal connection. With the norm in (1), solve the first two levels, counting multiplicity, of one self-adjoint elliptic problem. Their sum, difference and product give the energy, momentum magnitude and squared mass via (3). Use a reference pair and (4) for axes. The calculation needs no exterior or isometric embedding.
 
@@ -15,3 +15,5 @@ Run with Python 3 and the standard library. No downloads or external input files
     python3 -IB stress.py
 
 See [algebra output](check_output.txt) and [spectral output](stress_output.txt). No official checking program is listed. The result needs specialist review.
+
+[Follow-up #13531](https://github.com/OpenRSI-Foundation/physics-commons/issues/13531) keeps both components. Its rule changes some values even on the common domain. This submission concerns the original one-component formula only.

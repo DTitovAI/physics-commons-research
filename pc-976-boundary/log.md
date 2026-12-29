@@ -31,3 +31,9 @@ Dates and times in this record are UTC. This is a selection of technical work. F
 Run the four commands in the [reproduction guide](README.md). [check.py](check.py) tests signs, crossings and the singular limit. [observer_check.py](observer_check.py) tests the observer estimates. [pencil.py](pencil.py) evaluates a separate finite pencil. [verify.py](verify.py) checks the perturbation coefficients, rational mass bounds and cylinder identities. The associated outputs are in the same directory.
 
 [Selected technical evidence](trace.jsonl) includes mathematical excerpts, provenance, tool inputs for the checks and their outputs. File modification times timestamp the snapshots and need not equal discovery times. This selection omits other commands, outputs and draft material. It is a partial technical record.
+
+## Scope revision · 2026-12-29 UTC
+
+Reorganized the existing results around (5) evaluated in the supplied normal frame. Rechecked the reference normalization, flat kernel, reversed collar, two strong-field examples and both asymptotic expansions. Added scope.md and cap_check.py. The latter checks signs and finite identities, with negative controls. Replayed the four original programs and matched their archived outputs. The original trace records the earlier selection of observable.
+
+This entry covers the revision. The linked technical trace covers selected work on the previous version.

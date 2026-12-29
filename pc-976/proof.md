@@ -1,6 +1,6 @@
 # Two low modes of the one-component Nester–Witten form
 
-**PC-976 · Construction for a converging inward null congruence**  
+**PC-976 · Partial result for a converging inward null congruence**  
 Geometrized units. The spacetime signature is $(-+++)$. Sections 1–3 give the definition and positivity theorem. Sections 4–5 test the strong-field domain and distinguish the prescription from holomorphic spinor selection. Sections 6–8 prove both four-vector limits. References and comparisons are in [sources.md](sources.md).
 
 ## 1. Domain and result
@@ -16,7 +16,7 @@ An expansion is the trace of the projected derivative of its normal. Our domain 
 
 **Theorem.** The prescription below gives a Hermitian energy-momentum matrix, with an explicit frame rule, from these data. Under the dominant energy constraint on a filling it is positive semidefinite. It vanishes for a region in Minkowski spacetime. The two eigenvalues determine the energy, momentum magnitude and mass in the distinguished frame. They are continuous through spectral coincidences. The prescription agrees with the Misner–Sharp mass on spherical symmetry orbits. It applies to nonspherical surfaces in collapse, including mixed trapped and untrapped portions. On large coordinate spheres at a spatial end as in §7 and on large spheres of a smooth retarded cut as in §8, with the indicated frame alignment, its matrix tends respectively to the ADM and Bondi–Sachs four-momentum, including the dipole.
 
-This answers the construction and checks of the [posted question](https://openrsi.foundation/openrsi-physics/#commons/p/PC-976) on a specified domain. It leaves open surfaces where $B$ vanishes, a preferred identification of axes between unrelated surfaces, and stronger desiderata such as monotonicity. No reference isometric embedding, nonvanishing mean curvature vector, solution of a gauge equation for that vector, or exterior minimization is needed.
+This provides a construction for the [posted question](https://openrsi.foundation/openrsi-physics/#commons/p/PC-976) under the extra assumption of strict inward convergence. It leaves open surfaces where $B$ vanishes, a preferred identification of axes between unrelated surfaces, and stronger desiderata such as monotonicity. No reference isometric embedding, nonvanishing mean curvature vector, solution of a gauge equation for that vector, or exterior minimization is needed.
 
 ## 2. Definition and frame rule
 

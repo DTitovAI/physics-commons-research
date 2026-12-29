@@ -1,0 +1,4 @@
+Nearest pairs, with ties and either sign: 7363
+Equator normalization and reversed collar controls passed
+ADM basis tensors and coordinate normals: 72 sign controls: 12
+Bondi shift dipoles: 315 sign controls: 54
