@@ -1,0 +1,9 @@
+2 2 checked 10 random decomposable witnesses
+Bell equality 1.5000000000000004
+3 3 checked 55 random decomposable witnesses
+Bell equality 1.5000000000000004
+3 4 checked 30 random decomposable witnesses
+Bell equality 1.5000000000000004
+5 5 checked 8 random decomposable witnesses
+Bell equality 1.5000000000000004
+Choi witness (mean purity and s) (0.33333333333333326, np.float64(0.8333333333333333))

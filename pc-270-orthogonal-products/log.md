@@ -1,0 +1,12 @@
+# Technical work log
+
+29 December 2026. All times UTC. This log summarizes the PC-270 calculation. The [selected technical records](trace.jsonl) are excerpts from the agent session. They include searches, trial calculations, drafts, selected program outputs and the checker attempt. The selection is incomplete. It omits other searches, work on different statements, some commands and edits, and private details. Redactions of local paths and identifiers are marked where applicable.
+
+- 18:28–18:36. Read Yu's proof and compared the centered pair-product estimate with marginal bounds. Tested the three possible distributions of the lowest products over negative columns. The one-column case resisted the positive-definiteness argument for the other two.
+- 18:37–18:38. Tested how each candidate tail denominator changes the scalar root. A recursive row and column count suggested that at most 13 dimensions had to be left uncovered on a 25-dimensional space. The proof needs only two successive rank drops on one side, followed by three arbitrary rows. Twelve orthogonal products leave thirteen other slots. Removing three positive eigenvalues and the most negative one leaves nine. Trials using denominators smaller than the justified one were discarded.
+- 18:38–18:39. Searched for the first millionth above the zero of the scalar bound, checked the minors and compared rational tangent points. The choice $3/50$ gives a second route to the strict inequality. Earlier denominators fail at the proposed new bound.
+- 18:40–18:42. Checked the tensor indices on finite matrices, wrote the geometric proof and the marginal restriction, and tested the rank-drop argument on the convolution example. This example rules out assuming a third rank drop on any remaining triple of rows.
+- 18:45–18:48. Verified the PC-270 task and catalogue, checked the open and closed solution texts for overlap and compared the two pinned versions of Yu's proof. Added the weighted projection and nine-term tangent lemmas to the Lean checks. Lean compiled all four lemmas. The unmodified official checker stopped at its environment check. See [output](check_output.txt).
+- 18:49. Replayed the scalar proof with rational arithmetic, checked the effect of replacing the denominator by 15 and of lowering the candidate upper bound by one millionth. Repeated the matrix diagnostics. See [instructions](README.md) for the precise limits of both checks.
+
+No result for the full open problem or independent verification of the present advance is claimed.
