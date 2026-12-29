@@ -1,0 +1,63 @@
+check.py (Python 3.9.6)
+error budget 0
+  bare gap 5.71856625 > 5.7185
+  crossing deficit 2.06672733 > 2.0667
+  lower bound on G if J=7 0.27429347 > .2742
+  with extra overlap bound 4.74796999 > 4.7479
+  binding difference if H=7 12.22327206 > 12.2232
+  lower bound on -G if H=7 6.49561142 > 6.4956
+error budget .05
+  bare gap 5.57153480 > 5.5715
+  crossing deficit 1.93974320 > 1.9397
+  lower bound on G if J=7 0.01304435 > .0130
+  with extra overlap bound 4.60824118 > 4.6082
+  binding difference if H=7 11.94318291 > 11.9431
+  lower bound on -G if H=7 6.36278755 > 6.3627
+loss of the general positive margin confirmed at either 0.10 meV or r=0.16
+example G 7.013883 eps(7,9 for n=2 then n=3) [0.000684, 0.086164, 0.031682, -0.023522]
+example G -9.086117 eps(7,9 for n=2 then n=3) [0.032121, 0.047981, -0.001258, -0.018042]
+pressure mismatches 0.1 and 2.5, H=7 floor 1.1 under box assumption
+
+limits.py (Python 3.9.6)
+H=7 0 b 12.223272062 within 1e-8 of analytic floor
+H=7 0 -G 6.495611419 within 1e-8 of analytic floor
+H=7 .05 b 11.943182908 within 1e-8 of analytic floor
+H=7 .05 -G 6.362787550 within 1e-8 of analytic floor
+J=7 0 .15 G 0.274293473
+J=7 .05 .15 G 0.013044353
+J=7 .10 .15 G -0.248204767
+J=7 0 .16 G -0.498106366
+
+witness.py (Python 3.9.6)
+in-plane 3375.38 3377.35 3381.501017 3391.70 within 1e-05 meV each
+axial 3375.04 3375.23 3421.30 3432.30 within 1e-05 meV each
+nominal two-pole reduced residues 5.262798957348134 0.23556669333995275
+ratio and powers 0.04476072433111756 0.002003522442646299 4.014102178187394e-06
+
+crosscheck.py (Python 3.12.14)
+numpy 2.3.5
+random Hermitian product checks 2000
+non-aligned updates violate the product bound as expected
+direct eigenvalue test [3375.3800002 3377.35      3381.5010169 3391.6999998]
+direct eigenvalue test [3375.0400002 3375.2300002 3421.3000003 3432.3000003]
+fixed-block feasible assignment, G interval 0 0 [5.05813 9.85187]
+fixed-block feasible assignment, G interval 1 1 [-11.37264  -6.5789 ]
+angular identity checked on 300 complex fields
+
+figures.py (Python 3.12.14)
+pdfplumber 0.11.9 numpy 2.3.5
+3b ticks, zero (pt) [399.959, 437.448, 475.028, 512.5165] 243.2745
+3b brackets (meV) [3377.7908 3380.2767 3381.8841 3397.1408]
+3b red peak meV, height pt (x200), outer dot centres above half height [3391.828    17.922  3383.396  3396.6527]
+dots in bracket 6 height range (pt) [0.8225 3.886 ]
+dots in bracket 43 height range (pt) [ 7.9095 17.922 ]
+4a points per window 256 midline contrasts (pt) [81.43982 58.01311 47.93271 32.2728  10.96239  1.82149  0.11246]
+quartic residual pt, fractional rescaling floor [2.228754 0.070983]
+4a points per window 1024 midline contrasts (pt) [81.43968 58.01296 47.93263 32.27281 10.96237  1.8215   0.11246]
+quartic residual pt, fractional rescaling floor [2.228763 0.070983]
+negative delay contrasts (pt) [31.4709  17.87499 15.3869  12.05631  3.62073  0.48749  0.18025]
+negative delay residual (pt) 1.232413
+central ambiguity allowance, excess (pt) [1.553893 0.674871]
+negative ambiguity allowance, excess (pt) [0.59927  0.633143]
+90/0 contrast ratio 0.001381
+90/0 contrast ratio 0.005727

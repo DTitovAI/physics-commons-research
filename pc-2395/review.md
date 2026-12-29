@@ -1,0 +1,16 @@
+# Internal checks and limits of inference
+
+## What would disprove the inference?
+
+* A lower mode misassigned to the wrong representation, especially a longitudinal line mistaken for an axial transverse line, invalidates the bare-parent step.
+* The common update direction is substantive. The independent-direction example at the end of Section 2 breaks the product inequality while keeping the three in-plane energies. The algebraic step with the common direction can be checked another way. Compress to the two bare states. In the basis consisting of their dark vector and its orthogonal complement the compression of $T$ has top-left entry $m$ and squared off-diagonal $(m-d)(f-m)$. Its first eigenvalue is at least $t$ and its second at least $u$. Also, the compression's first eigenvalue can exceed $t$, so *compression interlacing alone does not give the product bound*. Keeping the full norm of $Tw$ avoids that error.
+* A second direct verification of (1) uses the spectral measure of $w$ for $T$. With mean $m$, put $s_j=\lambda_j-t$ and weights $\pi_j$. Each $s_j$ is zero or at least $u-t$. Hence $\sum\pi_js_j^2\ge(u-t)(m-t)$. Subtracting $(m-t)^2$ recovers the variance bound in arbitrary dimension. Extra modes **below** the designated second mode can spoil this step.
+* Dropping the excited-series labels permits two solutions of the energy constraints. The different signs in Section 6 are intentional. A vote among literature labels does not exclude the second solution. The bright and axial 1s data do not by themselves constrain the binding difference to the required precision.
+* Increasing the error or the Rydberg tolerance can reverse the conclusion even with the lower line tagged 7. The extremal constructions do not require oscillator amplitudes consistent with all available experimental information. Their purpose is to test a specified set of inequalities.
+* The apparent angular discrepancy is conditional on a common gain, pulse family, delay axis and the cubic response. The drawing alone cannot tell whether a calibration or a physical contribution is responsible. The all-pass example establishes a transfer-function ambiguity only.
+
+## Verification
+
+[check.py](check.py) uses rational arithmetic and integer root enclosures for the scalar inequalities. [limits.py](limits.py) builds limiting configurations and tests near-endpoints by independent determinant equalities. [witness.py](witness.py) tests signs for eight mode energies without taking eigenvalues numerically. [crosscheck.py](crosscheck.py) computes the same eight energies by direct diagonalization, intersects the two binding intervals in each of the four assignments, tests 2,000 larger and smaller matrices and checks the angular identity independently. For the fixed optical example the allowed $G$ intervals in meV are approximately $[5.058,9.852]$ and $[-11.373,-6.579]$. The crossing assignments have empty intersections. The numerical simulations support the algebra but do not replace it. [figures.py](figures.py) is a separate check against the published drawing.
+
+This is an internal review of a model and its implications. There is no new sample, independent experimental verification, official program verdict, or independent referee report on this analysis.

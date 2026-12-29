@@ -1,0 +1,14 @@
+# Technical record
+
+All times below are UTC on 2026-12-29. Times refer to saved technical events. The record is selective.
+
+* 16:18–16:19. Compared the two optical readings [H] and [W], checked the public PC-2395 card and submission metadata, and obtained the papers listed in [sources](sources.md). The primary inputs for the proof are the Table III entries of [W]. Its Table V helped check how the line assignments had been used.
+* 16:22–16:25. Inspected the original vector paths of [H]. The exploratory geometry and invariants runs used a coarse time grid. A spectral maximum fell within the broad second bracket. An estimate from filled paths for the black curve was sensitive to the closing edge and was discarded. A common-scale quartic angle test gave a discrepancy. The final drawing test uses only the weak spectral dots, bracket markers and seven delay strokes, and defines finite sampling rules for them.
+* 16:26–16:28. Tested residues, two polarization blocks, and binding intervals with both possible assignments. At nominal energies the assignments with opposite orders at $n=2$ and $n=3$ gave empty intervals for the sample block. The analytic proof removes the need to fix that block.
+* 16:29–16:31. Tested the stroke widths and scalar budgets. The first axial forward check failed because the effective coefficient for the unit axial vector was halved. With the full sum of residues the forward polynomial tests pass. A preliminary interval calculation varied the shared longitudinal energy twice. Minimizing its product at a single endpoint sharpened the necessary binding difference from a conservative 11.867 to 11.943 meV.
+* 16:31–16:34. Tested sharpness and revised the two endpoint sign labels in a test assertion. For a binding of $9(E-D)/(8+r)$ the deviation is $-r$. Captured the proof and the separate optical derivation. Checked the blocks by eigendecomposition, the assignment intersections, and higher-dimensional examples with a fixed seed.
+* 16:35–16:36. Repeated the read-only comparison of the catalogue and submitted issue titles and bodies. Three keyword hits concerned different questions. No direct earlier submission was identified. No independent grade or verification is claimed.
+
+## Replay
+
+Run `python3 -B check.py`, `python3 -B limits.py`, `python3 -B witness.py`, `python3 -B crosscheck.py` and `python3 -B figures.py path/to/JAP111-9_093522.pdf` as described in the [README](README.md). [checks.txt](checks.txt) contains the final output. The early diagnostic scripts in [trace.jsonl](trace.jsonl) are included for provenance only. The trace contains selected UTC-stamped source metadata, input scripts, results including failed checks, proof snapshots and final verification records. Personal details are excluded and local input paths are replaced by a basename where flagged. Some queries, executions, edits, notes and intermediate outputs are omitted. This is a partial technical record.
