@@ -4,3 +4,4 @@ two-sided Schur brackets: 192 wrong-sign detections: 640
 sharp window tests: 9 ordered tied pairs retained: 10
 finite-choice prefixes checked: 12
 one-eighth squeeze: order, multiplicities and forbidden differences OK
+section 10: integral of S upper bound 1012707/2097152 GOE tent integral exceeds 185/7056

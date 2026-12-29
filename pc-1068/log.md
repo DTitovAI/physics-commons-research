@@ -8,3 +8,10 @@
 - 20:24–20:25. Rechecked the shifts on both sides of zero by integration of the Schur derivative and assessed the missing zero-coupling limit. Reviewed the stated scope and limitations.
 
 The [technical record](trace.jsonl) is a selected event log with UTC timestamps. It includes intermediate drafts, public reference metadata, selected comparison results, code and test outputs. Some searches, commands, intermediate edits and outputs are omitted. Earlier drafts can contain superseded estimates. The final [proof](proof.md) and [review](review.md) take precedence.
+
+## Scope clarification · 2026-12-29 UTC
+
+- Checked the public problem and the earlier pinned text against the fixed-system and unperturbed questions. The two generators already compared in §10 are now the starting point. The new wording concerns the origin of the pair law under a nonlocal coupling.
+- Verified the applicability of [Bonthonneau, Theorem 1](https://arxiv.org/pdf/1603.05697#page=1) on a fixed flat two-torus. Bracketing the counting function allows multiplicities. The control uses Theorem 1 of this note on one base at a time.
+- Checked the cut of the comparison Jacobi matrix, the distance of the tent support from integers and the sign of the GOE integral in §10. Repeated the original internal tests and the registered checker with the commands above. The original test outputs recur, with one additional rational bound in the internal tests. These checks cover the clarification and finite examples. The proof of the high-energy limit still requires mathematical review.
+- The selected event log covers the original derivation. The present entry records the scope revision separately.

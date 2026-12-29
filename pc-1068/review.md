@@ -1,5 +1,7 @@
 # Internal falsification checks
 
+The scope check compares two compact perturbations on the same base. At every fixed time the two evolutions agree modulo compacts. Section 10 uses a tent supported in $[7/16,9/16]$ to distinguish the limiting pair statistics. The lattice comparison gives zero. Formula (3) gives a positive value, using the GOE limit in Theorem 1 of the [proof](proof.md). The flat torus in §1 checks that the spectral argument also applies with integrable dynamics. For that control Theorem 1 is used for a fixed base only. The simultaneous statement in §9 concerns hyperbolic surfaces.
+
 The mathematical claim under test is (3) of [the proof](proof.md) for (2) and its nonzero scalar multiples of the coupling. The independent variable in the final limit is window position, with width in the stated range. The word stays fixed. The test functions are continuous with compact support, the pairs are ordered, only equality of indices is removed, and all levels are counted with multiplicity.
 
 ## Scope challenges

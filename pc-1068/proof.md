@@ -1,8 +1,8 @@
-# Microscopic GOE pairs for one compactly perturbed wave generator
+# Fixed-time propagation modulo compact operators does not determine microscopic pair statistics
 
-**Scope.** Partial result for [Physics Commons PC-1068](https://openrsi.foundation/openrsi-physics/#commons/p/PC-1068). We give a fixed-system existence theorem in a class with a **nonlocal coupling in a real energy basis**. The classical limit here means propagation of order-zero observables modulo compacts at fixed times. This distinction is essential. The theorem does not give the statistics of the scalar Laplacian, nor a dynamical criterion for the usual BGS conjecture.
+**Partial result for [PC-1068](https://openrsi.foundation/openrsi-physics/commons/p/PC-001068/).** On one and the same surface, two wave generators give the same propagation of order-zero observables modulo compact operators at every fixed time. Their squared positive frequencies have different microscopic pair statistics. A nonlocal coupling in the ordered energy basis produces the Gaussian orthogonal ensemble (GOE) pair limit. A comparison generator has squared levels $i+o(1)$. Section 10 separates the limits with one continuous test. This leaves the Bohigas–Giannoni–Schmit conjecture for the unperturbed scalar Laplacian open.
 
-**Main conclusions.** Theorem 1 below gives the microscopic pair limit. Section 9 obtains a common array across all closed orientable hyperbolic surfaces and all fixed nonzero coupling strengths. Section 11 proves a sharp norm-only stability scale for the limit and checks why it cannot remove the coupling here.
+**Mechanism and scope.** Theorem 1 obtains the pair limit from the coupling. Even an integrable flat torus meets its spectral hypothesis, as checked below. Section 9 obtains a common array across all closed orientable hyperbolic surfaces and all fixed nonzero coupling strengths. Section 11 proves a sharp norm-only stability scale for the limit and checks why it cannot remove the coupling here.
 
 ## 1. The result and the mechanism
 
@@ -45,7 +45,9 @@ $$
 $$
 is compact. Finite-rank approximation to $K$ gives norm continuity of the integrand. Thus conjugation of any order-zero pseudodifferential observable by the two groups agrees modulo compacts. By the classical Egorov theorem [Z] for the half-wave group this gives the same geodesic flow, with time scaled by $\sqrt{A/(4\pi)}$, an Anosov K-flow. In particular the difference on high spectral tails tends to zero in operator norm for each fixed time. This argument makes no assertion at the Heisenberg time. It requires no symbol expansion of $K$.
 
-Conjugation in the real basis is an antiunitary of square $+1$. Every bounded operator commuting with both $P$ and $K$ is scalar. Indeed for two consecutive distinct eigenspaces of $P$ of dimensions $a,b$, write $U,V$ for the compressions of $K$, $C$ for its $a$ by $b$ block between them. The $ab$ matrices
+**Integrable control.** Fix a flat two-torus of area $A$ and use the same normalization for $P$. Its geodesic flow conserves both momentum components. Curvature zero meets the hypotheses of [B], so $N_P(r)=r^2+O(r/\log r)$. For $r_\pm=s_i\pm C/\log(3+s_i)$, the main term differs from $i$ by $\pm 2Cs_i/\log(3+s_i)+O((\log s_i)^{-2})$. With $C$ sufficiently large this dominates the remainder for all large $i$, giving $N_P(r_-)<i\le N_P(r_+)$, including repeated frequencies. Thus (1) holds. Theorem 1 applies to the coupled operator for this fixed torus as well. On each base the compact perturbations preserve that base's fixed-time propagation modulo compacts. No GOE law for the free torus follows.
+
+**Common symmetries.** Conjugation in the real basis is an antiunitary of square $+1$. Every bounded operator commuting with both $P$ and $K$ is scalar. Indeed for two consecutive distinct eigenspaces of $P$ of dimensions $a,b$, write $U,V$ for the compressions of $K$, $C$ for its $a$ by $b$ block between them. The $ab$ matrices
 $$
  U^l C V^h,\qquad 0\le l<a,\quad 0\le h<b
 $$
@@ -323,7 +325,7 @@ using Lipschitz continuity and even counting all pairs. The centered averages an
 
 Finally in each genus at least two the marked hyperbolic metrics modulo diffeomorphisms isotopic to the identity admit smooth local slices of real dimension $6\,\mathrm{genus}-6$ [DW]. Take countably many compact coordinate boxes inside the slices covering the space. Two nearby metrics in one box, their volume forms and inverse forms are comparable with relative error $O(|y-y'|)$ by smooth dependence and compactness. The Rayleigh quotient and min-max give the same relative bounds on all positive Laplace eigenvalues, including through multiplicities. Comparison on the whole box to a reference metric gives $p_i=O(1+s_i)$ uniformly, and thus (16) after taking square roots. Area is fixed within the genus by Gauss–Bonnet. Apply [B] pointwise. Any real orthonormal eigenbasis with the same ordering gives the same numerical matrices and the symmetry proof of Section 1 is unchanged under nonzero scaling.
 
-## 10. What the hypotheses control
+## 10. Same propagation modulo compacts, different pair statistics
 
 On each surface the same array works down to arbitrarily small **fixed** nonzero coupling. There is no uniformity at $\theta=0$. For these words, finite shell bandwidth and (4) also imply
 $$
@@ -334,7 +336,18 @@ for large $r$, by Duhamel since the initial spectral projection commutes with th
 
 Formula (3) suppresses a macroscopic coincidence term even when the base had degeneracies. Indeed test by a nonnegative tent of height one at zero and let its support shrink **after** the high-energy limit. The ordered distinct-index coincidence count is $o(L)$. The spectral mixing condition bypasses rather than rules out arithmetic length multiplicities of the underlying metric.
 
-There is a useful control example showing exactly how little the classical-limit hypothesis alone enforces. In the very same basis set $H_{\rm c}=\operatorname{diag}(s_i)+\pi J$. This is another compact perturbation of $P$ by (1), and has the same geometric symmetry test (use the compressions of $H_{\rm c}$ in the polynomial argument). Its ordered positive squared levels at high index are $i+o(1)$ in the original indexing. Indeed cut the Jacobi term to its first $\lfloor i/2\rfloor$ rows and columns, omitting the bridge. The error in norm is $O(i^{-6})$ and the retained low block lies below $s_i$ for large $i$. Min-max proves the assertion. Hence a nonnegative continuous test supported strictly inside $(0,1)$ and positive near $1/2$ gives zero eventually, unlike (3). Increasing the precision of fixed-time propagation alone cannot justify simply dropping a compact term on the level-spacing scale.
+**A test distinguishing the two generators on the same surface.** In the basis used for (2), take $H_{\rm c}=\operatorname{diag}(s_i)+\pi J$. By (1) the diagonal difference from $P$ tends to zero and $J$ is compact. The Duhamel argument of §1 applies to both $H_{\rm c}$ and $H$. Thus their fixed-time conjugations agree modulo compacts. The common symmetry test of §1 also applies to $P,H_{\rm c}$, since the $s_i$ are algebraic and the leading Jacobi term is unchanged.
+
+Truncate $J$ to its first $\lfloor i/2\rfloor$ rows and columns, dropping the bridge. The omitted tridiagonal part has norm $O(i^{-6})$ by the row sums. The retained finite block of $H_{\rm c}$ lies below $s_i$ for large $i$, since its top is at most $\sqrt{\lfloor i/2\rfloor}+\pi\|J\|$. The tail is diagonal. By min-max, the $i$th eigenvalue in the original numbering is $s_i+O(i^{-6})$. Its square is $i+O(i^{-11/2})$.
+
+Use $g(v)=(1-16|v-1/2|)_+$ in (3). Its support $[7/16,9/16]$ stays away from every integer. Once both squared levels of $H_{\rm c}$ are high enough, their difference lies within $1/4$ of an integer. Every summand then vanishes, uniformly in the window width.
+
+For $H$ from Theorem 1 the integral in (3) is strictly positive. On the support, $0<S(v)<16/21$ and $S'(v)<0$ because $\sin x-x\cos x$ has derivative $x\sin x>0$ for $0<x<\pi$. To check the sign of the remaining factor put $b=9/16$. The alternating Taylor bound through degree five for $\sin x$, valid here since $0\le x\le\pi b<2$, gives
+$$
+ \int_0^v S(w)\,dw\le b-\frac{\pi^2 b^3}{18}+\frac{\pi^4 b^5}{600}
+ < b-\frac{b^3}{2}+\frac{b^5}{6}<\frac12.
+$$
+Here $3<\pi$ and $\pi^2<10$. Thus $R(v)>1-(16/21)^2>0$ on the support, and $g$ has integral $1/16$. The two pair limits differ even though the fixed-time propagation agrees modulo compacts.
 
 The proof therefore supplies microscopic statistics under a specific energy-basis mixing condition. It leaves open a criterion in terms of the underlying classical dynamics or natural local Hamiltonians, the unperturbed surface case, other symmetry classes, and shorter windows outside the theorem.
 

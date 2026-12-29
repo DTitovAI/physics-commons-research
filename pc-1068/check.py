@@ -101,6 +101,19 @@ def endpoint():
     assert any(F(2,5)<a-b<F(3,5) for a,b in product(levels,levels))
     print("one-eighth squeeze: order, multiplicities and forbidden differences OK")
 
+def scope_test():
+    # The support is disjoint from every 1/4-neighborhood of an integer.
+    h = F(1,16)
+    a, b = F(1,2)-h, F(1,2)+h
+    assert a > F(1,4) and b < F(3,4)
+    # 3 < pi < 22/7 and pi^2 < 10.
+    assert F(22,7)**2 < 10 and F(22,7)*b < 2
+    upper = b - b**3/2 + b**5/6
+    assert upper < F(1,2)
+    lower = (1-1/(3*a)**2)*h
+    assert lower == F(185,7056) > 0
+    print("section 10: integral of S upper bound", upper, "GOE tent integral exceeds", lower)
+
 if __name__=="__main__":
     assert __debug__
     moments()
@@ -108,3 +121,4 @@ if __name__=="__main__":
     grid()
     choice()
     endpoint()
+    scope_test()
