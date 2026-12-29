@@ -1,0 +1,15 @@
+pooled 4 120 and larger
+p 4 fixed-family boxes 700
+p 5 fixed-family boxes 16
+pooled 6 60 and larger
+p 6 fixed-family boxes 187
+p 7 fixed-family boxes 10
+pooled 8 48 and larger
+p 8 fixed-family boxes 139
+p 9 fixed-family boxes 10
+pooled 10 48 and larger
+p 10 fixed-family boxes 155
+p 11 fixed-family boxes 9
+pooled 12 48 and larger
+p 12 fixed-family boxes 131
+certified boxes 1362 all
