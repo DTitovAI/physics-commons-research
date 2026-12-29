@@ -1,0 +1,42 @@
+zero filtering
+p 9/250 v=sigma^2 1/1000 slabs 4096 max box attempts 28
+g <= 0.002516126172015228130284 y <= 0.001035810889651388303880 j <= 0.002282923773199458864836
+scale 93/100 distortion <= 0.003099319109075496744298 strict lower in bits 353/100
+zero filtering
+p 2/125 v=sigma^2 1/10000 slabs 4096 max box attempts 25
+g <= 0.000436533955834135804605 y <= 0.000102818429998391614542 j <= 0.000225994876403035261900
+scale 123/125 distortion <= 0.000321726158380586697710 strict lower in bits 563/100
+positive filtering
+p 9/250 v=sigma^2 1/1000 slabs 4096 max box attempts 28
+g <= 0.002534836713282713870539 y <= 0.001058835128438774830851 j <= 0.002309297334912061843489
+scale 93/100 distortion <= 0.003131568711468217514445 strict lower in bits 347/100
+positive filtering
+p 2/125 v=sigma^2 1/10000 slabs 4096 max box attempts 25
+g <= 0.000439102542202540788687 y <= 0.000105062299899274782715 j <= 0.000228549585904348962819
+scale 123/125 distortion <= 0.000324820039420546046081 strict lower in bits 557/100
+zero filtering
+pass 9/250 1/1000 j upper 0.0022839618927558834968050014770889177078784840 distortion upper 0.0031002845602629716520286513736926934683269902 rate > 3.53
+zero filtering
+pass 2/125 1/10000 j upper 0.00022615065947251878732587622995776387173926190 distortion upper 0.00032187944892095848672866221027843964979143371 rate > 5.63
+positive filtering
+pass 9/250 1/1000 j upper 0.0023104421476114051765988878144888031530209462 distortion upper 0.0031326333872786068142369656674745869323094800 rate > 3.47
+positive filtering
+pass 2/125 1/10000 j upper 0.00022871661620523136730053162954148199395695135 distortion upper 0.00032498439723661433209038979013548494872030680 rate > 5.57
+15 formal local laws, weight checks and the positive energy at order 2 passed
+both Euler tests detect the altered mixed coefficient
+flux and commutator relative exponents -1/4 -3/20 -17/40 -5/4
+logarithmic locality margin 1/20
+two filtered distortion and determinant tests passed
+151 periodic moment tests and rounded rate checks passed
+kernel squared row errors 31 interior 0.0070819 0.0699817 edge 0.111601 0.7378493
+kernel squared row errors 127 interior 0.0017289 0.0170645 edge 0.1178276 0.7902445
+kernel squared row errors 511 interior 0.0004297 0.0042408 edge 0.1201726 0.81115
+kernel squared row errors 2047 interior 0.0001073 0.0010586 edge 0.120961 0.8183725
+LP exact primal/dual, exhaustive and random test comparisons 224
+Three-input exclusion channel at zero error: LP 3/2, ordinary size 1
+Threshold ratios and information spectrum 56
+Finite omitted-coordinate checks 16
+Energy converse thresholds below 9.97 and 13.29 bits
+Exact signed sinc residual and energy checks 84
+Localization, flux, far-field, deletion and mesh exponent checks passed
+Noise variance and finite sinc column checks passed
