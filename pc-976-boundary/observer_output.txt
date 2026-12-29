@@ -1,0 +1,9 @@
+Enclosures (lower numerator, upper numerator, denominator)
+Mean cosh (1811158145143, 1811158145144, 1000000000000) unweighted energy / M (552132900531, 552132900532, 1000000000000)
+Direct midpoints (floating) 1.8111581452
+Torus w and w/2 (280604604490, 280604604491, 1000000000000) (282273696020, 282273696021, 1000000000000)
+Unit sphere fixed, boosted, reduced 1/2 (443000468164, 443000468165, 1000000000000) 1/2
+Two independent frame inputs, periodic grids 16..256, max error < 1e-9 True
+Exact Gram determinants, two methods 729 constant exp(f)=2 25/16 dipole coefficient 2/3
+Weighted shear and gauge invariance at 68 scales passed
+Checks passed

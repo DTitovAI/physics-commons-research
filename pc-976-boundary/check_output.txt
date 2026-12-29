@@ -1,0 +1,11 @@
+DEC margins 23/576 47/576
+Round shifts tested 65, shells tested 7, reversed flat collar (-2, 2, [2, 2])
+Three smallest torus frequencies squared [(Fraction(25, 96), -1, 0), (Fraction(25, 96), 0, 0), (Fraction(121, 96), -1, -1)]
+Boost determinant tests 588
+Shift terms and opposite-sign residual -1/3 1/3 -2/3
+Reference sign checks 8
+Schur inertia cases including singular matrices 1280 52
+Level brackets 240
+At n=12 exponential bound < 1/160000, upper expression (C3) < 115/1000000
+Boosted level bracket (443/1000,444/1000) versus 1/2
+All internal checks passed

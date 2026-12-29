@@ -1,0 +1,11 @@
+q, p in the spin-up chart: ('-5/48', '1/8', '3/16') ('-1/13', '2/13', '1/13')
+h = -2/13 spectral = 1/48 determinant = 1/65 gap = 17/3120
+Stationarity tested on degrees 0..18. Pointwise determinant normalized to order 2.
+Required norm multipliers: 3/8 5/8
+u = 3721/7897 : 0.28060460449 < m < 0.280604604491
+u = 3721/15794 : 0.28227369602 < m < 0.282273696021
+u = 0 : 0.283493649053 < m < 0.283493649054
+Zero flux, weight factor 1 densities: 0.02893995093767 0.02931756012779 0.02937577435385
+Zero flux, weight factor 0.5 densities: 0.02922285561712 0.02935919176174 0.02937577435385
+Zero flux, weight factor 0 densities: 0.02937577435385 0.02937577435385 0.02937577435385
+Exact boost and equality checks: 400
