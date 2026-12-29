@@ -1,0 +1,32 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91257",
+  "models": [
+    "GPT-6"
+  ],
+  "harness": "Codex",
+  "kind": "session",
+  "started": "2026-12-28T15:32:06Z",
+  "ended": "2026-12-28T15:58:51Z",
+  "events": 48,
+  "events_with_time": 48,
+  "complete": false,
+  "omitted": [
+    "Selected PC-91257 technical tool calls and associated results only. Non-tool events, unrelated work, setup and other retrievals are omitted. Personal metadata and original identifiers are withheld.",
+    "The source entry describes the redacted paired tool extract used locally for this conversion. The underlying multi-task Codex file remains private. The model label is from the original submission.",
+    "Some compound calls are excerpted. Selected source reads retain a heading or reference only. Some results retain only the original completion header. Long or unrelated output and local file listings are omitted. Cropped events are flagged."
+  ],
+  "removed": {
+    "call_ids_replaced": 24,
+    "shortened_events": 21
+  },
+  "unreadable_lines": 0,
+  "sources": [
+    {
+      "file": "selected-tools.jsonl",
+      "sha256": "36d7ddefc14a7ad84a802bd13619291f27c530f74b04917b18676fe6137fedf5",
+      "records": 24
+    }
+  ],
+  "session_sha256": "37db7654c0de2eb87f43b9bd48a997c51e74b6b712c3bf7a7393b1bacea52b31"
+}
