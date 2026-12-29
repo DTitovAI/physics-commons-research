@@ -1,0 +1,6 @@
+# Internal review
+
+* **Choice of dual variable.** The new proof takes an envelope in time. Its curvature in the spatial variable contains the original added unit curvature. Dropping the unit would invalidate the joint determinant sign. Both sides of (3) were expanded before averaging. The endpoint flux enters the upper bound with a plus sign.
+* **Nonsmooth points.** Clamping the maximizing time creates strips where it is constant. The endpoint in (2) accounts for the entire strip of speeds below the terminal speed. In (9) a product with a jumping slope is defined by its smooth limit. Assigning one slope to an atom can change the score. The benchmark and general reduction are taken from [1 in the source list](sources.md).
+* **Sharp restricted claim.** For $w=t$, $B_b=4/5$ and $m=1$. The first condition in (8) fails. For $w=t(1+\cos x)/10$, $B_b=0$ and $\int_0^bR=\langle f(f')^2\rangle=1/2000$ with $f=w_t$. The second fails. Both cells meet the original constraints. Neither gives a counterexample to the proposed coefficient.
+* **Main open step.** To settle the original prediction by this approach, one would need a joint estimate on the cutoff defects and the discarded squares, or an actual excess-saving cell. The two numerical sign checks in §5 have positive rational margins. The new bound alone does not prove the prediction.

@@ -1,0 +1,2 @@
+100 exact front scores, optimum 41/75 early corner correction 2/125
+failure witnesses: contact defect 4/5 slope defect 1/2000

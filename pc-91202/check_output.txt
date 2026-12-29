@@ -1,0 +1,3 @@
+square expansion: 625 grid evaluations including the mean-zero remainder
+threshold 8/15 constant 2048/43875 tangent margin 6932089107721/7020000000000000000
+restricted sharp 41/75 unrestricted upper 14493/25000
