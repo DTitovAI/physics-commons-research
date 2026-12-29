@@ -1,0 +1,8 @@
+cutoff sums 32623 including 29 cutoffs with an extra tied mode
+L 300 max L*error 0.3810971, min half spread * sqrt(L) 0.4997748
+L 301 max L*error 0.3800703, min half spread * sqrt(L) 0.4979402
+L 302 max L*error 0.3803324, min half spread * sqrt(L) 0.4991144
+L 3000 max L*error 0.3071890, min half spread * sqrt(L) 0.5375588
+L 30000 max L*error 0.2856674, min half spread * sqrt(L) 0.5499970
+L 300000 max L*error 0.2788053, min half spread * sqrt(L) 0.5502360
+L 3000000 max L*error 0.2766544, min half spread * sqrt(L) 0.5510000

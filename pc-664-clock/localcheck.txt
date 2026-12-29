@@ -1,0 +1,13 @@
+L,w 5 0 M 300 vertices 6560 edges 8200 updates 2400 wraps 8 unrestricted collisions 1520
+L,w 5 1 M 565 vertices 12480 edges 15600 updates 4520 wraps 8 unrestricted collisions 2800
+L,w 5 2 M 310 vertices 6880 edges 8600 updates 2480 wraps 8 unrestricted collisions 1520
+L,w 6 0 M 738 vertices 30912 edges 46368 updates 11808 wraps 16 unrestricted collisions 8160
+L,w 6 1 M 2088 vertices 88128 edges 132192 updates 33408 wraps 16 unrestricted collisions 22752
+L,w 6 2 M 2100 vertices 88896 edges 133344 updates 33600 wraps 16 unrestricted collisions 22752
+L,w 6 3 M 756 vertices 32064 edges 48096 updates 12096 wraps 16 unrestricted collisions 8160
+L,w 7 0 M 1806 vertices 146944 edges 257152 updates 57792 wraps 32 unrestricted collisions 42112
+L,w 7 1 M 6937 vertices 567168 edges 992544 updates 221984 wraps 32 unrestricted collisions 160384
+L,w 7 2 M 10346 vertices 847616 edges 1483328 updates 331072 wraps 32 unrestricted collisions 238336
+L,w 7 3 M 6972 vertices 571648 edges 1000384 updates 223104 wraps 32 unrestricted collisions 160384
+L,w 7 4 M 1834 vertices 150528 edges 263424 updates 58688 wraps 32 unrestricted collisions 42112
+Total vertices, right hops, pointer updates: [2549824, 4389232, 992952]

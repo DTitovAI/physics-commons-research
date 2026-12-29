@@ -1,0 +1,24 @@
+L,w 5 0 all rooted scan identities 24
+L,w 5 1 all rooted scan identities 48
+L,w 5 2 all rooted scan identities 24
+L,w 6 0 all rooted scan identities 64
+L,w 6 1 all rooted scan identities 192
+L,w 6 2 all rooted scan identities 192
+L,w 6 3 all rooted scan identities 64
+L,w 7 0 all rooted scan identities 160
+L,w 7 1 all rooted scan identities 640
+L,w 7 2 all rooted scan identities 960
+L,w 7 3 all rooted scan identities 640
+L,w 7 4 all rooted scan identities 160
+all fixed-k real projections checked at L=7..13
+q=1 L 60 kinetic envelopes: -0.218247559 1.218247559
+q=1 L 600 kinetic envelopes: -0.217998081 1.217998081
+q=1 L 6000 kinetic envelopes: -0.217995587 1.217995587
+q=1 L 60000 kinetic envelopes: -0.217995562 1.217995562
+L 48 two energy densities and currents 0.4684507 -0.6362928 0.5315493 0.6362928
+L 480 two energy densities and currents 0.4992265 -0.6366238 0.5007735 0.6366238
+L 4800 two energy densities and currents 0.4998031 -0.6366198 0.5001969 0.6366198
+L 30 left/right rank buffers 323 318
+L 60 left/right rank buffers 621 618
+L 120 left/right rank buffers 1223 1218
+L 240 left/right rank buffers 2425 2418

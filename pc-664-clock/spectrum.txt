@@ -1,0 +1,5 @@
+L,w,J 5 1 (0, 2) u 388 errors < 1e-8 True
+L,w,J 6 1 (0, 1, 3) u 1377 errors < 1e-8 True
+L,w,J 6 1 (0, 2, 4) u 1377 errors < 1e-8 True
+checked exact-level pulse envelopes on 20 clock configurations
+L=9 w=1 K=3 opposite twists, u 38976 same nonzero remainder [0, 0, 0, 1, 1, 0]
