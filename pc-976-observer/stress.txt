@@ -1,0 +1,7 @@
+Exact algebraic cross-checks: 9744
+z=1e-4 max pair error / z^2 2.7497500494
+z=1e-8 max pair error / z^2 2.7499999750
+z=1e-12 max pair error / z^2 2.7500000000
+z=1e-16 max pair error / z^2 2.7500000000
+z=1e-20 max pair error / z^2 2.7500000000
+Single and double marginal orders and large-data growth: 30 scales

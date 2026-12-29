@@ -1,0 +1,3 @@
+Clifford sign, determinant scaling and spherical control passed.
+Strict two-mode ratio comparisons: 3240 plus equality controls.
+These are algebra checks. No metric or spectrum is inferred from the input grids.

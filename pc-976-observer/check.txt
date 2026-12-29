@@ -1,0 +1,8 @@
+300 projected inverses with nullity 0..4. Worst error 3.66e-14. Omitting projections gives 3.36.
+Exclusion interval on 558 two-block models, 166 with both diagonal maxima positive. Largest defect 0.
+Completed square, exact controls: 3700
+101 signed round endpoint tests. k=-1 gives cR=2 and (b+ + b-)R=2.
+Exact nonnegative response tests: 15625
+Five disk separations. Cross-kernel relative defect 1.11e-16. Four gradient exponents per separation.
+Quadratic cluster control, last quotient 0.4585495. Shape with deliberately nonzero trace has a linear term.
+All controls passed. Finite controls do not establish infinite-dimensional claims.
