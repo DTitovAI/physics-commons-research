@@ -1,0 +1,5 @@
+# Reproduction and tests
+
+Run the two commands in the [README](README.md). The general argument is analytic. The exact checker uses integer arithmetic in the basis 1, i, omega, i omega and rational determinants. It tests the proposed deletion, a different explicit example with a full-rank phase derivative, and negative controls. The auxiliary script checks the antipodal and polynomial identities numerically, evaluates the six equations at one exact construction up to roundoff, and tests all eight probabilities on each of 50 additional rows. These floating-point tests do not enter the proof.
+
+For the second example alone, place the script linked in [sources](sources.md) alongside [witness.json](witness.json), using its original filename. Run `python3 -IB verify_proposal.py --ambiguous witness.json`. [Recorded output](proposal_output.txt) is for this one matrix. With the same matrix and only the first axis changed from (1,0,1) to (1,1,1), the program rejects that witness. Rejection of one witness cannot certify identification.

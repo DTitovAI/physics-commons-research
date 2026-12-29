@@ -1,0 +1,3 @@
+240 null, antipodal and quartic controls passed
+six correlations vanish on the two original orbits in rotated coordinates
+400 joint probabilities agree, all 50 altered controls distinguish the two states
