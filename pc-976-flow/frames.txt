@@ -1,0 +1,12 @@
+R=1, epsilon=1/10, loss lower bound 11/72000
+100 exact positive weights. Dipole 1/36
+Finite angular check at epsilon 1/10, cutoffs 5, 12, 28
+5 0.00023610936987
+12 0.00023610936987
+28 0.00023610936987
+epsilon, loss/epsilon^2 at cutoff 12
+0.02 0.02694440602
+0.01 0.02736110052
+0.005 0.02756944167
+0.0025 0.0276736104
+0.00125 0.02772569427

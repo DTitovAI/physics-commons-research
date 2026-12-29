@@ -1,0 +1,9 @@
+principal radius variations 5/2 - 9*x**2/2 -3*x**2/2 - 1/2
+powers of epsilon, eta | ADM coefficient
+1 0 1
+1 1 0
+2 0 -(c**2 + 9)/18
+2 1 -c**2/45
+3 0 0
+3 1 2*c**2/375
+Exact initial data, equations, spherical benchmark and mixed coefficient passed.
