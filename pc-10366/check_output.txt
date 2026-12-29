@@ -14,3 +14,5 @@ PASS finite Fourier obstruction
 PASS Fourier transform from radial Laplacian and all 18 basis jets
 positive weights, origin normalized, ordered short mass > 5
 PASS all 680 direct character sums and upper weights via the seventh Chebyshev polynomial
+s 3/2 original relative bound 117100469112813/38329297096549369 Eriksson printed ratio 7525605158/2460300808439
+s 2 original relative bound 19375135975383/7221153757569668 Eriksson printed ratio 1358887195/504131635454

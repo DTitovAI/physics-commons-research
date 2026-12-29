@@ -9,3 +9,7 @@ To test the limits of the method, finite Fourier grids were searched for pairs o
 The comparison with earlier work in §7 of the [proof](proof.md) includes two further references located on a second search. The two-point obstruction and Laguerre approach have precedents. The numerical comparison at Coulomb uses the closer figure in [#687](https://github.com/OpenRSI-Foundation/physics-commons/issues/687) as well as the published preprint bound. The related [#9333](https://github.com/OpenRSI-Foundation/physics-commons/issues/9333) addresses a thermodynamic limit in a sharp cube. No conclusion about sub-Coulomb minimizers is drawn here.
 
 The [technical selection](trace.jsonl) contains dated catalogue and source comparisons, exploratory script inputs and outputs, intermediate notes, proof snapshots, and certificate runs. It is a partial record. Some searches, commands, edits and intermediate calculations are omitted. Only the checks specified in [README.md](README.md) are needed to replay the final finite certificates.
+
+## 2026-12-29 UTC · comparison supplement
+
+Checked the two 3D entries in Eriksson v1, p. 5. Comparing a single uniform headline bound with the pointwise result at 2 obscures the sharper estimate obtained by evaluating the original certificate there. Added the comparison after Theorem 1 and a rational check. Repeated the three earlier checks byte for byte. The existing technical selection covers the earlier work. The supplement adds the comparison script and output.

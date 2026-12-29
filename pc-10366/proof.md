@@ -28,6 +28,10 @@ $$
 
 The relative bound also applies to $W$ with the same choice of zero of energy. The improvement over the constant $-1.4481086$ in [Luo and Wei, v1, Proposition 2.10, (2.16)](https://arxiv.org/html/2612.23538v1#S2) is small. A closer comparison is [bochencs, PC-4731, #687](https://github.com/OpenRSI-Foundation/physics-commons/issues/687). Its [pinned proof](https://github.com/bochencs/pc4731-3d-jellium-bound/blob/7ad3e6e8c6217a2ae5e1563cca2b15f0587c05d4/Proof.md) reports $-1.4481060852971098022511106$ for thermodynamic unit-density Coulomb jellium. Our unrounded lower bound in §5 is higher by about $3.67\times10^{-7}$ in this normalization. The main point is a single certificate for the entire range, together with a quantitative limitation on its possible sharpening.
 
+**Prior 3D pointwise bounds.** In [Lluis Eriksson, 10 December 2026, v1, Theorem 1.4(iii), p. 5](https://airr.science/papers/ARR-2026-3P8GA555VQ9X2BB2/versions/v1/ARR-2026-3P8GA555VQ9X2BB2-v1.pdf#page=5), the pairs (lower bound, crystal energy) are reported as $(-2.467826413597,-2.460300808439)$ at $s=3/2$ and $(-4.549414703841,-4.537184719086)$ at $s=2$. To compare like quantities, divide the difference by the magnitude of the crystal energy. The positive normalization factor in §1 cancels. These printed numbers give approximately $0.305882\%$ and $0.269550\%$, respectively. They already give very close estimates at those exponents.
+
+The **pointwise** outputs of this certificate are below $0.305512\%$ and $0.268311\%$, respectively. Indeed, write $h=1/s+1/(3-s)$. At the corresponding mesh indices $j=0,20$ in §5 the ratio is at most $(A_j^+-B_j^--0.00000034)/(h-A_j^+)$. Both numerator and denominator use the upper lattice enclosure in the conservative direction. [Exact comparison](compare.py) uses Eriksson's displayed digits for context only. The contribution here is a uniform estimate across $1\le s<3$ and the obstruction below. The earlier paper's obstruction is discussed in §7.
+
 **Theorem 2.** Let $d_s$ be the infimum of the correction $G_s$ on the relaxation defined in §2, including the entire family of short-pair inequalities there. Then
 
 $$

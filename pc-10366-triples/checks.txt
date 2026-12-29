@@ -1,0 +1,30 @@
+tangent and monotonicity tests, leaves 161
+loss for distance below 1 exceeds 2700
+gain over the bare two-point bound > 71.52 micro-units
+common-center bounds 6 5 4 3 2 1
+common centers <= 6 boxes 65333
+common centers <= 5 boxes 85
+common centers <= 4 boxes 119881
+common centers <= 3 boxes 92219
+common centers <= 2 boxes 1651
+common centers <= 1 boxes 206435
+distinct radial intervals 3410
+gain over the bare two-point bound > 71.52 micro-units
+common-center bounds 6 5 4 3 2 1
+uniform absolute upper 1201546970577/312500000000000
+uniform relative upper 114965069112813/38329297096549369
+delta 0 relative upper 114965069112813/38329297096549369
+delta 1/4 relative upper 2717033710769/1031593393938524
+Coulomb lower -7240172993545051/5000000000000000
+PASS continuum
+PASS direct ordered / unordered sums on two finite tests
+gain over the bare two-point bound > 71.52 micro-units
+common-center bounds 6 5 4 3 2 1
+common centers <= 6 boxes 65291
+common centers <= 5 boxes 85
+common centers <= 4 boxes 119781
+common centers <= 3 boxes 92139
+common centers <= 2 boxes 1651
+common centers <= 1 boxes 205975
+distinct radial intervals 3410
+PASS alternative cosine enclosures
