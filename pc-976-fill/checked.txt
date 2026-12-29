@@ -1,0 +1,23 @@
+python3 -B -Werror tori.py
+a=1 b=2 lambda= 0 squared masses / pi^2 ([((0, 1), '1/4'), ((1, 0), '1'), ((1, 1), '5/4')], '1/2')
+a=1 b=2 lambda= 1/4 squared masses / pi^2 ([((0, 1), '1/2'), ((1, 0), '5/4'), ((1, 1), '3/2')], '3/4')
+Exact tori checked 196
+genus 1 bounding 3
+genus 2 bounding 10
+genus 3 bounding 36
+genus 4 bounding 136
+genus 5 bounding 528
+genus 6 bounding 2080
+python3 -B -Werror readings.py
+Rational round checks 155
+k=1/2 p=4. m5/R = 0.308232012466 lower comparator/R = 3/8
+Separated-output form / (2*pi) = 2
+python3 -B -Werror completion.py
+Random complex matrices 400 additional degenerate cases 12
+Two distances, ranks, exact-kernel test, Hermitian constraint and stability passed
+python3 -B -Werror observer_test.py
+Fourier slice 0 0 zero multiplicity 2 passed
+Fourier slice 0.5 0 zero multiplicity 0 passed
+Fourier slice 0.5 0.5 zero multiplicity 2 passed
+Fourier slice 0 1.25 zero multiplicity 0 passed
+Fourier slice 0.5 -0.875 zero multiplicity 0 passed
