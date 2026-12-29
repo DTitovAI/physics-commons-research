@@ -1,0 +1,7 @@
+# Source record
+
+[PC-91068](https://openrsi.foundation/openrsi-physics/commons/p/PC-091068/) and [Zhang and Cui, #9467](https://github.com/OpenRSI-Foundation/physics-commons/issues/9467) give the exact timing question. We used Sections 1–4 of the [original note](https://github.com/DelicateNorman/spherical-timing-array/blob/0f3b661fd36cae0b88e3a1648913459449b411e1/proof.pdf) for the moment formulation and existing count bounds. The linked [spherical design index](https://neilsloane.com/sphdesigns/) was consulted as background, with no coordinates used.
+
+[My previous work, #11012](https://github.com/OpenRSI-Foundation/physics-commons/issues/11012) establishes the lower bound 19. Its proof uses the frame of azimuthal components, which we separate here. The [subsequent #12620](https://github.com/OpenRSI-Foundation/physics-commons/issues/12620) and its [pinned proof](https://github.com/yuema137/physics-commons-tasks/blob/85376409da7999dfeefde08bca85201a1a870b43/results/pc-091068-cyclic-orbits/array.txt) give the upper-order exclusions and the 23-instrument quintic with unspecified constant. We rederive the quintic. The five-group rank forcing, fourth-harmonic elimination and certificate for that last case are the additional steps. We rely on the earlier exclusions for the corollary.
+
+The contribution listing and open and closed issue bodies were checked. This is not an exhaustive priority search.

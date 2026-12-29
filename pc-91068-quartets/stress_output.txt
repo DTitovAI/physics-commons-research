@@ -1,0 +1,3 @@
+1500 signed rational interval controls passed
+Newton coefficients and 325 monotone branch controls passed
+750 Cartesian frame and fourth-mode controls passed
