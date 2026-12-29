@@ -1,0 +1,5 @@
+Exact round readings over both orientations and three beta values: 4851
+Symbolic-scale test tuples at R=1 (no computed ellipsoid spectrum): 456
+Aspect ratio 100, analytic slope lower bound, rounded: 2.215567
+Crossing coefficients for two scales and two interpolations: OK
+Strict mass and cubic difference checks: 2790

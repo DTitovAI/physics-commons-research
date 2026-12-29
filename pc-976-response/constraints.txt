@@ -1,0 +1,2 @@
+Direct curvature and momentum constraints compared in 48 rational jets.
+Included 12 fixed first jets at the boundary. All identities passed.
