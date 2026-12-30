@@ -1,0 +1,5 @@
+primes, signed square residue cases 37 3485
+alias blocks 7260
+exceptional diagonal triples 1395
+five-point interpolation triples 10 error below 1e-12
+PASS (finite diagnostics only)
