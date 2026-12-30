@@ -1,0 +1,7 @@
+32 binomial mass, mean and variance checks passed
+last dilution (4097204601104, 4097204601105) units of 1e-14
+nodes 14966 depth after symmetrization 148
+phase a (399999999999999, 400000000000001) units of 1e-15
+Re z (-1297349790172261, -1297349790172260) units of 1e-15
+Im z (5503474867242989, 5503474867242990) units of 1e-15
+projection (254343112964112, 254343112964113) units of 1e-15
