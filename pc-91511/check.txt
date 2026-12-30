@@ -1,0 +1,5 @@
+line determinants from reflected Cartesian jets at two hits 1080
+including zero first angular velocity 216
+grazing determinant identities 61
+double-root reconstructions 625
+simple first-order inflections for a threefold oval, at least 6
