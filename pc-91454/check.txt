@@ -1,0 +1,8 @@
+120 ordered chamber / overlap tests passed
+m, early peak, relative potential coefficient 39 0.24350903 0.25318015
+m, early peak, relative potential coefficient 251 0.24221178 0.25049844
+m, early peak, relative potential coefficient 1584 0.24200892 0.25007894
+Projected inverse covariance [0, 4, 10, 18, 28, 40, 54]
+Translation curvature 6.0
+D and scaled gap 6.3016822912 43.6593356057
+Truncated oscillator spacing 2.44948820
