@@ -1,0 +1,5 @@
+exact balance and valley tests 3105
+eta 0.24 duration, area, two scaled minima 38.875722584 7.698003589 0.429576093 0.429576093
+eta 0.20 duration, area, two scaled minima 45.508112977 7.745966692 0.440111744 0.440111744
+prefactor 0.727772946055
+PASS. Finite shots at the leading parameter choice, before return adjustment.
