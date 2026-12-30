@@ -1,0 +1,6 @@
+A=1.2449101455 B=1.3983285855 alpha=3.5287517152 lambda=0.7925344135 c=0.6991642927
+cut representation: 20 comparisons OK
+endpoint stress test: boundary envelope with prefactor 11 fails
+storage coefficients: 40 finite comparisons OK
+loss partial fractions: 72 exact comparisons OK
+Gram distances: 9 exact squared norms OK
