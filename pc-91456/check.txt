@@ -1,0 +1,5 @@
+Exact finite record increments: 120
+Sample precision sign tests: 3
+Covariance checks: 1936
+Largest error exponent in fixed-time comparison: 19/80
+These tests do not verify persistence convergence.
