@@ -1,0 +1,7 @@
+Nine profiles: d = 10 guaranteed nonzero by e = 351
+Nine profiles: d = 18 guaranteed nonzero by e = 591
+Nine profiles: d = 40 guaranteed nonzero by e = 1251
+Pivots for horizontal degree at most ten: [1, 2, 3, 4]
+Transform product checks passed
+Mixed pivot sets checked, paired survivors: (36100, 171)
+PASS
