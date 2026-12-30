@@ -1,0 +1,11 @@
+16-point rule checked by rational brackets
+r <= 0.375   boxes 1779   min > 0.0003564
+r <= 0.500   boxes 787   min > 0.0009112
+r <= 0.750   boxes 293   min > 0.0026817
+r <= 1.000   boxes 50   min > 0.0100158
+r <= 1.500   boxes 21   min > 0.0159316
+r <= 2.000   boxes 11   min > 0.0697560
+r <= 3.000   boxes 15   min > 0.2099019
+r <= 4.000   boxes 11   min > 0.5381328
+r <= 5.000   boxes 9   min > 0.3073903
+r <= 6.000   boxes 12   min > 0.1559195
