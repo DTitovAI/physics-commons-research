@@ -1,0 +1,10 @@
+L 2 weights (1, 1, 1, 1) variance/N^2 1/2
+L 2 weights (101, 3, 2, 1) variance/N^2 103/8
+L 2 weights (1, 2, 10000, 3) variance/N^2 10001/10
+L 3 weights (1, 1, 1, 1) variance/N^2 8/9
+L 3 weights (101, 3, 2, 1) variance/N^2 69538122373/6066607833
+L 3 weights (1, 2, 10000, 3) variance/N^2 93303985310647/43329320280
+L 4 weights (1, 1, 1, 1) variance/N^2 29/24
+L 4 weights (101, 3, 2, 1) variance/N^2 9535542403280027/983912364177456
+L 4 weights (1, 2, 10000, 3) variance/N^2 88400508036575606363/28576711205001960
+cyclic variation checks 3800
