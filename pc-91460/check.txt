@@ -1,0 +1,6 @@
+n = 2..9, 24 designs, max absolute log parameter = 0.008515
+n = 10..25, 48 designs, max absolute log parameter = 0.006911
+n = 26..50, 75 designs, max absolute log parameter = 0.008321
+n = 51..80, 90 designs, max absolute log parameter = 0.008242
+Finite checks passed. These test neither an asymptotic rate nor a universal constant.
+Exact quadratures, alternating norms and middle trace identity passed at n=2..18
