@@ -1,0 +1,2 @@
+Exact rational certificate: 0.046 < |delta h| < 0.047, required RHS < 0.028
+1800 floating point comparisons with the scalar limit passed (diagnostic only)
