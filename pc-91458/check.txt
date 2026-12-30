@@ -1,0 +1,2 @@
+PASS: 36 synthetic divisor sets, 144 annulus and dual comparisons, 648 cotangent identities.
+PASS: 6 finite Blaschke products, switch moments, polynomial factors and phase derivative.
