@@ -1,0 +1,7 @@
+maximum internal wraps = 32
+individual k tests = 2198
+max depth = 2
+max start = 9
+refinements = 36
+words = 343
+PASS: all links, both one-tail directions, and all palindromic common-tail tests
