@@ -1,0 +1,17 @@
+Outward integer enclosures for all three recurrences through index 600 passed
+Odd Laurent tail < 1/4
+Inner particular bound < 1.01/(6+c) < regular lower bound
+sample 2 276132 588896 256844 965586
+sample 4 96900 243366 282276 360444
+sample 6 159001 877358 475725 138217
+sample 8 118233 238168 956143 13530
+sample 10 163899 245572 353068 35384
+sample 12 91881 707230 550782 62754
+sample 14 868574 616074 301829 482900
+sample 16 162542 556290 917963 559571
+sample 18 664013 11271 235432 640038
+sample 20 806148 255384 342660 108456
+mod 1000081 newly certified 2047
+mod 1000099 newly certified 0
+Nonzero determinants at every even order 2 to 4094
+Unscaled direct expansion agrees for both roots and both columns through order 20
