@@ -1,0 +1,14 @@
+exact word enumeration, floating transfers 1 0.23583261706716
+exact word enumeration, floating transfers 2 0.05921993096918
+first-peak words 14 6 total paths 611
+first-peak words 16 6 total paths 1936
+first-peak words 12 6 total paths 43
+predicted per-wall atom 0.25515664106
+images truncated at 6 4 0.3133635070
+images truncated at 6 8 0.2900936863
+images truncated at 6 16 0.2740610007
+images truncated at 6 32 0.2649583965
+mark first moment 2.313035285499
+sign bound, rounded 0.10905783
+two quadratures (diagnostics only) 0.3453702680 0.3453703112
+integer disk certificate, Section 7: 0.34537030 < limit < 0.34537032
