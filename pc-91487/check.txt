@@ -1,0 +1,7 @@
+opposite diagonals n 2 M 2 window 5 rank 5 PASS
+opposite diagonals n 2 M 4 window 25 rank 25 PASS
+opposite diagonals n 2 M 6 window 61 rank 61 PASS
+correlated atoms n 3 M 2 window 13 rank 13 PASS
+correlated atoms n 4 M 2 window 25 rank 20 PASS
+correlated atoms n 5 M 2 window 41 rank 24 PASS
+correlated grid n 4 M 2 window 25 rank 25 PASS
