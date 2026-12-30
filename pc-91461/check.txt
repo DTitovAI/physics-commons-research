@@ -1,0 +1,6 @@
+modes 8 loop error < 2e-8; reversed sign rejected; dilation error < 3e-7
+modes 23 loop error < 2e-8; reversed sign rejected; dilation error < 3e-7
+modes 40 loop error < 2e-8; reversed sign rejected; dilation error < 3e-7
+continuum dilation error < 1e-6
+subtracted edge integral -0.11635867762, requested coefficient 3.66926408643
+coefficient D* 3.10709235030, Barnes log(a) coefficient -1/6
