@@ -1,0 +1,4 @@
+Ordered grid on [0,1] in steps of 1/28: {'limiting star': 28, 'limiting triangle': 29, 'middle': 1364, 'star': 743, 'star cut to exact triangle': 1547, 'triangle': 2331}
+Tie at (1,1/2,1/2,1/4), gap: 1/20
+Cubic bracket and uniform bound verified by rational arithmetic.
+Scalar compression checks passed.
