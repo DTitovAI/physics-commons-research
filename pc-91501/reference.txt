@@ -1,0 +1,2 @@
+size 7 165 1155
+Full uncompressed column iteration vs 7 representatives, exact equality of all summaries at steps 0..11, degree 3, 11550 coefficients per step
