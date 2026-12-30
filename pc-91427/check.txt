@@ -1,0 +1,11 @@
+750 exact rational variance checks including v=1/4
+v, peak time, overshoot 0.25 1.708792747 0.002497010162
+v, peak time, overshoot 0.26 1.716941306 0.002462887992
+v, peak time, overshoot 0.32 1.770611501 0.002248693013
+v, peak time, overshoot 0.4 1.858098918 0.001937874661
+v, peak time, overshoot 0.55 2.103289989 0.001285932366
+v, peak time, overshoot 0.7 2.589027152 0.0006039323863
+v, peak time, overshoot 0.82 3.502158527 0.0001691619629
+v, peak time, overshoot 0.93 6.136492225 5.985462114e-06
+v, peak time, overshoot 0.96 8.267687084 4.525185101e-07
+11 finite systems passed. Numerical tests do not prove optimality.
