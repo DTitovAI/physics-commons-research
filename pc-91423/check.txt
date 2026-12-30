@@ -1,0 +1,5 @@
+Rational bounds on all scalar margins passed
+Dual grid checks passed for 40 subdivisions
+Dual grid checks passed for 80 subdivisions
+Dual grid checks passed for 160 subdivisions
+Prior lower, strict new lower, retained upper: 1.1767766953 1.1952621459 1.2928932188
