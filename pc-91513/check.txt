@@ -1,0 +1,9 @@
+sigma lower = 193/1080 (~ 0.1787037037)
+sigma upper = 450241/2074680 (~ 0.2170170822)
+R^3 = 4297/4320 (~ 0.9946759259)
+P kappa_S = 105915/16509074 (~ 0.0064155627)
+P kappa_T = 6735915/6840824 (~ 0.9846642744)
+C_P/S = 1921/3980 (~ 0.4826633166)
+C_V/S = 7061/2245305 (~ 0.0031447843)
+Poincare reference R^3 = 4513/4320
+Additional exact checks (including states outside the window): 2040
