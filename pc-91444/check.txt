@@ -1,0 +1,37 @@
+Finite compression, exterior sites per side 32
+8 0.3245986
+10 0.3395192
+16 0.3813010
+18 0.3944433
+32 0.4779719
+34 0.4888852
+64 0.6313248
+66 0.6397061
+Finite compression, exterior sites per side 96
+8 0.2915213
+10 0.2979709
+16 0.3161663
+18 0.3220386
+32 0.3614990
+34 0.3669244
+64 0.4426407
+66 0.4473434
+Cell normalization checks passed
+Reference arm ratio, T 8 1.000671038
+Reference arm ratio, T 12 1.000012288
+Reference arm ratio, T 16 1.000000225
+Reference arm ratio, T 24 1.000000000
+Reference arm ratio, T 32 1.000000000
+Pole subtraction and cross-end inverse checks passed
+Two-mode determinant tests passed
+Outer quadrature checked against direct compression
+Scaled overlap diagnostic 16 0.27430881 0.27430880
+Scaled overlap diagnostic 18 0.27452970 0.27452970
+Scaled overlap diagnostic 64 0.27574981 0.27574978
+Scaled overlap diagnostic 66 0.27576375 0.27576373
+Scaled overlap diagnostic 128 0.27597826 0.27597822
+Scaled overlap diagnostic 130 0.27598175 0.27598171
+Scaled overlap diagnostic 256 0.27609124 0.27609114
+Scaled overlap diagnostic 258 0.27609211 0.27609201
+Scaled overlap diagnostic 512 0.27614748 0.27614728
+Scaled overlap diagnostic 514 0.27614770 0.27614750
