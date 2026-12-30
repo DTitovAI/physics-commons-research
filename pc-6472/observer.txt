@@ -1,0 +1,11 @@
+rho 1 mu 4 leading power in observer density above 3 0
+rho 5/4 mu 85/16 leading power in observer density above 3 1/2
+rho 3/2 mu 27/4 leading power in observer density above 3 1
+rho 7/4 mu 133/16 leading power in observer density above 3 3/2
+rho 2 mu 10 leading power in observer density above 3 2
+150 affine jets to order 8 including constraint checks
+24 matched energies with reflected slopes detected
+48 cases reject using the outward sign on both halves
+Removing affine acceleration correction fails at order one for all unit seeds
+Distinct action with same normalized rate and remote pressure: w_out 481/1200
+Finite checks only. The endpoint selection is proved in observer.md.
