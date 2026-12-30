@@ -1,0 +1,11 @@
+p=1/2 q=7/8 beta=log(2) s=0
+R=0.743144087732 W=0.081281384596 L=-0.367857040452 epsilon=0.132475403441
+h=.04 x=0.032574957638 y=0.029505422367 gap term=0.000060263911
+bound on the second-order coefficient -0.000020638856
+inverse signs and interval tests 20
+simultaneous integer waste counts 15 energy shells
+complex isometry, off-diagonal and trace-distance checks passed
+fractional shifts vs adjacent-grid rounding 360
+c=0.500, lower 0.953421052 joint 0.969429066 upper 0.984187206
+c=0.800, lower 0.964319322 joint 0.972135010 upper 0.981838888
+c=0.975, lower 0.971071824 joint 0.972163562 upper 0.973919890
