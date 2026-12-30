@@ -1,0 +1,4 @@
+I degrees (5, 3, 2) positive coefficients 77 sum 125760 witness (1, 1, 0) 576
+II degrees (5, 4, 2) positive coefficients 98 sum 379440 witness (1, 1, 0) 384
+III degrees (5, 4, 2) positive coefficients 52 sum 9470 witness (1, 0, 0) 64
+All three exact coefficient checks passed.
