@@ -1,0 +1,5 @@
+exact configuration checks 288
+numerical diagnostics only, no error certification
+mesh 32, g 0.6604791, B 1.0246945, mass err 1.57e-03, reversal err 4.33e-03
+mesh 64, g 0.6605859, B 1.0309425, mass err 4.61e-04, reversal err 1.29e-03
+mesh 128, g 0.6606235, B 1.0328661, mass err 1.40e-04, reversal err 3.90e-04
