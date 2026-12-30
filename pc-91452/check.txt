@@ -1,0 +1,19 @@
+S= 0.00  h=0.10862707  lambda=0.21598358  B=0.01173083   det=-1.0004e+01
+  scaled derivative discrepancy < 1e-5, doubled-grid error < 1e-7
+S= 0.25  h=0.10858138  lambda=0.21578307  B=0.01173050   det=-1.0034e+01
+  scaled derivative discrepancy < 1e-5, doubled-grid error < 1e-7
+S= 1.00  h=0.10790378  lambda=0.21281877  B=0.01172496   det=-1.0504e+01
+  scaled derivative discrepancy < 1e-5, doubled-grid error < 1e-7
+S= 2.00  h=0.10582778  lambda=0.20384896  B=0.01170001   det=-1.2108e+01
+  scaled derivative discrepancy < 1e-5, doubled-grid error < 1e-7
+S= 4.00  h=0.09868516  lambda=0.17432096  B=0.01152139   det=-2.0262e+01
+  scaled derivative discrepancy < 1e-5, doubled-grid error < 1e-7
+S= 6.00  h=0.08964254  lambda=0.14006315  B=0.01108723   det=-4.1445e+01
+  scaled derivative discrepancy < 1e-5, doubled-grid error < 1e-7
+S= 8.00  h=0.08053552  lambda=0.10930163  B=0.01041778   det=-9.2780e+01
+  scaled derivative discrepancy < 1e-5, doubled-grid error < 1e-7
+S=12.00  h=0.06496798  lambda=0.06583231  B=0.00877072   det=-4.7509e+02
+  scaled derivative discrepancy < 1e-5, doubled-grid error < 1e-7
+S=16.00  h=0.05340667  lambda=0.04110773  B=0.00719974   det=-2.1344e+03
+  scaled derivative discrepancy < 1e-5, doubled-grid error < 1e-7
+All tests passed. The analytic continuation argument is in proof.md.
