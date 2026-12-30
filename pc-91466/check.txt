@@ -1,0 +1,5 @@
+Bond subsets 2048
+Path cuts 880 with prefix-tail overlap 164
+Conductance union tests 3976
+Unused-edge deletion tests 2456
+Failures for the alternative moving intrinsic target 82
