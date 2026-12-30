@@ -1,0 +1,12 @@
+real nonnegative modulation and averaged work: 12 cases OK
+radiating half-line: 4 probes OK; pole residue 2 on left, no pole on right
+orders 0..4 cancel; phase errors 1.262 0.6307 0.3152
+orders 0..4 cancel; phase errors 0.1954 0.09774 0.04887
+orders 0..4 cancel; phase errors 0.0694 0.0345 0.0172
+flipping the second harmonic fails in every case
+fractional derivative: 20 sidebands OK
+finite probe count 1 limiting free gain 2.0000000
+finite probe count 2 limiting free gain 3.8461538
+finite probe count 5 limiting free gain 9.3549710
+finite probe count 10 limiting free gain 18.5218226
+finite probe count 20 limiting free gain 36.8496303
