@@ -1,0 +1,4 @@
+Reflection pairs through 16 and geometric cubic tail
+Closed subintervals certified: 969
+Global upper bounds rounded up in millionths: [812032, 998910, 884226]
+All three bounds strictly below 999/1000.
