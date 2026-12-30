@@ -1,0 +1,6 @@
+Mass / pi = 2, limiting first-mode Gram matrix / pi = I
+Balancing moments / pi: 1/2 0 -1/2
+Corrected entries in units of pi*(a+b)*epsilon^2: -2 0 -2
+Local flux identities at 304 rational inputs
+192 positive strip modes cancel in a+b. Only the constant mode contributes -1/(2L).
+Auxiliary identities passed. The general claim requires the written proof.
