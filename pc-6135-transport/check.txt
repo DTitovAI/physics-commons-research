@@ -1,0 +1,9 @@
+orientation tests: 1224 whole-edge cases: 102 nonzero weighted corrections: 1122
+pressure tensor factor 1/8 verified
+continuum identity with cutouts: 126
+square departure counts: 2265
+exact tests passed
+square-lattice truncation diagnostic, R = 32 sum minus radial term = 0.764025
+square-lattice truncation diagnostic, R = 64 sum minus radial term = 0.757469
+square-lattice truncation diagnostic, R = 128 sum minus radial term = 0.753757
+square-lattice truncation diagnostic, R = 256 sum minus radial term = 0.756193

@@ -1,0 +1,5 @@
+12174 comparison: coefficient checks at 101 rational exponents, min G(0)= 1/2
+Frequency-one control fails the proposed positive-curvature-at-zero-phase test as expected.
+Scalar bounds for the pressure correction, contact, shell and absorption estimates passed.
+Conservative loss coefficient at c=1e-120: 1/100
+Untuned profile ball: shape, separation, positive curvature, opposite pressure signs, cutoff and absorption checks passed.
