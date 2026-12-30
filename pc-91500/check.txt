@@ -1,0 +1,5 @@
+rational frames: 15 nonparallel pairs and 9 skew edge pairs
+9 admissible tables per cell, 15 initial pairs
+56 five-failure sets excluded, 8 stars certified
+abstract minimum successful synchronized vertices: 4
+92 projected libraries of 1-3 signs defeated in the table model
