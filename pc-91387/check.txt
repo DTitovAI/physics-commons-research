@@ -1,0 +1,4 @@
+NumPy 2.3.5
+Lists by test family: {'sharp': 213, 'ordered': 642, 'incomparable': 642}
+Total proper lists: 1497
+PASS (finite diagnostics only)
