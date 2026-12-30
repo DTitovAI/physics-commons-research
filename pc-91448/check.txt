@@ -1,0 +1,5 @@
+9 signed-degree and flux comparisons. All reject dropping the cross term.
+exact ordered-neighbour checks 1770
+semicircle and exterior constants 6.9282032303 10.6666666667
+combined correction 0.1375923250
+25 independent scale comparisons. PASS
