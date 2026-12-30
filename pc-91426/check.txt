@@ -1,0 +1,8 @@
+392 exact checks of four divided differences passed
+Polynomial identity and scalar margins passed
+Cover 1
+edge 854 regular 10830 left 115 empty 108 depth 20 nodes 22105
+PASS
+Cover 2
+edge 925 regular 11162 left 102 empty 98 depth 19 nodes 22722
+PASS
