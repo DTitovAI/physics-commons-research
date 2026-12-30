@@ -1,0 +1,5 @@
+unit right hand sides for homogeneous kernel equations: 528
+transformed regular solutions through degree 16 : 24
+rank-one Gram, diagonal, mass and zero-energy tests: 9
+sample branch-order exclusions and integer multiplicity tests: PASS
+Finite consistency checks only. The unrestricted analytic argument is in proof.md.
