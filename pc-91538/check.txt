@@ -1,0 +1,18 @@
+strength=0.00 width=1.000 T=0.48   dilation upper value at e/T=.08  0.1284273
+strength=0.00 width=1.000 T=1.00   dilation upper value at e/T=.08  0.1284273
+strength=0.00 width=1.000 T=2.50   dilation upper value at e/T=.08  0.1284273
+strength=0.25 width=0.700 T=0.48   dilation upper value at e/T=.08  0.0999247
+strength=0.25 width=0.700 T=1.00   dilation upper value at e/T=.08  0.0428107
+strength=0.25 width=0.700 T=2.50   dilation upper value at e/T=.08  0.0279701
+strength=2.00 width=0.080 T=0.48   dilation upper value at e/T=.08  0.1186153
+strength=2.00 width=0.080 T=1.00   dilation upper value at e/T=.08  -0.2727882
+strength=2.00 width=0.080 T=2.50   dilation upper value at e/T=.08  0.0524298
+strength=1.40 width=0.035 T=0.48   dilation upper value at e/T=.08  0.1270527
+strength=1.40 width=0.035 T=1.00   dilation upper value at e/T=.08  -0.3291230
+strength=1.40 width=0.035 T=2.50   dilation upper value at e/T=.08  0.0616693
+24 integration runs of (9), each using five dilations
+all radius-weighted second-variation discrepancies below 1e-5: True
+pure AdS, e/T=0.100  normalized curvature 0.129885193
+pure AdS, e/T=0.040  normalized curvature 0.126087270
+pure AdS, e/T=0.020  normalized curvature 0.125329067
+pure AdS, e/T=0.010  normalized curvature 0.125096567
