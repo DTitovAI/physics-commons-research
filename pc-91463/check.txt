@@ -1,0 +1,18 @@
+Short end. L, scaled correction to H, scaled correction to F
+6 -2.61436 -0.534971
+8 -2.56129 -0.519695
+10 -2.54922 -0.516669
+12 -2.54695 -0.516132
+14 -2.54656 -0.516042
+Targets -2.54648 -0.516025
+Long end. L, inferred leading amplitude (with the H correction removed)
+0.8 4.053839
+0.6 4.045021
+0.5 4.043817
+0.4 4.043545
+Grid n, tested L count, signs of d log f / dL, min d2 log f/dL2 near root,
+max displacement error, max truncated HS diagnostic, transition L,H, rate
+512 132 21 111 0.09531 1.3e-06 0.73556 2.99497409 0.27461111 2.4796061
+1024 132 21 111 0.09531 3.1e-07 0.73556 2.99498084 0.27460961 2.4796075
+2048 132 21 111 0.09531 7.8e-08 0.73556 2.99498252 0.27460923 2.4796078
+Numerical diagnostics only. No certification between sampled values.
