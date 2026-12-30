@@ -1,0 +1,7 @@
+exact generating identity in n, T, z: OK
+Laurent terms through degree two: OK
+Mellin shift terms through inverse N: OK
+explicit constant -0.5350846139491556174530499
+n 32 explicit residual -0.53502038535416043 inferred mixed midpoint -6.75112934e-6
+n 64 explicit residual -0.53505229808038147 inferred mixed midpoint -1.79064912e-6
+independent beta log-moment crossings within 1e-45: 224
