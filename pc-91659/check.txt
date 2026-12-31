@@ -1,0 +1,4 @@
+Poisson exponents via deleted-state comparison: 245
+Bridge occupation identities: 288 ordered avoidance comparisons: 2256
+Conditional union and Bonferroni comparisons: 576
+3D killed-cube pair comparisons: 18816 minimum lower bound relative to hitting y: 10776263212719926502184828592790101442401040582026292609904776221747097288468604029379125/155202096068889777631410707209154350904184058493348698868092358224936275371904307795345264
