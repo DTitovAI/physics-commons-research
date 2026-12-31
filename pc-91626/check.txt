@@ -1,0 +1,4 @@
+ball sizes 22 190 sign identities 760
+radius-one optimum 1, larger radii are essential
+returning reduced words 6 30 triangle terms 24
+elementary lower certificate 0.58516499770 < 1/M0 < 0.58516499771
