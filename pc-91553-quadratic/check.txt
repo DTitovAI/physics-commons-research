@@ -1,0 +1,6 @@
+exact cyclic transfer determinant comparisons 720
+exact strict inequalities on bounded-height cylinders 37886
+rounded defect spacings 1330
+exact squared transfer trace comparisons 727
+floating floor comparisons, T through 13 15750
+T=10 diagnostic against global log submodularity passed
