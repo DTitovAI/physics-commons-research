@@ -1,0 +1,4 @@
+Fourier flow identity, Gaussian monomial cross terms: 1600
+Local double primitive check: exact
+Hinge and second-moment identities: 2300
+Strip versus far term, r=2^-40, t in [3/4,1): strict (conditional on the strip lower bound)
