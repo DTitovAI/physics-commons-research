@@ -1,0 +1,12 @@
+First group for (3,5,19), position and coefficients of tau and tau^2:
+19 -4/57 165046/27075
+3 8/3 -579368/9025
+5 8/3 -738134/27075
+35 zero-projection families, a bounded projection and a switch checked
+Exact chamber tests: 1675
+Target: -221/385 -8/35 97/385
+m = 50 errors in max norm 0.036148525
+m = 200 errors in max norm 0.0088094521
+m = 800 errors in max norm 0.0026797633
+m = 3200 errors in max norm 0.0006436716
+Finite tests only. The proof of convergence is analytic.
