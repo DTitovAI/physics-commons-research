@@ -1,0 +1,7 @@
+crossings 652
+later refinement 304
+none 304
+parity tests 59004
+records 19788
+ties 80
+Exact adaptive-filter checks passed for 15 finite protocols.
