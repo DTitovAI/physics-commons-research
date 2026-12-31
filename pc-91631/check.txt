@@ -1,0 +1,6 @@
+Mixed fibers with a common centered inactive indicator: 116
+Open 4x4 boxes with boundary deletions: 1550 fillable, 1295 nonzero active variances
+Fillings: 8050, inactive: 436, undirected lozenge flips: 7791
+Exact projection, collar difference and inactive remainder tests: 3100
+At ratio error <=1/100 and 120 planting boxes the cosine is below 1/20.
+Two central splits: 144171 integer side pairs
