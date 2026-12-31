@@ -1,0 +1,13 @@
+pairs, weight, quadratic restriction rank 3 112 36
+pairs, weight, quadratic restriction rank 4 120 36
+six-bit slice, cubic parities even, carry odd
+support, odd support, sum 720 534 80
+sites, rows, order, disjoint ranks 25 694 719 25 25
+degree, required divisor, tests 0 16 1
+degree, required divisor, tests 1 8 25
+degree, required divisor, tests 2 8 300
+degree, required divisor, tests 3 8 2300
+degree, required divisor, tests 4 4 12650
+degree, required divisor, tests 5 2 53130
+changed edges, odd pairing 5 1
+PASS
