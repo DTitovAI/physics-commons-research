@@ -1,0 +1,9 @@
+Conditional interpolation check, r=19/20: 5133139311399/2000000000000 5198994983349657/2000000000000000
+Width majorant, cell group starting at 17001 : 4852244207/283350000000
+Width majorant, cell group starting at 100000 : 63262732021/2000000000000
+Small-weight cell checks: 17001 example r=1/100: 5099/5000 103900379999/100000000000
+r 1/10 width-4 lower only 761/625 width-400 rational pair uses J(100000)
+r 1/4 width-4 lower only 7433/5000 width-400 rational pair uses J(250000)
+r 1/2 width-4 lower only 9347/5000 width-400 rational pair uses J(500000)
+r 3/4 width-4 lower only 22121/10000 width-400 rational pair uses J(750000)
+All analytic constant checks passed. Width-400 integer selectors are not evaluated.
