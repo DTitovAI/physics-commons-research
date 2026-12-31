@@ -1,0 +1,5 @@
+PPT certificate: exact ranks of state and partial transpose = 5 and 6
+Z = 1701/64   Q-g_* = 23945/3781323   retained lower bound = 1385/290871
+Swapping the inverse-marginal orientation fails, as expected.
+Complex scalar identity: 15625 integer-coordinate tests
+Certified capacity gain > 3000 times 2^(-1000000) bits per use
