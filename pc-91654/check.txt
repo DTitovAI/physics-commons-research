@@ -1,0 +1,4 @@
+Single-update maps: 24 ordered triples: 13824
+Shared-bond ordered pairs per map: 216 joint monotonicity counterexample found
+Sandwich checks after full refresh: 4608
+Replicated affinity comparisons (tolerance 1e-12): 405
