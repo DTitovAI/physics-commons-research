@@ -1,0 +1,3 @@
+rational networks 21 nonzero blocks 713 supported ordered completions 18752
+abstract four-entry cancellation, N = 5 through 100
+additional fractional trimming tests 2000
