@@ -1,0 +1,5 @@
+d 3 first length 5 nonreal words 10
+d 4 first length 7 nonreal words 14
+d 5 first length 9 nonreal words 18
+integer moments and tight length bookkeeping: d=3..64
+wide-root flags checked through d=17: 32767
