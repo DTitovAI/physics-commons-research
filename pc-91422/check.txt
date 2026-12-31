@@ -1,0 +1,8 @@
+Exact A=64 bracket, cutoff and pulse cost passed
+Exact Fourier moments passed
+A 16 3 branch checks passed (floating point)
+A 64 4 branch checks passed (floating point)
+A 100 3 branch checks passed (floating point)
+A 400 3 branch checks passed (floating point)
+Diagnostics only beyond the rational tests
+Exact polynomial checks: onset substitution, ratio monotonicity, two switch derivatives
