@@ -1,0 +1,5 @@
+rank-2 spaces on 3 sites 315 tests 1260 equalities 537
+six rank-3/4 tests on five sites passed
+rank-2 mixed test m=78 b=52, 0<R<1, exact deficit in (10^-n,10^(-n+1)]
+n = 27
+rate cutoff > 2/5 verified
