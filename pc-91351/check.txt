@@ -1,0 +1,5 @@
+Symmetric character profiles: 10902
+Explicit skew ranks: 2323
+Even nonmultiple profiles with nullity at least two: 4609
+Perturbation scalar checks: 48510
+Disk moment controls passed (symmetric, tilted and full rank).
