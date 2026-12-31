@@ -1,0 +1,5 @@
+Omitting spin-area factor changes the opposite-boost test from 1 to 1/2.
+Mean observer, determinant and frame-change checks: 256
+Round eigenpair checks along three axes: 243
+Cap radius sampling at 20000 midpoints: positive. Rounded seam radius 0.619985
+The sampling does not certify strictness near a flat seam.
