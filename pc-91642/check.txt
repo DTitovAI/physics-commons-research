@@ -1,0 +1,6 @@
+Orbit partition pairs: 12584
+Bridge instances with admissible indicators: 3238
+Affine prime-field invariant selections: 116
+Degree and group order pairs: [(4, 12), (4, 24), (5, 60), (6, 60)]
+Prime-cycle subset rank and reflection checks: 36
+Controls at moduli 7 and 4 passed.
