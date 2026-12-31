@@ -1,0 +1,4 @@
+fixed-count obstruction, ratio > 1: 1571161532500/1279556937269
+single-defect frequency identities: 810
+opposite-defect frequency identities: 1188
+All transfer, signed arc and factorization checks passed.
