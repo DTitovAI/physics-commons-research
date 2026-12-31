@@ -1,0 +1,8 @@
+Explicit sufficient-size inequalities passed at k=512.
+k=1 s=0 max d^2 Var(G_AB) over overlaps 0.062500000
+k=1 s=1 max d^2 Var(G_AB) over overlaps 0.023437500
+k=2 s=0 max d^2 Var(G_AB) over overlaps 0.527343750
+k=2 s=1 max d^2 Var(G_AB) over overlaps 0.125610352
+k=3 s=0 max d^2 Var(G_AB) over overlaps 1.375732422
+Two derivative comparisons on each of 76 cuts passed.
+Fourier counts passed through 6 qubits. Overlap tests passed for 200 sizes.
