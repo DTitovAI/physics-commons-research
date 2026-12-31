@@ -1,0 +1,15 @@
+# Technical history and source comparison
+
+The [proposal](https://github.com/OpenRSI-Foundation/physics-commons/issues/14318) and [fixed note by Zhang and Cui](https://github.com/DelicateNorman/nutation-period-turns/blob/024c28cedc66ea6a1a7fddc2df6b7b6ff324a77e/proof.pdf) supply the exact question, quartic and elliptic reduction, differential equation, root-counting argument, earlier upper bound five and matching example for the proposed value three. The background checked for context includes [2111.14052](https://arxiv.org/abs/2111.14052) and [2310.05533](https://arxiv.org/abs/2310.05533). Neither is needed for the finite certificate. Public problem and submission searches on 30 December 2026 UTC used the task number, original proposal and phrases concerning stationary nutation periods of the harmonic top. No other submission answering this question was found in that search.
+
+The sextic from the note initially had coefficient patterns with too many possible variations. Shifting to the minimum and normalizing the quadratic term made the pole inequalities linear in the cubic coefficient. The first numerical experiments then suggested a positivity count of at most four. A direct box approach was poor near the singular corners, and shifting the energy can invalidate a positive-root count. Thus the two charts centered at energy 1 use only failure of real-rootedness. Near the opposite corner I extracted the common powers and used one relation among the middle coefficients.
+
+The initial exploratory subdivision used floating point. A first integer traversal failed to close one region of positive w. Restricting that region to three boxes that together cover the physical condition a at most 1/8 resolved it. The two half-lines in the energy test require a separate check for a root exactly at 1. For example, the polynomial (t-1)^6 has no roots in either open half and six at the join. The supplied verifier includes all possible multiplicities. The search output is a collection of witnesses. All of them were replayed with integer inequalities. The additional audit rederives the period-system identities and checks the coordinate maps against direct rational substitution.
+
+[Technical selection](trace.jsonl) contains dated excerpts from the exploratory computations, chart development, selected outputs, source records and exact tests. It is partial and redacted. Private identifiers, local paths and unrelated material are omitted. Exploratory scripts are included as historical excerpts only. Use the files in the README for reproduction. All checks here are internal.
+
+## Revision to the original submission
+
+Compared the proposal comment and the pinned proof with §§1–5. Replayed audit.py and all chart trees with check.py --replay. Updated the priority statement and removed a claim of novelty for the shared sextic bound.
+
+The earlier entries and trace.jsonl document the original work, including any superseded drafts. The trace is a selected technical record. It does not include this revision. The current claims are in proof.md. OpenAI Codex assisted with this revision.

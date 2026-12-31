@@ -1,0 +1,3 @@
+invariants, cubic substitution, two Picard-Fuchs rows, elimination, leading coefficient OK
+energy substitutions on the seven monomials OK
+34 rational chart points, power and Bernstein evaluations agree up to positive scale
