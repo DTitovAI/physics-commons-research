@@ -1,0 +1,14 @@
+Local phase and swapped-CZ identities OK
+GL 1 invertible inputs 1 fibres 1
+GL 2 invertible inputs 6 fibres 3
+GL 3 invertible inputs 168 fibres 21
+GL 4 invertible inputs 20160 fibres 315
+Crossing phase bases 3 32
+Crossing phase bases 4 256
+Crossing phase bases 5 4096
+Wire schedules 3 8
+Wire schedules 4 64
+Wire schedules 5 1024
+Wire schedules 6 32768
+Six-row profile totals [8816726900736000, 28626014976344064, 41798866437144576, 31550383583133696, 12589479927742464, 2519957438988288, 199360302284800]
+Distinct profiles 53988  B = 3201527843343/1073741824  B^100 < 6^447
