@@ -1,0 +1,5 @@
+17 eliminate x leaves, depth (34, 7)
+17 eliminate y leaves, depth (54, 9)
+Direct tensor identities: 38
+17 swap 0 second grid 22 x 5, reverse split leaves 56
+17 swap 1 second grid 22 x 5, reverse split leaves 104
