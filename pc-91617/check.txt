@@ -1,0 +1,4 @@
+lower bound on ln(2) 53056/76545
+coefficients 960 zero 12 least positive 139/45500
+zero indices [(0, 0, 0), (0, 0, 1), (0, 0, 14), (0, 1, 14), (0, 2, 14), (0, 3, 14), (0, 4, 14), (0, 5, 14), (0, 6, 14), (0, 7, 14), (7, 7, 0), (7, 7, 1)]
+SHA-256 of lexicographically ordered rational values 497993c81ec1f7e777f91183ad682886d057d49f2856570824ea3f9fa857b198
