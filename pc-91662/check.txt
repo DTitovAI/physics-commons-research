@@ -1,0 +1,5 @@
+Square expansion: strict cap, transient and two-side bounds pass
+Component selection and no-nesting constants pass
+Middle gap: exact tangent and slice diagnostics = 4950
+Quantitative crossing bounds at p=201/200 and p=15 pass
+Sector exponent monotonicity diagnostics = 10000
