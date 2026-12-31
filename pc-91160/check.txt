@@ -1,0 +1,7 @@
+32 binomial mass, mean and variance checks passed
+rows 1161 k = 335275 / 10000
+fraction (286157930705, 286157930706) units of 1e-20
+trace / 3 (5556059, 5556060) units of 1e-23
+rows 1161 k = 335276 / 10000
+fraction (286157930705, 286157930706) units of 1e-20
+trace / 3 (-20329405, -20329404) units of 1e-23
