@@ -1,0 +1,3 @@
+T=30, k=4, exact mixed product ratio > 101/100
+root-of-unity comparisons T=3..16, a mark at zero: 65504
+central and perturbed Hessian tests passed for k=3,4,7,13,25,48
