@@ -1,0 +1,5 @@
+7 sites, 19 independent constraints, 2 inactive pairs, all loads positive
+height 20000000/100000000000001 K <= 34 1/S <= 4
+contraction < 1/2 , diameter sign and clearance tests passed
+same gap and force lists: plus reaches return, minus blocked before 3a/2
+window check 2 * 0.90 * (1 - 0.413) = 5283/5000
