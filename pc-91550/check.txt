@@ -1,0 +1,4 @@
+finite distributions 24 draws enumerated 356 changed 340
+grid and continuum resolvent identities 4272
+mass, site, barycentre, expectation and prefix checks passed
+dyadic charging checks 505
