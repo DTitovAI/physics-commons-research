@@ -1,0 +1,4 @@
+Moving valley vs separate caps: 10 signed displacements passed
+Marginal expansion and ordering: 120 samples passed
+Window bounds: 156 pairs, 96 with nonnegative scaled tilt
+Exact worst numerator bound 1/16. Numerical tests do not determine r0.
