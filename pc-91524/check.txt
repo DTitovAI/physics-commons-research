@@ -1,0 +1,4 @@
+Trace benchmark: 35/29 to 13/10. Coupled example, doubled shear: 649/650 850/851
+5 times transverse Gram minus full Gram: PSD, rank 8 of 9 (rational)
+Quaternion and survival moments: 27 tests. Reduced ball power: 9 exact tests
+Full 6 by 6 laminate order tests, including both split signs: 1360
