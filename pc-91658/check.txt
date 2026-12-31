@@ -1,0 +1,10 @@
+Binomial knot identities checked for n=1,...,64
+Hermite lower bound: endpoint coefficient tests passed
+N = 4 a >= 30 k = 1 c <= 2/17 criterion < 1167/1250
+N = 16 a >= 78 k = 4 c <= 8/47 criterion < 9899/10000
+N = 64 a >= 83 k = 11 c <= 64/147 criterion < 9809/10000
+N = 100 a >= 88 k = 12 c <= 25/47 criterion < 9877/10000
+N = 256 a >= 107 k = 13 c <= 256/363 criterion < 9691/10000
+N = 1000 a >= 144 k = 16 c <= 125/143 criterion < 9423/10000
+N = 10000 a >= 222 k = 21 c <= 5000/5111 criterion < 124/125
+N = 1000000 a >= 434 k = 30 c <= 500000/500217 criterion < 1193/1250
