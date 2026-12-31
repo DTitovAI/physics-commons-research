@@ -1,0 +1,9 @@
+strip menus, including full symplectic check: 1360
+missing shear rejected; asymmetric row obstruction reproduced
+stationary first-moment systems: 80
+ring covariance Poisson sums: 30
+normalized second-moment discrepancy, alternating, L = 1 17/73
+normalized second-moment discrepancy, alternating, L = 2 36474216/234750043
+normalized second-moment discrepancy, alternating, L = 3 268968131183/2250930521127
+normalized second-moment discrepancy, alternating, L = 4 630097064117300549048852/6535102202612491453026571
+all exact finite checks passed

@@ -1,0 +1,4 @@
+Exactly solved open/ring comparisons: 1296
+Different exchange probabilities: 1200
+All negative controls matched their predictions.
+L=4, AAAB, delta T=3: J= 3/23 GK= 2/11
