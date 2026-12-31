@@ -1,0 +1,6 @@
+Root certified, inverse norm < 10^7, box radius 10^-18
+Positive mixture and cone multipliers, strict ray separation
+0.09909142292969 < p_star < 0.09909142292971
+Split isolating trusted site 2 : 64 rows, 11 positive multipliers
+Split isolating trusted site 3 : 56 rows, 11 positive multipliers
+Reflection covers site 4. Certificate complete.
