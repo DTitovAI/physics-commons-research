@@ -1,0 +1,7 @@
+exact height histograms: 3282 for all words through four rungs, two biases
+lambda 0.25 mean difference 0.001299945454385 zero-loop weight 0.159333798288067
+lambda 0.50 mean difference 0.090375872148118 zero-loop weight 0.514015611008196
+lambda 0.88 mean difference 0.432519650013324 zero-loop weight 0.799211719111200
+lambda 1 mean difference 0.532900479351170 zero-loop weight 0.846679433884390
+lambda 2 mean difference 0.928079728608193 zero-loop weight 0.981349010981503
+lambda 5 mean difference 0.999818408525565 zero-loop weight 0.999954598009084
