@@ -1,0 +1,4 @@
+Index control m=2: first entrance mass 3/4 versus 0 with one index missing
+Direct triangular rotation vs variance: 92110 prefixes within 1e-11
+Finite ratio-six joins with compensation allowances: 10717 exact rational cuts
+Constant-slope inequalities below 4: 60006 samples
