@@ -1,0 +1,10 @@
+cover through 2 representatives 6 polynomials 6 responses 6
+cover through 3 representatives 68 polynomials 52 responses 146
+cover through 4 representatives 1477 polynomials 761 responses 5751
+cover through 5 representatives 50929 polynomials 19701 responses 337560
+centre 0 strict interior and transfer tests passed
+centre 1 strict interior and transfer tests passed
+ring 1 centre 0 radius in [ 41770 /10000, 41771 /10000 )
+ring 1 centre 1 radius in [ 35837 /10000, 35838 /10000 )
+ring 4 centre 1 radius in [ 33765 /10000, 33766 /10000 )
+all exact checks passed
