@@ -1,0 +1,5 @@
+Half fraction and seed: 72/17 23/8 11/4 . Limiting shear: 7/5
+Separation: 4/28203125 . Strict upper: 2216171651/1579375000 . Factor vs former separation: 102400/361
+Mixed determinant identities: 32 integer tests in all 15 coordinates
+Balanced moment vs exhaustive order statistics: 45 exact tests
+Ball monomial and interval rules: 11 powers
