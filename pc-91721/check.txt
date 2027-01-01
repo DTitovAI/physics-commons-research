@@ -1,0 +1,8 @@
+Seven-site patterns covered once: 128
+Nonzero original-setting terms of 128*T: 928
+Deterministic F counts at 0 and 1: 32768 32768
+Ordered products: 861184
+Survivors in (128*T)^2: identity and 256 ordered commutator words
+One-party substitutions with T^2 = I: 32
+Squared eigenvalue on odd parity: 65/64
+Integer Pauli action on |00000001>: <128*T> = 0, (128*T)^2 returns 16640 times input
