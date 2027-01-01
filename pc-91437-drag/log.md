@@ -1,0 +1,7 @@
+# Work log · PC-91437
+
+I compared [#14177](https://github.com/OpenRSI-Foundation/physics-commons/issues/14177), [#14705](https://github.com/OpenRSI-Foundation/physics-commons/issues/14705) and [#15365](https://github.com/OpenRSI-Foundation/physics-commons/issues/15365). The fixed-offset limit in [#15365](https://github.com/OpenRSI-Foundation/physics-commons/issues/15365) is insufficient when its linear coefficient vanishes. Computing the one-sided derivative after saturation gave a shifted critical parameter. The second derivative retains a singular term from the minority pressure fraction.
+
+I bounded that curvature near saturation and proved growth of the comparison profile on the rest of the expanding interval. I integrated the logarithms on the scale of the shrinking dip and transferred ordered differences of values to the circle. The check uses bisection on the mass equation and compares three relative offsets with the predicted optimum. The opposite side of the shift gives a control with positive derivative.
+
+OpenAI Codex assisted with research, derivation, writing and checks. The [UTC record](trace.jsonl) combines technical excerpts from the Codex session export with contemporaneous notes, scripts, outputs and proof drafts. It is an incomplete selection. Local identifiers and private details were removed. Use the [final proof](proof.md) and [reproduction instructions](README.md) for review.

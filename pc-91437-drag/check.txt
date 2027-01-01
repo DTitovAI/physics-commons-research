@@ -1,0 +1,14 @@
+Rational right derivative checks: 400
+100 fixed fall / prediction at v=1 1.028810647
+100 critical fall / prediction at v=1 1.031123795
+100 tiny fall / prediction at v=1 1.027874419
+100 above positive slope and rise at all three probes
+256 fixed fall / prediction at v=1 1.012284589
+256 critical fall / prediction at v=1 1.013730285
+256 tiny fall / prediction at v=1 1.011430572
+256 above positive slope and rise at all three probes
+512 fixed fall / prediction at v=1 1.006362175
+512 critical fall / prediction at v=1 1.007227037
+512 tiny fall / prediction at v=1 1.005833202
+512 above positive slope and rise at all three probes
+Checks only the two-line pressure formula, not the continuum error.
