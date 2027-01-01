@@ -1,0 +1,2 @@
+Exact strip constants OK. Finite deficit > 3e-39.
+400 finite pure inputs and transmission pairs passed numerical tests.
