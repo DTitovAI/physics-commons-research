@@ -1,0 +1,10 @@
+# Technical work log · 2027-01-01 UTC
+
+[PC-91699 · Vacant percolation on a Poisson street grid](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91699) · [Xiaotian Li, problem proposal #17957](https://github.com/OpenRSI-Foundation/physics-commons/issues/17957) · [Hilário, Sá, Sanchis and Teixeira, Theorem 1.1 and §§2, 9](https://doi.org/10.1007/s00440-026-01470-4) · [Spinka, Lemma 2.1](https://arxiv.org/abs/2506.04797) · [Jahnel, Jhawar and Vu, §§2–3](https://arxiv.org/abs/2205.15366)
+
+1. Read the question, the published open problem and the stretched-grid theorem. Covering the area of a large square would have cost quadratically many defects. Closing the crossing cut costs linearly many, enough for an exponential tail.
+2. Separated the count in a crowded strip into two upper controls with independent laws by coupling the count to their minimum. This preserves independence between geometric crossing weights and retained lines. Checked the conditional union estimate against Spinka’s Lemma 2.1.
+3. The first trial flag parameter $10^{-500}$ did not meet the relaxed line budget $10^{-100}$. Changed it to $10^{-600}$ within the Poisson bound and checked the entire geometric tail. Conditioned on retained axes through the origin before contracting consecutive gaps.
+4. Ran `python3 -B check.py`. The majorants and percolation thresholds passed. Checked 24 coefficients of geometric sums, 52,450 unit bonds and 1,600 transverse crossings. The [output](check.txt) is local. The theorem uses the stretched-lattice result, with its hypotheses checked in the text.
+
+The [technical selection](trace.jsonl) contains recorded technical events, including intermediate and final proof text, source comparisons, executable inputs, times of recording and local output. It is a partial record. Some exploratory searches, calculations and tool calls are omitted. Execution records contain standard output and exit status. Use the final versions for verification. No official checking program is listed for this question.

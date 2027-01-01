@@ -1,0 +1,4 @@
+Poisson tail, both infinite series majorants and stretched-grid thresholds OK
+Geometric sum, 24 exact coefficient tests OK
+Inspected unit bonds 52450 and transverse crossings 1600
+These finite tests supplement the probability argument.
