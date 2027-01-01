@@ -1,0 +1,13 @@
+planes, normalized overlap at most 76/81
+twin neighbor count pairs [(0, 1), (1, 2)]
+cut 3 12 local tests 4368 square tests 16
+cut 3 12 local tests 4368 square tests 16
+cut 4 9 local tests 12870 square tests 16
+site 0 width 3 invertible minors 560
+site 0 width 12 invertible minors 1820
+site 1 width 3 invertible minors 560
+site 1 width 12 invertible minors 1820
+site 2 width 4 invertible minors 1820
+site 2 width 9 invertible minors 11440
+total minors 18020
+coherence < 10^-55. The theorem gives 0 < minimum leakage < 2*10^-21 for this family member.
