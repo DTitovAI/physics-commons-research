@@ -1,0 +1,11 @@
+Binomial knot identities checked for n=1,...,64
+Hermite lower bound: endpoint coefficient tests passed
+Derivative identity checked, including k=1, s=1/2. Geometric bound checked at k=8.
+N = 4 a >= 41 k = 1 c <= 4/45 criterion < 9757/10000
+N = 16 a >= 84 k = 4 c <= 4/25 criterion < 247/250
+N = 64 a >= 92 k = 11 c <= 16/39 criterion < 2431/2500
+N = 100 a >= 101 k = 12 c <= 100/201 criterion < 1203/1250
+N = 256 a >= 125 k = 13 c <= 256/381 criterion < 9703/10000
+N = 1000 a >= 167 k = 16 c <= 1000/1167 criterion < 602/625
+N = 10000 a >= 254 k = 21 c <= 5000/5127 criterion < 9511/10000
+N = 1000000 a >= 483 k = 30 c <= 1000000/1000483 criterion < 9503/10000
