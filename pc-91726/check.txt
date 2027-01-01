@@ -1,0 +1,12 @@
+Scalar first step, exact triples: 286
+Positive Gaussian minors and composition identity (exact): 1225 35
+Radial secant tests including tiny steps: 4800
+Illustrative normalized curvature factor D = 100 0.0904546
+Illustrative normalized curvature factor D = 10000 -0.0108921
+Illustrative normalized curvature factor D = 1000000 -0.0210173
+Analytic limit: -0.0221422
+Unnormalized scalar tangent checks: 156
+TV bound ratio at n=20, h beta=1/2, k = 1 1.75
+TV bound ratio at n=20, h beta=1/2, k = 2 0.00122754
+TV bound ratio at n=20, h beta=1/2, k = 4 5.62662e-05
+TV bound ratio at n=20, h beta=1/2, k = 20 6.46133e-06
