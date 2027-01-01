@@ -1,0 +1,3 @@
+Rectangle polynomial: Bernstein and translated coefficients positive
+Whole boundary vs integrated decomposition: 128 deterministic diagnostics passed
+Dyadic leaves {'angle': 4031, 'perimeter': 692, 'residual': 13607} 18330
