@@ -1,0 +1,7 @@
+T 8 holes 3 Perron cases 21 common parameter 6 balanced root 0.565045244 min nonorbit delta 0.0048222866
+T 11 holes 4 Perron cases 120 common parameter 20 balanced root 0.578349028 min nonorbit delta 0.0028470374
+T 13 holes 5 Perron cases 495 common parameter 35 balanced root 0.553796665 min nonorbit delta 0.00085721621
+T 36 holes 4 Perron cases 0 common parameter 929 balanced root 0.876365410 min nonorbit delta n/a
+T 61 holes 4 Perron cases 0 common parameter 4624 balanced root 0.928451150 min nonorbit delta n/a
+Control on two arbitrary equal-root sets and alternating split: 0.428374004 0.428374004 0.414213562 0.430442293
+PASS. These tests do not give an explicit cutoff.
