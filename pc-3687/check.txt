@@ -1,0 +1,11 @@
+exact residue slopes 1640
+N 26 log2 |(slope+1)/epsilon|, A 12.955
+N 82 log2 |(slope+1)/epsilon|, A 66.668
+N 170 log2 |(slope+1)/epsilon|, A 153.099
+N 290 log2 |(slope+1)/epsilon|, A 271.943
+N 442 log2 |(slope+1)/epsilon|, A 423.031
+N 626 log2 |(slope+1)/epsilon|, A 606.278
+j 10 offset for g critical point 1.02149663
+j 100 offset for g critical point 1.01330236
+j 1000 offset for g critical point 1.01321275
+L: lower power for coefficient and log correction 3/16
