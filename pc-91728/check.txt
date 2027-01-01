@@ -1,0 +1,9 @@
+Rational J1 root bracket 1532682388083/400000000000 9579264925519/2500000000000
+Outward C* interval in 1e-10 units 11908188942 11908188943
+Bessel variance series 1.1908188943
+Finite mode diagnostics (rounded). Third ratio near tuned first zero
+M  q1 at zero scale   q2/q1 there   tuned q3/q2
+6 1.186165 1.132984 1.008921
+12 1.189659 1.173130 1.020515
+24 1.190529 1.354406 1.044022
+36 1.190690 1.662405 1.069309
