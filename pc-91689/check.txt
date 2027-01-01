@@ -1,0 +1,3 @@
+rational Gaussian checks 1625 gap checks 6370
+entropy quadratures 84 max second-order discrepancy 0.0333281
+max discrepancy dropping kinetic term 12.03325
