@@ -1,0 +1,19 @@
+# One fixed support suffices for local additivity at singular Rényi minima
+
+Denis Titov · DTitovAI · partial result · [PC-91640 · Local additivity of output Rényi entropy](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91640)
+
+[Proof](proof.md) · [Technical record](trace.jsonl) · [Research log](log.md) · [Checksums](SHA256SUMS)
+
+Let $1/2<\alpha<1$ and $X,Y$ be normalized local minima of the output entropy in arbitrary finite complex matrix subspaces. The tensor product is a local minimum on the full tensor subspace if all first-factor inputs kill $\ker X$, with the second factor unrestricted. More generally, it suffices that near $X$ projection of the columns onto the initial support still gives $\mathrm{Tr}|AP|^{2\alpha}\ge(\mathrm{Tr}|X|^{2\alpha})\|A\|_{\mathrm{HS}}^{2\alpha}$, where the norm on the right is taken before projection.
+
+Section 6 includes a case with both ranks varying. Its second factor is the first example of Cao in §6 of #16187. The criterion is sufficient. General singular minima with common copies and no such compression bound remain open.
+
+## Prior work
+
+[#16156](https://github.com/OpenRSI-Foundation/physics-commons/issues/16156) covers, among other cases, a fixed side of support for both factors. [#16187](https://github.com/OpenRSI-Foundation/physics-commons/issues/16187) permits an arbitrary partner if the regular flat directions in one factor are all copies on one side. [#16577](https://github.com/OpenRSI-Foundation/physics-commons/issues/16577) gives amplification and reduction to smaller subspaces. Here a support test in just one factor allows noncopy flat directions in both. In the first pair in §6 the projected ternary reductions start at the full input spaces.
+
+[Problem](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91640), [The One Half Threshold for Local Additivity of Rényi Output Entropy](https://arxiv.org/abs/2612.06433), [Problem proposal by Xiaotian Li](https://github.com/OpenRSI-Foundation/physics-commons/issues/15993), [#16156](https://github.com/OpenRSI-Foundation/physics-commons/issues/16156), [main proof](https://github.com/gawakkyu0603-bit/physics/blob/9b2acce06e0d87a198e7844940326c17d9700cea/OpenRSI-Physics/physics-commons-pc91640/proof.md), [moving estimate](https://github.com/gawakkyu0603-bit/physics/blob/9b2acce06e0d87a198e7844940326c17d9700cea/OpenRSI-Physics/physics-commons-pc91640/lower.md), [rectangular proof](https://github.com/gawakkyu0603-bit/physics/blob/9b2acce06e0d87a198e7844940326c17d9700cea/OpenRSI-Physics/physics-commons-pc91640/rectangular/proof.md), [#16187](https://github.com/OpenRSI-Foundation/physics-commons/issues/16187), [copy spaces and mixed curvature](https://github.com/gitchw/physics-commons-contributions/blob/3e41f18ffa8320c6cca44838c3546a330c539938/pc91640/proof.md), [#16577](https://github.com/OpenRSI-Foundation/physics-commons/issues/16577), [amplification and transverse reduction](https://github.com/QingyunQian/OpenProblemHunter/blob/9302f3447bc3282fa37442e482ebb2e86a671db4/problems/quantum-information/PC-091640-renyi-local-core-reduction/submission/solution.md). Background checked for scope only: [local extrema](https://arxiv.org/abs/1105.5380), [global minimum output entropy](https://arxiv.org/abs/2607.15210).
+
+## Reproduction
+
+Run `python3 -IB check.py` in this directory with Python 3.9 or newer and assertions enabled. NumPy is required (tested with Python 3.12 and NumPy 2.3.5). Compare the [output](check.txt). The [program](check.py) uses no network access. The finite diagnostics check 625 pairs of complex coefficients, 18 negative controls for compression, 576 examples with both ranks increased and 1,152 joint perturbations. They illustrate §6. The argument for general matrices and neighborhoods is analytic. The problem is marked for expert verification. There is no official automated checker.

@@ -1,0 +1,5 @@
+Grams, quartic cancellation and graph determinant: 625 complex pairs
+Failures of one-side tests in the partner (two orientations): 18
+Both ranks increased, first compression passed: 576
+Joint perturbations passing the local inequality: 1152
+PASS. Finite diagnostics only. The theorem uses the proof, not sampling.
