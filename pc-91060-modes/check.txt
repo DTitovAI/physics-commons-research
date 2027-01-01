@@ -1,0 +1,7 @@
+exact consecutive cost identities: 100
+exact transfer stacks: 112 total layers: 368
+exact complementary layer averages: 818
+contour |J|=96 max=120: slope checks passed, normalized sampled variation 1.85420
+contour |J|=4 max=1003: slope checks passed, normalized sampled variation 0.15784
+contour |J|=6 max=4096: slope checks passed, normalized sampled variation 0.18961
+projection and coefficient tail agree to 1e-10: 0.05144510
