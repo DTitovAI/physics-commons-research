@@ -1,0 +1,4 @@
+All 16 signed conjugations agree up to Pauli sign
+Characteristic polynomial powers: [(0, 2), (2, 0), (2, 1), (2, 2), (4, 0)]
+Full exterior ranks through L=20, both parities: 21980
+Interpolation checks through degree 40 and degree budgets through L=200
