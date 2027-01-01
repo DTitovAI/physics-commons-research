@@ -1,0 +1,7 @@
+0 11/50 11/28 boxes 54 max depth 10 upper in millionths 1999434
+11/50 2/9 2/5 boxes 169 max depth 13 upper in millionths 1998725
+2/9 6/25 33/125 boxes 4 max depth 4 upper in millionths 1906364
+6/25 49/200 34/125 boxes 4 max depth 4 upper in millionths 1988788
+49/200 1/4 281/1000 boxes 12 max depth 7 upper in millionths 1998391
+velocity and internal-gap cases at 29 -31 : 3999
+velocity and internal-gap cases at 31 -29 : 3999
