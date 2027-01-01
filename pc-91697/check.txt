@@ -1,0 +1,5 @@
+Exponent checks, dimensions 3 through 100: OK
+Ordered trajectories including ties and the infinite endpoint: 201902
+Maximum truncated sum equals 2*N at each tested N
+Toy latest-success suffix groups with all prefixes: 21
+Even harmonic blocks 2^2 through 2^11: OK
