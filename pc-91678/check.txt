@@ -1,0 +1,3 @@
+leaves 248, maximum depth 13
+G >= 10157168620/17592186044416, H <= -12288644313/17592186044416
+both margins exceed 1/2048 on the closed normalized rectangle

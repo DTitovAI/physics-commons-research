@@ -1,0 +1,2 @@
+Direct CDF and inverse-CDF cross-checks passed 2016
+Negative controls passed for two changes to the separating parameter
