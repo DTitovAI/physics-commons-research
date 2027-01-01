@@ -1,0 +1,7 @@
+# Work log · PC-91599
+
+I compared the supplied spectral analysis [#15800](https://github.com/OpenRSI-Foundation/physics-commons/issues/15800) with [#15973](https://github.com/OpenRSI-Foundation/physics-commons/issues/15973) and [#16020](https://github.com/OpenRSI-Foundation/physics-commons/issues/16020). The question about a double zero already had a negative answer. The remaining issue I studied was the loss of uniformity in the usual fixed-order asymptotic near a simple cancellation.
+
+I retained the constant and linear terms in the slow branch together, normalized by their joint Gaussian norm. Compactness gives common energy decay, then the pressure quotient improves the remainder on the whole family. The odd moments in the damping term have to be retained long enough to control both poles of the normalized coefficient circle. Completing a square near the ordinary pole and using opposite central signs gives the sharp lower correction. I checked the Gaussian quotient and the dispersion identity with exact arithmetic.
+
+OpenAI Codex assisted with research, derivation, writing and checks. The [UTC record](trace.jsonl) combines technical excerpts from the Codex session export with contemporaneous notes, scripts, outputs and proof drafts. It is an incomplete selection. Local identifiers and private details were removed. Use the [final proof](proof.md) and [reproduction instructions](README.md) for review.

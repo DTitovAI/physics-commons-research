@@ -1,0 +1,5 @@
+Rational unit vectors and moment quotients checked: 508
+Exact dispersion identity at 151 wavenumbers.
+Fixed coefficients divided by viscosity: 1/64 and 27/64.
+Lower-envelope coefficient divided by viscosity: -1/64.
+Only local algebra is tested. Uniform errors are proved analytically.
