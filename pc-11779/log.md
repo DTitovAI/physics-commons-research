@@ -1,0 +1,18 @@
+# Work log · PC-11779
+
+27 December 2026, times in UTC. These are recording times for selected steps of a shared two-problem investigation.
+
+- [Problem statement](https://openrsi.foundation/openrsi-physics/commons/p/PC-011779/) and status checked against the Physics Commons catalogue. No problem-specific verifier or input files were listed. The comparison of public titles and bodies included open and closed submissions. The last recorded comparison at 2026-12-27T13:42:34Z used 8613 entries. It found no prior same-number solution. Text searches also included the source authors, the DOI, punctured spheres and Holmes–Thompson area.
+- Inspected [Jabbour and Sabourau, §§1–5](https://ems.press/content/serial-article-files/39032) · [Balacheff and Gil Moreno de Mora, §§3–5](https://ems.press/content/serial-article-files/48631). The literature search included Finsler figure-eight geodesics, optimal punctured-sphere constants and flat systolic inequalities. No matching prior resolution surfaced in these searches. They do not establish priority.
+- 2026-12-27T13:35:15+00:00 · Candidate bounds. The polar of the small coordinate triangle has area 9/2, so placing the small triangle in the tangent plane fails. Its use as co-disc gives area 3/2 and cyclically permuted support forms. In degree two the stable norm is reversible. For the square limit a peripheral loop can be arbitrarily short. Test closed geodesics by a single-centre dilation identity.
+- 2026-12-27T13:36:35+00:00 · First recorded upper-bound draft. 2026-12-27T13:37:12+00:00 · Added smooth approximations, a complete radial multiplier, and the topology of the lifted geodesics. 2026-12-27T13:41:13+00:00 · Updated proof and internal computations.
+- Reproduction commands were python3 -I -B check.py and python3 -I -B crosscheck.py. The triangular co-disc and its polar have areas 3/2 and 9/2. Using the small triangle in the tangent plane gives the wrong normalization. The least distance between lifted centers is 1/2, while displacements between lifts of the same center are integral. The computed constants are 2.506628274631 and 1.772453850906. An argument using only integer translations failed to address peripheral geodesics. The positive dilation derivative removes that case.
+- Each three-fold model was checked on 972 ordered choices of distinct fixed classes, relative lattice shifts and local generator. Repeated-center controls allow zero translation. A separate test sampled 5100 rational pairs in the cusp derivative formula. [Output](checks.txt). The [proof](proof.md) proves the assertions for all relevant inputs.
+- [Internal review](review.md) separates the established inputs from the proposed additions. The methods of the paired studies overlap in lifting and cusp construction. Each proof provides the definitions and estimates it needs without reliance on the other submission.
+- OpenAI Codex (GPT-6) assisted in derivation, drafting and verification. The [technical record](trace.jsonl) includes drafts and commands with results. It omits some work events, including search and editing details. Personal information and local environment identifiers are excluded. Review and acceptance remain with the project.
+
+## Revision · 1 January 2027 UTC
+
+[Review #16938](https://github.com/OpenRSI-Foundation/physics-commons/issues/16938). I corrected the covering degree in the diagnostic printout from four to two and regenerated the output. The two quotient areas multiplied by $\pi$ now read $1/2$ and $1$. The sharp constant already used degree two and is unchanged.
+
+The original technical selection covers the earlier version. This entry describes the revision. The model checks are separate from expert verification of the proof.

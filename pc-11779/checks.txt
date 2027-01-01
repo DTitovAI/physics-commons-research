@@ -1,0 +1,11 @@
+Fixed classes: 3 ordered opposite-meridian products tested: 972
+Control, identical centre: True
+pi times quotient areas: 1/2 1
+Constants c3, c4 and old four-end bound: 2.506628274631 1.772453850906 2.046653415893
+Four-centre tests passed. Minimum inter-centre distance: 1/2
+Slope identity tested on 5100 samples. Control a=1/r gives zero.
+Co-disc and tangent-disc areas: 3/2 9/2
+Co-disc and tangent-disc areas: 2 4
+radius 1/16 lower length 3/4
+radius 1/256 lower length 63/64
+radius 1/4096 lower length 1023/1024
