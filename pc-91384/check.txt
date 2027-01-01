@@ -1,0 +1,7 @@
+rank 7 N 71 k 8 ceiling 9
+r 1 one-copy relaxed maximum 2 total upper bound 6 needed 9
+r 2 one-copy relaxed maximum 5 total upper bound 15 needed 17
+r 3 one-copy relaxed maximum 8 total upper bound 24 needed 25
+adjacent layers 1 2 vertices 6 edges 7
+adjacent layers 2 3 vertices 6 edges 7
+local cover, marginals and two independent draws verified
