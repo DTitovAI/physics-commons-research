@@ -1,0 +1,6 @@
+determinants and regular Schur tests: 2401
+tilted plateau rectangles including mixed-term control: 6250
+downward switches caught: 4
+moment interpolation through degree 56: 59 passes, 58 fails on top polynomial
+nonzero signed slice patterns: 2186
+ghost pair: 128 disjoint cubes on each side, identical offsets in 8 beams
