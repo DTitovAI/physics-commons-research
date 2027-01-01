@@ -1,0 +1,3 @@
+96 independent Fock comparisons and 32 port-splitting identities passed.
+3000 exact quadratic-remainder tests passed, including dark events.
+Small enumeration and Gram tests passed. No full coefficient enumerated.
