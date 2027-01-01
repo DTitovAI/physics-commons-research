@@ -1,0 +1,13 @@
+A 3.6 unscaled margin 0.0040708005
+A 3.75 unscaled margin 0.0093241807
+A 4 unscaled margin 0.0158409169
+A 4.95 unscaled margin 0.0267409172
+A 5 unscaled margin 0.0269779522
+A 5.01 unscaled margin 0.0214703456
+A 7 unscaled margin 0.0255397376
+A 12 unscaled margin 0.0192586554
+A 12.1 unscaled margin 0.0182188435
+A 20 unscaled margin 0.0112707849
+A 100 unscaled margin 0.0022918052
+A 1000 unscaled margin 0.00022966
+using 4T/A in place of 8T/A at A=3.6 -0.446389109
