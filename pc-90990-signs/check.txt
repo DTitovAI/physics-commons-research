@@ -1,0 +1,13 @@
+1 - eta1 positive coefficients 3/10 23/80 11/40
+b - eta1^2 positive coefficients 1/100 19/800 59/1600
+eta1 - eta2 positive coefficients 1/5 13/80 1/8
+(eta2-b)/n positive coefficients 3/80 3/80 3/80
+(b-eta3)/n positive coefficients 1/32 1/32 1/32
+(eta3-1/2)/n positive coefficients 1/32 1/32 1/32
+1/2 - eta4 positive coefficients 1/10 1/10 1/10
+dense negative margin positive coefficients 1/5 19/160 3/80
+dense positive margin / n positive coefficients 11/320 11/320 11/320
+b(1-b) coefficients 1/4 1/4 63/256
+2401 rational pairs (n, theta) with the predicted four nonzero-cut signs
+54 rational hidden-branch integral equations, identity (13) verified exactly
+PASS. The stochastic estimates and the positive zero-cut sign use the proof.
