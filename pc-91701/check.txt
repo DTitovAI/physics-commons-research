@@ -1,0 +1,8 @@
+Scalar margins and 32895 dimension pairs OK
+t = 2 distinct weights = 4 a_t = 5/6
+t = 3 distinct weights = 8 a_t = 59/60
+t = 4 distinct weights = 20 a_t = 19243/16384
+t = 5 distinct weights = 42 a_t = 4068463/2949120
+t = 6 distinct weights = 112 a_t = 13350179/8388608
+t = 7 distinct weights = 240 a_t = 88283019411/48855252992
+m=4, t=2: 30 joint laws, 2500 outcomes each, 26 nonzero cross-covariances, 28 good frames
