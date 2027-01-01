@@ -1,0 +1,5 @@
+Ordered triples versus determinants: 44
+Priority transitions: 819
+Killed chains versus free paths: 36
+Palm and stock identities: 9 parameter pairs
+Finite checks passed. Convergence and removal of bins use the proof.
