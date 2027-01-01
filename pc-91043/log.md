@@ -1,0 +1,11 @@
+# Technical work log · 2027-01-01 UTC
+
+[PC-91043 · Identification of the limiting load on a circular friction pad](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91043) · [Xinglang Zhang and Zhiqing Cui, problem proposal #9335](https://github.com/OpenRSI-Foundation/physics-commons/issues/9335) · [Farkas, Bartels, Unger and Wolf, Frictional coupling between sliding and spinning motion](https://arxiv.org/abs/physics/0210024) · [Zhang and Cui](https://github.com/DelicateNorman/friction-pad-edge/blob/7b9860ca0962acc204b3d27f7a70f296323f3eb9/proof.pdf) · [Soga](https://github.com/gawakkyu0603-bit/physics/tree/5539df5417acefb7dc1f9ba365c5f66ce77fe2fe/OpenRSI-Physics/physics-commons-pc91043) · [Ma](https://github.com/yuema137/physics-commons-tasks/blob/9423f8259418615e1ab459d0fb5e394cbe4b6366/results/pc-091043-moving-annuli/moving-annuli.md)
+
+I compared the proposal and the two earlier submissions. The sign-domain count for locally finite supports does not by itself control arcs crossing an interior accumulation radius. I switched to cuts at upper contacts and used the one-sided bound on the fractional source of the upper slack.
+
+The sign of the inner interaction requires care because w does not vanish at the cut. A smoothed step in the commutator gives a contradiction under the opposite sign. Two cuts then force flatness by log-radius convexity. To distinguish endpoints I used rescaled tests of the slack equation. The strict-density argument requires a uniform local estimate as the center moves. I checked the one-sided radial derivative bound and the use of the order-one parametrix. The dyadic check includes the two-index lag.
+
+The source comparisons, drafts and diagnostics give a partial record of the derivation. The initial count and a possible dilation comparison are exploratory only. The proof relies on the fixed predecessors cited in §1.
+
+The [trajectory](trace.jsonl) contains selected technical events, including intermediate and final proof text, source comparisons, executable inputs, times of recording and local output. It is a partial record. It does not contain every search, calculation or tool call. No official checking program is listed for this question.

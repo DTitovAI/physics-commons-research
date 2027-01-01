@@ -1,0 +1,5 @@
+angular comparisons: 272; maximum relative difference below 2e-12
+strict ratio steps: 256; signed cancellation controls: 16
+log-radius midpoint checks: 567
+dimensionless dyadic envelope including initial lag: 1075/3
+tangent normalization: 3; no conclusion on endpoint exclusion
