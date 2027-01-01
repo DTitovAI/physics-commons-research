@@ -1,0 +1,11 @@
+n = 5 residues [-6, -10, 5]
+n = 7 residues [21, 5, 19, -21, 7]
+n = 8 residues [28, 8, 38, 8, 28, -8]
+n = 9 residues [4, -20, -2, -30, -12, 28, 9]
+n = 11 residues [-25, 35, 10, 2, -2, -10, 5, 25, 11]
+n = 12 residues [66, 100, -225, 72, 156, 72, 15, 100, 66, -12]
+n = 13 residues [30, 34, 11, 9, -12, 12, 39, -11, 14, 18, 13]
+Residues and weight comparisons through n=150 OK
+n = 6 lifts tested 70 tangents 2 e_n in [15233329520, 15233329522] * 10^(-12)
+n = 10 lifts tested 10 tangents 2 e_n in [1230868511, 1230868512] * 10^(-12)
+n = 14 lifts tested 10 tangents 2 e_n in [276470443, 276470444] * 10^(-12)
