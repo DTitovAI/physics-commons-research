@@ -1,0 +1,4 @@
+Nested cap maps and phase identities: 840
+Scaling, cutoff tails and slice margins: 40
+Positive exponent steps: 4000
+No test of the decoupling theorem or the infinite protocol class by sampling.
