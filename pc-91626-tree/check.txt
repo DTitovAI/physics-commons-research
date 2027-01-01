@@ -1,0 +1,3 @@
+exact tapers and deleted-triangle partitions: 99
+local example, ball size and repaired edge: 22 15/208
+rational signed Hankel examples: 101
