@@ -1,0 +1,11 @@
+N = 2 all monotone lists: 3
+N = 4 all monotone lists: 35
+N = 8 all monotone lists: 6435
+N = 16 additional lists: 18
+N = 32 additional lists: 18
+N = 64 additional lists: 18
+N = 128 additional lists: 18
+Exact coefficients, split order, code reconstruction, row and rounding bounds verified.
+Three-dimensional row comparisons: 300125
+Interpolation tests: 3249 tent scales: 18
+Finite tests only. The scale-uniform estimate is analytic.
