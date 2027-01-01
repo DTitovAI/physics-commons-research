@@ -1,0 +1,13 @@
+All 6435 binary laws of denominator 8 pass (2) and nine inequalities.
+512 binary colorings of a 3 by 3 rectangle, 444 vertex pairs checked.
+Four residues grouped into three labels give the (1.5,0.5,0.5) corner.
+Opposite pair, two classes 1 2 k,L,B = 0.125 1.0 0.668564443
+Opposite pair, two classes 2 3 k,L,B = 1.036560156 2.584962501 1.373850223
+Incident pair, cyclic construction checked at 7 sizes.
+Exact 7-variable box, derivative norm < 1/20, normalized residual < 1/5.
+Certified interval for k: (0.18871, 0.18874).
+Four numerical evaluations of (5) agree with the direct binary entropy formula.
+Negative controls catch a truncated jet, a singular inversion and an omitted budget.
+Sharp endpoint k=1/8, L=1, B=h2(1/8)+1/8. Wrong-way rounding loses the cap.
+Two-pair rectangle grid j=0,...,7: 0.0 0.0 0.668122246 0.777012719 0.777012719 0.777012719 0.777012719 0.777012719
+Two-size shortcut compared with all sizes 2 through 255 for 2338 input pairs.
