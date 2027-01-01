@@ -1,0 +1,3 @@
+expansions, exact offset identities, negative-part tests: 946 662950 3217
+four-bit window tests: 140
+PASS (finite diagnostics only)
