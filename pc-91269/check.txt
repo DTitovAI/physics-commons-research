@@ -1,0 +1,5 @@
+NumPy 2.5.5 SciPy 1.18.1
+n=2, T=1000, r=0.85. Scaled excess over old forward weight, new reverse increment, C, D:
+0.1502368 1.353415 298900.1 297806.8
+Grid points, forward switches active, reverse extra active: 103824 3788 0
+Floating-point diagnostics only. The proof uses analytic inequalities.

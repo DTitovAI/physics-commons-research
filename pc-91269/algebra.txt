@@ -1,0 +1,27 @@
+n constant OK
+radial Riccati OK
+product a OK
+identity (9) reduction OK
+M OK
+log f OK
+g/f OK
+K OK
+K derivative OK
+C0-D0 OK
+C base OK
+D base OK
+C q OK
+D q OK
+reverse q reduction OK
+C extra OK
+D extra OK
+reverse extra reduction OK
+j derivative OK
+forward factor OK
+g derivative comparison OK
+excess OK
+C reserve 13*x**2/3 + 3*x*y1 + 67*x/6 + 2*y1**2/3 + 16*y1/3 + 5/6
+D reserve 7*x**2/3 + 3*x*y1 + 11*x/2 + 2*y1**2/3 + 16*y1/3 + 5/6
+Hessian cross term OK
+Hessian scalar term OK
+SymPy 1.13.3
