@@ -1,0 +1,7 @@
+block 1 bumps 1 order bits 7 last cutoff bits 31
+block 2 bumps 4 order bits 39 last cutoff bits 1934
+block 3 bumps 9 order bits 1943 last cutoff bits 2987841
+Exact cutoff checks passed. Coordinate multiplicities [2048, 1024, 512, 256, 128, 64, 32, 16, 8, 4, 2]
+Irrational center checks 7738
+Direct finite quadratures on test bumps 336
+Negative control with rational shrink detected on 119 grids
