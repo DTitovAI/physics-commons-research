@@ -1,0 +1,10 @@
+Known exact upper bound: 11 qubits, 14 rows, 528 targets
+Known exact upper bound: 12 qubits, 14 rows, 630 targets
+Known exact upper bound: 13 qubits, 14 rows, 741 targets
+Known exact upper bound: 14 qubits, 14 rows, 861 targets
+9 rows, 11 qubits. Verified all 33 singles and 495 pairs, including the common sign rule
+10 rows, 13 qubits. Verified all 39 singles and 702 pairs, including the common sign rule
+11 rows, 18 qubits. Verified all 54 singles and 1377 pairs, including the common sign rule
+12 rows, 24 qubits. Verified all 72 singles and 2484 pairs, including the common sign rule
+13 rows, 34 qubits. Verified all 102 singles and 5049 pairs, including the common sign rule
+PASS. Checks upper witnesses only. Exact exclusion uses Yu's separate theorem.
