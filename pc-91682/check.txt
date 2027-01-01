@@ -1,0 +1,8 @@
+k, q, -J0(k), k^2: 3.8317059702 2.4048255577 0.4027593957 14.6819706421
+translation: gradient - k^2 mass, corrected, curl - k^2 mass: -1.00000004 -4e-08 -4e-08
+hole, active Rayleigh quotient: 0 5.78318602
+hole, active Rayleigh quotient: 0.025 6.17505191
+hole, active Rayleigh quotient: 0.5 13.62050383
+hole, active Rayleigh quotient: 2 37.13245726
+two-sided strip masks: 16384
+Diagnostics passed. These calculations are not a proof or an estimate of a0.
