@@ -1,0 +1,13 @@
+1088 strict inverse comparisons OK (auxiliary cycle law)
+20 cumulants from the two representations agree
+sine compensation and sign for negative jumps OK
+power 0.4 blocks 13584 time-weighted moments of w_s t/n: 0.52547 0.36405
+power 0.4 blocks 434691 time-weighted moments of w_s t/n: 0.50626 0.34078
+power 0.5 blocks 2025 time-weighted moments of w_s t/n: 0.51448 0.35027
+power 0.5 blocks 32400 time-weighted moments of w_s t/n: 0.50357 0.33748
+power 0.65 blocks 349 time-weighted moments of w_s t/n: 0.48977 0.31809
+power 0.65 blocks 2948 time-weighted moments of w_s t/n: 0.49334 0.32408
+long share 0.150000, log-plus moment 1.350007
+long share 0.015000, log-plus moment 1.485000
+long share 0.003000, log-plus moment 1.497000
+finite identity checks complete; the limiting results use the proof
