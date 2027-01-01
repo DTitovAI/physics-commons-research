@@ -1,0 +1,5 @@
+n, all invertible, zero-penalty block test: 2 6 6
+n, all invertible, zero-penalty block test: 3 168 40
+n, all invertible, zero-penalty block test: 4 20160 704
+larger and small seeded instances: 576
+full-row slot tests: 1122
