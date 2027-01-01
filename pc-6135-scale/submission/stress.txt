@@ -1,0 +1,5 @@
+Two theta formulae agree with a direct lattice count at 6 arguments.
+15 profile/scale combinations at each grid, 5 free configurations each.
+Tested inverse transforms, pressure, nonnegative prefixes and excesses.
+Grid doubling: maximum absolute change in core or bulk below 1e-9.
+PASS diagnostics only. Finite samples do not certify continuous signs.

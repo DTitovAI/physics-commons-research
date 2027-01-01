@@ -1,0 +1,5 @@
+Cumulative pressure retains at least 1/20 of the matched 12-6 excess.
+Shell sums, pressure bracket, support and unique pair well pass.
+One sign changes the bulk by 3/40, opposite slopes move d apart by > 1/500.
+Omitted samples, tail samples and weighted second derivative pass.
+PASS. Rational checks of scalar bounds only.

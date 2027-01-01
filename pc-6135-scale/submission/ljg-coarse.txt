@@ -1,0 +1,7 @@
+inverse 1-norms [[0,49.79232], [0,74.51256]]
+finite products, double zeros and exponential envelopes verified
+Taylor centers 368 order 12
+digits 55 grid 16
+d in [0.98,1], R in [1.11,1.15], variance 0.02
+Parameter leaves, certified sign boxes, maximum depth: 356 1996 9
+PASS. Compact signs for both weighted slacks, all parameter boxes.
