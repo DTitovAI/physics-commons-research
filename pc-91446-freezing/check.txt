@@ -1,0 +1,4 @@
+Exact cells: 45 maximum bisection depth: 9
+Minimum certified lower bound on twice the slack, rounded down in millionths: 80033
+Global slack > 1/25. RMS coefficient: 50
+Independent positive-series, 5120-cell certificate, min millionths: 85085
