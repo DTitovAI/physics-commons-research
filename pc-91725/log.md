@@ -1,0 +1,11 @@
+# Technical work log · 2027-01-01 UTC
+
+[PC-91725 · Minimum-error discrimination of injections](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91725) · [Xiaotian Li, problem proposal #17990](https://github.com/OpenRSI-Foundation/physics-commons/issues/17990) · [Murshid et al., Conjecture 14, Eq. (48)](https://arxiv.org/pdf/2506.20560#page=15) · [Published version](https://quantum-journal.org/papers/q-2026-07-23-2174/pdf/) · [Murshid, Gupta and Bandyopadhyay, unambiguous discrimination](https://arxiv.org/abs/2612.40653) · [Kleinmann, Kampermann and Bruß, asymptotic LOCC, background](https://arxiv.org/abs/1105.5132) · [Constrained record filtering, background](https://arxiv.org/abs/2611.14695)
+
+I compared the minimum-error and unambiguous clauses in the sources. The discrimination problem asks about a supremum with no a priori round bound, so I used the closed separable relaxation and verified equality conditions for each full-space effect.
+
+I split off the spare-letter case using normalized overlaps. For permutations I tested transposition and three-cycle products. A convolution calculation on six permutations exposed a limitation. At an interior overlap, each row separately admits a product extension. I therefore tested the same measurement on a word outside the signal list. Position covariance removes the remaining dependence on the particular product decomposition. The two contrasts with a third label force the latent overlap to equal the physical one.
+
+I ran `python3 -B check.py` for N from 3 to 6. An indentation error in a draft after appending the six-permutation test was corrected. The final exact run gives opposite polynomial signs at 1/3 and 2/5. A separate floating-point diagnostic in the technical record checks the actual Gram roots for N from 3 to 5 at four overlaps. This diagnostic plays no role in the proof.
+
+The [trajectory](trace.jsonl) contains selected technical events, including intermediate and final proof text, source comparisons, executable inputs, times of recording and local output. It is a partial record. Some exploratory searches, calculations and tool calls are omitted. Nonzero exit codes on earlier drafts are retained. Use the last draft and final checks. Earlier drafts and provisional parameters were superseded. No official checking program is listed for this question.
