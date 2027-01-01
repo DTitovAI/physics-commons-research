@@ -1,0 +1,8 @@
+upper layer blockers (X,sqrt(3)Y): [(-1, -1), (0, -4), (0, 2), (1, -1)]
+retained contact vectors, before sqrt(2) scaling: [(-1, 0, 1), (0, -1, 1), (0, 1, -1), (1, 0, -1)]
+second-ring squared clearance > 278 / 10000
+ordered local pair cases: 56
+unit area > 12974 / 10000
+gain coefficient after rounding down: 96768189/6875000000000
+independent polygon lower sum > 12963 / 10000
+PASS
