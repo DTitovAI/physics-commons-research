@@ -1,0 +1,4 @@
+Gaussian derivative, smoothing and replacement margins: OK
+Spectral cells and all-size bound starting at 2^512: OK
+Branch recursion verified at 35 depths including 1024
+Signed-shift parity tests: OK
