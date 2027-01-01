@@ -1,0 +1,3 @@
+Exact divergence, energy, transverse energy and gradient identities: 113
+Largest t^(2/3) times certified upper bound in sample: 6463/236
+Polynomial test only. The general bounds are analytic.
