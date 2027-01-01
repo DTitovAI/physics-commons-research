@@ -1,0 +1,40 @@
+G  delay cycles/us -0.779105 R2 0.991320  pump slope 1.064022 R2 0.989353 constrained R2 0.985771
+  delay axes 1.941260 1.956360   pump axes 1.613530 2.427512 nV
+  error 0.60 nV gain 1.10  minimum peak loss 0.020705
+  error 0.75 nV gain 1.10  minimum peak loss 0.014737
+  error 0.84 nV gain 1.10  minimum peak loss 0.011876
+  residual needed to keep 99 percent 0.908530 nV
+  pump gain 3.377441 nV residual operator 0.435053 RMS 0.503613 nV
+  delay gain 2.854594 nV residual operator 0.583010 RMS 0.717921 nV
+  gain ratio 0.845194
+V  delay cycles/us 0.873090 R2 0.993833  pump slope -1.025564 R2 0.993068 constrained R2 0.992451
+  delay axes 1.487297 1.754359   pump axes 1.754038 2.066095 nV
+  error 0.60 nV gain 1.10  minimum peak loss 0.011576
+  error 0.75 nV gain 1.10  minimum peak loss 0.007132
+  error 0.84 nV gain 1.10  minimum peak loss 0.005152
+  residual needed to keep 99 percent 0.647314 nV
+  pump gain 2.883563 nV residual operator 0.343346 RMS 0.445248 nV
+  delay gain 2.385232 nV residual operator 0.490101 RMS 0.613383 nV
+  gain ratio 0.827182
+average absolute fitted frequency 0.826098 MHz
+pump half difference slope -1.044793
+G pump RMS 0.348123 max 0.815662 rad
+G unit RMS 0.224763 max 0.486612 rad
+G flat RMS 4.080951 max 6.649210 rad
+V pump RMS 0.243435 max 0.516111 rad
+V unit RMS 0.322690 max 0.647499 rad
+V flat RMS 4.350490 max 7.193300 rad
+half difference pump RMS 0.138227 max 0.293016 rad
+  errors 0.2120 0.1043 0.1026 0.0779 0.0143 -0.2930 0.1575 -0.1110 -0.0597 -0.1498 -0.1480 -0.0366 -0.0596
+half difference unit RMS 0.183557 max 0.318640 rad
+half difference flat RMS 4.212699 max 6.921255 rad
+  nominal 0.806 MHz RMS 0.128771
+  nominal 0.830 MHz RMS 0.171612
+100 periods 122.249389 us  bias only 8.138997 MHz
+zero bias necessary 30476.618883 sufficient (strict) 31425.876410 rates in Omega
+exact-model threshold approx 31100.707907 Omega, 1.598466e+11 /s
+pump x=0 example perturbation 0.021450
+slope digitization 0.007212 half-difference max perturbation 0.078188
+independent propagator checks 880 plus recurrence, sign and doubled-rate controls
+opposite threshold signs at 31100.70790 and 31100.70792
+52 coordinate pairs, univariate search over 16384 axes and differential pair fit verified

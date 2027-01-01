@@ -1,0 +1,7 @@
+G b=0.0 gamma=0.0 gain ratio=0.8452 directional error=0.5830 nV
+G b=0.0 gamma=0.5 gain ratio=1.0060 directional error=0.4947 nV
+G b=1.0 gamma=0.0 gain ratio=0.8640 directional error=0.5825 nV
+V b=0.0 gamma=0.0 gain ratio=0.8272 directional error=0.4901 nV
+V b=0.0 gamma=0.5 gain ratio=1.0037 directional error=0.5040 nV
+V b=1.0 gamma=0.0 gain ratio=0.8608 directional error=0.4444 nV
+All six entries agree at the precision of the table. Same digitized observations.
