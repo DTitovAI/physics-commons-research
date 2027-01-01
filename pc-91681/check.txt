@@ -1,0 +1,8 @@
+NumPy 2.5.5
+planes and unordered pairs 90 45
+rays with m = nullity = 0, 1, 2 360 1080 85941
+total 87381
+illustrative raw B_d 101 3.827245e+07
+illustrative raw B_d 1009 21514.95
+illustrative raw B_d 2003 0.00766008
+illustrative raw B_d 4001 6.232313e-17
