@@ -1,0 +1,8 @@
+tree costs 27/10 2942/1125 65701/23500 249593/89250 224981/80500 17106/6125
+words vs transfer through j=5. Transfer through j = 14
+16 extra oriented patches, including equality cases, passed
+h 0.58169626 0.58170441
+s -0.11617109 -0.11592694
+t -0.20729708 -0.20705293
+corner -0.12917230 -0.12135979
+e 0.28913721 0.29694972
