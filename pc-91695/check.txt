@@ -1,0 +1,21 @@
+1 1 orbits 1 cases 32 after-clean 0 after-single 0 deep 0 RM 0 unresolved 0
+2 2 orbits 1 cases 512 after-clean 0 after-single 0 deep 0 RM 0 unresolved 0
+2 3 orbits 1 cases 1024 after-clean 72 after-single 0 deep 0 RM 0 unresolved 0
+3 3 orbits 1 cases 16384 after-clean 0 after-single 0 deep 0 RM 0 unresolved 0
+3 4 orbits 2 cases 65536 after-clean 1344 after-single 0 deep 0 RM 0 unresolved 0
+3 5 orbits 1 cases 65536 after-clean 2176 after-single 0 deep 0 RM 0 unresolved 0
+3 6 orbits 1 cases 131072 after-clean 4608 after-single 0 deep 0 RM 0 unresolved 0
+3 7 orbits 1 cases 262144 after-clean 20000 after-single 0 deep 0 RM 0 unresolved 0
+4 4 orbits 1 cases 1048576 after-clean 0 after-single 0 deep 0 RM 0 unresolved 0
+4 5 orbits 3 cases 6291456 after-clean 138560 after-single 0 deep 0 RM 0 unresolved 0
+4 6 orbits 4 cases 16777216 after-clean 416256 after-single 0 deep 0 RM 0 unresolved 0
+4 7 orbits 5 cases 41943040 after-clean 844288 after-single 480 deep 480 RM 0 unresolved 0
+4 8 orbits 6 cases 100663296 after-clean 2343040 after-single 0 deep 0 RM 0 unresolved 0
+4 9 orbits 5 cases 167772160 after-clean 3975808 after-single 1152 deep 1152 RM 0 unresolved 0
+4 10 orbits 4 cases 268435456 after-clean 6569408 after-single 544 deep 544 RM 0 unresolved 0
+4 11 orbits 3 cases 402653184 after-clean 11071624 after-single 1664 deep 1664 RM 0 unresolved 0
+4 12 orbits 2 cases 536870912 after-clean 15825312 after-single 0 deep 0 RM 0 unresolved 0
+4 13 orbits 1 cases 536870912 after-clean 14442640 after-single 96 deep 96 RM 0 unresolved 0
+4 14 orbits 1 cases 1073741824 after-clean 56204964 after-single 4 deep 4 RM 0 unresolved 0
+4 15 orbits 1 cases 2147483648 after-clean 284746125 after-single 5296 deep 5296 RM 1 unresolved 0
+total 5301093920 RM 1 unresolved 0
