@@ -1,0 +1,7 @@
+quadratic lower test, g(0), bound: 1 33552943/122472000
+tail ratio cap: 671/675
+modulus margins on [0,9/4], coefficients: 584/3515625 40385154736/5767822265625
+modulus cap beyond 9/4: 131133671/132710400
+signed trial, moment: 559/1875
+endpoints, decimal display: 0.33429797735718086 0.36378976453691
+certified outer interval: (0.33429, 0.36380)
