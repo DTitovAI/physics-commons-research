@@ -1,0 +1,14 @@
+d 2 pattern lengths 11 13
+d 3 pattern lengths 55 57
+(3, 5, 5) ordered 24 translation classes 6
+(3, 3, 7) ordered 32 translation classes 8
+(3, 3, 5) ordered 0 translation classes 0
+(1, 5, 5) ordered 56 translation classes 14
+(4, 6, 6) ordered 88 translation classes 22
+(4, 4, 8) ordered 128 translation classes 32
+(4, 4, 6) ordered 0 translation classes 0
+(2, 6, 6) ordered 280 translation classes 70
+(5, 7, 7) ordered 488 translation classes 122
+(5, 5, 9) ordered 832 translation classes 208
+(5, 5, 7) ordered 16 translation classes 4
+(3, 7, 7) ordered 1664 translation classes 416
