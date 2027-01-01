@@ -1,0 +1,6 @@
+Physical ray identities: 59049
+Splices, ties, failures of a binary lower constraint: (7680, 3920, 4944)
+Renewal targets: 102
+Variance tests: 1301
+Scale and rounding tests: 20
+Finite checks passed. Infinite-volume conclusions use the proof.
