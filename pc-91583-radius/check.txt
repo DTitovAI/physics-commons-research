@@ -1,0 +1,7 @@
+2299 Fock words, all passive ranks through m=22 OK
+m 5 constructed error times J^(5/2): 557.48
+m 10 constructed error times J^(5/2): 143.85
+m 32 constructed error times J^(5/2): 146.50
+m 64 constructed error times J^(5/2): 146.55
+m 128 constructed error times J^(5/2): 146.55
+2856 forced link checks, endpoint signs and constructed symmetries OK
