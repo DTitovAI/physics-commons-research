@@ -1,0 +1,6 @@
+q = 1/5 stationary states: 254 kernel triples: 288 paths: 2187
+q = 1/2 stationary states: 254 kernel triples: 288 paths: 2187
+q = 4/5 stationary states: 254 kernel triples: 288 paths: 2187
+Reflection return sums through length 100 verified.
+Block exponents: gap = 4/5 summability powers = 3/2 5/2
+Finite checks only. The almost sure conclusion uses the proof.
