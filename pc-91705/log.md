@@ -1,0 +1,11 @@
+# Technical work log · 2027-01-01 UTC
+
+[PC-91705 · Radial escape on a regular tree](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91705) · [Xiaotian Li, problem proposal #17965](https://github.com/OpenRSI-Foundation/physics-commons/issues/17965) · [Gu et al., §6 and (1.2)](https://arxiv.org/abs/2407.15079) · [Zuo and Peres, Theorem 1.2 and §2](https://arxiv.org/abs/2612.47879) · [Yang and Wang on bias](https://arxiv.org/abs/2612.44321) · [Sherlock on reversible forms](https://arxiv.org/abs/1809.01903)
+
+I compared the attempt clock with the model in Gu et al. and distinguished the observable from lattice diffusivity in Zuo and Peres. I searched for comparisons of radial speed in the refresh rate on trees. I used the latter paper for the thinning comparison once the speed was expressed as a minimum.
+
+I replaced the radial observable by the signed flux of a cut. Directly inserting the step into an inverse on the Hilbert space would be invalid. Only its flux belongs to that space. I used the integrated jump identity for the step, proved coercivity by separating the field mean from its fluctuations and checked that a field-independent minimizer is impossible. I separately checked reversal by transposing the product of symmetric attempt kernels conditional on the edge history.
+
+Running `python3 -B check.py` compared 96 derivatives at time zero, including critical densities. For degree 3, probability 1/2 and rate 1/7 the first three are 1/2, −1/3 and 5/14. I also tested 720 strict thinning comparisons on a restricted space. For the large-rate limit, the deterministic harmonic extension and the centered incident flux give matching first corrections. The extended script adds 48 checks of the bounds and consistency with the trial energy. No finite-volume speed was substituted for the infinite-tree limit.
+
+The [trajectory](trace.jsonl) contains selected technical events, including intermediate and final proof text, source comparisons, executable inputs, times of recording and local output. It is a partial record. Some exploratory searches, calculations and tool calls are omitted. Execution records contain standard output and exit status. Use the final versions for verification. No official checking program is listed for this question.

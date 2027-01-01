@@ -1,0 +1,6 @@
+d=3, p=1/2, mu=1/7, first six derivatives: 1/2 -1/3 5/14 -194/441 65791/111132 -989419/1166886
+Exact generator comparisons: 96
+Strict thinning checks on the two-variable trial space: 720
+Strict growth and concavity on the trial space: OK
+Fast-refresh consistency checks: 48
+These tests do not compute the infinite-tree speed.
