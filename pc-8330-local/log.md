@@ -1,0 +1,9 @@
+# Work log · PC-8330
+
+I revisited [#5672](https://github.com/OpenRSI-Foundation/physics-commons/issues/5672) to ask what survives when lines coincide or vanish. With nominal carrier groups the derivative columns stabilize total coefficients near aliasing, but unknown weights do not count pairs. I then used the local data reductions in [#3022](https://github.com/OpenRSI-Foundation/physics-commons/issues/3022) and [#13849](https://github.com/OpenRSI-Foundation/physics-commons/issues/13849) to study actual energy differences.
+
+A positive moment bound led to separate interval witnesses. I tested how many vertex differences can be reconstructed without knowing the corresponding vertices. Triangle relations generate the cycle space in a dense graph. Counting decompositions in its quotient distinguishes a missing edge from a sum with four endpoints. Reflection at a degree-two vertex tests sharpness.
+
+The first positive interpolation check failed with 20-place zeros. Higher precision fixed the leakage through other nodes, at the original test radius. A rank-two second projection gives a version for one raw local curve. It has signed weights, so I used an annihilating polynomial bound. I checked both versions and the reflection examples in exact arithmetic. Finally I compared the information in a single finite grid with that in an exact early interval via short-arc unitaries and a Vandermonde system.
+
+OpenAI Codex assisted with research, derivation, writing and checks. The [UTC record](trace.jsonl) combines technical excerpts from the Codex session export with contemporaneous notes, scripts, outputs and proof drafts. It is an incomplete selection. Local identifiers and private details were removed. Use the [final proof](proof.md) and [reproduction instructions](README.md) for review.
