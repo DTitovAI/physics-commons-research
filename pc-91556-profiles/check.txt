@@ -1,0 +1,9 @@
+rational X grid: 16641 pairs
+predicted local length / lambda, exponent 0.25 : 0.495050 0.498339 0.499445 0.499815
+predicted local length / lambda, exponent 0.5 : 0.990099 0.996678 0.998890 0.999630
+predicted local length / lambda, exponent 1.0 : 1.980198 1.993355 1.997780 1.999260
+R= 3 a=1.205518 I=0.6210564 reflection error < 2e-11, max inverse discrepancy 0.530050
+R= 6 a=0.975872 I=0.6595310 reflection error < 2e-11, max inverse discrepancy 0.432780
+R=12 a=0.770159 I=0.6792409 reflection error < 2e-11, max inverse discrepancy 0.341055
+R=24 a=0.596406 I=0.6760511 reflection error < 2e-11, max inverse discrepancy 0.262751
+Finite tests passed. No asymptotic inference from samples.
