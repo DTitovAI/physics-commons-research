@@ -1,0 +1,8 @@
+distance 1 minimum support 4 sets in image 1 translation orbits 1
+distance 2 minimum support 6 sets in image 16 translation orbits 1
+7 polynomial orders after clearing poles [0, 2, 4, 8, 9, 12, 13]
+indicial roots [-12, -10, -8, -4, -3, 0, 1]
+exact crossing z -> 1-z of all seven label patterns verified
+squared overlap (3-sqrt(5))/20
+all 49 Gram and orthogonality identities verified exactly over Q(sqrt(5))
+additional Wronskian zero multiplicity 129
