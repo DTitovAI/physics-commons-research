@@ -1,0 +1,7 @@
+Mixed saddle example, lambda=1/2, mu=5, B=1/2
+f, g, h: 0.01946632734717 0.03125000000000 0.25000000000000
+Left roots including the direct one: 10 last distance to f 9.369037E-4
+Right roots: 4 last distance to h 4.347685E-187
+First-hit tests and half-sheet signs OK
+Order for rho=2, lambda=1/2, indices 0..8: IEIEIEIEIEIEIEIEIE
+Forward/inverse crossings and skipped-branch interlacing OK
