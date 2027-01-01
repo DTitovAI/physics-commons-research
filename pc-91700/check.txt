@@ -1,0 +1,3 @@
+Two-site and terminal secant checks: 486
+Schur cuts, deliberate wrong middle inverse, shifts and pinned ratios: 70 each
+Finite identities only. The probability bounds use the analytic argument.
