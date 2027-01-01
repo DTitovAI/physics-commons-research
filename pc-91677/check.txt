@@ -1,0 +1,2 @@
+Finite sector identities checked 34864
+c=1, lower and upper numerators over 10^10 940114060 940123205
