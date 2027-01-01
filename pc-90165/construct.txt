@@ -1,0 +1,2 @@
+twist coefficients 1 0 0 -3 0 -3 -3 0
+vertices 44 bonds 132 degrees [(3, 4), (4, 18), (5, 3), (8, 6), (9, 13)]
