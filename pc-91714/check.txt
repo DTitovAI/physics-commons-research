@@ -1,0 +1,5 @@
+c lower 3/500 shift/t^2 upper 7/375 remainder/t^4 upper 30163/303750000
+a 1/4000000 comparison errors below 1/10000
+a 1/2000000 comparison errors below 1/10000
+a 3/4000000 comparison errors below 1/10000
+strict midpoint defect lower 47/80000 > 1/2000

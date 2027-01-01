@@ -1,0 +1,11 @@
+# Technical work log · 2027-01-01 UTC
+
+[PC-91714 · Second Robin eigenvalue and stiffness](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91714) · [Xiaotian Li, problem proposal #17975](https://github.com/OpenRSI-Foundation/physics-commons/issues/17975) · [Laugesen, Conjecture C](https://arxiv.org/pdf/1905.07658#page=7) · [Oberwolfach report 36/2023, p. 2099](https://publications.mfo.de/bitstream/handle/mfo/4070/OWR_2023_36.pdf?isAllowed=y&sequence=4#page=83) · [Ognibene, Theorem 1.1](https://arxiv.org/abs/2407.19505) · [Dai and Sun on the ratio question](https://arxiv.org/abs/2609.23544)
+
+I checked the universal positive-parameter question in §II of Laugesen and its distinction from the eigenvalue ratio question. I started with the thin-domain interval limit. Keeping thickness explicit instead allowed a finite comparison by min–max. After subtraction of the affine term, the surviving potential is linear. I isolated the constant-mode contribution and used reflection to control the remainder.
+
+Correction in the technical record. The initial upper-bound code used t e/2 for the short sides instead of t e/(2d) after the area division. Its first passing output did not certify the comparison. The corrected test failed at e/d = 1/1000. I reduced the ratio to 1/1000000 and checked the coefficient again by evaluating the boundary term on the constant function. The final example takes d = 1/1000000 and e = 1/1000000000000. Only the final parameters and corrected script are used.
+
+I ran `python3 -B check.py` again. The rational midpoint margin after losses is 47/80000, strictly larger than 1/2000. I also solved the auxiliary inhomogeneous interval equation and compared its coefficient to the cosine series. The floating-point interval calculation in the technical selection is a diagnostic and contains no polygon eigenvalue estimate.
+
+The [trajectory](trace.jsonl) contains selected technical events, including intermediate and final proof text, source comparisons, executable inputs, times of recording and local output. It is a partial record. Some exploratory searches, calculations and tool calls are omitted. Nonzero exit codes on earlier drafts are retained. Use the last draft and final checks. Earlier drafts and provisional parameters were superseded. No official checking program is listed for this question.
