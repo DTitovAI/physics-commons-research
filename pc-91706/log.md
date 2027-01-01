@@ -1,0 +1,12 @@
+# Technical work log · 2027-01-01 UTC
+
+[PC-91706 · Mean speeds of two Euler vortex rings](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91706) · [Xiaotian Li, problem proposal #17966](https://github.com/OpenRSI-Foundation/physics-commons/issues/17966) · [Qingyun Qian, pinned derivation](https://github.com/QingyunQian/OpenProblemHunter/blob/e804bf494e7805475d0df795b5d99aaa188cfbe8/problems/fluid-dynamics/PC-091706-mixed-centroid-virial/submission/solution.md) · [Guo, Jeong and Zhao, Theorem 2.4 and §4](https://arxiv.org/abs/2602.20131) · [Abe and Woo, steady rings, for context](https://arxiv.org/abs/2611.32919)
+
+1. Used the energy normalization and global concentration theorem of Guo, Jeong and Zhao. I compared the steady-profile question with the evolving median.
+2. The derivative of the ordinary axial moment has a direction-dependent part. Choosing the weight with derivative one half at unit radius gives the same coefficient for radial and axial separations. I used a bounded primitive with derivative between zero and one to identify the exterior impulse with its sign.
+3. A second test retains the full impulse moment outside the core. Subtracting the two calculations identifies the obstacle for the median. The error balance uses the length scale inverse square root of the logarithm.
+4. In area coordinates I bounded the lost interaction by rearrangement and checked the exact energy matching via scaling a smooth profile. The fixed change of the common small parameter matters for that argument.
+5. Checked the kernel identity by integration of a derivative, the unit disk reference constant by radial averaging and the velocity signs against direct angular integration. No numerical evolution or inference about infinite-time escape was used.
+6. The final public comparison located Qian #18684 after the first local draft. I compared its pinned argument, identified the common mixed weight and speed constant, and revised the scope and attribution.
+
+The [technical selection](trace.jsonl) contains UTC-stamped research notes and source comparisons made during the work, snapshots, recorded verification inputs, outputs and exit codes. This is a partial technical record. It omits personal data, some tool calls and intermediate calculations. Times identify recordings, not priority dates. Early notes and drafts can contain errors or superseded trials. Use the final files for verification. The catalog specifies expert review and lists no checking program for this problem.
