@@ -1,0 +1,11 @@
+# Technical work log · 2027-01-01 UTC
+
+[PC-91713 · Pure-state permutation gain](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91713) · [Xiaotian Li, problem proposal #17974](https://github.com/OpenRSI-Foundation/physics-commons/issues/17974) · [Wang, Proposition 2, §6.2, Appendix C.4 and §8](https://arxiv.org/abs/2612.34512) · [Wang and Hayashi on the communication setting](https://arxiv.org/abs/2001.01845)
+
+I compared the two separate objectives with Wang and Hayashi and with Wang, especially (5.22), (6.35), (C.24)–(C.25) and §8. I searched for an unbounded gain under pure assistance. I retained the level difference in the sector payoff and tested whether a competing encoder could eliminate the loss through coherence. The entropy cost must be conditional on the sector. A bound by the full reference label entropy would absorb the intended gain.
+
+I checked (2) both by purification and by coherently copying the block label. Two equiprobable phase letters in one sector have one bit before reference pinching and zero afterwards. This tests the necessity of the coherence allowance. The integer difference of the two levels controls both entropy terms by a geometric comparison.
+
+In the initial run of `python3 -B check.py` an auxiliary assertion for the untwirled product ensemble failed. The rank-four branch carries the same state for every message until the Weyl rotations are included. With level-zero probability w the untwirled product value is 3w. I fixed that expectation and added a separate test using all 16 rotations on the four-dimensional branch. With equal level weights the rotated product and permutation objectives are 3.5 and 4.5 bits. These are ensemble values. The final run also checked 132 random ensembles and 7,935 exact sector identities. The unbounded gap follows from the uniform upper bound for all encoders, independently of the finite tests.
+
+The [trajectory](trace.jsonl) contains selected technical events, including intermediate and final proof text, source comparisons, executable inputs, times of recording and local output. It is a partial record. Some exploratory searches, calculations and tool calls are omitted. Execution records contain standard output and exit status. Use the final versions for verification. No official checking program is listed for this question.

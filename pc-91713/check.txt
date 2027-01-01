@@ -1,0 +1,6 @@
+Exact-loss example (bits, rounded): original 1.000000, pinched 0.000000
+Random ensembles checked on joint output matrices: 132
+K=b=2 checked for 3 laws. Uniform law with Weyl averaging: 3.500000 and 4.500000
+Integer sector identities: 7935
+b=64, uniform law, K=2,16,1024. Guaranteed bits (rounded):
+0.274860 3.274860 9.274860
