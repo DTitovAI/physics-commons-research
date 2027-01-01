@@ -1,0 +1,10 @@
+# Technical work log · 2027-01-01 UTC
+
+[PC-91720 · Triangle closure on the hypercube](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91720) · [Xiaotian Li, problem proposal #17983](https://github.com/OpenRSI-Foundation/physics-commons/issues/17983) · [Gravner and Kolesnik, Open Problem 6.5](https://arxiv.org/abs/1910.01800v2) · [Cohen Antonir et al., activation by a tree](https://arxiv.org/abs/2507.05697)
+
+1. The card asks for the threshold defined using every larger density. Failure at a single density suffices for the lower bound. For the upper bound we sought a stronger event that survives extra permissions.
+2. Unfolding an activation can repeat an edge. Used first-visit expansions and references to completed nodes, and counted starting vertices instead of pairs. A first witness crossing size $n-1$ has at most $2n-3$ distinct noninitial edges.
+3. Used opposite-root marks with independent directions and separate fixed coordinate sets. The path estimate is conditional on one endpoint at a time. The expected number of failures suffices even if targets share internal vertices.
+4. The first script used int.bit_count, unavailable on the local Python 3.9 interpreter. Replaced it by counting binary digits. The final [checks](check.txt) decoded 522,240 activated edges over 65,536 masks. Also checked shared witnesses and the path and slice estimates separately.
+
+The [technical selection](trace.jsonl) combines a partial redacted selection of technical tool calls and outputs from the session with the contemporaneous work record. It includes search queries, source selection, intermediate and final proof drafts, program inputs and local results. Times are UTC. Session command and output times refer to the enclosing calls. Technical notes and snapshots carry their own recording times. Paths and personal details have been removed. Some exploratory searches, calculations, tool calls and outputs are omitted. Execution records include standard output and exit status. Use the final versions for verification. No official checking program is listed for this question.

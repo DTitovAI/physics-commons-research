@@ -1,0 +1,5 @@
+Shared diagonal and reversed reference OK
+Q3: 65536 masks, 63577 saturate, 522240 decoded witnesses, 129024 antipodal
+Shortest paths: subset expansion and factorial bound through dimension 9 OK
+Q6: disjoint tagged slices for all 2016 unordered root pairs OK
+Exponential margins OK
