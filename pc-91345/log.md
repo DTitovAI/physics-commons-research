@@ -1,0 +1,11 @@
+# Technical work log · 2027-01-02 UTC
+
+[PC-91345 · Real zeros in continuum parking](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91345) · [Xiaotian Li, problem proposal #13100](https://github.com/OpenRSI-Foundation/physics-commons/issues/13100) · [Kuang, #15939](https://github.com/fykuang02/open-problem/blob/25ed2a897ff38d2f3c41867e75f9e52942c97c7b/problems/PC-91345/README.md) · [gitchw, #14401](https://github.com/gitchw/physics-commons-contributions/blob/79d7abe47e0c59422bd208a60a149ebc5536d1c6/pc91345/tails.md)
+
+I used the pole obstruction in Kuang's §4 as the target. Checking a fixed wider band would leave two interfaces with the asymptotic argument. I instead interpolated approximate poles in log radius, bounded the interpolation remainder by positive length moments, and checked for competitors at the real coordinate of the actual pole. Sampling without the interval widths would leave a gap. A secondary resonance on the negative side made the initial coarse ordinate test fail. A subdensity Fourier bound and the revised mesh avoid that loss.
+
+For the unbounded ends, factoring out the endpoint phase and compactifying by the inverse square root of the tilt leaves a finite count-root calculation. I used the sign of the second derivative of the log modulus and a mass deficit for remote ordinates. To test the joins I enclosed the end amplitudes and phases inside the uniqueness domains at the true poles. A rerun with 688 segments, more series terms, more quadrature nodes and higher precision passed. This is a sensitivity check using the same proof and software.
+
+The effective sign test from a wider strip controls a fraction of the roots. It loses too much at length 64. An effective sign theorem throughout the moving extreme phases and a finite overlap remain to be supplied.
+
+The [technical selection](trace.jsonl) contains UTC-stamped research notes and source comparisons made during the work, snapshots, recorded verification inputs, outputs and exit codes. This is a partial technical record. It omits personal data, some tool calls and intermediate calculations. Timestamps mark when records were made. Early notes and drafts can contain errors or superseded trials. Use the final files for verification. The catalog specifies expert review and lists no checking program for this problem.

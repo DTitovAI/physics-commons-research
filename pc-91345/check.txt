@@ -1,0 +1,10 @@
+sign -1 T 0 5 segments 40 radius < 0.001
+sign -1 T 5 12 segments 28 radius < 0.001
+sign -1 T 12 64 segments 104 radius < 0.001
+sign 1 T 0 5 segments 40 radius < 0.001
+sign 1 T 5 12 segments 28 radius < 0.001
+sign 1 T 12 64 segments 104 radius < 0.001
+Enlarged strips and phase brackets passed.
+tail -1 371 boxes including subdivisions
+tail 1 281 boxes including subdivisions
+All enclosures passed.
