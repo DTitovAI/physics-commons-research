@@ -1,0 +1,2 @@
+1080 joint tests including adjoints, 3960 slices with four phase tests each.
+3 orders per joint test, 6 exact-rank checks, 9 failed-compression controls passed.
