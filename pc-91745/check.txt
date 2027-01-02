@@ -1,0 +1,4 @@
+radial exponential intertwining coefficients 1920
+half-density identities 108
+integrated inverse checks within 1e-9 35
+PASS
