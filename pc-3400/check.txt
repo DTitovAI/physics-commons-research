@@ -1,0 +1,4 @@
+16-site local check: 16 equal fibers, minimum nonzero row weight 8, equal ranks and one-site marginals
+Signed commutator and three-diagonal Bell test: Pauli basis OK
+Controlled phase and Hadamard on the target representative: exact
+Example alpha=9/4, b=256: contraction 3/4, net time error order L^-3
