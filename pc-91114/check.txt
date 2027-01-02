@@ -1,0 +1,5 @@
+Runs [5, 5, 4, 2, 3, 5] offsets ['0', '5/12', '7/12'] model endpoint checks 48
+Runs [9, 9, 8, 5, 3, 4, 7, 9] offsets ['0', '1/3', '14/27', '2/3'] model endpoint checks 108
+Cross separation 7/108 coincident-list control 0
+Odd interior descent counts 1 through 43 verified
+Long, short, boundary window and offset inequalities verified
