@@ -1,0 +1,17 @@
+C 0 0 0
+C 1 -4333/2000 -4333/2000
+C 2 -18093571429/5000000000 -36187142857/10000000000
+C 3 -1129046131/312500000 -36129476189/10000000000
+C 4 -3645037733/1000000000 -9112594331/2500000000
+C 5 -2993588833/1250000000 -11974355327/5000000000
+C 6 -538023357/1250000000 -4304186841/10000000000
+scaled crossing shift 131617233/10000000000 263234473/20000000000
+site gap lower bound at 0 1122622137/312500000
+site gap lower bound at 1 28781051241/20000000000
+site gap lower bound at 3 94641949/5000000000
+site gap lower bound at 5 3158320973/2500000000
+site gap lower bound at 6 32409424933/10000000000
+64 configurations checked, strict middle gap with strict binding
+1..12 replicas checked at two core gaps, and exact tie destroys alternation
+independent multiplicity calculation and all printed enclosures OK
+two-site minimax tests 405 including the need for mixtures
