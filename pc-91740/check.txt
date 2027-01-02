@@ -1,0 +1,19 @@
+radial identity, unequal-shell Wick example, loop and screen tests PASS
+RK4 steps per unit z 800
+slabs ((1, 0, 0, 0, 0), (0, 1, 0, 0, 0)) target beta omega Sachs 0.3 -0.3 0.0
+ tau 0.004 inclination 0.0004 measured 0.3000031 -0.2999921 -1.1e-05
+ tau 0.002 inclination 0.0002 measured 0.3000008 -0.299998 -2.7e-06
+ tau 0.001 inclination 0.0001 measured 0.3000002 -0.2999995 -7e-07
+slabs ((0, 0, 2, 0, -2), (0, 0, 0, 3, 0)) target beta omega Sachs 0.0 -0.206727273 0.206727273
+ tau 0.004 inclination 0.0004 measured 0.0 -0.2067272 0.2067272
+ tau 0.002 inclination 0.0002 measured 0.0 -0.2067273 0.2067273
+ tau 0.001 inclination 0.0001 measured 0.0 -0.2067273 0.2067273
+slabs ((1, -1, 1, 1, 1), (-1, 0, 3, 2, -1)) target beta omega Sachs -0.3 0.368909091 -0.068909091
+ tau 0.004 inclination 0.0004 measured -0.3000427 0.3689238 -0.0688812
+ tau 0.002 inclination 0.0002 measured -0.3000107 0.3689128 -0.0689021
+ tau 0.001 inclination 0.0001 measured -0.3000027 0.36891 -0.0689073
+slabs ((1, 0, 1, 0, -1), (1, 0, 2, 0, -2)) target beta omega Sachs 0.0 -0.0 0.0
+ tau 0.004 inclination 0.0004 measured 0.0 0.0 -0.0
+ tau 0.002 inclination 0.0002 measured 0.0 0.0 -0.0
+ tau 0.001 inclination 0.0001 measured 0.0 0.0 -0.0
+PASS

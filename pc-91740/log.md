@@ -1,0 +1,11 @@
+# Technical work log · 2027-01-02 UTC
+
+[PC-91740 · Basis-independent CMB E–B response to successive scalar deflections](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91740) · [Yixiong Chen, problem proposal #12366](https://github.com/OpenRSI-Foundation/physics-commons/issues/12366) · [Lewis, Hall and Challinor](https://arxiv.org/abs/1706.02673) · [Di Dio et al.](https://arxiv.org/abs/1905.12573) · [Carron, Di Dio and Durrer](https://arxiv.org/abs/2501.04158) · [Fabbian et al.](https://arxiv.org/abs/1702.03317) · [Phase-space treatment](https://arxiv.org/abs/2103.10639)
+
+I started from the two definitions of rotation and the ordered lens weights. I compared equations (4.14) and (5.3) of Lewis et al., the Sachs polar decomposition of Di Dio et al. and the sign and leading curl in Carron et al. I checked the physical reference path against the additional references linked above.
+
+I derived the loop phase and the skew Jacobi term separately. To test the sign I used `python3 -B check.py` at 800 steps per unit and `python3 -B check.py 1600`. In the constant-gradient case the measured phase divided by squared amplitude was 0.3000002 at amplitude 0.001. In the zero-gradient shear case the phase vanished and the inverse image angle coefficient was approximately -0.2067273.
+
+I checked the two-derivative term by differentiating the radial ray equation, then included both orderings in the angular spectral contraction. The auxiliary checks cover a screen change, the curl weights and a correlated fourth moment. A line-break error during extension of the check script was corrected. The final runs pass at both resolutions. Reproduce with the commands above. See the trace for steps and draft versions.
+
+The [technical selection](trace.jsonl) contains UTC-stamped research notes and source comparisons made during the work, snapshots, recorded verification inputs, outputs and exit codes. This is a partial technical record. It omits personal data, some tool calls and intermediate calculations. Times identify recordings, not priority dates. Early notes and drafts can contain errors or superseded trials. Use the final files for verification. The catalog specifies expert review and lists no checking program for this problem.
