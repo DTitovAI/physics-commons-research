@@ -1,0 +1,9 @@
+slope times 16 = 1 : 0.9887238 < d < 0.9887239
+slope times 16 = 0 : 0.9901936 < d < 0.9901937
+slope times 16 = -1 : 0.9917153 < d < 0.9917154
+Strict lower bound on separation: 0.0029914
+PASS. Includes analytic bounds on the omitted lattice rings.
+Coefficient of added inverse cube 0 with arbitrary allowed w: 988 < 1000*d < 993
+Coefficient of added inverse cube 1/3 with arbitrary allowed w: 968 < 1000*d < 972
+PASS. The inverse cube reduces d by more than 0.016 throughout the local class.
+Control: dropping the force term leaves opposite nonzero derivatives at the old spacing.

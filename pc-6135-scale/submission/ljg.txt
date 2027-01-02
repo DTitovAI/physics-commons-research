@@ -1,0 +1,9 @@
+inverse 1-norms [[0,49.79232], [0,74.51256]]
+finite products, double zeros and exponential envelopes verified
+Taylor centers 736 order 12
+digits 60 grid 32
+d in [0.98,1], R in [1.11,1.15], variance 0.02
+Old input rejected at d=1, R=1.15 (shell 3 derivative and Fourier origin).
+Contact passes including 9 point controls: 208 finite nodes 29 compact nodes 10 plus Fourier origin
+Parameter leaves, certified sign boxes, maximum depth: 100 3250 8
+PASS. Compact signs for both weighted slacks, all parameter boxes.

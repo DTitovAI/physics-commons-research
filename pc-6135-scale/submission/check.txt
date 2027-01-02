@@ -1,0 +1,9 @@
+Both gamma bounds and the frequency-2 and frequency-1 margins passed.
+Uniform normalized frequency-2 lower bound before damping: 91/1800
+Single well, curvature separation and unit-distance change passed.
+At c=1, B_* <= B <= 2: 3/4 < spacing < 49/50.
+Pressure-corrected sufficient interval includes [0, 1/1000].
+Softened example: two interior sign reversals certified.
+Rational prefix tests: 9216 including signed increments: 9072
+Both deliberate violations failed the intended prefix inequality.
+PASS. These finite checks supplement the analytic argument.
