@@ -1,0 +1,4 @@
+Flux identity and ADM linear terms: 400 rational tests
+End and collar identities: 400 rational tests
+Equatorial second variation, coefficient at most -13/95
+No-kick and short-taper controls do not yield this bound.

@@ -1,0 +1,9 @@
+# Technical work log · 2027-01-02 UTC
+
+[PC-91604 · Joint mass, surface gravity and area inequality](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91604) · [Xiaotian Li, proposal #15761](https://github.com/OpenRSI-Foundation/physics-commons/issues/15761) · [Yang, Li and Cai](https://arxiv.org/abs/2205.08246) · [Borghini and Fogagnolo](https://arxiv.org/abs/2307.14618v1) · [Earlier proof by 曹皓玮](https://github.com/gitchw/physics-commons-contributions/blob/63bb6f46ac90230859282d11dbab7d607d14435f/pc91604/proof.md)
+
+I compared the problem and #16015 with the hypothesis on the speed of the normal flow. Integration by parts gives an error involving only the geometry on each cut and its normal speed. I checked excision around an isolated Morse point and rederived the ADM expansion for the coordinate end. To test necessity I deformed Schwarzschild cuts and found the sign can fail for an arbitrary sweep.
+
+For an example outside the distance hypothesis I used a small radial coefficient, an angular perturbation of the lapse with a buffered derivative of the radial profile, and a trial curve returning to the equator. The resulting strict margin is 13/95 before the common scaling. Rational tests check first-variation algebra, asymptotics, radial and tangential signs, and the cost comparison. The critical-level argument and the existence of small admissible perturbations require the analytic proof.
+
+The [technical selection](trace.jsonl) contains UTC-stamped research notes and source comparisons made during the work, snapshots, recorded verification inputs, outputs and exit codes. This is a partial technical record. It omits personal data, some tool calls and intermediate calculations. Times identify recordings, not priority dates. Early notes and drafts can contain errors or superseded trials. Use the final files for verification. The catalog specifies expert review and lists no checking program for this problem.
