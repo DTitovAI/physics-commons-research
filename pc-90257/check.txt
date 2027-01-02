@@ -1,0 +1,2 @@
+Symbolic checks: quadratic, critical cubic, 2+4 stationarity and critical quartic passed.
+21 sample equilibria: residual, 6 symmetry modes, sign and leading-term comparisons passed.

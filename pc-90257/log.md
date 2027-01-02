@@ -1,0 +1,11 @@
+# Technical work log · 2027-01-02 UTC
+
+[PC-90257 · Attracting quaternionic Kuramoto locks](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90257) · [Zhang and Cui, problem proposal #2514](https://github.com/OpenRSI-Foundation/physics-commons/issues/2514) · [#2611](https://github.com/OpenRSI-Foundation/physics-commons/issues/2611) · [#12393](https://github.com/OpenRSI-Foundation/physics-commons/issues/12393) · [Hsiao, Lo and Wang](https://arxiv.org/abs/2309.01893) · [Thümler et al.](https://arxiv.org/abs/2404.19637)
+
+I explored the positive collinear branch using centered inputs in the parametrization of #2611. The seven-site sign could be recovered. Very weak instability near two groups suggested treating that boundary analytically. The classification of accumulation at this boundary leaves separated configurations open.
+
+I isolated the contrast eigenvalue, included its coupling to internal modes, and found a change of sign at twice the smaller group size. Symmetry removes the possible cubic term for two members. The next coefficient was calculated from the two-by-two contrast block. Two trace replays of the exploratory algebra lacked SymPy in the child process. The subsequent run with the library available succeeded, and the final check also verifies the defining equations.
+
+I rescaled the centered phase offsets and heights using sech and tanh. Projecting the force onto the line between the means controls cross angles at large separation. This justifies a compact parameter interval even for the exclusion without a collinearity assumption. I tested mixed splittings analytically via the centered larger-group Hessian and checked the signs at sample locks directly in the real field.
+
+The [technical selection](trace.jsonl) contains UTC-stamped research notes and source comparisons made during the work, snapshots, recorded verification inputs, outputs and exit codes. This is a partial technical record. It omits personal data, some tool calls and intermediate calculations. Timestamps mark when records were made. Early notes and drafts can contain errors or superseded trials. Use the final files for verification. The catalog specifies expert review and lists no checking program for this problem.
