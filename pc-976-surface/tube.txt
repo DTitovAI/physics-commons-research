@@ -1,0 +1,13 @@
+3 -0.0100 pre 7.1375e-05 post 7.1375e-05 radius 7.209e-05
+3 +0.0100 pre 7.1361e-05 post 7.1361e-05 radius 7.1917e-05
+3 -0.0010 pre 7.1263e-05 post 7.2009e-06 radius 7.2009e-06
+3 +0.0010 pre 7.1261e-05 post 7.1991e-06 radius 7.1991e-06
+3 -0.0001 pre 7.1252e-05 post 7.2001e-07 radius 7.2001e-07
+3 +0.0001 pre 7.1252e-05 post 7.1999e-07 radius 7.1999e-07
+5 -0.0100 pre 7.1373e-05 post 7.1373e-05 radius 7.209e-05
+5 +0.0100 pre 7.1359e-05 post 7.1359e-05 radius 7.1917e-05
+5 -0.0010 pre 7.1261e-05 post 7.2009e-06 radius 7.2009e-06
+5 +0.0010 pre 7.126e-05 post 7.1991e-06 radius 7.1991e-06
+5 -0.0001 pre 7.1251e-05 post 7.2001e-07 radius 7.2001e-07
+5 +0.0001 pre 7.125e-05 post 7.1999e-07 radius 7.1999e-07
+PASS

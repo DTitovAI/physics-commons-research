@@ -1,0 +1,6 @@
+epsilon 1.0e-02   max full matrix error after scaling 9.642614e-03
+epsilon 1.0e-03   max full matrix error after scaling 9.642614e-04
+epsilon 1.0e-04   max full matrix error after scaling 9.642614e-05
+At c=2 the linear reading without the area gain misses by > 0.8.
+Control with traceful pointwise generators, error 1.108598e+00
+PASS

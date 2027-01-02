@@ -1,0 +1,11 @@
+round grid 6161
+ordered cone, radial bound and cross-lift flat tests 12000
+gap, winner and vanishing radius limits OK
+radius test 1e-02, scaled matrix error 4.3167e-03, wrong norm 0.6478
+radius test 1e-03, scaled matrix error 4.2078e-04, wrong norm 0.6478
+radius test 1e-04, scaled matrix error 4.1972e-05, wrong norm 0.6478
+radius test 1e-05, scaled matrix error 4.1961e-06, wrong norm 0.6478
+inertia and boost tests 1200, exact crossing counts observed [0, 1, 2, 3]
+warped ball 1001 exact nodes, endpoint beta=1
+PASS
+bisector rational cases 2340

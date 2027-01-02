@@ -1,0 +1,3 @@
+polarized pairs 276 random combinations 200 frame rotations 200
+round complement eigenvalue -3, bulk plus correction, all momentum signs, radius excess below tolerance 5e-11
+PASS

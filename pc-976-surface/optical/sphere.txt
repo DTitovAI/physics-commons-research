@@ -1,0 +1,26 @@
+Axial spin sectors. Angular truncations are numerical checks only.
+shell    epsilon 0.02000   max scaled error 2.727657e-03
+shell    epsilon 0.01000   max scaled error 1.359880e-03
+shell    epsilon 0.00500   max scaled error 6.788830e-04
+shell    epsilon 0.00250   max scaled error 3.391682e-04
+shell    epsilon 0.00125   max scaled error 1.695147e-04
+dipole   epsilon 0.02000   max scaled error 1.088008e-02
+dipole   epsilon 0.01000   max scaled error 5.453343e-03
+dipole   epsilon 0.00500   max scaled error 2.730001e-03
+dipole   epsilon 0.00250   max scaled error 1.365833e-03
+dipole   epsilon 0.00125   max scaled error 6.831250e-04
+Compared parameter sets 210
+All matrix-component changes from cutoff 8 to 14 < 2e-12.
+c=0    shell gap / epsilon^2 = 0.0276813    target 0.0277778
+c=35    shell gap / epsilon^2 = 0.0276083    target 0.0277778
+c=-35    shell gap / epsilon^2 = 0.0277193    target 0.0277778
+Interface test, three scaled coefficients
+delta 0.1000000   0.168542205   0.012359883   0.002050169
+delta 0.0500000   0.167714794   0.012349303   0.001818003
+delta 0.0250000   0.167218137   0.012346590   0.001685882
+delta 0.0125000   0.166949222   0.012345907   0.001615855
+delta 0.0062500   0.166809645   0.012345736   0.001579858
+delta 0.0031250   0.166738580   0.012345693   0.001561615
+delta 0.0015625   0.166702730   0.012345683   0.001552433
+limits            0.166666667   0.012345679   0.001543210
+PASS

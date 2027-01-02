@@ -1,0 +1,7 @@
+Ordered grids 2025 tightenings vs separate minima 540
+Exact rational spherical comparisons 9225
+Radiation control (linear, corrected, target) 0.800003 1.0 1
+Changes of starting frame 697
+Dynamical slices 41
+Interface coefficients 1/6 1/81 1/648 and 99 exact collar checks
+PASS

@@ -1,0 +1,7 @@
+L 3 shift 0.0 shear 0.0 max errors 1.46218e-02 1.44985e-03 1.44862e-04
+L 3 shift 0.0 shear 1.732 max errors 8.29390e-03 8.29127e-04 8.29097e-05
+L 3 shift 0.37 shear 1.732 max errors 9.23886e-03 9.23493e-04 9.23448e-05
+L 5 shift 0.0 shear 0.0 max errors 1.46769e-02 1.45540e-03 1.45418e-04
+L 5 shift 0.0 shear 1.732 max errors 8.34150e-03 8.33917e-04 8.33890e-05
+L 5 shift 0.37 shear 1.732 max errors 9.25118e-03 9.24729e-04 9.24685e-05
+PASS
