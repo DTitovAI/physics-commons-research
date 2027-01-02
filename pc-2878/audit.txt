@@ -1,0 +1,2 @@
+Binding constants, low angular modes and torque sum verified exactly.
+Unscaled Hamiltonian derivative comparisons passed in both radial ranges.

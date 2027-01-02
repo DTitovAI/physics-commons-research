@@ -1,0 +1,5 @@
+barrier above 349/100
+part 3 certified in 519 nodes
+part 0 certified in 372159 nodes
+part 1 certified in 3769 nodes
+part 2 certified in 64197 nodes
