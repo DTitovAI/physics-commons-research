@@ -1,0 +1,8 @@
+Fixture only. Visible lines: [9, 12, 28, 31, 32, 67, 70, 71] negative: 6
+47 raw samples. Seven certified. Minimum integer safety factor: 943905438698090659580573325742546923639297083630310533649796553
+Fixture only. Visible lines: [1, 3, 4, 9, 12, 19, 28, 31, 32, 39, 67, 70, 71] negative: 9
+57 raw samples. Seven certified. Minimum integer safety factor: 13362889372279217599110000801976308
+Multisets tested: 2498425
+Only feasible rounded spectra: [(0, 1, 4, 13, 32, 71), (0, 39, 58, 67, 70, 71)]
+All differences: [1, 3, 4, 9, 12, 13, 19, 28, 31, 32, 39, 58, 67, 70, 71]
+Six-label sets with explicit competitors: 5005
