@@ -1,0 +1,4 @@
+direct subset laws, one-site updates, averaged comparisons 288 384 1920
+conditional minor -623125242726024069/5248468525857617203000
+box corners 32 minimum at n=15 1
+PASS
