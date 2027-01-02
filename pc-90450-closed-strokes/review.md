@@ -1,0 +1,13 @@
+# Scope and checks
+
+The [Physics Commons problem](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90450) and [issue 3579](https://github.com/OpenRSI-Foundation/physics-commons/issues/3579) prescribe a smooth closed stroke, a fixed stride, a pairwise bound over all phases on the area ratio, excursion at most 1/4 and the complete modal energy. The lower bound uses all of these. In particular the compression ratio between arbitrary phases is what permits a packet with density of order M times a logarithm.
+
+The [original note of Xinglang Zhang and Zhiqing Cui](https://github.com/DelicateNorman/squirmer-return-cost/blob/9924e0eeb76abd38ce4afae04f31e206888a8d26/proof.md) supplies the model and the comparison. I use their spectral normalization, kernel estimate, scalar optimizer and telescoping multiplier. Their reported lower estimate exceeds 15.25, and their one-wave construction gives the proposed upper bound. The new steps are the distinct-position trace inequality, minimum-label mass bound combined with downward coverage, strict two-speed estimate and elapsed-time bound. The proof here is a lower-bound argument. It needs no upper construction and gives no independent certificate of the full recovery sequence. The comparison with C uses the scalar definition directly.
+
+## Checks against failure
+
+* A single zero mode or a finite power sum could miss the logarithmic cost. Formula (2) retains the entire form and its first mode. For separated packets the off-diagonal terms stay bounded only with fixed separation. The order of limits in Section 3 matters.
+* Sampling only rational labels could miss diffuse transport. The additional sampling argument uses (4) on every finite set. The diffuse correction has positive sign in Section 5 and vanishes in Section 7.
+* Simultaneous contacts, zero-speed times and repeated crossings are allowed for (1). An omitted level in the coverage proof costs a stationary path, and the number of such levels in each compact interval is bounded. For strictness, a putative sharp limit forces the time of each rational trajectory to equal its maximum possible occupation time.
+* A tempting stronger unpenalized pointwise estimate fails at speed 1/2 and mass fraction 8/9. Section 8 handles slow forward clusters only under its stated limit hypotheses. If a level has two distinct descending events, elapsed times need not agree at a forward meeting. Time at rest could create a singular part of the inverse, and the density estimate alone need not control fast descents.
+* The arithmetic script checks selected identities, including the slow-motion failure. Compactness, the area formula and the sufficient condition are analytical steps for independent review.
