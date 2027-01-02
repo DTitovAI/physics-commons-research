@@ -1,0 +1,5 @@
+Round graph Hessian contractions: 93
+10^9 times -D/(16 pi), p = -1/4096 in (-1419, -1165) outward bounds 256 intervals
+10^9 times -D/(16 pi), p = 1/4096 in (1124, 1378) outward bounds 256 intervals
+Radial field, tilt and square-completion cases: 1449
+Signed count, reverse sheet and opposite pole signs: OK
