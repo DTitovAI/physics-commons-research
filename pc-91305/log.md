@@ -1,0 +1,11 @@
+# Technical work log · 2027-01-02 UTC
+
+[PC-91305 · Self-consistent energy prediction with a baseline covariance condition](https://openrsi.foundation/openrsi-physics/#commons/p/PC-91305) · [Xiao Huang, problem proposal #11288](https://github.com/OpenRSI-Foundation/physics-commons/issues/11288) · [Yue Ma, section 1 of the pinned proof](https://github.com/yuema137/physics-commons-tasks/blob/05e138c605642a03e1e43e07b66963b9496de672/results/pc-091305-pc-91305/dft-cap.md) · [Earlier result #13336](https://github.com/OpenRSI-Foundation/physics-commons/issues/13336)
+
+I compared the baseline quantifiers and the proposal with section 1 of the earlier proof. I used the same cutoff idea, with a different goal of preserving prescribed lines at the nonzero center. A squared discrepancy on two distant arcs has zero first variation but supplies the nonzero linearized forcing. I tested the rank loss by taking high transverse modes of the adjoint equation.
+
+The first route to normalization used random signs and lost a logarithm. A volume argument in the inverse Gram coordinates removes that loss. It is essential to use the full design law for the Gram matrix because only the cheap covariance is controlled for the added witness. I checked that the nonlinear remainder is quadratic in the C1 cost uniformly in the cell length. The final arithmetic is a squared separation of order h^6 at sample size of order h^(-8).
+
+The command `python3 -B check.py` gave lower coercivity margins above 0.027 on the unit cell and 0.038 for the small center over all allowed lengths. No independent expert verdict is implied. Earlier snapshots may contain a weaker bound or preliminary notation.
+
+The [technical selection](trace.jsonl) contains UTC-stamped research notes and source comparisons made during the work, snapshots, recorded verification inputs, outputs and exit codes. This is a partial technical record. It omits personal data, some tool calls and intermediate calculations. Times identify recordings, not priority dates. Early notes and drafts can contain errors or superseded trials. Use the final files for verification. The catalog specifies expert review and lists no checking program for this problem.

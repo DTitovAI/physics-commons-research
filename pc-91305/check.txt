@@ -1,0 +1,4 @@
+uniform margins
+L <= 1 radial bound < 1.84 coercivity > 0.0273
+L <= 23/20 radial bound < 1.2016 coercivity > 0.0389
+jet minor, volume bound, risk exponent and exponent gap PASS
