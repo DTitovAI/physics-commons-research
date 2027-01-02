@@ -1,0 +1,3 @@
+local bit patterns with all record permutations 49920 tip ray checks 30
+good events checked, marked events skipped 68556 10732
+probability arithmetic OK
