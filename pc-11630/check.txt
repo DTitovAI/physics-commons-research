@@ -1,0 +1,22 @@
+polynomial root in 0.83260762 0.83260763
+single root in 0.83940826 0.83940827
+noise boundary in (1) 0.167392375
+visibility, link, swap, violation 0 0.0 0.0 False
+visibility, link, swap, violation 0.5 0.5 0.25 False
+visibility, link, swap, violation 0.8 0.8 0.64 False
+visibility, link, swap, violation 0.832 0.832 0.692224 False
+visibility, link, swap, violation root 0.832607625 0.693235457 False
+visibility, link, swap, violation 0.833 0.833 0.693889 True
+visibility, link, swap, violation 0.84 0.84 0.7056 True
+visibility, link, swap, violation 1 1.0 1.0 True
+angle majorant samples 57380 and product saturators OK
+1000 independent sector mixtures OK
+shared-coin separable value 0.840896415 exceeds independent bound
+shared classical one-pairing scores 0.5 0.5 violate the calibrated product bound
+permanent thresholds within 1e-8 above 0.84089641 0.86883696 0.88665177 and link coverage m=2..500
+raw joint table passed for 2 links, tested centers [1]
+raw joint table passed for 3 links, tested centers [1]
+raw joint table passed for 4 links, tested centers [2]
+raw joint table passed for 5 links, tested centers [1, 4]
+raw joint table passed for 6 links, tested centers [1, 4]
+raw joint table passed for 7 links, tested centers [2, 5]
