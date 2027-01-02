@@ -1,0 +1,3 @@
+exact endpoint and exponent tests passed
+three conditional quartics, exact coefficients via five values each
+both contractions and strict failure of the auxiliary local estimate
