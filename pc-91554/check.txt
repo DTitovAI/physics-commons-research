@@ -1,0 +1,4 @@
+Exact target including both phases for distances 1 through 64
+Highest-mode and return checks: 246
+Proportional speed identities: 1331
+Naive transverse split fails on (3,4,3), as expected
