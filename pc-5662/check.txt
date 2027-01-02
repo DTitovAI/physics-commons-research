@@ -1,0 +1,6 @@
+NumPy 2.3.5
+Reduced dense calculation N=4 rank=2, unit norms
+Reduced dense calculation N=8 rank=8, unit norms
+Reflected histories: 7 sizes. Projected labels: all allowed N through 2000.
+Noncommuting axes: rank 3, unit norms. Mean squared OTOC 0.5744803872
+Projection-collision norms 1.07376234, 1.31387291. Tie and divisibility controls passed.
