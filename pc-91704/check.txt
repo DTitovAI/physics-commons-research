@@ -1,0 +1,7 @@
+6561 positive-weight divisions checked exactly
+72 ordered pairs of finite paths, 1350 steps per path
+arrival indices, nonzero count differences, nonzero jump contributions: 34502 33018 17720
+local order, shifted arrival offsets and reciprocal-jump sums agree
+2352 block estimates for the barrier
+Earlier denominator-only bound rejected on a plateau.
+160 dyadic comparisons for the late barrier
