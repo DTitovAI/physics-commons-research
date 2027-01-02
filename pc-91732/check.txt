@@ -1,0 +1,10 @@
+gamma 0.135866142270, two-way factor 1.128096630917, layer ratio 2.428166652890
+card exponent examples 0.00743590, 0.23091387
+Nonreturning walk identity, 1024 labeled graphs, 5 roots, 8 lengths OK
+Power and truncated tangent tests 1071648 OK
+D 200 A 155 B 64 tilted hit probability 0.51250390
+D 257 A 200 B 82 tilted hit probability 0.50576397
+D 1000 A 779 B 320 tilted hit probability 0.48576354
+D 100000 A 77912 B 32087 tilted hit probability 0.47597655
+D 10000000 A 7791287 B 3208712 tilted hit probability 0.47589975
+Finite simple layer pair 27142 66200 contraction at most 0.22187080
