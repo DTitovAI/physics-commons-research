@@ -1,0 +1,9 @@
+mpmath 1.3.0 dps 125 B 6509991/199940000
+ell 1 mixed False vertices 6 steps 20 18 max residual 6.285e-85 counts [1, 3]
+ell 2 mixed False vertices 20 steps 22 46 max residual 5.212e-83 counts [1, 3, 5]
+ell 3 mixed False vertices 42 steps 24 42 max residual 3.248e-83 counts [1, 3, 5, 7]
+ell 4 mixed False vertices 81 steps 24 46 max residual 4.981e-82 counts [1, 3, 5, 7, 9]
+ell 5 mixed False vertices 132 steps 25 45 max residual 2.573e-83 counts [1, 3, 5, 7, 9, 11]
+ell 6 mixed False vertices 208 steps 25 46 max residual 5.218e-82 counts [1, 3, 5, 7, 9, 11, 13]
+ell 7 mixed False vertices 300 steps 25 45 max residual 8.294e-82 counts [1, 3, 5, 7, 9, 11, 13, 15]
+ell 6 mixed True vertices 208 steps 22 46 max residual 3.622e-82 counts [1, 3, 5, 7, 9, 11, 13]
