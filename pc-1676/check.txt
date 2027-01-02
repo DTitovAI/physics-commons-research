@@ -1,0 +1,6 @@
+Gibbs rate slope 0.56014751 first calibration 1.47175012
+max fixed-window clock errors 0.0239 0.00593 0.00148 0.00037
+Gaussian residuals <1e-10 <1e-10 <1e-10
+Non-Gibbs rate slope 0.33106087 first calibration 4.96646519
+max fixed-window clock errors 0.0251 0.00625 0.00156 0.00039
+Gaussian residuals <1e-10 0.0302 0.00217
